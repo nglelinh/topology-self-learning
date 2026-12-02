@@ -421,14 +421,16 @@ def captions(t, items, **kw):
 # ------------------------------------------------------------------ cảnh nền
 def background(seed=7, stars=170):
     """Nền gradient xanh đen toả tròn + họa tiết sao mờ (tĩnh)."""
-    H, W = 480, 270
-    yy, xx = np.mgrid[0:H, 0:W]
+    # đủ độ phân giải khung + dither ±1 mức: gradient tối 8 bit không còn thành các dải (banding) sau khi nén
+    H, W = 1920, 1080
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
     r = np.sqrt(((xx - W / 2) / (W / 2)) ** 2 + ((yy - H * 0.42) / (H / 2)) ** 2)
     k = np.clip(1 - r / 1.25, 0, 1) ** 1.6
-    c0, c1 = np.array([5, 7, 13]), np.array([18, 26, 46])
-    img = (c0[None, None, :] + (c1 - c0)[None, None, :] * k[..., None]).astype(np.uint8)
+    c0, c1 = np.array([5, 7, 13], np.float32), np.array([18, 26, 46], np.float32)
+    dith = np.random.default_rng(seed + 1).random((H, W, 1), dtype=np.float32) * 1.6 - 0.3
+    img = np.clip(c0[None, None, :] + (c1 - c0)[None, None, :] * k[..., None] + dith, 0, 255).astype(np.uint8)
     im = ImageMobject(img)
-    im.set_resampling_algorithm(RESAMPLING_ALGORITHMS["bilinear"])
+    im.set_resampling_algorithm(RESAMPLING_ALGORITHMS["nearest"])
     im.stretch_to_fit_width(9.02).stretch_to_fit_height(16.02).move_to(ORIGIN)
     rng = np.random.default_rng(seed)
     st = VGroup(*[Dot([rng.uniform(-4.4, 4.4), rng.uniform(-7.9, 7.9), 0], radius=rng.uniform(0.006, 0.018),

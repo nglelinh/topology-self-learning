@@ -35,6 +35,14 @@ Trong bài học này, chúng ta sẽ định nghĩa chính xác mặt (2-đa t�
 
 Các bất biến $\chi$ và tính định hướng được xác định duy nhất một mặt đóng liên thông sai khác phép đồng phôi; đồng thời, chúng kết nối trực tiếp với đồng điều (trong tô-pô đại số), định lý Gauss–Bonnet (trong hình học vi phân), vật lý lý thuyết (mặt thế giới trong lý thuyết dây) và đồ họa máy tính (phân tích lưới bề mặt 3D).
 
+### Video ngắn: Dán hình vuông thành hình trụ, mặt xuyến và chai Klein
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#10121a;" src="{{ site.baseurl }}/public/videos/reels/gluing-square-surfaces_vi.mp4"></video>
+</div>
+
+*Video khoảng 2 phút 30 giây (không lời).* Một tờ giấy vuông có hai cạnh $$a$$ và hai cạnh $$b$$ mang mũi tên. Dán hai cạnh $$b$$ được hình trụ; kéo dài ống, uốn cong rồi dán hai cạnh $$a$$ được mặt xuyến (từ biên $$aba^{-1}b^{-1}$$), và bốn góc dồn về một đỉnh nên $$\chi = 1 - 2 + 1 = 0$$. Đổi chiều một mũi tên $$a$$ (từ biên $$abab^{-1}$$, cùng loại với $$aba^{-1}b$$ khi đổi tên hai cạnh) thì ống phải luồn qua thành của chính nó: chai Klein. Một mũi tên pháp tuyến đi dọc chai một vòng quay về thì bị lật, nên chai Klein không định hướng được. Cuối video là bảng phân loại $$S^2, T^2, \Sigma_2, K$$ theo $$\chi$$ và tính định hướng.
+
 ---
 
 ## 🗺️ Kiến thức cần nhớ: Phân loại Mặt đóng là gì và dùng công cụ nào?

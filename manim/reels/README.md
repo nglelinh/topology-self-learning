@@ -18,6 +18,8 @@ Chỉ render trên máy dựng của Linh (môi trường `~/teaching/.venv-mani
   `render_sdf()` (đèn chính + đèn phụ + viền fresnel + che khuất AO, trả ảnh RGBA và bản đồ độ sâu), `sdf_image()`,
   `visible_mask()` (vòng sáng vẽ sau mặt bị che đúng), các SDF cơ bản `sd_round_cyl`, `sd_torus_y`, `sd_sphere`, `smin`, `smax`.
   Dùng cho biến hình mặt kín mượt (cốc → xuyến) mà lưới đa giác Cairo không vẽ nổi; ~1–2 khung/giây/tiến trình.
+- `fxmesh.py`: mặt tham số (u, v) dựng bằng splat điểm + z-buffer (numpy), hai mặt hai màu (mặt không định hướng
+  được lộ chỗ đổi màu), lưới mờ để thấy tờ giấy bị kéo giãn; trả ảnh + bản đồ độ sâu như `fxsdf` để vẽ cạnh/mũi tên có che khuất.
 - Mọi thứ là hàm của thời gian T: `FX_T=40 manim -s -qh file.py Scene` dựng đúng một khung để xem trước,
   `FX_RANGE=86,120` chỉ render một đoạn.
 
@@ -27,10 +29,10 @@ Chỉ render trên máy dựng của Linh (môi trường `~/teaching/.venv-mani
 Script chia thời gian thành 6 đoạn, render song song (`manim -qh --frame_rate 30`, mỗi đoạn một `--media_dir` riêng),
 nối bằng `ffmpeg -f concat -c copy`, rồi nén:
 
-    ffmpeg -i full.mp4 -vf "format=gbrp,split[a][b];[b]gblur=sigma=14[bl];[a][bl]blend=all_mode=screen:all_opacity=0.30,format=yuv420p" \
-      -c:v libx264 -crf 24 -preset slow -pix_fmt yuv420p -r 30 -movflags +faststart -an public/videos/reels/<slug>_vi.mp4
+    ffmpeg -i full.mp4 -vf "format=gbrp,split[a][b];[b]gblur=sigma=14[bl];[a][bl]blend=all_mode=screen:all_opacity=0.30,noise=alls=3:allf=u,format=yuv420p" \
+      -c:v libx264 -crf 22 -preset slow -pix_fmt yuv420p -r 30 -movflags +faststart -an public/videos/reels/<slug>_vi.mp4
 
-(crf 24 thay vì 26 để quầng sáng không bị vệt bậc màu.) Bản phát hành đầu tiên im lặng; lời dẫn tiếng Việt kèm mốc thời gian
+(Chống banding: nền gradient dựng đủ 1080x1920 có dither ±1 mức trong `fx3d.background()`, thêm hạt nhiễu tĩnh nhẹ và crf 22. Video nặng hơn khoảng 1.5 lần.) Bản phát hành đầu tiên im lặng; lời dẫn tiếng Việt kèm mốc thời gian
 nằm trong `vo_scripts_<tên>.py`, thu sau bằng Gemini TTS theo skill course-manim-voice.
 
 `_sheet.sh out.png a.png b.png ...` ghép nhanh các khung xem trước thành lưới 3 cột.
@@ -39,6 +41,8 @@ nằm trong `vo_scripts_<tên>.py`, thu sau bằng Gemini TTS theo skill course-
 |---|---|---|---|
 | knot_trefoil.py | KnotTrefoil | knot-trefoil-shadows | 08.04 Lý thuyết nút |
 | coffee_donut.py | CoffeeDonut | coffee-donut-morph | 09.01 Cốc cà phê và bánh donut |
+| gluing_surfaces.py | GluingSurfaces | gluing-square-surfaces | 05.01 Phân loại mặt (dán hình vuông) |
+| covering_helix.py | CoveringHelix | covering-helix-lifting | 06.03 Không gian phủ |
 
 ## Bộ reel ngắn `topo_studio.py` (đã có từ trước, engine riêng)
 
