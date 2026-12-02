@@ -73,36 +73,36 @@ Tập các cực tiểu toàn cục ($$L = 0$$) chính là đường tròn đơn
 
 ## 🎯 Trực giác
 
-Một không gian liên thông không thể viết thành $X = U \cup V$ với $U, V$ mở, khác rỗng và rời nhau. Trong phân cụm, đó là mô tả tự nhiên của "một cụm" ở một tỉ lệ cố định. Homology bền vững bậc $0$ ($H_0$) tinh chỉnh ý tưởng này theo nhiều tỉ lệ: hai điểm thuộc cùng một thành phần ở bán kính $\varepsilon$ khi có một chuỗi điểm trung gian nối giữa chúng với mỗi bước dài không vượt quá $\varepsilon$. Về phía tính compact, câu hỏi về tính ổn định của biểu đồ bền vững (*persistence diagram*) gắn liền với tính đầy đủ và tính compact địa phương của không gian các biểu đồ hữu hạn dưới mê-tric nút cổ chai (*bottleneck metric*).
+Một không gian liên thông không thể viết thành $$X = U \cup V$$ với $$U, V$$ mở, khác rỗng và rời nhau. Trong phân cụm, đó là mô tả tự nhiên của "một cụm" ở một tỉ lệ cố định. Homology bền vững bậc $0$ ($$H_0$$) tinh chỉnh ý tưởng này theo nhiều tỉ lệ: hai điểm thuộc cùng một thành phần ở bán kính $$\varepsilon$$ khi có một chuỗi điểm trung gian nối giữa chúng với mỗi bước dài không vượt quá $$\varepsilon$$. Về phía tính compact, câu hỏi về tính ổn định của biểu đồ bền vững (*persistence diagram*) gắn liền với tính đầy đủ và tính compact địa phương của không gian các biểu đồ hữu hạn dưới mê-tric nút cổ chai (*bottleneck metric*).
 
 ---
 
 ## 📐 Bốn tiến bộ cụ thể
 
-### 1. Homology bền vững $H_0$ như lý thuyết thành phần đa tỉ lệ
+### 1. Homology bền vững $$H_0$$ như lý thuyết thành phần đa tỉ lệ
 
 Bot, McInnes và Aerts (2025) cùng dòng thuật toán ToMATo 2025–2026 (xem Bài 01.90) mở rộng khái niệm thành phần liên thông thành một **đối tượng đa tỉ lệ**. Nếu
 $$
 X_{\varepsilon}=\bigsqcup_{\alpha} C_{\alpha}(\varepsilon)
 $$
-là phân hoạch thành các thành phần liên thông đường của phức ở tỉ lệ $\varepsilon$, thì mỗi thời điểm kết thúc ("cái chết") của một thanh trong barcode $H_0$ tương ứng với lúc hai thành phần $C_\alpha$ hợp nhất với nhau.
+là phân hoạch thành các thành phần liên thông đường của phức ở tỉ lệ $$\varepsilon$$, thì mỗi thời điểm kết thúc ("cái chết") của một thanh trong barcode $$H_0$$ tương ứng với lúc hai thành phần $$C_\alpha$$ hợp nhất với nhau.
 
 - Daniël Bot, Leland McInnes, Jan Aerts, *Persistent Multiscale Density-based Clustering*, arXiv:2512.16558 (2025).
 
 ### 2. Tính liên thông giữa các cực tiểu (*Mode connectivity*) trong cảnh quan mất mát
 
-Với một mạng nơ-ron có tham số $w \in \mathbb{R}^N$ và hàm mất mát $L$, xét tập dưới mức (*sublevel set*):
+Với một mạng nơ-ron có tham số $$w \in \mathbb{R}^N$$ và hàm mất mát $$L$$, xét tập dưới mức (*sublevel set*):
 $$
 S_c=\{w:L(w)\le c\}.
 $$
-Bài toán **mode connectivity** đặt câu hỏi liệu $S_c$ có liên thông đường khi $c$ đủ gần mức tối ưu hay không. Các công trình giai đoạn 2025–2026 mở rộng câu hỏi này vượt ra ngoài mô hình phân loại cổ điển: Yao, Zhang và Tian (2026) khảo sát đường nối cực tiểu ở các mô hình sinh và học tương phản; Cheng và Amiri (2026) phân tích bài toán *machine unlearning* qua góc nhìn liên thông đường.
+Bài toán **mode connectivity** đặt câu hỏi liệu $$S_c$$ có liên thông đường khi $$c$$ đủ gần mức tối ưu hay không. Các công trình giai đoạn 2025–2026 mở rộng câu hỏi này vượt ra ngoài mô hình phân loại cổ điển: Yao, Zhang và Tian (2026) khảo sát đường nối cực tiểu ở các mô hình sinh và học tương phản; Cheng và Amiri (2026) phân tích bài toán *machine unlearning* qua góc nhìn liên thông đường.
 
 - Chengzheyi Yao, Yongzhao Zhang, Yongding Tian, *Mode Connectivity Beyond Classifiers: Evidence from Generative and Contrastive Models*, arXiv:2608.30366 (2026).
 - Jiali Cheng, Hadi Amiri, *Understanding Machine Unlearning Through the Lens of Mode Connectivity*, arXiv:2607.23970 (2026).
 
 ### 3. Liên thông tuyến tính giữa các cực tiểu (*Linear mode connectivity*) ở quy mô lớn
 
-*Linear mode connectivity* đòi hỏi đường nối giữa hai cực tiểu $w_0, w_1$ là chính đoạn thẳng $(1 - t)w_0 + t w_1$ nằm trọn trong $S_c$ — một điều kiện mạnh hơn nhiều so với liên thông đường tổng quát:
+*Linear mode connectivity* đòi hỏi đường nối giữa hai cực tiểu $$w_0, w_1$$ là chính đoạn thẳng $$(1 - t)w_0 + t w_1$$ nằm trọn trong $$S_c$$ — một điều kiện mạnh hơn nhiều so với liên thông đường tổng quát:
 $$
 \gamma(t)=(1-t)w_0+tw_1,\qquad t\in[0,1],\qquad L(\gamma(t))\le c.
 $$
@@ -137,6 +137,6 @@ Khi hai điểm kiểm tra (*checkpoint*) của cùng một mô hình ngôn ng�
 
 ## 🧩 Bài tập
 
-1. Phác họa tập dưới mức $S_c$ cho hàm $L(x, y) = (x^2 - 1)^2 + y^2$. Với những giá trị nào của $c$ thì $S_c$ liên thông?
+1. Phác họa tập dưới mức $$S_c$$ cho hàm $$L(x, y) = (x^2 - 1)^2 + y^2$$. Với những giá trị nào của $$c$$ thì $$S_c$$ liên thông?
 2. Thảo luận sự khác biệt giữa liên thông và liên thông đường khi quan sát một đám mây điểm hữu hạn lấy mẫu từ đường cong sin của nhà tô-pô.
 3. Giải thích trực quan vì sao tập các barcode có vô hạn vạch dài không mang tính "hữu hạn ẩn" như tập compact trong Định lý Heine–Borel.

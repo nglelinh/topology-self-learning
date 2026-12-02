@@ -20,7 +20,7 @@ description: "Bài tùy chọn: metric spaces gặp GH, bottleneck, interleaving
 
 > **Câu chuyện mở đầu:** Bạn có hai mô hình 3D của hai phân tử protein đo ở hai phòng thí nghiệm khác nhau — một cái xoay nghiêng $$37^\circ$$, cái kia đặt ở gốc tọa độ khác, thậm chí số lượng nguyên tử còn hơi lệch nhau. Làm sao đo xem **hai hình dạng đó giống nhau đến mức nào** khi chúng thậm chí không nằm chung trong cùng một không gian tọa độ? Chương 04 dạy bạn đo khoảng cách giữa hai *điểm*; bài đọc thêm 2022–2026 này nâng lên một tầng trừu tượng mới: **đo khoảng cách giữa hai không gian metric** bằng **khoảng cách Gromov–Hausdorff** và **khoảng cách xen kẽ (Interleaving)**!
 
-Một metric trên $X$ đo khoảng cách giữa từng cặp điểm. Trong khoa học dữ liệu hiện đại, ta thường cần thêm một tầng trừu tượng: đo khoảng cách giữa hai **không gian**. Khoảng cách Gromov–Hausdorff, khoảng cách bottleneck, khoảng cách Wasserstein trên biểu đồ bền vững (persistence diagram) và khoảng cách xen kẽ (interleaving distance) trên module bền vững là những metric ở cấp độ không gian, được nghiên cứu rộng rãi trong các công trình giai đoạn 2023–2026.
+Một metric trên $$X$$ đo khoảng cách giữa từng cặp điểm. Trong khoa học dữ liệu hiện đại, ta thường cần thêm một tầng trừu tượng: đo khoảng cách giữa hai **không gian**. Khoảng cách Gromov–Hausdorff, khoảng cách bottleneck, khoảng cách Wasserstein trên biểu đồ bền vững (persistence diagram) và khoảng cách xen kẽ (interleaving distance) trên module bền vững là những metric ở cấp độ không gian, được nghiên cứu rộng rãi trong các công trình giai đoạn 2023–2026.
 
 ![Khoảng cách Hausdorff](https://upload.wikimedia.org/wikipedia/commons/2/21/Hausdorff_distance_sample.svg)
 *Khoảng cách Hausdorff giữa hai tập trong cùng một không gian — bước đệm trước khi định nghĩa Gromov–Hausdorff. Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hausdorff_distance_sample.svg)*
@@ -29,7 +29,7 @@ Một metric trên $X$ đo khoảng cách giữa từng cặp điểm. Trong kho
 
 ## 🎯 Trực giác
 
-Khoảng cách Hausdorff $d_H(A,B)$ đo xem mỗi điểm của $A$ gần tập $B$ đến mức nào và ngược lại. Khoảng cách Gromov–Hausdorff ($d_{GH}$) bỏ điều kiện $A$ và $B$ phải nằm chung trong một không gian cố định: ta được phép nhúng đẳng cự $A$ và $B$ vào cùng một không gian metric trung gian sao cho $d_H$ giữa hai ảnh là nhỏ nhất có thể. Đây là sự mở rộng tự nhiên của ý tưởng so sánh cấu trúc metric ở bài 04.02 lên cấp độ không gian.
+Khoảng cách Hausdorff $$d_H(A,B)$$ đo xem mỗi điểm của $$A$$ gần tập $$B$$ đến mức nào và ngược lại. Khoảng cách Gromov–Hausdorff ($$d_{GH}$$) bỏ điều kiện $$A$$ và $$B$$ phải nằm chung trong một không gian cố định: ta được phép nhúng đẳng cự $$A$$ và $$B$$ vào cùng một không gian metric trung gian sao cho $$d_H$$ giữa hai ảnh là nhỏ nhất có thể. Đây là sự mở rộng tự nhiên của ý tưởng so sánh cấu trúc metric ở bài 04.02 lên cấp độ không gian.
 
 ---
 
@@ -102,7 +102,7 @@ Fu và cộng sự (2025) chứng minh tính ổn định theo khoảng cách Gr
 
 ### 2. Metric Gromov–Hausdorff cho dữ liệu có màu và phân tử
 
-Wee, Gong, Tuschmann và Xia (2024) sử dụng một metric kiểu Gromov–Hausdorff trên đối đồng điều (cohomology) để định lượng mức độ tương đồng phân tử. Draganov, Rosenmeier và Zava (2025) định nghĩa khoảng cách Gromov–Hausdorff giữa các *cặp metric có màu* và chứng minh tính ổn định cho các bất biến "six-pack". Ở đây metric không còn giới hạn ở khoảng cách Euclid trên $\mathbb{R}^d$, phù hợp với tinh thần "nhiều metric, một tô-pô" của Chapter 04.
+Wee, Gong, Tuschmann và Xia (2024) sử dụng một metric kiểu Gromov–Hausdorff trên đối đồng điều (cohomology) để định lượng mức độ tương đồng phân tử. Draganov, Rosenmeier và Zava (2025) định nghĩa khoảng cách Gromov–Hausdorff giữa các *cặp metric có màu* và chứng minh tính ổn định cho các bất biến "six-pack". Ở đây metric không còn giới hạn ở khoảng cách Euclid trên $$\mathbb{R}^d$$, phù hợp với tinh thần "nhiều metric, một tô-pô" của Chapter 04.
 
 - JunJie Wee, Xue Gong, Wilderich Tuschmann, Kelin Xia, *A cohomology-based Gromov–Hausdorff metric approach for quantifying molecular similarity*, arXiv:2411.13887 (2024).
 - Ondřej Draganov, Sophie Rosenmeier, Nicolò Zava, *Gromov–Hausdorff distance between chromatic metric pairs and stability of the six-pack*, arXiv:2507.17994 (2025).
@@ -134,7 +134,7 @@ Borde, Arroyo, Morales, Posner và Dong (2023) dùng khoảng cách Gromov–Hau
 
 ## 🔗 Ứng dụng
 
-Việc so sánh hai cấu trúc protein không nằm trong cùng một hệ quy chiếu của $\mathbb{R}^3$ (khác phép căn chỉnh) đòi hỏi khoảng cách Gromov–Hausdorff hoặc một metric bất biến với phép dời hình — minh họa trực tiếp lý do Chapter 04 tách khái niệm metric khỏi hệ tọa độ cụ thể.
+Việc so sánh hai cấu trúc protein không nằm trong cùng một hệ quy chiếu của $$\mathbb{R}^3$$ (khác phép căn chỉnh) đòi hỏi khoảng cách Gromov–Hausdorff hoặc một metric bất biến với phép dời hình — minh họa trực tiếp lý do Chapter 04 tách khái niệm metric khỏi hệ tọa độ cụ thể.
 
 ## Video tham khảo
 
@@ -144,6 +144,6 @@ Việc so sánh hai cấu trúc protein không nằm trong cùng một hệ quy 
 
 ## 🧩 Bài tập
 
-1. Tính $d_H$ giữa $\{0,1\}$ và $\{0,1,2\}$ trong $\mathbb{R}$.
-2. Giải thích bằng lời sự khác nhau giữa $d_H$ và $d_{GH}$ cho hai tam giác đều cạnh $1$ nằm trong hai mặt phẳng khác nhau.
-3. Vì sao định nghĩa $d_I$ cần dùng $\inf$ thay vì $\min$? Liên hệ với tính đầy đủ.
+1. Tính $$d_H$$ giữa $$\{0,1\}$$ và $$\{0,1,2\}$$ trong $$\mathbb{R}$$.
+2. Giải thích bằng lời sự khác nhau giữa $$d_H$$ và $$d_{GH}$$ cho hai tam giác đều cạnh $1$ nằm trong hai mặt phẳng khác nhau.
+3. Vì sao định nghĩa $$d_I$$ cần dùng $$\inf$$ thay vì $$\min$$? Liên hệ với tính đầy đủ.

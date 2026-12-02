@@ -121,7 +121,7 @@ Năm 1852, khi đang tô màu bản đồ các hạt của nước Anh, Francis 
 
 ### Vì sao ba màu là chưa đủ?
 
-Có những bản đồ phẳng bắt buộc cần đúng bốn màu. Xét bản đồ gồm bốn vùng A, B, C, D sao cho mỗi vùng đều có chung đoạn biên giới với cả ba vùng còn lại (đồ thị đối ngẫu là đồ thị đầy đủ $K_4$):
+Có những bản đồ phẳng bắt buộc cần đúng bốn màu. Xét bản đồ gồm bốn vùng A, B, C, D sao cho mỗi vùng đều có chung đoạn biên giới với cả ba vùng còn lại (đồ thị đối ngẫu là đồ thị đầy đủ $$K_4$$):
 
 ```
     A
@@ -184,7 +184,7 @@ Khi đó, **Định lý Bốn màu** được phát biểu lại thành: *Mọi 
 
 Một đồ thị gọi là **đồ thị phẳng** (planar graph) nếu có thể vẽ nó trên mặt phẳng sao cho không có hai cạnh nào cắt nhau ngoài các đỉnh chung.
 
-Với mọi đồ thị phẳng liên thông, công thức Euler $V - E + F = 2$ vẫn đúng. Từ công thức Euler, ta chứng minh được một tính chất cốt lõi: **mọi đồ thị phẳng đơn đều có ít nhất một đỉnh có bậc nhỏ hơn hoặc bằng 5**. Tính chất này là nền tảng cho phép chứng minh quy nạp của Định lý Năm màu (và là điểm xuất phát cho kỹ thuật xả/rút gọn trong Định lý Bốn màu).
+Với mọi đồ thị phẳng liên thông, công thức Euler $$V - E + F = 2$$ vẫn đúng. Từ công thức Euler, ta chứng minh được một tính chất cốt lõi: **mọi đồ thị phẳng đơn đều có ít nhất một đỉnh có bậc nhỏ hơn hoặc bằng 5**. Tính chất này là nền tảng cho phép chứng minh quy nạp của Định lý Năm màu (và là điểm xuất phát cho kỹ thuật xả/rút gọn trong Định lý Bốn màu).
 
 ### Định lý Năm màu
 
@@ -193,11 +193,11 @@ Với mọi đồ thị phẳng liên thông, công thức Euler $V - E + F = 2$
 <div class="textbook-proof" markdown="1">
 **Chứng minh (phác thảo quy nạp theo số đỉnh):**
 
-1. Từ công thức Euler, mọi đồ thị phẳng đơn đều tồn tại ít nhất một đỉnh $v$ có bậc $\le 5$.
-2. Loại bỏ đỉnh $v$ cùng các cạnh kề nó; theo giả thiết quy nạp, đồ thị phẳng còn lại tô được bằng 5 màu.
-3. Khôi phục đỉnh $v$:
-   - Nếu các đỉnh kề của $v$ dùng tối đa 4 màu (luôn đúng khi $\deg(v) \le 4$), luôn còn ít nhất 1 màu trong 5 màu để tô cho $v$.
-   - Nếu $\deg(v) = 5$ và cả 5 đỉnh kề $v_1, v_2, v_3, v_4, v_5$ (theo thứ tự quanh $v$) mang 5 màu khác nhau, ta dùng lập luận **dây chuyền Kempe**: xét đồ thị con sinh bởi hai màu của $v_1$ và $v_3$. Nếu $v_1$ và $v_3$ nằm ở hai thành phần liên thông khác nhau, đổi hai màu trong thành phần chứa $v_1$ để giải phóng một màu cho $v$. Nếu chúng nối nhau tạo thành một đường ngăn cách $v_2$ với $v_4$, thì $v_2$ và $v_4$ không thể nối với nhau bằng dây chuyền hai màu của chúng (do tính phẳng của đồ thị), nên ta đổi màu ở thành phần chứa $v_2$ để giải phóng một màu cho $v$.
+1. Từ công thức Euler, mọi đồ thị phẳng đơn đều tồn tại ít nhất một đỉnh $$v$$ có bậc $$\le 5$$.
+2. Loại bỏ đỉnh $$v$$ cùng các cạnh kề nó; theo giả thiết quy nạp, đồ thị phẳng còn lại tô được bằng 5 màu.
+3. Khôi phục đỉnh $$v$$:
+   - Nếu các đỉnh kề của $$v$$ dùng tối đa 4 màu (luôn đúng khi $$\deg(v) \le 4$$), luôn còn ít nhất 1 màu trong 5 màu để tô cho $$v$$.
+   - Nếu $$\deg(v) = 5$$ và cả 5 đỉnh kề $$v_1, v_2, v_3, v_4, v_5$$ (theo thứ tự quanh $$v$$) mang 5 màu khác nhau, ta dùng lập luận **dây chuyền Kempe**: xét đồ thị con sinh bởi hai màu của $$v_1$$ và $$v_3$$. Nếu $$v_1$$ và $$v_3$$ nằm ở hai thành phần liên thông khác nhau, đổi hai màu trong thành phần chứa $$v_1$$ để giải phóng một màu cho $$v$$. Nếu chúng nối nhau tạo thành một đường ngăn cách $$v_2$$ với $$v_4$$, thì $$v_2$$ và $$v_4$$ không thể nối với nhau bằng dây chuyền hai màu của chúng (do tính phẳng của đồ thị), nên ta đổi màu ở thành phần chứa $$v_2$$ để giải phóng một màu cho $$v$$.
 </div>
 
 **Vì sao lập luận đơn giản này không kéo xuống 4 màu được?** Khi chỉ có 4 màu, một đỉnh bậc 5 có thể tiếp giáp với cả 4 màu theo nhiều cấu hình phức tạp khiến việc hoán đổi một dây chuyền Kempe làm hỏng dây chuyền khác (chính là lỗ hổng trong chứng minh năm 1879 của Kempe).
@@ -210,7 +210,7 @@ Với mọi đồ thị phẳng liên thông, công thức Euler $V - E + F = 2$
 - **Lập lịch thi và thời khóa biểu:** Biểu diễn mỗi môn học (hoặc sự kiện) là một đỉnh, nối cạnh giữa hai sự kiện không thể diễn ra cùng lúc (trùng phòng học hoặc trùng sinh viên); mỗi màu tương ứng với một khung giờ.
 - **Phân bổ tần số:** Gán tần số phát sóng cho các trạm radio, truyền hình hoặc trạm di động sao cho hai trạm có vùng phủ giao nhau không dùng chung tần số gây nhiễu.
 - **Phân bổ thanh ghi (Register allocation):** Trong thiết kế trình biên dịch (compiler), hai biến cùng tồn tại tại một thời điểm không thể dùng chung một thanh ghi CPU — bài toán này được mô hình hóa trực tiếp thành tô màu đồ thị.
-- **Lý thuyết độ phức tạp:** Với đồ thị tổng quát, bài toán quyết định xem đồ thị có tô được bằng $k$ màu hay không (với $k \ge 3$) là bài toán NP-đầy đủ (NP-complete).
+- **Lý thuyết độ phức tạp:** Với đồ thị tổng quát, bài toán quyết định xem đồ thị có tô được bằng $$k$$ màu hay không (với $$k \ge 3$$) là bài toán NP-đầy đủ (NP-complete).
 
 ---
 
@@ -272,5 +272,5 @@ Trong bài học này, chúng ta đã tìm hiểu:
 
 - **Định lý Bốn màu:** Mọi bản đồ phẳng (hay đồ thị phẳng đơn) đều tô được bằng tối đa bốn màu.
 - **Lịch sử chứng minh:** Xuất phát từ câu hỏi năm 1852 của Guthrie, hoàn tất năm 1976 bởi Appel và Haken với sự hỗ trợ của máy tính, sau đó được rút gọn năm 1996 và kiểm chứng hình thức năm 2005.
-- **Liên hệ tô-pô và đồ thị:** Bản đồ phẳng chuyển về đồ thị phẳng; công thức Euler bảo đảm tồn tại đỉnh bậc $\le 5$.
+- **Liên hệ tô-pô và đồ thị:** Bản đồ phẳng chuyển về đồ thị phẳng; công thức Euler bảo đảm tồn tại đỉnh bậc $$\le 5$$.
 - **Ứng dụng:** Tô màu bản đồ, lập lịch, phân bổ tần số và phân bổ thanh ghi trong trình biên dịch.

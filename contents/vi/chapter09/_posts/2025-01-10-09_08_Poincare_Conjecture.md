@@ -99,17 +99,17 @@ Năm 1904, Henri Poincaré đặt câu hỏi: nếu một không gian ba chiều
 
 **Giả thuyết Poincaré (nay là Định lý Poincaré–Perelman):**
 
-Mọi đa tạp ba chiều đóng, **đơn liên** (simply connected) đều đồng phôi với mặt cầu ba chiều $S^3$.
+Mọi đa tạp ba chiều đóng, **đơn liên** (simply connected) đều đồng phôi với mặt cầu ba chiều $$S^3$$.
 
 **Giải thích từng thuật ngữ:**
-1. **Đa tạp ba chiều (3-manifold):** Không gian mà lân cận của mỗi điểm giống với không gian Euclid $\mathbb{R}^3$ (tại mỗi điểm có ba hướng di chuyển độc lập).
+1. **Đa tạp ba chiều (3-manifold):** Không gian mà lân cận của mỗi điểm giống với không gian Euclid $$\mathbb{R}^3$$ (tại mỗi điểm có ba hướng di chuyển độc lập).
 2. **Đóng (closed):** Compact (hữu hạn về quy mô, không trải ra vô tận) và không có biên (không có "mép rìa").
 3. **Đơn liên (simply connected):** Liên thông đường và mọi đường cong khép kín (vòng lặp) trong không gian đều có thể co rút liên tục về một điểm (tức nhóm cơ bản tầm thường).
-4. **Đồng phôi với $S^3$:** Có thể biến đổi liên tục hai chiều (không cắt, không dán) thành mặt cầu ba chiều $S^3 = \{(x_1, x_2, x_3, x_4) \in \mathbb{R}^4 : x_1^2 + x_2^2 + x_3^2 + x_4^2 = 1\}$.
+4. **Đồng phôi với $$S^3$$:** Có thể biến đổi liên tục hai chiều (không cắt, không dán) thành mặt cầu ba chiều $$S^3 = \{(x_1, x_2, x_3, x_4) \in \mathbb{R}^4 : x_1^2 + x_2^2 + x_3^2 + x_4^2 = 1\}$$.
 
 ### So sánh với trường hợp hai chiều
 
-Ở chiều 2, khẳng định tương tự đã được biết từ thế kỷ 19: mọi bề mặt hai chiều đóng, đơn liên đều đồng phôi với mặt cầu hai chiều $S^2$ (vì mặt cầu $S^2$ là bề mặt đóng duy nhất không có lỗ và định hướng được). Khi chuyển lên chiều 3, việc hình dung trực quan trở nên khó khăn vì ta sống trong không gian ba chiều và không thể đặt một mặt cầu $S^3$ trọn vẹn vào $\mathbb{R}^3$ để quan sát từ bên ngoài như cách ta nhìn $S^2$.
+Ở chiều 2, khẳng định tương tự đã được biết từ thế kỷ 19: mọi bề mặt hai chiều đóng, đơn liên đều đồng phôi với mặt cầu hai chiều $$S^2$$ (vì mặt cầu $$S^2$$ là bề mặt đóng duy nhất không có lỗ và định hướng được). Khi chuyển lên chiều 3, việc hình dung trực quan trở nên khó khăn vì ta sống trong không gian ba chiều và không thể đặt một mặt cầu $$S^3$$ trọn vẹn vào $$\mathbb{R}^3$$ để quan sát từ bên ngoài như cách ta nhìn $$S^2$$.
 
 ![3-sphere](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Hopf_Fibration.png/500px-Hopf_Fibration.png)  
 *Hình cầu ba chiều (3-sphere) - một không gian phức tạp khó hình dung - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hopf_Fibration.png)*
@@ -120,9 +120,9 @@ Mọi đa tạp ba chiều đóng, **đơn liên** (simply connected) đều đ�
 
 ### So sánh theo số chiều
 
-- **Chiều 1:** Mọi đa tạp một chiều đóng, liên thông đều đồng phôi với đường tròn $S^1$. Tuy nhiên, bản thân $S^1$ **không đơn liên** (vòng lặp quấn quanh đường tròn không thể co về một điểm), nên thực tế không tồn tại đa tạp một chiều đóng nào là đơn liên.
-- **Chiều 2:** Định lý phân loại bề mặt giải quyết trọn vẹn bài toán — mặt cầu $S^2$ là bề mặt đóng, đơn liên duy nhất.
-- **Chiều 3:** Có vô số đa tạp ba chiều đóng với cấu trúc rất phong phú. Các kỹ thuật tổ hợp cổ điển dùng cho bề mặt hai chiều không còn đủ mạnh, còn các kỹ thuật phẫu thuật ở chiều cao ($\ge 5$, nơi giả thuyết Poincaré tổng quát thậm chí đã được Stephen Smale chứng minh sớm hơn từ thập niên 1960, và chiều 4 được Michael Freedman chứng minh năm 1982) lại không hoạt động trực tiếp ở chiều 3 vì thiếu "không gian xoay trở".
+- **Chiều 1:** Mọi đa tạp một chiều đóng, liên thông đều đồng phôi với đường tròn $$S^1$$. Tuy nhiên, bản thân $$S^1$$ **không đơn liên** (vòng lặp quấn quanh đường tròn không thể co về một điểm), nên thực tế không tồn tại đa tạp một chiều đóng nào là đơn liên.
+- **Chiều 2:** Định lý phân loại bề mặt giải quyết trọn vẹn bài toán — mặt cầu $$S^2$$ là bề mặt đóng, đơn liên duy nhất.
+- **Chiều 3:** Có vô số đa tạp ba chiều đóng với cấu trúc rất phong phú. Các kỹ thuật tổ hợp cổ điển dùng cho bề mặt hai chiều không còn đủ mạnh, còn các kỹ thuật phẫu thuật ở chiều cao ($$\ge 5$$, nơi giả thuyết Poincaré tổng quát thậm chí đã được Stephen Smale chứng minh sớm hơn từ thập niên 1960, và chiều 4 được Michael Freedman chứng minh năm 1982) lại không hoạt động trực tiếp ở chiều 3 vì thiếu "không gian xoay trở".
 
 Để giải trường hợp chiều 3, toán học cần một cách tiếp cận kết hợp giữa hình học vi phân và giải tích:
 - **Dòng Ricci (Ricci flow):** Một hệ phương trình đạo hàm riêng làm trơn dần độ cong của đa tạp theo thời gian.
@@ -136,7 +136,7 @@ Mọi đa tạp ba chiều đóng, **đơn liên** (simply connected) đều đ�
 ### Các giai đoạn trước năm 2002
 
 - **1904–1960:** Nhiều nhà toán học nỗ lực chứng minh giả thuyết bằng các công cụ tô-pô đại số và tổ hợp nhưng không thành công; nhiều bản chứng minh công bố đều chứa lỗi.
-- **Thập niên 1960–1980:** Lý thuyết phẫu thuật (surgery theory) phát triển mạnh; các trường hợp chiều $\ge 5$ và chiều 4 lần lượt được giải quyết, để lại chiều 3 nguyên gốc là trường hợp cuối cùng còn bỏ ngỏ.
+- **Thập niên 1960–1980:** Lý thuyết phẫu thuật (surgery theory) phát triển mạnh; các trường hợp chiều $$\ge 5$$ và chiều 4 lần lượt được giải quyết, để lại chiều 3 nguyên gốc là trường hợp cuối cùng còn bỏ ngỏ.
 - **Thập niên 1980–2000:** Richard Hamilton đưa ra phương trình **dòng Ricci** như một chương trình bài bản để biến dạng một đa tạp ba chiều bất kỳ về dạng hình học chuẩn (hướng tới Giả thuyết Hình học hóa của Thurston, bao hàm Giả thuyết Poincaré). Tuy nhiên, các điểm kỳ dị phức tạp (như dạng "xì gà" — cigar soliton) khiến chương trình bị chững lại trong nhiều năm.
 
 ### Lời giải của Grigori Perelman (2002–2006)
@@ -145,7 +145,7 @@ Trong hai năm 2002–2003, Grigori Perelman đăng ba bài báo liên tiếp tr
 
 1. **Hàm entropy đơn điệu:** Xây dựng các phiếm hàm kiểu entropy giúp loại trừ các dạng kỳ dị bệnh lý và kiểm soát hình học cục bộ của đa tạp.
 2. **Dòng Ricci có phẫu thuật (Ricci flow with surgery):** Chứng minh có thể thực hiện phẫu thuật tại các cổ hẹp trong thời gian hữu hạn bước mà không làm mất kiểm soát cấu trúc tô-pô.
-3. **Thời gian triệt tiêu hữu hạn:** Chứng minh rằng với đa tạp ba chiều đóng đơn liên, quá trình dòng Ricci có phẫu thuật kết thúc sau thời gian hữu hạn, suy ra đa tạp ban đầu phải đồng phôi với $S^3$.
+3. **Thời gian triệt tiêu hữu hạn:** Chứng minh rằng với đa tạp ba chiều đóng đơn liên, quá trình dòng Ricci có phẫu thuật kết thúc sau thời gian hữu hạn, suy ra đa tạp ban đầu phải đồng phôi với $$S^3$$.
 
 Sau ba năm kiểm định độc lập của nhiều nhóm chuyên gia (như Bruce Kleiner & John Lott, John Morgan & Gang Tian), chứng minh của Perelman được giới toán học xác nhận rộng rãi vào năm 2006. Perelman đã từ chối nhận Huy chương Fields năm 2006 và giải thưởng Thiên niên kỷ một triệu đô la năm 2010, cho biết ông không quan tâm đến tiền bạc hay danh tiếng và đánh giá cao đóng góp nền tảng của Richard Hamilton.
 
@@ -154,7 +154,7 @@ Sau ba năm kiểm định độc lập của nhiều nhóm chuyên gia (như Br
 ## 🧮 Ý nghĩa và liên hệ
 
 ### Trong toán học
-- **Tô-pô ba chiều:** Hoàn tất việc nhận diện mặt cầu $S^3$ qua điều kiện đơn liên và mở đường cho chứng minh toàn bộ Giả thuyết Hình học hóa của Thurston.
+- **Tô-pô ba chiều:** Hoàn tất việc nhận diện mặt cầu $$S^3$$ qua điều kiện đơn liên và mở đường cho chứng minh toàn bộ Giả thuyết Hình học hóa của Thurston.
 - **Hình học vi phân và giải tích:** Dòng Ricci cùng các kỹ thuật entropy và phẫu thuật của Perelman trở thành công cụ tiêu chuẩn trong nghiên cứu hình học các đa tạp.
 
 ### Liên hệ với vật lý
@@ -199,7 +199,7 @@ Sau ba năm kiểm định độc lập của nhiều nhóm chuyên gia (như Br
 
 ### Câu hỏi suy ngẫm
 
-1. **Đọc kỹ điều kiện:** Trong phát biểu Giả thuyết Poincaré, vì sao cả hai điều kiện *đóng* (compact, không biên) và *đơn liên* đều không thể bỏ qua? (Gợi ý: thử xét $\mathbb{R}^3$ hoặc tích $S^1 \times S^2$.)
+1. **Đọc kỹ điều kiện:** Trong phát biểu Giả thuyết Poincaré, vì sao cả hai điều kiện *đóng* (compact, không biên) và *đơn liên* đều không thể bỏ qua? (Gợi ý: thử xét $$\mathbb{R}^3$$ hoặc tích $$S^1 \times S^2$$.)
 2. **So sánh chiều 2 và chiều 3:** So sánh Định lý phân loại bề mặt ở chiều 2 với Giả thuyết Poincaré ở chiều 3.
 3. **Trực giác dòng Ricci:** Vì sao phương trình dòng Ricci thường được ví với phương trình truyền nhiệt làm phẳng dần các chỗ lồi lõm về độ cong?
 4. **Mở rộng:** Tìm hiểu trạng thái hiện tại của sáu Bài toán Thiên niên kỷ còn lại của Viện Toán học Clay.
@@ -210,7 +210,7 @@ Sau ba năm kiểm định độc lập của nhiều nhóm chuyên gia (như Br
 
 Trong bài học này, chúng ta đã tìm hiểu:
 
-- **Giả thuyết Poincaré (1904):** Mọi đa tạp ba chiều đóng, đơn liên đều đồng phôi với mặt cầu ba chiều $S^3$.
+- **Giả thuyết Poincaré (1904):** Mọi đa tạp ba chiều đóng, đơn liên đều đồng phôi với mặt cầu ba chiều $$S^3$$.
 - **Lý do khó khăn:** Không gian ba chiều phức tạp hơn nhiều so với bề mặt hai chiều và không dùng trực tiếp được kỹ thuật của các chiều cao hơn.
 - **Chứng minh của Perelman (2002–2003, thẩm định 2006):** Hoàn thiện chương trình dòng Ricci có phẫu thuật của Hamilton bằng các công cụ entropy và giải tích hình học.
 - **Tác động:** Khép lại Bài toán Thiên niên kỷ đầu tiên được giải và mở rộng hiểu biết về cấu trúc tô-pô của đa tạp ba chiều.

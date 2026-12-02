@@ -30,7 +30,7 @@ Chapter 05 builds complex spaces by gluing simpler pieces together. Three pillar
 
 ## 📖 Overview
 
-Mapper (2007) is a quotient algorithm: choose a filter $f:X\to\mathbb{R}^k$, cover the range by overlapping opens, take connected components of preimages, and glue them into a graph. That is Chapter 05 — “glue along fibres” — written for finite data. The years 2022–2026 brought a comprehensive survey, stability frameworks, and a wave of UMAP critique: the popular dimension reduction is *not* a topological quotient.
+Mapper (2007) is a quotient algorithm: choose a filter $$f:X\to\mathbb{R}^k$$, cover the range by overlapping opens, take connected components of preimages, and glue them into a graph. That is Chapter 05 — “glue along fibres” — written for finite data. The years 2022–2026 brought a comprehensive survey, stability frameworks, and a wave of UMAP critique: the popular dimension reduction is *not* a topological quotient.
 
 ![Torus](https://upload.wikimedia.org/wikipedia/commons/1/17/Torus.png)
 *The torus is a quotient of a square after edge gluings — the prototype for Mapper. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Torus.png)*
@@ -39,7 +39,7 @@ Mapper (2007) is a quotient algorithm: choose a filter $f:X\to\mathbb{R}^k$, cov
 
 ## 🎯 Intuition
 
-Recall $S^1=[0,1]/\{0\sim 1\}$. Mapper does the same to a point cloud: if two “local clusters” live in overlapping filter sets, we draw an edge — we *glue*. UMAP also builds a neighbour graph and then embeds it in $\mathbb{R}^2$, but that embedding step is no longer a quotient map. Separating the two operations is the Chapter 05 lesson for data science.
+Recall $$S^1=[0,1]/\{0\sim 1\}$$. Mapper does the same to a point cloud: if two “local clusters” live in overlapping filter sets, we draw an edge — we *glue*. UMAP also builds a neighbour graph and then embeds it in $$\mathbb{R}^2$$, but that embedding step is no longer a quotient map. Separating the two operations is the Chapter 05 lesson for data science.
 
 ### Worked Example (Step by Step): Building the Mapper Graph of the Circle $$S^1$$ by Hand
 
@@ -94,7 +94,7 @@ Yang (2026) shows everyday UMAP is spectral clustering on a fuzzy neighbour grap
 
 Kibisi, Abawonse, and Woukeng (2026) use Mapper for breast-cancer survival — the quotient graph becomes a clinical feature. Babus and Nasrin (2026) do structured learning *on* Mapper representations, taking the quotient as the model’s base space.
 
-If $f:X\to\mathbb{R}$ is a filter and $\mathcal{U}=\{U_i\}$ covers $f(X)$, the nerve
+If $$f:X\to\mathbb{R}$$ is a filter and $$\mathcal{U}=\{U_i\}$$ covers $$f(X)$$, the nerve
 $$
 N(\{C:C\text{ a component of }f^{-1}(U_i)\})
 $$
@@ -122,6 +122,6 @@ In single-cell data, Mapper sometimes reveals a differentiation branch that UMAP
 
 ## 🧩 Exercises
 
-1. For $X=S^1$ and $f=$ height, sketch the Mapper graph of a 3-interval overlapping cover.
+1. For $$X=S^1$$ and $$f=$$ height, sketch the Mapper graph of a 3-interval overlapping cover.
 2. Exhibit a cover that collapses the figure-eight Mapper graph to a single edge (the hole dies).
 3. Write one sentence distinguishing a quotient map from a UMAP embedding.

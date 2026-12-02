@@ -22,24 +22,24 @@ description: "Singular homology: definition cho arbitrary spaces, functoriality,
 
 > **Đòi hỏi phép chia tam giác (triangulation).**
 
-Nhiều không gian tô-pô không có cấu trúc phức đơn hình, chẳng hạn các tập con tùy ý của $\mathbb{R}^n$, các không gian hàm, các không gian vô hạn chiều hay các không gian có cấu trúc bệnh lý ("wild").
+Nhiều không gian tô-pô không có cấu trúc phức đơn hình, chẳng hạn các tập con tùy ý của $$\mathbb{R}^n$$, các không gian hàm, các không gian vô hạn chiều hay các không gian có cấu trúc bệnh lý ("wild").
 
 **Đồng điều kỳ dị (singular homology)** khắc phục hạn chế này:
 
-> **$H_n(X)$ được định nghĩa cho mọi không gian tô-pô $X$.**
+> **$$H_n(X)$$ được định nghĩa cho mọi không gian tô-pô $$X$$.**
 
-Thay vì chia $X$ thành các đơn hình, ta xét **tất cả các ánh xạ liên tục** từ đơn hình chuẩn $\Delta^n$ vào $X$. Cách tiếp cận này có các ưu điểm chính sau:
+Thay vì chia $$X$$ thành các đơn hình, ta xét **tất cả các ánh xạ liên tục** từ đơn hình chuẩn $$\Delta^n$$ vào $$X$$. Cách tiếp cận này có các ưu điểm chính sau:
 
 - **Tính phổ quát:** Áp dụng được cho mọi không gian tô-pô mà không cần phép chia tam giác.
-- **Tính hàm tử (functoriality):** Mọi ánh xạ liên tục $f: X \to Y$ đều cảm sinh một đồng cấu $f_*: H_n(X) \to H_n(Y)$.
-- **Bất biến đồng luân (homotopy invariance):** Nếu $X \simeq Y$ thì $H_n(X) \cong H_n(Y)$.
+- **Tính hàm tử (functoriality):** Mọi ánh xạ liên tục $$f: X \to Y$$ đều cảm sinh một đồng cấu $$f_*: H_n(X) \to H_n(Y)$$.
+- **Bất biến đồng luân (homotopy invariance):** Nếu $$X \simeq Y$$ thì $$H_n(X) \cong H_n(Y)$$.
 - **Tương thích với đồng điều đơn hình:** Trên các phức đơn hình, đồng điều kỳ dị đẳng cấu với đồng điều đơn hình.
 - **Tính chuẩn mực:** Là định nghĩa tiêu chuẩn dùng cho hầu hết các định lý lớn trong tô-pô đại số hiện đại và có thể tính toán thông qua phức CW.
 
 ![Singular simplices](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Singular_simplex.svg/400px-Singular_simplex.svg.png)  
 *Các đơn hình kỳ dị ánh xạ vào không gian - Nguồn concept*
 
-Trong bài học này, ta sẽ lần lượt tìm hiểu đơn hình chuẩn $\Delta^n$ và các ánh xạ mặt, đơn hình kỳ dị $\sigma: \Delta^n \to X$, nhóm xích kỳ dị $C_n(X)$, toán tử biên $\partial$, nhóm đồng điều kỳ dị $H_n(X)$, tính hàm tử và tính bất biến đồng luân.
+Trong bài học này, ta sẽ lần lượt tìm hiểu đơn hình chuẩn $$\Delta^n$$ và các ánh xạ mặt, đơn hình kỳ dị $$\sigma: \Delta^n \to X$$, nhóm xích kỳ dị $$C_n(X)$$, toán tử biên $$\partial$$, nhóm đồng điều kỳ dị $$H_n(X)$$, tính hàm tử và tính bất biến đồng luân.
 
 ---
 
@@ -106,57 +106,57 @@ $$
 ### 1. Định nghĩa
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa ($n$-đơn hình chuẩn):**
+**Định nghĩa ($$n$$-đơn hình chuẩn):**
 
 $$
 \Delta^n = \left\{(t_0, \ldots, t_n) \in \mathbb{R}^{n+1} : t_i \geq 0, \sum_{i=0}^n t_i = 1\right\}
 $$
 </div>
 
-Các **đỉnh** của $\Delta^n$ là các vectơ cơ sở chuẩn:
-- $e_0 = (1, 0, \ldots, 0)$,
-- $e_1 = (0, 1, 0, \ldots, 0)$,
-- $\ldots$
-- $e_n = (0, \ldots, 0, 1)$.
+Các **đỉnh** của $$\Delta^n$$ là các vectơ cơ sở chuẩn:
+- $$e_0 = (1, 0, \ldots, 0)$$,
+- $$e_1 = (0, 1, 0, \ldots, 0)$$,
+- $$\ldots$$
+- $$e_n = (0, \ldots, 0, 1)$$.
 
-Bộ số $(t_0, \ldots, t_n)$ được gọi là **tọa độ trọng tâm** (barycentric coordinates), biểu diễn mỗi điểm của $\Delta^n$ như một tổ hợp lồi của các đỉnh.
+Bộ số $$(t_0, \ldots, t_n)$$ được gọi là **tọa độ trọng tâm** (barycentric coordinates), biểu diễn mỗi điểm của $$\Delta^n$$ như một tổ hợp lồi của các đỉnh.
 
 **Các ví dụ:**
-- **$\Delta^0$:** Một điểm duy nhất $\{(1)\} \subset \mathbb{R}^1$.
-- **$\Delta^1$:** Đoạn thẳng $\{(t, 1-t) : t \in [0,1]\} \subset \mathbb{R}^2$ nối $e_0 = (1,0)$ và $e_1 = (0,1)$, đồng phôi với $[0,1]$.
-- **$\Delta^2$:** Tam giác $\{(t_0,t_1,t_2) : t_i \geq 0, \sum t_i = 1\} \subset \mathbb{R}^3$ với các đỉnh $(1,0,0), (0,1,0), (0,0,1)$.
-- **$\Delta^3$:** Tứ diện trong $\mathbb{R}^4$ với 4 đỉnh là các vectơ đơn vị.
+- **$$\Delta^0$$:** Một điểm duy nhất $$\{(1)\} \subset \mathbb{R}^1$$.
+- **$$\Delta^1$$:** Đoạn thẳng $$\{(t, 1-t) : t \in [0,1]\} \subset \mathbb{R}^2$$ nối $$e_0 = (1,0)$$ và $$e_1 = (0,1)$$, đồng phôi với $$[0,1]$$.
+- **$$\Delta^2$$:** Tam giác $$\{(t_0,t_1,t_2) : t_i \geq 0, \sum t_i = 1\} \subset \mathbb{R}^3$$ với các đỉnh $$(1,0,0), (0,1,0), (0,0,1)$$.
+- **$$\Delta^3$$:** Tứ diện trong $$\mathbb{R}^4$$ với 4 đỉnh là các vectơ đơn vị.
 
 ---
 
 ### 2. Ánh xạ mặt
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Ánh xạ mặt thứ $i$):**
+**Định nghĩa (Ánh xạ mặt thứ $$i$$):**
 
 $$
 \delta_i : \Delta^{n-1} \to \Delta^n
 $$
 
-được xác định bằng cách chèn số $0$ vào vị trí thứ $i$:
+được xác định bằng cách chèn số $0$ vào vị trí thứ $$i$$:
 
 $$
 \delta_i(t_0, \ldots, t_{n-1}) = (t_0, \ldots, t_{i-1}, 0, t_i, \ldots, t_{n-1})
 $$
 </div>
 
-Về mặt hình học, $\delta_i$ nhúng $(n-1)$-đơn hình chuẩn vào mặt thứ $i$ của $\Delta^n$, tức là mặt đối diện với đỉnh $e_i$.
+Về mặt hình học, $$\delta_i$$ nhúng $$(n-1)$$-đơn hình chuẩn vào mặt thứ $$i$$ của $$\Delta^n$$, tức là mặt đối diện với đỉnh $$e_i$$.
 
-**Ví dụ ($n=2$):** Ba ánh xạ mặt $\Delta^1 \to \Delta^2$ tương ứng với ba cạnh của tam giác:
-- $\delta_0$: $(t, 1-t) \mapsto (0, t, 1-t)$ (cạnh đối diện $e_0$);
-- $\delta_1$: $(t, 1-t) \mapsto (t, 0, 1-t)$ (cạnh đối diện $e_1$);
-- $\delta_2$: $(t, 1-t) \mapsto (t, 1-t, 0)$ (cạnh đối diện $e_2$).
+**Ví dụ ($$n=2$$):** Ba ánh xạ mặt $$\Delta^1 \to \Delta^2$$ tương ứng với ba cạnh của tam giác:
+- $$\delta_0$$: $$(t, 1-t) \mapsto (0, t, 1-t)$$ (cạnh đối diện $$e_0$$);
+- $$\delta_1$$: $$(t, 1-t) \mapsto (t, 0, 1-t)$$ (cạnh đối diện $$e_1$$);
+- $$\delta_2$$: $$(t, 1-t) \mapsto (t, 1-t, 0)$$ (cạnh đối diện $$e_2$$).
 
 ---
 
 ### 3. Ánh xạ suy biến
 
-Các **ánh xạ suy biến** (degeneracy maps) $s_i: \Delta^n \to \Delta^{n-1}$ co một cạnh lại và được sử dụng trong lý thuyết tập đơn hình (simplicial sets), nhưng không cần dùng đến khi xây dựng đồng điều kỳ dị cơ bản.
+Các **ánh xạ suy biến** (degeneracy maps) $$s_i: \Delta^n \to \Delta^{n-1}$$ co một cạnh lại và được sử dụng trong lý thuyết tập đơn hình (simplicial sets), nhưng không cần dùng đến khi xây dựng đồng điều kỳ dị cơ bản.
 
 ---
 
@@ -165,34 +165,34 @@ Các **ánh xạ suy biến** (degeneracy maps) $s_i: \Delta^n \to \Delta^{n-1}$
 ### 1. Định nghĩa
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa ($n$-đơn hình kỳ dị):**  
-Một **$n$-đơn hình kỳ dị** (singular $n$-simplex) trong không gian $X$ là một ánh xạ liên tục bất kỳ:
+**Định nghĩa ($$n$$-đơn hình kỳ dị):**  
+Một **$$n$$-đơn hình kỳ dị** (singular $$n$$-simplex) trong không gian $$X$$ là một ánh xạ liên tục bất kỳ:
 
 $$
 \sigma : \Delta^n \to X
 $$
 </div>
 
-Ánh xạ $\sigma$ không cần phải là phép nhúng hay đơn ánh; chỉ cần liên tục. Ta có thể hình dung $\sigma$ như cách "bọc" hoặc ánh xạ khuôn mẫu $\Delta^n$ vào không gian $X$.
+Ánh xạ $$\sigma$$ không cần phải là phép nhúng hay đơn ánh; chỉ cần liên tục. Ta có thể hình dung $$\sigma$$ như cách "bọc" hoặc ánh xạ khuôn mẫu $$\Delta^n$$ vào không gian $$X$$.
 
 **Các ví dụ:**
 
-Với $X = S^1$, ta có vô số đơn hình kỳ dị, chẳng hạn:
-- **Ánh xạ hằng:** Đưa toàn bộ $\Delta^n$ về một điểm duy nhất.
-- **Quấn một vòng:** $\sigma: \Delta^1 \to S^1$ đi đúng một vòng quanh đường tròn.
-- **Quấn hai vòng:** $\sigma$ đi hai vòng quanh đường tròn.
-- **Đi ngược chiều:** $\sigma$ đi theo chiều kim đồng hồ.
+Với $$X = S^1$$, ta có vô số đơn hình kỳ dị, chẳng hạn:
+- **Ánh xạ hằng:** Đưa toàn bộ $$\Delta^n$$ về một điểm duy nhất.
+- **Quấn một vòng:** $$\sigma: \Delta^1 \to S^1$$ đi đúng một vòng quanh đường tròn.
+- **Quấn hai vòng:** $$\sigma$$ đi hai vòng quanh đường tròn.
+- **Đi ngược chiều:** $$\sigma$$ đi theo chiều kim đồng hồ.
 
-Với $X = \mathbb{R}^n$, mọi đơn hình hình học $[v_0, \ldots, v_n] \subseteq \mathbb{R}^n$ đều xác định một đơn hình kỳ dị thông qua ánh xạ affine $\sigma(t_0, \ldots, t_n) = \sum t_i v_i$. Theo nghĩa này, đồng điều kỳ dị bao hàm cấu trúc của phức đơn hình như một trường hợp riêng.
+Với $$X = \mathbb{R}^n$$, mọi đơn hình hình học $$[v_0, \ldots, v_n] \subseteq \mathbb{R}^n$$ đều xác định một đơn hình kỳ dị thông qua ánh xạ affine $$\sigma(t_0, \ldots, t_n) = \sum t_i v_i$$. Theo nghĩa này, đồng điều kỳ dị bao hàm cấu trúc của phức đơn hình như một trường hợp riêng.
 
 ---
 
 ### 2. So sánh đơn hình hình học và đơn hình kỳ dị
 
-- **Đơn hình hình học (đồng điều đơn hình):** Là các tập con thực sự của $X$; đòi hỏi $X$ là phức đơn hình; có số lượng hữu hạn nếu phức là hữu hạn.
-- **Đơn hình kỳ dị:** Là các ánh xạ liên tục $\Delta^n \to X$; áp dụng cho mọi không gian $X$; thường có vô số đơn hình kỳ dị ngay cả với các không gian đơn giản.
+- **Đơn hình hình học (đồng điều đơn hình):** Là các tập con thực sự của $$X$$; đòi hỏi $$X$$ là phức đơn hình; có số lượng hữu hạn nếu phức là hữu hạn.
+- **Đơn hình kỳ dị:** Là các ánh xạ liên tục $$\Delta^n \to X$$; áp dụng cho mọi không gian $$X$$; thường có vô số đơn hình kỳ dị ngay cả với các không gian đơn giản.
 
-Dù có vô số đơn hình kỳ dị, mỗi xích chỉ là một tổng hữu hạn các đơn hình, và cấu trúc đại số thương $Z_n/B_n$ vẫn cho ra các nhóm đồng điều gọn gàng.
+Dù có vô số đơn hình kỳ dị, mỗi xích chỉ là một tổng hữu hạn các đơn hình, và cấu trúc đại số thương $$Z_n/B_n$$ vẫn cho ra các nhóm đồng điều gọn gàng.
 
 ---
 
@@ -208,15 +208,15 @@ C_n(X) = \text{free abelian group on singular } n\text{-simplices in } X
 $$
 </div>
 
-Mỗi phần tử của $C_n(X)$ là một tổng hình thức **hữu hạn** với hệ số nguyên:
+Mỗi phần tử của $$C_n(X)$$ là một tổng hình thức **hữu hạn** với hệ số nguyên:
 
 $$
 c = \sum_{i=1}^k m_i \sigma_i, \quad m_i \in \mathbb{Z}, \sigma_i : \Delta^n \to X
 $$
 
-Các tính chất cơ bản của $C_n(X)$:
-- **Nhóm Abel tự do:** Toàn bộ các $n$-đơn hình kỳ dị tạo thành một cơ sở không có quan hệ ràng buộc nào giữa chúng.
-- **Tính hàm tử:** Mỗi ánh xạ liên tục $f: X \to Y$ cảm sinh đồng cấu $C_n(f): C_n(X) \to C_n(Y)$.
+Các tính chất cơ bản của $$C_n(X)$$:
+- **Nhóm Abel tự do:** Toàn bộ các $$n$$-đơn hình kỳ dị tạo thành một cơ sở không có quan hệ ràng buộc nào giữa chúng.
+- **Tính hàm tử:** Mỗi ánh xạ liên tục $$f: X \to Y$$ cảm sinh đồng cấu $$C_n(f): C_n(X) \to C_n(Y)$$.
 - **Kích thước lớn:** Thường có vô số phần tử sinh, nhưng mọi phép tính vẫn thực hiện trên các tổng hữu hạn.
 
 ---
@@ -225,22 +225,22 @@ Các tính chất cơ bản của $C_n(X)$:
 
 <div class="textbook-definition" markdown="1">
 **Định nghĩa (Toán tử biên):**  
-Cho $n$-đơn hình kỳ dị $\sigma: \Delta^n \to X$. Mặt thứ $i$ của $\sigma$ là ánh xạ hợp $\sigma \circ \delta_i: \Delta^{n-1} \to \Delta^n \to X$. Khi đó, biên của $\sigma$ được định nghĩa là tổng đan dấu các mặt:
+Cho $$n$$-đơn hình kỳ dị $$\sigma: \Delta^n \to X$$. Mặt thứ $$i$$ của $$\sigma$$ là ánh xạ hợp $$\sigma \circ \delta_i: \Delta^{n-1} \to \Delta^n \to X$$. Khi đó, biên của $$\sigma$$ được định nghĩa là tổng đan dấu các mặt:
 
 $$
 \partial_n \sigma = \sum_{i=0}^n (-1)^i (\sigma \circ \delta_i)
 $$
 </div>
 
-Ta mở rộng tuyến tính lên toàn bộ $C_n(X)$ bởi $\partial(\sum m_i \sigma_i) = \sum m_i \partial\sigma_i$, nhờ đó $\partial_n: C_n(X) \to C_{n-1}(X)$ là một đồng cấu nhóm.
+Ta mở rộng tuyến tính lên toàn bộ $$C_n(X)$$ bởi $$\partial(\sum m_i \sigma_i) = \sum m_i \partial\sigma_i$$, nhờ đó $$\partial_n: C_n(X) \to C_{n-1}(X)$$ là một đồng cấu nhóm.
 
-**Ví dụ ($n=1$):** Với $\sigma: \Delta^1 \to X$, ta có:
+**Ví dụ ($$n=1$$):** Với $$\sigma: \Delta^1 \to X$$, ta có:
 
 $$
 \partial \sigma = \sigma \circ \delta_0 - \sigma \circ \delta_1
 $$
 
-Do $\Delta^0 = \{(1)\}$, ánh xạ mặt $\delta_0(1) = (0,1) = e_1$ (bỏ đỉnh $e_0$) và $\delta_1(1) = (1,0) = e_0$ (bỏ đỉnh $e_1$), nên:
+Do $$\Delta^0 = \{(1)\}$$, ánh xạ mặt $$\delta_0(1) = (0,1) = e_1$$ (bỏ đỉnh $$e_0$$) và $$\delta_1(1) = (1,0) = e_0$$ (bỏ đỉnh $$e_1$$), nên:
 
 $$
 \partial \sigma = \sigma(e_1) - \sigma(e_0)
@@ -250,10 +250,10 @@ Biên của một $1$-đơn hình kỳ dị (một đường đi) chính là hi�
 
 ---
 
-### 3. Tính chất cốt lõi: $\partial^2 = 0$
+### 3. Tính chất cốt lõi: $$\partial^2 = 0$$
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:** $\partial_{n-1} \circ \partial_n = 0$.
+**Định lý:** $$\partial_{n-1} \circ \partial_n = 0$$.
 </div>
 
 <div class="textbook-proof" markdown="1">
@@ -263,7 +263,7 @@ $$
 \delta_i \circ \delta_j = \delta_{j+1} \circ \delta_i \quad (i \leq j)
 $$
 
-Khi khai triển $\partial(\partial\sigma)$, mỗi ánh xạ hợp xuất hiện đúng hai lần với dấu trái nhau nên triệt tiêu hoàn toàn, suy ra $\partial^2 = 0$. ✓
+Khi khai triển $$\partial(\partial\sigma)$$, mỗi ánh xạ hợp xuất hiện đúng hai lần với dấu trái nhau nên triệt tiêu hoàn toàn, suy ra $$\partial^2 = 0$$. ✓
 </div>
 
 Như vậy, đồng điều kỳ dị có cùng cấu trúc đại số cơ bản như đồng điều đơn hình.
@@ -280,17 +280,17 @@ $$
 \cdots \to C_n(X) \xrightarrow{\partial_n} C_{n-1}(X) \to \cdots \to C_0(X) \to 0
 $$
 
-ta định nghĩa nhóm chu trình $Z_n(X) = \ker(\partial_n)$, nhóm biên $B_n(X) = \text{im}(\partial_{n+1})$, và **nhóm đồng điều kỳ dị bậc $n$**:
+ta định nghĩa nhóm chu trình $$Z_n(X) = \ker(\partial_n)$$, nhóm biên $$B_n(X) = \text{im}(\partial_{n+1})$$, và **nhóm đồng điều kỳ dị bậc $$n$$**:
 
 $$
 H_n(X) = \frac{Z_n(X)}{B_n(X)}
 $$
 
 Các tính chất cơ bản:
-1. **Nhóm Abel:** $H_n(X)$ luôn là nhóm Abel.
-2. **Bất biến đồng luân:** $X \simeq Y \Rightarrow H_n(X) \cong H_n(Y)$.
-3. **Tính hàm tử:** $f: X \to Y$ cảm sinh $f_*: H_n(X) \to H_n(Y)$.
-4. **Tiên đề chiều:** $H_0(\text{point}) = \mathbb{Z}$ và $H_n(\text{point}) = 0$ với $n > 0$.
+1. **Nhóm Abel:** $$H_n(X)$$ luôn là nhóm Abel.
+2. **Bất biến đồng luân:** $$X \simeq Y \Rightarrow H_n(X) \cong H_n(Y)$$.
+3. **Tính hàm tử:** $$f: X \to Y$$ cảm sinh $$f_*: H_n(X) \to H_n(Y)$$.
+4. **Tiên đề chiều:** $$H_0(\text{point}) = \mathbb{Z}$$ và $$H_n(\text{point}) = 0$$ với $$n > 0$$.
 
 ---
 
@@ -298,18 +298,18 @@ Các tính chất cơ bản:
 
 <div class="textbook-theorem" markdown="1">
 **Định lý (Tính hàm tử):**  
-Mỗi ánh xạ liên tục $f: X \to Y$ cảm sinh một đồng cấu nhóm:
+Mỗi ánh xạ liên tục $$f: X \to Y$$ cảm sinh một đồng cấu nhóm:
 
 $$
 f_* : H_n(X) \to H_n(Y)
 $$
 </div>
 
-**Cách xây dựng:** Với mỗi đơn hình kỳ dị $\sigma: \Delta^n \to X$, ta lập ánh xạ hợp $f \circ \sigma: \Delta^n \to Y$ và mở rộng tuyến tính thành ánh xạ xích $C_n(f)(\sigma) = f \circ \sigma$. Vì toán tử biên giao hoán với phép hợp ánh xạ, $\partial(f \circ \sigma) = f \circ (\partial\sigma)$, nên $C_n(f)$ đưa chu trình về chu trình và biên về biên. Nhờ đó, ánh xạ cảm sinh trên đồng điều $f_*[c] = [f(c)]$ được xác định tốt và thỏa mãn:
-- $(f \circ g)_* = f_* \circ g_*$;
-- $\text{id}_* = \text{id}$.
+**Cách xây dựng:** Với mỗi đơn hình kỳ dị $$\sigma: \Delta^n \to X$$, ta lập ánh xạ hợp $$f \circ \sigma: \Delta^n \to Y$$ và mở rộng tuyến tính thành ánh xạ xích $$C_n(f)(\sigma) = f \circ \sigma$$. Vì toán tử biên giao hoán với phép hợp ánh xạ, $$\partial(f \circ \sigma) = f \circ (\partial\sigma)$$, nên $$C_n(f)$$ đưa chu trình về chu trình và biên về biên. Nhờ đó, ánh xạ cảm sinh trên đồng điều $$f_*[c] = [f(c)]$$ được xác định tốt và thỏa mãn:
+- $$(f \circ g)_* = f_* \circ g_*$$;
+- $$\text{id}_* = \text{id}$$.
 
-Theo ngôn ngữ lý thuyết phạm trù, $H_n: \mathbf{Top} \to \mathbf{Ab}$ là một hàm tử hiệp biến từ phạm trù các không gian tô-pô sang phạm trù các nhóm Abel.
+Theo ngôn ngữ lý thuyết phạm trù, $$H_n: \mathbf{Top} \to \mathbf{Ab}$$ là một hàm tử hiệp biến từ phạm trù các không gian tô-pô sang phạm trù các nhóm Abel.
 
 ---
 
@@ -317,20 +317,20 @@ Theo ngôn ngữ lý thuyết phạm trù, $H_n: \mathbf{Top} \to \mathbf{Ab}$ l
 
 <div class="textbook-theorem" markdown="1">
 **Định lý (Bất biến đồng luân):**  
-Nếu hai ánh xạ liên tục $f, g: X \to Y$ đồng luân với nhau thì $f_* = g_*: H_n(X) \to H_n(Y)$.
+Nếu hai ánh xạ liên tục $$f, g: X \to Y$$ đồng luân với nhau thì $$f_* = g_*: H_n(X) \to H_n(Y)$$.
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Hệ quả:** Nếu $X \simeq Y$ thì $H_n(X) \cong H_n(Y)$.
+**Hệ quả:** Nếu $$X \simeq Y$$ thì $$H_n(X) \cong H_n(Y)$$.
 </div>
 
-**Phác thảo chứng minh:** Cho $F: X \times [0,1] \to Y$ là một phép đồng luân từ $f$ đến $g$. Ta xây dựng một **đồng luân xích** (chain homotopy) $P: C_n(X) \to C_{n+1}(Y)$ thỏa mãn:
+**Phác thảo chứng minh:** Cho $$F: X \times [0,1] \to Y$$ là một phép đồng luân từ $$f$$ đến $$g$$. Ta xây dựng một **đồng luân xích** (chain homotopy) $$P: C_n(X) \to C_{n+1}(Y)$$ thỏa mãn:
 
 $$
 \partial P + P \partial = g_\# - f_\#
 $$
 
-Với mọi chu trình $c \in Z_n(X)$, ta có $\partial c = 0$, do đó $g_\#(c) - f_\#(c) = \partial P(c)$ là một biên. Khi lấy lớp đồng điều trong $H_n(Y)$, hiệu $g_*[c] - f_*[c] = [\partial P(c)] = 0$, suy ra $f_* = g_*$. ✓
+Với mọi chu trình $$c \in Z_n(X)$$, ta có $$\partial c = 0$$, do đó $$g_\#(c) - f_\#(c) = \partial P(c)$$ là một biên. Khi lấy lớp đồng điều trong $$H_n(Y)$$, hiệu $$g_*[c] - f_*[c] = [\partial P(c)] = 0$$, suy ra $$f_* = g_*$$. ✓
 
 Tính chất này giúp quy bài toán tính đồng điều của nhiều không gian phức tạp về các không gian đơn giản hơn có cùng kiểu đồng luân.
 
@@ -340,14 +340,14 @@ Tính chất này giúp quy bài toán tính đồng điều của nhiều khôn
 
 ### Ví dụ 1: Một điểm
 
-Xét $X = \{\text{pt}\}$. Ở mỗi chiều $n \geq 0$, chỉ có duy nhất một $n$-đơn hình kỳ dị là ánh xạ hằng $\sigma_n: \Delta^n \to \{\text{pt}\}$, nên $C_n(X) = \mathbb{Z}\langle\sigma_n\rangle \cong \mathbb{Z}$.
+Xét $$X = \{\text{pt}\}$$. Ở mỗi chiều $$n \geq 0$$, chỉ có duy nhất một $$n$$-đơn hình kỳ dị là ánh xạ hằng $$\sigma_n: \Delta^n \to \{\text{pt}\}$$, nên $$C_n(X) = \mathbb{Z}\langle\sigma_n\rangle \cong \mathbb{Z}$$.
 
 Áp dụng công thức toán tử biên:
 $$\partial_n(\sigma_n) = \sum_{i=0}^n (-1)^i \sigma_{n-1} = \begin{cases} 0 & \text{nếu } n \text{ lẻ (hoặc } n = 0\text{)} \\ \sigma_{n-1} & \text{nếu } n > 0 \text{ chẵn} \end{cases}$$
 
-Phức xích kỳ dị có dạng $\cdots \xrightarrow{\text{id}} \mathbb{Z} \xrightarrow{0} \mathbb{Z} \xrightarrow{\text{id}} \mathbb{Z} \xrightarrow{0} \mathbb{Z} \to 0$. Do đó:
-- $H_0(\text{pt}) = \mathbb{Z}/0 = \mathbb{Z}$;
-- $H_n(\text{pt}) = 0$ với mọi $n > 0$.
+Phức xích kỳ dị có dạng $$\cdots \xrightarrow{\text{id}} \mathbb{Z} \xrightarrow{0} \mathbb{Z} \xrightarrow{\text{id}} \mathbb{Z} \xrightarrow{0} \mathbb{Z} \to 0$$. Do đó:
+- $$H_0(\text{pt}) = \mathbb{Z}/0 = \mathbb{Z}$$;
+- $$H_n(\text{pt}) = 0$$ với mọi $$n > 0$$.
 
 Một điểm là không gian liên thông và không có lỗ ở các chiều dương.
 
@@ -355,13 +355,13 @@ Một điểm là không gian liên thông và không có lỗ ở các chiều 
 
 ### Ví dụ 2: Không gian co rút được
 
-Nếu $X$ co rút được (contractible) thì $X \simeq \text{pt}$. Theo tính bất biến đồng luân, $H_n(X) \cong H_n(\text{pt})$, suy ra $H_0(X) = \mathbb{Z}$ và $H_n(X) = 0$ với mọi $n > 0$. Kết quả này áp dụng cho $\mathbb{R}^n$, đĩa $D^n$ và mọi miền hình sao.
+Nếu $$X$$ co rút được (contractible) thì $$X \simeq \text{pt}$$. Theo tính bất biến đồng luân, $$H_n(X) \cong H_n(\text{pt})$$, suy ra $$H_0(X) = \mathbb{Z}$$ và $$H_n(X) = 0$$ với mọi $$n > 0$$. Kết quả này áp dụng cho $$\mathbb{R}^n$$, đĩa $$D^n$$ và mọi miền hình sao.
 
 ---
 
-### Ví dụ 3: Mặt cầu $S^n$
+### Ví dụ 3: Mặt cầu $$S^n$$
 
-Kết quả chuẩn (sẽ được chứng minh ở các bài sau) cho $n \geq 1$:
+Kết quả chuẩn (sẽ được chứng minh ở các bài sau) cho $$n \geq 1$$:
 
 $$
 H_k(S^n) = \begin{cases}
@@ -370,13 +370,13 @@ H_k(S^n) = \begin{cases}
 \end{cases}
 $$
 
-Về mặt trực giác, $S^n$ có một thành phần liên thông ($H_0 = \mathbb{Z}$), một lỗ $n$-chiều ($H_n = \mathbb{Z}$) và không có lỗ ở các chiều khác.
+Về mặt trực giác, $$S^n$$ có một thành phần liên thông ($$H_0 = \mathbb{Z}$$), một lỗ $$n$$-chiều ($$H_n = \mathbb{Z}$$) và không có lỗ ở các chiều khác.
 
 ---
 
-### Ví dụ 4: Đường tròn $S^1$
+### Ví dụ 4: Đường tròn $$S^1$$
 
-$H_0(S^1) = \mathbb{Z}$ (liên thông), $H_1(S^1) = \mathbb{Z}$ (sinh bởi một vòng quấn đúng một lần quanh đường tròn), và $H_n(S^1) = 0$ với mọi $n \geq 2$.
+$$H_0(S^1) = \mathbb{Z}$$ (liên thông), $$H_1(S^1) = \mathbb{Z}$$ (sinh bởi một vòng quấn đúng một lần quanh đường tròn), và $$H_n(S^1) = 0$$ với mọi $$n \geq 2$$.
 
 ---
 
@@ -427,47 +427,47 @@ $H_0(S^1) = \mathbb{Z}$ (liên thông), $H_1(S^1) = \mathbb{Z}$ (sinh bởi mộ
 
 ### Đơn hình chuẩn
 
-1. **Kiểm chứng:** Chỉ ra $\Delta^1 \cong [0,1]$ thông qua một phép biến đổi tọa độ tường minh.
+1. **Kiểm chứng:** Chỉ ra $$\Delta^1 \cong [0,1]$$ thông qua một phép biến đổi tọa độ tường minh.
 
-2. **Ánh xạ mặt:** Tính tường minh $\delta_0, \delta_1, \delta_2: \Delta^1 \to \Delta^2$.
+2. **Ánh xạ mặt:** Tính tường minh $$\delta_0, \delta_1, \delta_2: \Delta^1 \to \Delta^2$$.
 
-3. **Biên của $\Delta^2$:** Kiểm chứng rằng mỗi cạnh trong 3 mặt của $\Delta^2$ đều là ảnh của một ánh xạ $\delta_i$.
+3. **Biên của $$\Delta^2$$:** Kiểm chứng rằng mỗi cạnh trong 3 mặt của $$\Delta^2$$ đều là ảnh của một ánh xạ $$\delta_i$$.
 
 ### Đơn hình kỳ dị
 
-4. **Đếm số đơn hình:** Với $X = \{\text{pt}\}$, có bao nhiêu $n$-đơn hình kỳ dị phân biệt?
+4. **Đếm số đơn hình:** Với $$X = \{\text{pt}\}$$, có bao nhiêu $$n$$-đơn hình kỳ dị phân biệt?
 
-5. **Đường tròn:** Hãy cho một ví dụ tường minh về $1$-đơn hình kỳ dị $\sigma: \Delta^1 \to S^1$ quấn hai vòng quanh đường tròn.
+5. **Đường tròn:** Hãy cho một ví dụ tường minh về $1$-đơn hình kỳ dị $$\sigma: \Delta^1 \to S^1$$ quấn hai vòng quanh đường tròn.
 
 6. **Ảnh của đơn hình kỳ dị:** Một đơn hình kỳ dị có thể là toàn ánh không? Hãy nêu ví dụ hoặc giải thích vì sao không.
 
 ### Toán tử biên
 
-7. **Tính toán:** Cho $\sigma: \Delta^2 \to X$, hãy viết biểu thức tường minh của $\partial\sigma$ theo các ánh xạ $\delta_i$.
+7. **Tính toán:** Cho $$\sigma: \Delta^2 \to X$$, hãy viết biểu thức tường minh của $$\partial\sigma$$ theo các ánh xạ $$\delta_i$$.
 
-8. **Kiểm chứng $\partial^2 = 0$:** Với $\sigma: \Delta^2 \to X$, hãy tính từng bước để kiểm tra $\partial(\partial\sigma) = 0$.
+8. **Kiểm chứng $$\partial^2 = 0$$:** Với $$\sigma: \Delta^2 \to X$$, hãy tính từng bước để kiểm tra $$\partial(\partial\sigma) = 0$$.
 
 ### Tính hàm tử
 
-9. **Ánh xạ cảm sinh:** Cho ánh xạ đồng nhất $f: S^1 \to S^1$. Đồng cấu $f_*: H_1(S^1) \to H_1(S^1)$ là gì?
+9. **Ánh xạ cảm sinh:** Cho ánh xạ đồng nhất $$f: S^1 \to S^1$$. Đồng cấu $$f_*: H_1(S^1) \to H_1(S^1)$$ là gì?
 
-10. **Ánh xạ hợp:** Kiểm chứng $(f \circ g)_* = f_* \circ g_*$ trên một ví dụ đơn giản.
+10. **Ánh xạ hợp:** Kiểm chứng $$(f \circ g)_* = f_* \circ g_*$$ trên một ví dụ đơn giản.
 
 ### Bất biến đồng luân
 
-11. **Không gian co rút được:** Xét $X = \mathbb{R}^2$. Dùng tính bất biến đồng luân để suy ra $H_n(\mathbb{R}^2)$.
+11. **Không gian co rút được:** Xét $$X = \mathbb{R}^2$$. Dùng tính bất biến đồng luân để suy ra $$H_n(\mathbb{R}^2)$$.
 
-12. **Hình trụ:** Từ $S^1 \times [0,1] \simeq S^1$, hãy tính $H_n(S^1 \times [0,1])$.
+12. **Hình trụ:** Từ $$S^1 \times [0,1] \simeq S^1$$, hãy tính $$H_n(S^1 \times [0,1])$$.
 
 ### So sánh
 
-13. **Đơn hình và kỳ dị:** Với phức đơn hình $K$, hãy giải thích vì sao $H_n^{\text{simplicial}}(K) \cong H_n^{\text{singular}}(|K|)$.
+13. **Đơn hình và kỳ dị:** Với phức đơn hình $$K$$, hãy giải thích vì sao $$H_n^{\text{simplicial}}(K) \cong H_n^{\text{singular}}(|K|)$$.
 
 ### Nâng cao
 
-14. **Tính khớp:** Tìm hiểu dãy khớp dài của một cặp không gian $(X, A)$.
+14. **Tính khớp:** Tìm hiểu dãy khớp dài của một cặp không gian $$(X, A)$$.
 
-15. **Đồng điều tương đối:** Tìm hiểu ý nghĩa của $H_n(X, A)$ trong việc đo lường "các lỗ trong $X$ không xuất phát từ $A$".
+15. **Đồng điều tương đối:** Tìm hiểu ý nghĩa của $$H_n(X, A)$$ trong việc đo lường "các lỗ trong $$X$$ không xuất phát từ $$A$$".
 
 ---
 
@@ -483,12 +483,12 @@ $H_0(S^1) = \mathbb{Z}$ (liên thông), $H_1(S^1) = \mathbb{Z}$ (sinh bởi mộ
 
 Đồng điều kỳ dị là lý thuyết đồng điều tổng quát áp dụng cho mọi không gian tô-pô:
 
-✅ **Đơn hình kỳ dị:** Mọi ánh xạ liên tục $\sigma: \Delta^n \to X$.  
-✅ **Nhóm xích $C_n(X)$:** Nhóm Abel tự do sinh bởi các $n$-đơn hình kỳ dị.  
-✅ **Toán tử biên $\partial$:** Xác định qua các ánh xạ mặt, thỏa mãn $\partial^2 = 0$.  
-✅ **Nhóm đồng điều $H_n(X)$:** $\ker(\partial) / \text{im}(\partial)$.  
-✅ **Tính hàm tử:** $f: X \to Y$ cảm sinh $f_*$.  
-✅ **Bất biến đồng luân:** $X \simeq Y \Rightarrow H_n(X) \cong H_n(Y)$.  
+✅ **Đơn hình kỳ dị:** Mọi ánh xạ liên tục $$\sigma: \Delta^n \to X$$.  
+✅ **Nhóm xích $$C_n(X)$$:** Nhóm Abel tự do sinh bởi các $$n$$-đơn hình kỳ dị.  
+✅ **Toán tử biên $$\partial$$:** Xác định qua các ánh xạ mặt, thỏa mãn $$\partial^2 = 0$$.  
+✅ **Nhóm đồng điều $$H_n(X)$$:** $$\ker(\partial) / \text{im}(\partial)$$.  
+✅ **Tính hàm tử:** $$f: X \to Y$$ cảm sinh $$f_*$$.  
+✅ **Bất biến đồng luân:** $$X \simeq Y \Rightarrow H_n(X) \cong H_n(Y)$$.  
 ✅ **Tính phổ quát:** Áp dụng được cho mọi không gian tô-pô.
 
 **Tiếp theo:** Các phương pháp tính toán đồng điều một cách có hệ thống.

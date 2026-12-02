@@ -32,7 +32,7 @@ Trong khi các bài trước của Chương 09 dùng hình ảnh trực quan (l�
 
 ## 🎯 Trực giác kết nối
 
-Công thức Euler $V-E+F$ giúp đo cấu trúc "lỗ" của một khối đa diện hay bề mặt cố định. **Đồng điều bền vững** (persistent homology) mở rộng ý tưởng đó sang dữ liệu thực: nó theo dõi các lỗ của một đồ thị hoặc đám mây nguyên tử *xuyên suốt nhiều thang tỉ lệ* thông qua một dãy lọc (filtration). Chính ở đây, trực giác của Chương 09 gặp công cụ đồng điều của Chương 07 trong thực tế phòng thí nghiệm.
+Công thức Euler $$V-E+F$$ giúp đo cấu trúc "lỗ" của một khối đa diện hay bề mặt cố định. **Đồng điều bền vững** (persistent homology) mở rộng ý tưởng đó sang dữ liệu thực: nó theo dõi các lỗ của một đồ thị hoặc đám mây nguyên tử *xuyên suốt nhiều thang tỉ lệ* thông qua một dãy lọc (filtration). Chính ở đây, trực giác của Chương 09 gặp công cụ đồng điều của Chương 07 trong thực tế phòng thí nghiệm.
 
 ---
 
@@ -110,7 +110,7 @@ Gisolf, Santos và Wierstra (2023) áp dụng đồng điều bền vững để
 
 ### 3. TDA trên đồ thị và ngôn ngữ tự nhiên
 
-Uchendu và Le (2024) khảo sát ứng dụng TDA trong xử lý ngôn ngữ tự nhiên (NLP): các câu văn và kho ngữ liệu được biểu diễn dưới dạng đồ thị hoặc đám mây điểm ngữ nghĩa, sau đó trích xuất các đặc trưng đồng điều $H_0,H_1$. Trong khi đó, Grelier, Kaufmann và Pfau (2026) giới thiệu *Games Mapper* — áp dụng thuật toán Mapper lên dữ liệu thể loại trò chơi trên Steam, mang lại một ví dụ ứng dụng gần gũi đúng tinh thần tô-pô đại chúng của Chương 09.
+Uchendu và Le (2024) khảo sát ứng dụng TDA trong xử lý ngôn ngữ tự nhiên (NLP): các câu văn và kho ngữ liệu được biểu diễn dưới dạng đồ thị hoặc đám mây điểm ngữ nghĩa, sau đó trích xuất các đặc trưng đồng điều $$H_0,H_1$$. Trong khi đó, Grelier, Kaufmann và Pfau (2026) giới thiệu *Games Mapper* — áp dụng thuật toán Mapper lên dữ liệu thể loại trò chơi trên Steam, mang lại một ví dụ ứng dụng gần gũi đúng tinh thần tô-pô đại chúng của Chương 09.
 
 - Adaku Uchendu, Thai Le, *Topological Data Analysis Applications in Natural Language Processing: A Survey*, arXiv:2411.10298 (2024).
 - Nicolas Grelier, Stéphane Kaufmann, Johannes Pfau, *Games Mapper: Topological Data Analysis of Steam Genres*, arXiv:2606.14376 (2026).
@@ -142,6 +142,6 @@ Trong nghiên cứu vật liệu xốp, thay vì ước lượng độ cứng m�
 
 ## 🧩 Bài tập
 
-1. Giải thích ngắn gọn trong một câu vì sao phân tích mạng kết nối não (connectome) cần đến thông tin đồng điều $H_1$ (chu trình, vòng lặp) chứ không chỉ dừng ở số đỉnh và số cạnh như trong bài toán Königsberg.
-2. Lấy một câu tiếng Việt gồm 6 từ, dựng đồ thị đồng xuất hiện đơn giản giữa các từ liền kề và dự đoán bậc của $H_0$ (số thành phần liên thông).
+1. Giải thích ngắn gọn trong một câu vì sao phân tích mạng kết nối não (connectome) cần đến thông tin đồng điều $$H_1$$ (chu trình, vòng lặp) chứ không chỉ dừng ở số đỉnh và số cạnh như trong bài toán Königsberg.
+2. Lấy một câu tiếng Việt gồm 6 từ, dựng đồ thị đồng xuất hiện đơn giản giữa các từ liền kề và dự đoán bậc của $$H_0$$ (số thành phần liên thông).
 3. Chọn một ví dụ ứng dụng TDA trên cấu trúc protein trong tổng quan của Wee–Jiang (2025) và diễn giải lại ý tưởng chính bằng ngôn ngữ trực quan "lỗ và bề mặt" của Chương 09.

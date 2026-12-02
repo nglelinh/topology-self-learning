@@ -28,20 +28,12 @@ Kết quả này cho một phân loại đầy đủ theo phép đồng phôi �
 *Minh họa sự tương đương tô-pô của các mặt – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Spot_the_cow_topology.gif)*
 
 Danh sách chuẩn tắc gồm hai họ:
-- **Các mặt định hướng được:** mặt cầu $S^2$ (giống $g = 0$), hình xuyến $T^2$ ($g = 1$), và tổng quát là mặt giống $g$ ($\Sigma_g$) với mọi số nguyên $g \geq 0$.
-- **Các mặt không định hướng được:** mặt phẳng xạ ảnh thực $\mathbb{R}P^2$ ($k = 1$), chai Klein $K = \mathbb{R}P^2 \# \mathbb{R}P^2$ ($k = 2$), và tổng liên thông của $k$ mặt phẳng xạ ảnh thực với mọi số nguyên $k \geq 1$.
+- **Các mặt định hướng được:** mặt cầu $$S^2$$ (giống $$g = 0$$), hình xuyến $$T^2$$ ($$g = 1$$), và tổng quát là mặt giống $$g$$ ($$\Sigma_g$$) với mọi số nguyên $$g \geq 0$$.
+- **Các mặt không định hướng được:** mặt phẳng xạ ảnh thực $$\mathbb{R}P^2$$ ($$k = 1$$), chai Klein $$K = \mathbb{R}P^2 \# \mathbb{R}P^2$$ ($$k = 2$$), và tổng liên thông của $$k$$ mặt phẳng xạ ảnh thực với mọi số nguyên $$k \geq 1$$.
 
-Trong bài học này, chúng ta sẽ định nghĩa chính xác mặt (2-đa tạp), khảo sát các ví dụ cơ bản, phép tổng liên thông, tính định hướng được (orientability), đặc trưng Euler $\chi$, giống (genus) $g$, phát biểu Định lý phân loại và phác thảo ý tưởng chứng minh qua đa giác cơ bản.
+Trong bài học này, chúng ta sẽ định nghĩa chính xác mặt (2-đa tạp), khảo sát các ví dụ cơ bản, phép tổng liên thông, tính định hướng được (orientability), đặc trưng Euler $$\chi$$, giống (genus) $$g$$, phát biểu Định lý phân loại và phác thảo ý tưởng chứng minh qua đa giác cơ bản.
 
-Các bất biến $\chi$ và tính định hướng được xác định duy nhất một mặt đóng liên thông sai khác phép đồng phôi; đồng thời, chúng kết nối trực tiếp với đồng điều (trong tô-pô đại số), định lý Gauss–Bonnet (trong hình học vi phân), vật lý lý thuyết (mặt thế giới trong lý thuyết dây) và đồ họa máy tính (phân tích lưới bề mặt 3D).
-
-### Video ngắn: Dán hình vuông thành hình trụ, mặt xuyến và chai Klein
-
-<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#10121a;" src="{{ site.baseurl }}/public/videos/reels/gluing-square-surfaces_vi.mp4"></video>
-</div>
-
-*Video khoảng 2 phút 30 giây (không lời).* Một tờ giấy vuông có hai cạnh $$a$$ và hai cạnh $$b$$ mang mũi tên. Dán hai cạnh $$b$$ được hình trụ; kéo dài ống, uốn cong rồi dán hai cạnh $$a$$ được mặt xuyến (từ biên $$aba^{-1}b^{-1}$$), và bốn góc dồn về một đỉnh nên $$\chi = 1 - 2 + 1 = 0$$. Đổi chiều một mũi tên $$a$$ (từ biên $$abab^{-1}$$, cùng loại với $$aba^{-1}b$$ khi đổi tên hai cạnh) thì ống phải luồn qua thành của chính nó: chai Klein. Một mũi tên pháp tuyến đi dọc chai một vòng quay về thì bị lật, nên chai Klein không định hướng được. Cuối video là bảng phân loại $$S^2, T^2, \Sigma_2, K$$ theo $$\chi$$ và tính định hướng.
+Các bất biến $$\chi$$ và tính định hướng được xác định duy nhất một mặt đóng liên thông sai khác phép đồng phôi; đồng thời, chúng kết nối trực tiếp với đồng điều (trong tô-pô đại số), định lý Gauss–Bonnet (trong hình học vi phân), vật lý lý thuyết (mặt thế giới trong lý thuyết dây) và đồ họa máy tính (phân tích lưới bề mặt 3D).
 
 ---
 
@@ -109,13 +101,13 @@ $$
 
 ### 1. Định nghĩa
 
-Về trực quan, một **mặt** (surface) là không gian tô-pô mà xung quanh mỗi điểm trông cục bộ giống mặt phẳng $\mathbb{R}^2$.
+Về trực quan, một **mặt** (surface) là không gian tô-pô mà xung quanh mỗi điểm trông cục bộ giống mặt phẳng $$\mathbb{R}^2$$.
 
 **Định nghĩa chính thức:**  
-Một **mặt** (hay **2-đa tạp tô-pô không biên**) là không gian tô-pô $X$ thỏa mãn:
+Một **mặt** (hay **2-đa tạp tô-pô không biên**) là không gian tô-pô $$X$$ thỏa mãn:
 1. **Hausdorff**,
 2. **Thỏa mãn tiên đề đếm được thứ hai** (second countable),
-3. **Euclid địa phương chiều 2:** với mọi $x \in X$, tồn tại lân cận mở $U$ của $x$ đồng phôi với một tập con mở của $\mathbb{R}^2$.
+3. **Euclid địa phương chiều 2:** với mọi $$x \in X$$, tồn tại lân cận mở $$U$$ của $$x$$ đồng phôi với một tập con mở của $$\mathbb{R}^2$$.
 
 Trong bài học này, chúng ta tập trung vào các **mặt đóng liên thông**, tức các mặt compact, liên thông và không có biên.
 
@@ -123,60 +115,60 @@ Trong bài học này, chúng ta tập trung vào các **mặt đóng liên thô
 
 ### 2. Các ví dụ tiêu chuẩn
 
-**Ví dụ 1: Mặt cầu $S^2$**
+**Ví dụ 1: Mặt cầu $$S^2$$**
 
 $$
 S^2 = \{(x,y,z) \in \mathbb{R}^3 : x^2 + y^2 + z^2 = 1\}
 $$
 
-$S^2$ là mặt compact (đóng và bị chặn trong $\mathbb{R}^3$), liên thông, định hướng được, có giống $g = 0$ và đặc trưng Euler $\chi = 2$.
+$$S^2$$ là mặt compact (đóng và bị chặn trong $$\mathbb{R}^3$$), liên thông, định hướng được, có giống $$g = 0$$ và đặc trưng Euler $$\chi = 2$$.
 
 ![Sphere](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Sphere_wireframe_10deg_6r.svg/400px-Sphere_wireframe_10deg_6r.svg.png)  
-*Mặt cầu $S^2$ – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sphere_wireframe_10deg_6r.svg)*
+*Mặt cầu $$S^2$$ – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sphere_wireframe_10deg_6r.svg)*
 
 ---
 
-**Ví dụ 2: Hình xuyến $T^2$**
+**Ví dụ 2: Hình xuyến $$T^2$$**
 
-**Cách dựng:** Lấy thương của hình vuông $[0,1]^2$ bằng cách dán hai cặp cạnh đối diện cùng chiều: $(0, t) \sim (1, t)$ và $(s, 0) \sim (s, 1)$.
+**Cách dựng:** Lấy thương của hình vuông $$[0,1]^2$$ bằng cách dán hai cặp cạnh đối diện cùng chiều: $$(0, t) \sim (1, t)$$ và $$(s, 0) \sim (s, 1)$$.
 
-**Tính chất:** $T^2$ nhúng được vào $\mathbb{R}^3$ như một mặt tròn xoay, là mặt compact, liên thông, định hướng được, có giống $g = 1$ và đặc trưng Euler $\chi = 0$.
+**Tính chất:** $$T^2$$ nhúng được vào $$\mathbb{R}^3$$ như một mặt tròn xoay, là mặt compact, liên thông, định hướng được, có giống $$g = 1$$ và đặc trưng Euler $$\chi = 0$$.
 
 ![Torus](https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Torus.png/400px-Torus.png)  
-*Hình xuyến $T^2$ – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Torus.png)*
+*Hình xuyến $$T^2$$ – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Torus.png)*
 
 ---
 
-**Ví dụ 3: Mặt giống $g$ ($\Sigma_g$)**
+**Ví dụ 3: Mặt giống $$g$$ ($$\Sigma_g$$)**
 
-**Cách dựng:** Tổng liên thông của $g$ hình xuyến ($T^2 \# \cdots \# T^2$, $g$ lần), trực quan là mặt cầu gắn thêm $g$ tay cầm (handles).
-- $g = 0$: mặt cầu $S^2$,
-- $g = 1$: hình xuyến $T^2$,
-- $g = 2$: hình xuyến hai lỗ $\Sigma_2$.
+**Cách dựng:** Tổng liên thông của $$g$$ hình xuyến ($$T^2 \# \cdots \# T^2$$, $$g$$ lần), trực quan là mặt cầu gắn thêm $$g$$ tay cầm (handles).
+- $$g = 0$$: mặt cầu $$S^2$$,
+- $$g = 1$$: hình xuyến $$T^2$$,
+- $$g = 2$$: hình xuyến hai lỗ $$\Sigma_2$$.
 
-Các mặt $\Sigma_g$ đều compact, liên thông, định hướng được và có đặc trưng Euler $\chi = 2 - 2g$.
+Các mặt $$\Sigma_g$$ đều compact, liên thông, định hướng được và có đặc trưng Euler $$\chi = 2 - 2g$$.
 
 ![Genus 2 surface](https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Double_torus_illustration.png/400px-Double_torus_illustration.png)  
 *Mặt giống $2$ – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Double_torus_illustration.png)*
 
 ---
 
-**Ví dụ 4: Mặt phẳng xạ ảnh thực $\mathbb{R}P^2$**
+**Ví dụ 4: Mặt phẳng xạ ảnh thực $$\mathbb{R}P^2$$**
 
-**Cách dựng:** Lấy thương mặt cầu $S^2$ theo quan hệ đối cực $x \sim -x$ (hoặc tương đương, lấy đĩa đóng $D^2$ và đồng nhất các cặp điểm đối cực trên đường tròn biên).
+**Cách dựng:** Lấy thương mặt cầu $$S^2$$ theo quan hệ đối cực $$x \sim -x$$ (hoặc tương đương, lấy đĩa đóng $$D^2$$ và đồng nhất các cặp điểm đối cực trên đường tròn biên).
 
-**Tính chất:** $\mathbb{R}P^2$ compact, liên thông, **không định hướng được**, có đặc trưng Euler $\chi = 1$. Mặt này không thể nhúng vào $\mathbb{R}^3$ mà không tự cắt (nhưng có thể dìm vào $\mathbb{R}^3$, ví dụ mặt Boy hay cross-cap).
+**Tính chất:** $$\mathbb{R}P^2$$ compact, liên thông, **không định hướng được**, có đặc trưng Euler $$\chi = 1$$. Mặt này không thể nhúng vào $$\mathbb{R}^3$$ mà không tự cắt (nhưng có thể dìm vào $$\mathbb{R}^3$$, ví dụ mặt Boy hay cross-cap).
 
 ---
 
-**Ví dụ 5: Chai Klein $K$**
+**Ví dụ 5: Chai Klein $$K$$**
 
-**Cách dựng:** Lấy thương của hình vuông $[0,1]^2$ theo quan hệ $(0, t) \sim (1, t)$ (dán trái–phải cùng chiều) và $(s, 0) \sim (1-s, 1)$ (dán dưới–trên ngược chiều).
+**Cách dựng:** Lấy thương của hình vuông $$[0,1]^2$$ theo quan hệ $$(0, t) \sim (1, t)$$ (dán trái–phải cùng chiều) và $$(s, 0) \sim (1-s, 1)$$ (dán dưới–trên ngược chiều).
 
-**Tính chất:** $K$ compact, liên thông, có $\chi = 0$ giống hình xuyến nhưng **không định hướng được**. Giống $\mathbb{R}P^2$, chai Klein không nhúng được vào $\mathbb{R}^3$ mà cần không gian $\mathbb{R}^4$; mọi hình vẽ trong $\mathbb{R}^3$ đều là phép dìm có tự cắt.
+**Tính chất:** $$K$$ compact, liên thông, có $$\chi = 0$$ giống hình xuyến nhưng **không định hướng được**. Giống $$\mathbb{R}P^2$$, chai Klein không nhúng được vào $$\mathbb{R}^3$$ mà cần không gian $$\mathbb{R}^4$$; mọi hình vẽ trong $$\mathbb{R}^3$$ đều là phép dìm có tự cắt.
 
 ![Klein bottle](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Klein_bottle.svg/400px-Klein_bottle.svg.png)  
-*Phép dìm chai Klein trong $\mathbb{R}^3$ – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Klein_bottle.svg)*
+*Phép dìm chai Klein trong $$\mathbb{R}^3$$ – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Klein_bottle.svg)*
 
 ---
 
@@ -184,15 +176,15 @@ Các mặt $\Sigma_g$ đều compact, liên thông, định hướng được v�
 
 <div class="textbook-definition" markdown="1">
 **Định nghĩa (Tổng liên thông):**  
-Cho hai mặt $S_1, S_2$. **Tổng liên thông** $S_1 \# S_2$ được xây dựng bằng cách:
+Cho hai mặt $$S_1, S_2$$. **Tổng liên thông** $$S_1 \# S_2$$ được xây dựng bằng cách:
 1. Khoét bỏ một đĩa mở nhỏ trên mỗi mặt,
 2. Dán hai đường tròn biên vừa tạo ra với nhau bằng một phép đồng phôi.
 </div>
 
 **Ví dụ:**
-- $T^2 \# T^2 \cong \Sigma_2$ (mặt giống $2$),
-- $\mathbb{R}P^2 \# \mathbb{R}P^2 \cong K$ (chai Klein),
-- $S^2 \# S \cong S$ với mọi mặt $S$ (mặt cầu đóng vai trò phần tử đơn vị).
+- $$T^2 \# T^2 \cong \Sigma_2$$ (mặt giống $2$),
+- $$\mathbb{R}P^2 \# \mathbb{R}P^2 \cong K$$ (chai Klein),
+- $$S^2 \# S \cong S$$ với mọi mặt $$S$$ (mặt cầu đóng vai trò phần tử đơn vị).
 
 ---
 
@@ -203,15 +195,15 @@ Cho hai mặt $S_1, S_2$. **Tổng liên thông** $S_1 \# S_2$ được xây d�
 Một mặt được gọi là **định hướng được** nếu ta có thể chọn một quy ước nhất quán về chiều quay ("thuận chiều kim đồng hồ") trên toàn bộ mặt. Tương đương, một mặt là định hướng được khi và chỉ khi nó **không** chứa tập con nào đồng phôi với dải Möbius.
 
 Nếu một người đi dọc theo một vòng khép kín trên mặt mang theo một khung định hướng (chẳng hạn mũi tên chỉ hướng), khi quay về điểm xuất phát:
-- Khung luôn giữ nguyên hướng trên mặt định hướng được ($S^2$, $T^2$, $\Sigma_g$).
-- Có thể bị lật ngược hướng trên mặt không định hướng được ($\mathbb{R}P^2$, chai Klein, dải Möbius).
+- Khung luôn giữ nguyên hướng trên mặt định hướng được ($$S^2$$, $$T^2$$, $$\Sigma_g$$).
+- Có thể bị lật ngược hướng trên mặt không định hướng được ($$\mathbb{R}P^2$$, chai Klein, dải Möbius).
 
 ---
 
 ### 2. Mô tả hình thức (sơ lược)
 
 - **Qua phép phân tam giác:** Mặt định hướng được khi và chỉ khi có thể định hướng tất cả các tam giác sao cho trên mỗi cạnh chung, hai tam giác kề nhau cảm sinh hai hướng ngược nhau.
-- **Qua trường vector (cho mặt trơn trong $\mathbb{R}^3$):** Một mặt trơn nhúng trong $\mathbb{R}^3$ định hướng được khi và chỉ khi tồn tại trường vector pháp tuyến đơn vị liên tục trên toàn mặt.
+- **Qua trường vector (cho mặt trơn trong $$\mathbb{R}^3$$):** Một mặt trơn nhúng trong $$\mathbb{R}^3$$ định hướng được khi và chỉ khi tồn tại trường vector pháp tuyến đơn vị liên tục trên toàn mặt.
 
 ---
 
@@ -219,15 +211,15 @@ Nếu một người đi dọc theo một vòng khép kín trên mặt mang theo
 
 <div class="textbook-theorem" markdown="1">
 **Định lý:**
-1. $S^2$, $T^2$ và mọi mặt $\Sigma_g$ đều định hướng được.
-2. $\mathbb{R}P^2$ và chai Klein $K$ không định hướng được.
+1. $$S^2$$, $$T^2$$ và mọi mặt $$\Sigma_g$$ đều định hướng được.
+2. $$\mathbb{R}P^2$$ và chai Klein $$K$$ không định hướng được.
 </div>
 
 <div class="textbook-theorem" markdown="1">
 **Định lý (Tính định hướng của tổng liên thông):**
-- Định hướng được $\#$ Định hướng được $=$ Định hướng được.
-- Định hướng được $\#$ Không định hướng được $=$ Không định hướng được.
-- Không định hướng được $\#$ Không định hướng được $=$ Không định hướng được.
+- Định hướng được $$\#$$ Định hướng được $$=$$ Định hướng được.
+- Định hướng được $$\#$$ Không định hướng được $$=$$ Không định hướng được.
+- Không định hướng được $$\#$$ Không định hướng được $$=$$ Không định hướng được.
 </div>
 
 Chỉ cần một thành phần không định hướng được thì tổng liên thông sẽ không định hướng được (vì nó chứa dải Möbius của thành phần đó).
@@ -236,7 +228,7 @@ Chỉ cần một thành phần không định hướng được thì tổng li�
 
 <div class="textbook-theorem" markdown="1">
 **Định lý:**  
-Mọi mặt đóng định hướng được đều nhúng được vào $\mathbb{R}^3$. Ngược lại, không có mặt đóng không định hướng được nào nhúng được vào $\mathbb{R}^3$ (chúng chỉ có thể dìm vào $\mathbb{R}^3$ hoặc nhúng vào $\mathbb{R}^4$).
+Mọi mặt đóng định hướng được đều nhúng được vào $$\mathbb{R}^3$$. Ngược lại, không có mặt đóng không định hướng được nào nhúng được vào $$\mathbb{R}^3$$ (chúng chỉ có thể dìm vào $$\mathbb{R}^3$$ hoặc nhúng vào $$\mathbb{R}^4$$).
 </div>
 
 ---
@@ -245,7 +237,7 @@ Mọi mặt đóng định hướng được đều nhúng được vào $\mathb
 
 ### 1. Định nghĩa qua phép phân tam giác
 
-Phân chia một mặt compact thành hữu hạn các tam giác (đơn hình 2 chiều) gọi là một **phép phân tam giác** (triangulation). Ký hiệu $V$ là số đỉnh, $E$ là số cạnh và $F$ là số mặt tam giác.
+Phân chia một mặt compact thành hữu hạn các tam giác (đơn hình 2 chiều) gọi là một **phép phân tam giác** (triangulation). Ký hiệu $$V$$ là số đỉnh, $$E$$ là số cạnh và $$F$$ là số mặt tam giác.
 
 <div class="textbook-definition" markdown="1">
 **Định nghĩa (Đặc trưng Euler):**
@@ -255,35 +247,35 @@ $$
 $$
 </div>
 
-Một kết quả cơ bản của tô-pô tổ hợp và lý thuyết đồng điều là $\chi$ **không phụ thuộc vào cách chọn phép phân tam giác**, và là một bất biến tô-pô (hai mặt đồng phôi có cùng đặc trưng Euler).
+Một kết quả cơ bản của tô-pô tổ hợp và lý thuyết đồng điều là $$\chi$$ **không phụ thuộc vào cách chọn phép phân tam giác**, và là một bất biến tô-pô (hai mặt đồng phôi có cùng đặc trưng Euler).
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:** Sử dụng tô-pô tổ hợp hoặc lý thuyết đồng điều (trong đó $\chi = \sum_i (-1)^i \operatorname{rank} H_i(S)$).
+**Chứng minh:** Sử dụng tô-pô tổ hợp hoặc lý thuyết đồng điều (trong đó $$\chi = \sum_i (-1)^i \operatorname{rank} H_i(S)$$).
 </div>
 
 ---
 
 ### 2. Các ví dụ tính toán
 
-- **Mặt cầu $S^2$:** Phân tam giác bởi biên của một tứ diện có $V = 4, E = 6, F = 4$, suy ra $\chi(S^2) = 4 - 6 + 4 = 2$.
-- **Hình xuyến $T^2$:** Với một phép phân tam giác tiêu chuẩn có $V = 9, E = 27, F = 18$, ta được $\chi(T^2) = 9 - 27 + 18 = 0$.
-- **Mặt phẳng xạ ảnh $\mathbb{R}P^2$:** $\chi(\mathbb{R}P^2) = 1$.
-- **Chai Klein $K$:** $\chi(K) = 0$ (cùng đặc trưng Euler với $T^2$, nhưng khác nhau về tính định hướng được).
+- **Mặt cầu $$S^2$$:** Phân tam giác bởi biên của một tứ diện có $$V = 4, E = 6, F = 4$$, suy ra $$\chi(S^2) = 4 - 6 + 4 = 2$$.
+- **Hình xuyến $$T^2$$:** Với một phép phân tam giác tiêu chuẩn có $$V = 9, E = 27, F = 18$$, ta được $$\chi(T^2) = 9 - 27 + 18 = 0$$.
+- **Mặt phẳng xạ ảnh $$\mathbb{R}P^2$$:** $$\chi(\mathbb{R}P^2) = 1$$.
+- **Chai Klein $$K$$:** $$\chi(K) = 0$$ (cùng đặc trưng Euler với $$T^2$$, nhưng khác nhau về tính định hướng được).
 
 ---
 
-### 3. Công thức cho mặt định hướng được giống $g$
+### 3. Công thức cho mặt định hướng được giống $$g$$
 
 <div class="textbook-theorem" markdown="1">
 **Định lý:**  
-Với mặt đóng định hướng được giống $g$ ($\Sigma_g$):
+Với mặt đóng định hướng được giống $$g$$ ($$\Sigma_g$$):
 
 $$
 \chi = 2 - 2g
 $$
 </div>
 
-Cụ thể: $g = 0 \Rightarrow \chi = 2$ ($S^2$); $g = 1 \Rightarrow \chi = 0$ ($T^2$); $g = 2 \Rightarrow \chi = -2$; mỗi tay cầm thêm vào làm giảm $\chi$ đi $2$.
+Cụ thể: $$g = 0 \Rightarrow \chi = 2$$ ($$S^2$$); $$g = 1 \Rightarrow \chi = 0$$ ($$T^2$$); $$g = 2 \Rightarrow \chi = -2$$; mỗi tay cầm thêm vào làm giảm $$\chi$$ đi $2$.
 
 ---
 
@@ -291,14 +283,14 @@ Cụ thể: $g = 0 \Rightarrow \chi = 2$ ($S^2$); $g = 1 \Rightarrow \chi = 0$ (
 
 <div class="textbook-theorem" markdown="1">
 **Định lý:**  
-Với mặt đóng không định hướng được là tổng liên thông của $k$ mặt phẳng xạ ảnh thực ($k \ge 1$):
+Với mặt đóng không định hướng được là tổng liên thông của $$k$$ mặt phẳng xạ ảnh thực ($$k \ge 1$$):
 
 $$
 \chi = 2 - k
 $$
 </div>
 
-Cụ thể: $k = 1 \Rightarrow \chi = 1$ ($\mathbb{R}P^2$); $k = 2 \Rightarrow \chi = 0$ (chai Klein $K$); $k = 3 \Rightarrow \chi = -1$.
+Cụ thể: $$k = 1 \Rightarrow \chi = 1$$ ($$\mathbb{R}P^2$$); $$k = 2 \Rightarrow \chi = 0$$ (chai Klein $$K$$); $$k = 3 \Rightarrow \chi = -1$$.
 
 ---
 
@@ -312,14 +304,14 @@ Mọi mặt compact liên thông không biên đều đồng phôi với **đún
 </div>
 
 **Họ định hướng được:**
-1. Mặt cầu $S^2$ ($g = 0$),
-2. Hình xuyến $T^2$ ($g = 1$),
-3. Mặt giống $g$: $\Sigma_g = T^2 \# \cdots \# T^2$ ($g$ lần, với $g \geq 2$).
+1. Mặt cầu $$S^2$$ ($$g = 0$$),
+2. Hình xuyến $$T^2$$ ($$g = 1$$),
+3. Mặt giống $$g$$: $$\Sigma_g = T^2 \# \cdots \# T^2$$ ($$g$$ lần, với $$g \geq 2$$).
 
 **Họ không định hướng được:**
-1. Mặt phẳng xạ ảnh thực $\mathbb{R}P^2$ ($k = 1$),
-2. Chai Klein $K = \mathbb{R}P^2 \# \mathbb{R}P^2$ ($k = 2$),
-3. Tổng liên thông $(\mathbb{R}P^2)^{\#k} = \mathbb{R}P^2 \# \cdots \# \mathbb{R}P^2$ ($k$ lần, với $k \geq 3$).
+1. Mặt phẳng xạ ảnh thực $$\mathbb{R}P^2$$ ($$k = 1$$),
+2. Chai Klein $$K = \mathbb{R}P^2 \# \mathbb{R}P^2$$ ($$k = 2$$),
+3. Tổng liên thông $$(\mathbb{R}P^2)^{\#k} = \mathbb{R}P^2 \# \cdots \# \mathbb{R}P^2$$ ($$k$$ lần, với $$k \geq 3$$).
 
 ---
 
@@ -327,28 +319,28 @@ Mọi mặt compact liên thông không biên đều đồng phôi với **đún
 
 <div class="textbook-theorem" markdown="1">
 **Định lý:**  
-Hai mặt đóng liên thông đồng phôi với nhau khi và chỉ khi chúng có cùng đặc trưng Euler $\chi$ và cùng tính định hướng được.
+Hai mặt đóng liên thông đồng phôi với nhau khi và chỉ khi chúng có cùng đặc trưng Euler $$\chi$$ và cùng tính định hướng được.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:** Suy trực tiếp từ Định lý phân loại và việc cặp bất biến $(\chi, \text{tính định hướng được})$ nhận các giá trị phân biệt trên toàn bộ danh sách chuẩn tắc.
+**Chứng minh:** Suy trực tiếp từ Định lý phân loại và việc cặp bất biến $$(\chi, \text{tính định hướng được})$$ nhận các giá trị phân biệt trên toàn bộ danh sách chuẩn tắc.
 </div>
 
-Nhờ định lý này, để nhận diện một mặt đóng liên thông bất kỳ, ta chỉ cần tính đặc trưng Euler $\chi$ (chẳng hạn qua phép phân tam giác) và kiểm tra xem mặt có định hướng được hay không.
+Nhờ định lý này, để nhận diện một mặt đóng liên thông bất kỳ, ta chỉ cần tính đặc trưng Euler $$\chi$$ (chẳng hạn qua phép phân tam giác) và kiểm tra xem mặt có định hướng được hay không.
 
 ---
 
 ### 3. Bảng tổng hợp các mặt
 
-| Mặt | Định hướng được | Giống $g$ | $\chi$ | Ký hiệu |
+| Mặt | Định hướng được | Giống $$g$$ | $$\chi$$ | Ký hiệu |
 |-----|-----------------|-----------|--------|---------|
-| Mặt cầu | Có | $0$ | $2$ | $S^2$ |
-| Hình xuyến | Có | $1$ | $0$ | $T^2$ |
-| Hình xuyến hai lỗ | Có | $2$ | $-2$ | $\Sigma_2$ |
-| Mặt giống $g$ | Có | $g$ | $2 - 2g$ | $\Sigma_g$ |
-| Mặt phẳng xạ ảnh | Không | – | $1$ | $\mathbb{R}P^2$ |
-| Chai Klein | Không | – | $0$ | $K$ |
-| Tổng liên thông $k$ mặt $\mathbb{R}P^2$ | Không | – | $2 - k$ | $(\mathbb{R}P^2)^{\#k}$ |
+| Mặt cầu | Có | $0$ | $2$ | $$S^2$$ |
+| Hình xuyến | Có | $1$ | $0$ | $$T^2$$ |
+| Hình xuyến hai lỗ | Có | $2$ | $$-2$$ | $$\Sigma_2$$ |
+| Mặt giống $$g$$ | Có | $$g$$ | $$2 - 2g$$ | $$\Sigma_g$$ |
+| Mặt phẳng xạ ảnh | Không | – | $1$ | $$\mathbb{R}P^2$$ |
+| Chai Klein | Không | – | $0$ | $$K$$ |
+| Tổng liên thông $$k$$ mặt $$\mathbb{R}P^2$$ | Không | – | $$2 - k$$ | $$(\mathbb{R}P^2)^{\#k}$$ |
 
 ---
 
@@ -357,10 +349,10 @@ Nhờ định lý này, để nhận diện một mặt đóng liên thông bấ
 1. **Phân tam giác (Định lý Radó):** Mọi mặt compact đều thừa nhận một phép phân tam giác hữu hạn.
 2. **Đa giác cơ bản:** Dán dần các tam giác kề nhau thành một đa giác đơn duy nhất có các cạnh được ghép cặp để dán lại.
 3. **Đưa về dạng chuẩn:** Thực hiện dãy hữu hạn phép cắt–dán trên đa giác để đưa từ biên về một trong hai dạng chuẩn tắc:
-   - Định hướng được: $a_1 b_1 a_1^{-1} b_1^{-1} \cdots a_g b_g a_g^{-1} b_g^{-1}$ (hoặc $a a^{-1}$ cho $S^2$).
-   - Không định hướng được: $c_1 c_1 c_2 c_2 \cdots c_k c_k$.
-4. **Nhận diện:** Mỗi dạng chuẩn tương ứng chính xác với một mặt trong danh sách $S^2$, $\Sigma_g$, $(\mathbb{R}P^2)^{\#k}$.
-5. **Phân biệt:** Đặc trưng Euler $\chi$ và tính định hướng được chứng tỏ không có hai mặt nào trong danh sách đồng phôi với nhau.
+   - Định hướng được: $$a_1 b_1 a_1^{-1} b_1^{-1} \cdots a_g b_g a_g^{-1} b_g^{-1}$$ (hoặc $$a a^{-1}$$ cho $$S^2$$).
+   - Không định hướng được: $$c_1 c_1 c_2 c_2 \cdots c_k c_k$$.
+4. **Nhận diện:** Mỗi dạng chuẩn tương ứng chính xác với một mặt trong danh sách $$S^2$$, $$\Sigma_g$$, $$(\mathbb{R}P^2)^{\#k}$$.
+5. **Phân biệt:** Đặc trưng Euler $$\chi$$ và tính định hướng được chứng tỏ không có hai mặt nào trong danh sách đồng phôi với nhau.
 
 Chứng minh đầy đủ có thể tham khảo trong các giáo trình của Armstrong, Massey hoặc Hatcher.
 
@@ -370,31 +362,31 @@ Chứng minh đầy đủ có thể tham khảo trong các giáo trình của Ar
 
 ### 1. Đa giác cơ bản (Fundamental Polygons)
 
-- **Mặt cầu $S^2$:** Đĩa đóng co biên thành một điểm (hoặc hai bán cầu dán dọc xích đạo).
-- **Hình xuyến $T^2$:** Hình vuông dán các cạnh đối diện cùng chiều ($a b a^{-1} b^{-1}$).
-- **Mặt giống $2$ ($\Sigma_2$):** Hình bát giác với từ biên $a b a^{-1} b^{-1} c d c^{-1} d^{-1}$.
-- **Mặt phẳng xạ ảnh $\mathbb{R}P^2$:** Đĩa đóng đồng nhất các điểm đối cực trên biên (hoặc đa giác có từ biên $a a$).
-- **Chai Klein $K$:** Hình vuông với $(0,t) \sim (1,t)$ và $(s,0) \sim (1-s,1)$ (từ biên $a b a^{-1} b$, tương đương dạng chuẩn $c_1 c_1 c_2 c_2$).
+- **Mặt cầu $$S^2$$:** Đĩa đóng co biên thành một điểm (hoặc hai bán cầu dán dọc xích đạo).
+- **Hình xuyến $$T^2$$:** Hình vuông dán các cạnh đối diện cùng chiều ($$a b a^{-1} b^{-1}$$).
+- **Mặt giống $2$ ($$\Sigma_2$$):** Hình bát giác với từ biên $$a b a^{-1} b^{-1} c d c^{-1} d^{-1}$$.
+- **Mặt phẳng xạ ảnh $$\mathbb{R}P^2$$:** Đĩa đóng đồng nhất các điểm đối cực trên biên (hoặc đa giác có từ biên $$a a$$).
+- **Chai Klein $$K$$:** Hình vuông với $$(0,t) \sim (1,t)$$ và $$(s,0) \sim (1-s,1)$$ (từ biên $$a b a^{-1} b$$, tương đương dạng chuẩn $$c_1 c_1 c_2 c_2$$).
 
 ### 2. Quy tắc ghi nhớ
 
-- Gắn thêm một **tay cầm** (tổng liên thông với $T^2$) giữ nguyên tính định hướng được, tăng giống $g$ thêm $1$ và giảm $\chi$ đi $2$.
-- Gắn thêm một **cross-cap** (tổng liên thông với $\mathbb{R}P^2$) làm mặt trở nên không định hướng được và giảm $\chi$ đi $1$.
-- Mặt cầu $S^2$ có $\chi = 2$ là giá trị lớn nhất có thể của đặc trưng Euler trên các mặt đóng liên thông.
+- Gắn thêm một **tay cầm** (tổng liên thông với $$T^2$$) giữ nguyên tính định hướng được, tăng giống $$g$$ thêm $1$ và giảm $$\chi$$ đi $2$.
+- Gắn thêm một **cross-cap** (tổng liên thông với $$\mathbb{R}P^2$$) làm mặt trở nên không định hướng được và giảm $$\chi$$ đi $1$.
+- Mặt cầu $$S^2$$ có $$\chi = 2$$ là giá trị lớn nhất có thể của đặc trưng Euler trên các mặt đóng liên thông.
 
 ---
 
-## 🧩 Bổ sung chuyên sâu: Sơ đồ dán nhãn đa giác và $\pi_1$ của mặt compact
+## 🧩 Bổ sung chuyên sâu: Sơ đồ dán nhãn đa giác và $$\pi_1$$ của mặt compact
 
-Theo giáo trình [*Algebraic Topology: A Comprehensive Introduction*](https://people.math.wisc.edu/~lmaxim/topbookf.pdf) (Chương 3, Laurentiu Maxim), mọi mặt compact liên thông không biên đều thu được bằng cách **dán các cặp cạnh** của một đa giác $2n$-cạnh theo một **từ biên (labeling scheme)**:
+Theo giáo trình [*Algebraic Topology: A Comprehensive Introduction*](https://people.math.wisc.edu/~lmaxim/topbookf.pdf) (Chương 3, Laurentiu Maxim), mọi mặt compact liên thông không biên đều thu được bằng cách **dán các cặp cạnh** của một đa giác $$2n$$-cạnh theo một **từ biên (labeling scheme)**:
 
 ![Sơ đồ dán nhãn đa giác tạo mặt Xuyến và Chai Klein]({{ site.imgurl }}/chapter_img/chapter05/05_01_surface_labeling.png)
 
-- **Mặt xuyến $T^2$** tương ứng với từ biên $aba^{-1}b^{-1}$: bốn đỉnh của hình vuông bị đồng nhất thành đúng một điểm $x_0$, hai cạnh $a, b$ trở thành hai vòng khép kín tạo thành $S^1 ee S^1$, và mặt trong hình vuông được dán theo $aba^{-1}b^{-1}$, cho:
+- **Mặt xuyến $$T^2$$** tương ứng với từ biên $$aba^{-1}b^{-1}$$: bốn đỉnh của hình vuông bị đồng nhất thành đúng một điểm $$x_0$$, hai cạnh $$a, b$$ trở thành hai vòng khép kín tạo thành $S^1 ee S^1$, và mặt trong hình vuông được dán theo $$aba^{-1}b^{-1}$$, cho:
   $$\pi_1(T^2) \cong \langle a, b \mid aba^{-1}b^{-1} = 1 \rangle \cong \mathbb{Z} \times \mathbb{Z}.$$
-- **Mặt có giống $g \ge 1$ định hướng được $\Sigma_g$** có từ biên chuẩn $a_1 b_1 a_1^{-1} b_1^{-1} \cdots a_g b_g a_g^{-1} b_g^{-1}$, dẫn tới nhóm cơ bản:
+- **Mặt có giống $$g \ge 1$$ định hướng được $$\Sigma_g$$** có từ biên chuẩn $$a_1 b_1 a_1^{-1} b_1^{-1} \cdots a_g b_g a_g^{-1} b_g^{-1}$$, dẫn tới nhóm cơ bản:
   $$\pi_1(\Sigma_g) \cong \langle a_1, b_1, \dots, a_g, b_g \mid \prod_{i=1}^g [a_i, b_i] = 1 \rangle.$$
-- **Mặt không định hướng được $N_k$** (tổng liên thông của $k$ mặt xạ ảnh $\mathbb{R}P^2$) có từ biên $a_1^2 a_2^2 \cdots a_k^2$; chẳng hạn với Chai Klein ($k=2$), từ $aba^{-1}b$ biến đổi cắt-dán được thành $c_1^2 c_2^2$, cho $\pi_1(K) \cong \langle a, b \mid aba^{-1}b = 1 \rangle$.
+- **Mặt không định hướng được $$N_k$$** (tổng liên thông của $$k$$ mặt xạ ảnh $$\mathbb{R}P^2$$) có từ biên $$a_1^2 a_2^2 \cdots a_k^2$$; chẳng hạn với Chai Klein ($$k=2$$), từ $$aba^{-1}b$$ biến đổi cắt-dán được thành $$c_1^2 c_2^2$$, cho $$\pi_1(K) \cong \langle a, b \mid aba^{-1}b = 1 \rangle$$.
 
 ## 🧠 Tài liệu kinh điển và tham khảo
 
@@ -426,19 +418,19 @@ Theo giáo trình [*Algebraic Topology: A Comprehensive Introduction*](https://p
 ## 🔗 Ứng dụng và liên kết
 
 ### Hình học vi phân – Định lý Gauss–Bonnet
-Với mặt trơn đóng $S$ và độ cong Gauss $K$, ta có $\iint_S K\,dA = 2\pi \chi(S)$, liên kết trực tiếp đại lượng hình học địa phương ($K$) với bất biến tô-pô toàn cục ($\chi$).
+Với mặt trơn đóng $$S$$ và độ cong Gauss $$K$$, ta có $$\iint_S K\,dA = 2\pi \chi(S)$$, liên kết trực tiếp đại lượng hình học địa phương ($$K$$) với bất biến tô-pô toàn cục ($$\chi$$).
 
 ### Tô-pô đại số – Đồng điều
-Với mặt đóng định hướng được giống $g$: $H_0(S) \cong \mathbb{Z}$, $H_1(S) \cong \mathbb{Z}^{2g}$, $H_2(S) \cong \mathbb{Z}$; tổng đan dấu các số Betti cho lại $\chi(S) = 1 - 2g + 1 = 2 - 2g$.
+Với mặt đóng định hướng được giống $$g$$: $$H_0(S) \cong \mathbb{Z}$$, $$H_1(S) \cong \mathbb{Z}^{2g}$$, $$H_2(S) \cong \mathbb{Z}$$; tổng đan dấu các số Betti cho lại $$\chi(S) = 1 - 2g + 1 = 2 - 2g$$.
 
 ### Vật lý – Lý thuyết dây
-Mặt thế giới (worldsheet) do dây quét ra trong không-thời gian là các mặt Riemann được phân loại theo giống $g$, tương ứng với các bậc nhiễu loạn.
+Mặt thế giới (worldsheet) do dây quét ra trong không-thời gian là các mặt Riemann được phân loại theo giống $$g$$, tương ứng với các bậc nhiễu loạn.
 
 ### Sinh học – Cuộn gập protein
 Các bất biến tô-pô mặt và nút được dùng để phân tích cấu trúc cuộn gập phức tạp của chuỗi polypeptide.
 
 ### Đồ họa máy tính
-Giống $g$ và đặc trưng Euler $\chi$ là các thông số cơ bản để kiểm tra tính hợp lệ và phân tích tô-pô của lưới bề mặt 3D.
+Giống $$g$$ và đặc trưng Euler $$\chi$$ là các thông số cơ bản để kiểm tra tính hợp lệ và phân tích tô-pô của lưới bề mặt 3D.
 
 ---
 
@@ -453,54 +445,54 @@ Giống $g$ và đặc trưng Euler $\chi$ là các thông số cơ bản để 
 ### Mặt
 
 1. **Kiểm tra định nghĩa mặt:**  
-   Kiểm tra $S^2$ là không gian Euclid địa phương chiều $2$ tại cực bắc.
+   Kiểm tra $$S^2$$ là không gian Euclid địa phương chiều $2$ tại cực bắc.
 
 2. **Bản đồ địa phương trên hình xuyến:**  
-   Mô tả một bản đồ tọa độ địa phương tại một điểm bất kỳ của $T^2$.
+   Mô tả một bản đồ tọa độ địa phương tại một điểm bất kỳ của $$T^2$$.
 
 3. **Tổng liên thông:**  
-   Mô tả tường minh cách dựng $T^2 \# T^2$ và giải thích vì sao kết quả là mặt compact.
+   Mô tả tường minh cách dựng $$T^2 \# T^2$$ và giải thích vì sao kết quả là mặt compact.
 
 ### Tính định hướng được
 
-4. **Kiểm tra tính định hướng của $S^2$:**  
-   Giải thích trực quan vì sao $S^2$ định hướng được bằng hình ảnh dịch chuyển khung định hướng.
+4. **Kiểm tra tính định hướng của $$S^2$$:**  
+   Giải thích trực quan vì sao $$S^2$$ định hướng được bằng hình ảnh dịch chuyển khung định hướng.
 
 5. **Dải Möbius:**  
    Theo dõi một khung định hướng đi một vòng quanh dải Möbius để thấy hướng bị đảo ngược.
 
 6. **Chai Klein:**  
-   Chỉ ra một dải Möbius nằm bên trong chai Klein $K$ để kết luận $K$ không định hướng được.
+   Chỉ ra một dải Möbius nằm bên trong chai Klein $$K$$ để kết luận $$K$$ không định hướng được.
 
 ### Đặc trưng Euler
 
-7. **Tính $\chi$ của hình lập phương:**  
-   Với bề mặt hình lập phương ($V = 8, E = 12, F = 6$), tính $\chi$.
+7. **Tính $$\chi$$ của hình lập phương:**  
+   Với bề mặt hình lập phương ($$V = 8, E = 12, F = 6$$), tính $$\chi$$.
 
 8. **Phân tam giác hình xuyến:**  
-   Xây dựng một phép phân tam giác của $T^2$ với $V = 9, E = 27, F = 18$ và kiểm tra $\chi = 0$.
+   Xây dựng một phép phân tam giác của $$T^2$$ với $$V = 9, E = 27, F = 18$$ và kiểm tra $$\chi = 0$$.
 
 9. **Mặt giống $2$:**  
-   Kiểm tra $\chi(\Sigma_2) = -2$ từ công thức $\chi = 2 - 2g$.
+   Kiểm tra $$\chi(\Sigma_2) = -2$$ từ công thức $$\chi = 2 - 2g$$.
 
 ### Phân loại mặt
 
 10. **Nhận diện mặt:**  
-    Một mặt đóng liên thông định hướng được có $\chi = 0$ là mặt nào?
+    Một mặt đóng liên thông định hướng được có $$\chi = 0$$ là mặt nào?
 
 11. **Mặt không định hướng được:**  
-    Một mặt đóng liên thông không định hướng được có $\chi = 1$ là mặt nào?
+    Một mặt đóng liên thông không định hướng được có $$\chi = 1$$ là mặt nào?
 
-12. **Tìm giống $g$:**  
-    Một mặt đóng liên thông định hướng được có $\chi = -4$ thì giống $g$ bằng bao nhiêu?
+12. **Tìm giống $$g$$:**  
+    Một mặt đóng liên thông định hướng được có $$\chi = -4$$ thì giống $$g$$ bằng bao nhiêu?
 
 ### Đa giác cơ bản
 
 13. **Hình vuông thành hình xuyến:**  
-    Vẽ hình vuông với nhãn cạnh $a, b, a^{-1}, b^{-1}$ và minh họa các bước dán thành $T^2$.
+    Vẽ hình vuông với nhãn cạnh $$a, b, a^{-1}, b^{-1}$$ và minh họa các bước dán thành $$T^2$$.
 
 14. **Mặt phẳng xạ ảnh:**  
-    Vẽ miền cơ bản của $\mathbb{R}P^2$ từ đĩa đóng có biên đồng nhất đối cực.
+    Vẽ miền cơ bản của $$\mathbb{R}P^2$$ từ đĩa đóng có biên đồng nhất đối cực.
 
 15. **Đa giác của chai Klein:**  
     Vẽ hình vuông kèm nhãn dán cạnh tương ứng với chai Klein.
@@ -508,18 +500,18 @@ Giống $g$ và đặc trưng Euler $\chi$ là các thông số cơ bản để 
 ### Định lý Gauss–Bonnet
 
 16. **Độ cong mặt cầu:**  
-    Mặt cầu đơn vị $S^2$ có độ cong Gauss không đổi $K = 1$. Tính $\iint_{S^2} K\,dA$ và kiểm tra giá trị này bằng $2\pi\chi(S^2) = 4\pi$.
+    Mặt cầu đơn vị $$S^2$$ có độ cong Gauss không đổi $$K = 1$$. Tính $$\iint_{S^2} K\,dA$$ và kiểm tra giá trị này bằng $$2\pi\chi(S^2) = 4\pi$$.
 
 17. **Hình xuyến phẳng:**  
-    Hình xuyến phẳng (trong $\mathbb{R}^4$) có $K = 0$ tại mọi điểm. Kiểm tra $\iint_{T^2} K\,dA = 0 = 2\pi\chi(T^2)$.
+    Hình xuyến phẳng (trong $$\mathbb{R}^4$$) có $$K = 0$$ tại mọi điểm. Kiểm tra $$\iint_{T^2} K\,dA = 0 = 2\pi\chi(T^2)$$.
 
 18. **Mặt hyperbolic:**  
-    Mặt giống $2$ có $\chi = -2 < 0$, phù hợp với việc nó thừa nhận metric có độ cong hằng âm $K = -1$.
+    Mặt giống $2$ có $$\chi = -2 < 0$$, phù hợp với việc nó thừa nhận metric có độ cong hằng âm $$K = -1$$.
 
 ### Nâng cao
 
 19. **Phủ hai lá định hướng được:**  
-    Mọi mặt không định hướng được đều có một phủ hai lá định hướng được. Lấy ví dụ ánh xạ phủ $S^2 \to \mathbb{R}P^2$.
+    Mọi mặt không định hướng được đều có một phủ hai lá định hướng được. Lấy ví dụ ánh xạ phủ $$S^2 \to \mathbb{R}P^2$$.
 
 20. **Chứng minh Định lý phân loại:**  
     Tìm hiểu và tóm tắt các bước chính trong chứng minh Định lý phân loại các mặt compact.
@@ -537,7 +529,7 @@ Giống $g$ và đặc trưng Euler $\chi$ là các thông số cơ bản để 
 
 ## 🎓 Tóm tắt
 
-Trong bài học này, chúng ta đã tìm hiểu Định lý phân loại các mặt đóng liên thông. Mỗi mặt là một 2-đa tạp Hausdorff, thỏa mãn tiên đề đếm được thứ hai. Hai bất biến tô-pô — đặc trưng Euler $\chi = V - E + F$ và tính định hướng được — hoàn toàn phân biệt mọi mặt đóng liên thông sai khác phép đồng phôi: họ định hướng được gồm $S^2$ và các mặt $\Sigma_g$ ($\chi = 2 - 2g$, $g \ge 0$), còn họ không định hướng được gồm $(\mathbb{R}P^2)^{\#k}$ ($\chi = 2 - k$, $k \ge 1$).
+Trong bài học này, chúng ta đã tìm hiểu Định lý phân loại các mặt đóng liên thông. Mỗi mặt là một 2-đa tạp Hausdorff, thỏa mãn tiên đề đếm được thứ hai. Hai bất biến tô-pô — đặc trưng Euler $$\chi = V - E + F$$ và tính định hướng được — hoàn toàn phân biệt mọi mặt đóng liên thông sai khác phép đồng phôi: họ định hướng được gồm $$S^2$$ và các mặt $$\Sigma_g$$ ($$\chi = 2 - 2g$$, $$g \ge 0$$), còn họ không định hướng được gồm $$(\mathbb{R}P^2)^{\#k}$$ ($$\chi = 2 - k$$, $$k \ge 1$$).
 
 **Tiếp theo:** Lecture 05.02 về **Phức CW (CW Complexes)** — khung xây dựng không gian tô-pô tổng quát cho mọi số chiều.
 

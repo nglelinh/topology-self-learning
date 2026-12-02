@@ -20,7 +20,7 @@ description: "Khám phá cách các nhà khoa học sử dụng topology và kno
 
 DNA — phân tử mang thông tin di truyền của sinh vật — không chỉ tồn tại dưới dạng chuỗi xoắn kép thẳng đơn giản. Trong tế bào, sợi DNA rất dài và thường khép vòng hoặc bị cố định từng đoạn, nên nó có thể bị siêu xoắn, lồng vòng và tạo thành các nút thắt phức tạp. Để phân tích những cấu trúc này, các nhà sinh học phân tử sử dụng **lý thuyết nút** (knot theory) — một nhánh của tô-pô.
 
-Lý thuyết nút nghiên cứu các đường cong khép kín nhúng trong không gian ba chiều. Trong bài học này, chúng ta sẽ tìm hiểu cấu trúc xoắn kép và siêu xoắn của DNA, cách DNA tạo nút thắt, cơ chế tháo gỡ nút của enzyme topoisomerase, công thức số liên kết ($Lk = Tw + Wr$) và ứng dụng trong y học cũng như công nghệ sinh học.
+Lý thuyết nút nghiên cứu các đường cong khép kín nhúng trong không gian ba chiều. Trong bài học này, chúng ta sẽ tìm hiểu cấu trúc xoắn kép và siêu xoắn của DNA, cách DNA tạo nút thắt, cơ chế tháo gỡ nút của enzyme topoisomerase, công thức số liên kết ($$Lk = Tw + Wr$$) và ứng dụng trong y học cũng như công nghệ sinh học.
 
 ![DNA double helix](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/DNA_Structure%2BKey%2BLabelled.pn_NoBB.png/500px-DNA_Structure%2BKey%2BLabelled.pn_NoBB.png)  
 *Cấu trúc xoắn kép của DNA - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DNA_Structure%2BKey%2BLabelled.pn_NoBB.png)*
@@ -166,18 +166,18 @@ Video dài khoảng 26 giây (phong cách không gian 3D phát sáng + sóng tha
 
 ### Số liên kết (Linking Number)
 
-Đối với một phân tử DNA xoắn kép khép vòng, **số liên kết** (linking number, ký hiệu $Lk$) là một số nguyên đo số lần một mạch đơn quấn quanh mạch đơn kia. Đại lượng này liên hệ với hình học không gian của phân tử qua định lý White–Fuller:
+Đối với một phân tử DNA xoắn kép khép vòng, **số liên kết** (linking number, ký hiệu $$Lk$$) là một số nguyên đo số lần một mạch đơn quấn quanh mạch đơn kia. Đại lượng này liên hệ với hình học không gian của phân tử qua định lý White–Fuller:
 
 $$
 Lk = Tw + Wr
 $$
 
 trong đó:
-- **$Lk$ (Linking number):** Số liên kết — là một **bất biến tô-pô**, không đổi khi DNA bị uốn cong hay kéo giãn mà không bị cắt mạch.
-- **$Tw$ (Twist):** Số vòng xoắn cục bộ của hai mạch quanh trục xoắn kép.
-- **$Wr$ (Writhe):** Độ quấn (siêu xoắn) của bản thân trục xoắn kép trong không gian ba chiều.
+- **$$Lk$$ (Linking number):** Số liên kết — là một **bất biến tô-pô**, không đổi khi DNA bị uốn cong hay kéo giãn mà không bị cắt mạch.
+- **$$Tw$$ (Twist):** Số vòng xoắn cục bộ của hai mạch quanh trục xoắn kép.
+- **$$Wr$$ (Writhe):** Độ quấn (siêu xoắn) của bản thân trục xoắn kép trong không gian ba chiều.
 
-Vì $Lk$ không đổi khi không có enzyme cắt mạch, mọi thay đổi của $Tw$ (chẳng hạn khi tách cục bộ hai mạch DNA) đều kéo theo sự thay đổi bù trừ tương ứng ở $Wr$. Muốn thay đổi $Lk$, tế bào bắt buộc phải nhờ đến enzyme topoisomerase.
+Vì $$Lk$$ không đổi khi không có enzyme cắt mạch, mọi thay đổi của $$Tw$$ (chẳng hạn khi tách cục bộ hai mạch DNA) đều kéo theo sự thay đổi bù trừ tương ứng ở $$Wr$$. Muốn thay đổi $$Lk$$, tế bào bắt buộc phải nhờ đến enzyme topoisomerase.
 
 ### Một số bất biến tô-pô khác
 
@@ -244,7 +244,7 @@ Các đột biến ở gen mã hóa topoisomerase hoặc sai lỗi trong cơ ch�
 ### Câu hỏi suy ngẫm
 
 1. **Phân biệt nút:** Với một sợi dây được nối kín hai đầu, làm thế nào phân biệt một nút không (unknot) với một nút ba lá (trefoil)?
-2. **Quan hệ $Lk = Tw + Wr$:** Nếu một phân tử DNA khép vòng không bị cắt mạch và số vòng xoắn $Tw$ giảm đi 2 vòng, đại lượng $Wr$ sẽ thay đổi như thế nào?
+2. **Quan hệ $$Lk = Tw + Wr$$:** Nếu một phân tử DNA khép vòng không bị cắt mạch và số vòng xoắn $$Tw$$ giảm đi 2 vòng, đại lượng $$Wr$$ sẽ thay đổi như thế nào?
 3. **So sánh enzyme:** Phân biệt vai trò và cơ chế cắt mạch của topoisomerase loại I và loại II.
 4. **Liên hệ y học:** Giải thích vì sao thuốc ức chế topoisomerase lại có tác động mạnh lên các tế bào ung thư đang phân chia nhanh.
 
@@ -261,5 +261,5 @@ Trong bài học này, chúng ta đã tìm hiểu:
 
 - **Cấu trúc tô-pô của DNA:** Xoắn kép, siêu xoắn dương và siêu xoắn âm.
 - **Lý thuyết nút và topoisomerase:** Cách DNA hình thành nút thắt/lồng vòng và cách enzyme topoisomerase loại I, II cắt – tháo – nối mạch.
-- **Bất biến số liên kết:** Hệ thức $Lk = Tw + Wr$ liên kết bất biến tô-pô $Lk$ với hình học xoắn $Tw$ và siêu xoắn $Wr$.
+- **Bất biến số liên kết:** Hệ thức $$Lk = Tw + Wr$$ liên kết bất biến tô-pô $$Lk$$ với hình học xoắn $$Tw$$ và siêu xoắn $$Wr$$.
 - **Ứng dụng:** Thuốc ức chế topoisomerase trong điều trị ung thư, nghiên cứu cơ chế ổn định bộ gen và công nghệ DNA origami.

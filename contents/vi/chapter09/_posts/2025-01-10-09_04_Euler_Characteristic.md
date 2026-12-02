@@ -18,17 +18,17 @@ description: "Khám phá Euler Characteristic - một bất biến toán học q
 
 > **Câu chuyện mở đầu:** Cầm bất kỳ khối hộp nào trên bàn — một viên xúc xắc 6 mặt, một kim tự tháp 4 mặt, hay thậm chí một quả bóng đá khâu từ 32 miếng da ngũ giác và lục giác — rồi thử đếm số đỉnh $$V$$, trừ đi số cạnh $$E$$, cộng với số mặt $$F$$. Kỳ lạ thay, dù bạn chia nhỏ mặt thêm hàng nghìn tam giác hay bóp méo khối hộp thành hình củ khoai tây, con số $$V - E + F$$ vẫn cứng đầu đứng yên tại đúng **$$2$$**! Nhưng chỉ cần đục một lỗ xuyên qua tâm biến nó thành chiếc bánh donut, con số ấy lập tức tụt xuống **$$0$$**! **Đặc trưng Euler $$\chi = V - E + F$$** chính là bất biến tô-pô quyền năng và thân thiện nhất trong toàn bộ lịch sử toán học!
 
-Với mọi khối đa diện lồi (như hình lập phương, hình tứ diện hay hình bát diện), nếu lấy số đỉnh ($V$) trừ số cạnh ($E$) rồi cộng số mặt ($F$), ta luôn thu được cùng một giá trị:
+Với mọi khối đa diện lồi (như hình lập phương, hình tứ diện hay hình bát diện), nếu lấy số đỉnh ($$V$$) trừ số cạnh ($$E$$) rồi cộng số mặt ($$F$$), ta luôn thu được cùng một giá trị:
 
-- **Hình lập phương:** $V = 8$, $E = 12$, $F = 6$ → $V - E + F = 8 - 12 + 6 = 2$.
-- **Hình tứ diện:** $V = 4$, $E = 6$, $F = 4$ → $V - E + F = 4 - 6 + 4 = 2$.
-- **Hình bát diện:** $V = 6$, $E = 12$, $F = 8$ → $V - E + F = 6 - 12 + 8 = 2$.
+- **Hình lập phương:** $$V = 8$$, $$E = 12$$, $$F = 6$$ → $$V - E + F = 8 - 12 + 6 = 2$$.
+- **Hình tứ diện:** $$V = 4$$, $$E = 6$$, $$F = 4$$ → $$V - E + F = 4 - 6 + 4 = 2$$.
+- **Hình bát diện:** $$V = 6$$, $$E = 12$$, $$F = 8$$ → $$V - E + F = 6 - 12 + 8 = 2$$.
 
 Kết quả luôn bằng **2**. Đây không phải sự trùng hợp ngẫu nhiên mà là một định lý nổi tiếng do nhà toán học **Leonhard Euler** (1707–1783) công bố năm 1750.
 
-Đại lượng **$V - E + F$** được gọi là **đặc trưng Euler** (Euler characteristic), một trong những bất biến quan trọng nhất của tô-pô. Công thức này không chỉ đúng cho các khối đa diện mà còn mở rộng cho mọi bề mặt có thể phân chia thành các đa giác.
+Đại lượng **$$V - E + F$$** được gọi là **đặc trưng Euler** (Euler characteristic), một trong những bất biến quan trọng nhất của tô-pô. Công thức này không chỉ đúng cho các khối đa diện mà còn mở rộng cho mọi bề mặt có thể phân chia thành các đa giác.
 
-Trong bài học này, chúng ta sẽ tìm hiểu định nghĩa công thức $V - E + F$, vì sao nó là một bất biến tô-pô, vai trò của nó trong định lý phân loại bề mặt và mối liên hệ với các số Betti trong tô-pô đại số.
+Trong bài học này, chúng ta sẽ tìm hiểu định nghĩa công thức $$V - E + F$$, vì sao nó là một bất biến tô-pô, vai trò của nó trong định lý phân loại bề mặt và mối liên hệ với các số Betti trong tô-pô đại số.
 
 ![Euler's polyhedron formula](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Euler%27s_formula.svg/500px-Euler%27s_formula.svg.png)  
 *Công thức Euler cho polyhedra - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Euler%27s_formula.svg)*
@@ -111,7 +111,7 @@ $$
 
 ---
 
-## 🎯 Công thức cơ bản: $V - E + F$
+## 🎯 Công thức cơ bản: $$V - E + F$$
 
 ### Định nghĩa
 
@@ -121,11 +121,11 @@ $$
 \chi = V - E + F
 $$
 
-trong đó $V$ là số đỉnh (vertices), $E$ là số cạnh (edges) và $F$ là số mặt (faces).
+trong đó $$V$$ là số đỉnh (vertices), $$E$$ là số cạnh (edges) và $$F$$ là số mặt (faces).
 
 ### Ví dụ: Hình lập phương
 
-Hình lập phương có $V = 8$ đỉnh, $E = 12$ cạnh và $F = 6$ mặt vuông, do đó:
+Hình lập phương có $$V = 8$$ đỉnh, $$E = 12$$ cạnh và $$F = 6$$ mặt vuông, do đó:
 
 $$
 \chi = V - E + F = 8 - 12 + 6 = 2
@@ -136,7 +136,7 @@ $$
 
 ### Ví dụ: Hình tứ diện
 
-Hình tứ diện (tetrahedron) có $V = 4$ đỉnh, $E = 6$ cạnh và $F = 4$ mặt tam giác, do đó:
+Hình tứ diện (tetrahedron) có $$V = 4$$ đỉnh, $$E = 6$$ cạnh và $$F = 4$$ mặt tam giác, do đó:
 
 $$
 \chi = V - E + F = 4 - 6 + 4 = 2
@@ -157,12 +157,12 @@ $$
 
 Ta có thể hình dung cách xây dựng một mặt cầu từ cấu trúc tế bào đơn giản nhất (phức CW):
 
-1. **Bắt đầu với một đỉnh:** $V = 1, E = 0, F = 0 \Rightarrow \chi = 1$.
-2. **Gắn một cạnh khép kín (vòng lặp) vào đỉnh đó để tạo thành đường tròn xích đạo:** $V = 1, E = 1, F = 0 \Rightarrow \chi = 1 - 1 + 0 = 0$.
-3. **Gắn mặt thứ nhất (bán cầu bắc) dọc theo đường tròn:** $V = 1, E = 1, F = 1 \Rightarrow \chi = 1 - 1 + 1 = 1$.
-4. **Gắn mặt thứ hai (bán cầu nam) để khép kín mặt cầu:** $V = 1, E = 1, F = 2 \Rightarrow \chi = 1 - 1 + 2 = 2$.
+1. **Bắt đầu với một đỉnh:** $$V = 1, E = 0, F = 0 \Rightarrow \chi = 1$$.
+2. **Gắn một cạnh khép kín (vòng lặp) vào đỉnh đó để tạo thành đường tròn xích đạo:** $$V = 1, E = 1, F = 0 \Rightarrow \chi = 1 - 1 + 0 = 0$$.
+3. **Gắn mặt thứ nhất (bán cầu bắc) dọc theo đường tròn:** $$V = 1, E = 1, F = 1 \Rightarrow \chi = 1 - 1 + 1 = 1$$.
+4. **Gắn mặt thứ hai (bán cầu nam) để khép kín mặt cầu:** $$V = 1, E = 1, F = 2 \Rightarrow \chi = 1 - 1 + 2 = 2$$.
 
-Giá trị $\chi = 2$ phản ánh bản chất tô-pô của mặt cầu: một bề mặt đóng (không có biên), liên thông, định hướng được và không có lỗ (genus $g = 0$). Dù bạn chia mặt cầu thành tam giác, tứ giác hay bất kỳ lưới đa giác hợp lệ nào khác, tổng $V - E + F$ vẫn luôn giữ nguyên bằng 2.
+Giá trị $$\chi = 2$$ phản ánh bản chất tô-pô của mặt cầu: một bề mặt đóng (không có biên), liên thông, định hướng được và không có lỗ (genus $$g = 0$$). Dù bạn chia mặt cầu thành tam giác, tứ giác hay bất kỳ lưới đa giác hợp lệ nào khác, tổng $$V - E + F$$ vẫn luôn giữ nguyên bằng 2.
 
 ---
 
@@ -175,59 +175,59 @@ Một **bất biến tô-pô** (topological invariant) là đại lượng khôn
 ### Ví dụ: Mặt cầu và bề mặt hình lập phương
 
 Vì mặt cầu và bề mặt hình lập phương đồng phôi với nhau, chúng bắt buộc có cùng đặc trưng Euler:
-- Hình lập phương có $V = 8, E = 12, F = 6 \Rightarrow \chi = 2$.
-- Mọi phép chia tam giác của mặt cầu cũng đều cho $\chi = 2$.
+- Hình lập phương có $$V = 8, E = 12, F = 6 \Rightarrow \chi = 2$$.
+- Mọi phép chia tam giác của mặt cầu cũng đều cho $$\chi = 2$$.
 
 ### Công thức tổng quát cho các bề mặt đóng, định hướng được
 
-Đối với một bề mặt đóng, liên thông, định hướng được có giống (số lỗ) bằng $g$, đặc trưng Euler được cho bởi công thức:
+Đối với một bề mặt đóng, liên thông, định hướng được có giống (số lỗ) bằng $$g$$, đặc trưng Euler được cho bởi công thức:
 
 $$
 \chi = 2 - 2g
 $$
 
-Trong công thức này, số $2$ ứng với đặc trưng Euler của mặt cầu ($g = 0$), còn mỗi lỗ (tay cầm) được thêm vào làm giảm đặc trưng Euler đi đúng $2$ đơn vị:
+Trong công thức này, số $2$ ứng với đặc trưng Euler của mặt cầu ($$g = 0$$), còn mỗi lỗ (tay cầm) được thêm vào làm giảm đặc trưng Euler đi đúng $2$ đơn vị:
 
-- **Mặt cầu ($g = 0$):** $\chi = 2 - 2(0) = 2$.
-- **Mặt xuyến / torus ($g = 1$):** $\chi = 2 - 2(1) = 0$.
-- **Bề mặt 2 lỗ ($g = 2$):** $\chi = 2 - 2(2) = -2$.
-- **Bề mặt 3 lỗ ($g = 3$):** $\chi = 2 - 2(3) = -4$.
+- **Mặt cầu ($$g = 0$$):** $$\chi = 2 - 2(0) = 2$$.
+- **Mặt xuyến / torus ($$g = 1$$):** $$\chi = 2 - 2(1) = 0$$.
+- **Bề mặt 2 lỗ ($$g = 2$$):** $$\chi = 2 - 2(2) = -2$$.
+- **Bề mặt 3 lỗ ($$g = 3$$):** $$\chi = 2 - 2(3) = -4$$.
 
 Đặc trưng Euler hoàn toàn có thể nhận giá trị âm khi bề mặt có từ 2 lỗ trở lên.
 
 ### Tính đặc trưng Euler của mặt xuyến (Torus)
 
 Xét một cấu trúc tế bào (phức CW) tối giản của mặt xuyến (thu được bằng cách dán các cạnh đối diện của một hình vuông):
-- $V = 1$ đỉnh (4 góc hình vuông dán thành 1 điểm).
-- $E = 2$ cạnh (2 cặp cạnh đối diện dán thành 2 vòng tròn).
-- $F = 1$ mặt (phần trong của hình vuông).
+- $$V = 1$$ đỉnh (4 góc hình vuông dán thành 1 điểm).
+- $$E = 2$$ cạnh (2 cặp cạnh đối diện dán thành 2 vòng tròn).
+- $$F = 1$$ mặt (phần trong của hình vuông).
 
 Khi đó:
 $$
 \chi = V - E + F = 1 - 2 + 1 = 0
 $$
-Kết quả khớp hoàn toàn với công thức $\chi = 2 - 2g$ tại $g = 1$.
+Kết quả khớp hoàn toàn với công thức $$\chi = 2 - 2g$$ tại $$g = 1$$.
 
 ![Torus](https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Torus.png/500px-Torus.png)  
-*Torus (bánh donut) với Euler Characteristic $= 0$ - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Torus.png)*
+*Torus (bánh donut) với Euler Characteristic $$= 0$$ - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Torus.png)*
 
 ---
 
 ## 🧮 Các hướng chứng minh định lý Euler
 
 ### 1. Hướng quy nạp toán học
-- **Bước cơ sở:** Kiểm tra trực tiếp trên hình tứ diện ($V = 4, E = 6, F = 4 \Rightarrow \chi = 2$).
-- **Bước quy nạp:** Chứng minh rằng khi chia nhỏ hoặc bổ sung thêm mặt bằng các phép biến đổi sơ cấp trên đồ thị phẳng, số lượng đỉnh, cạnh và mặt thay đổi bù trừ nhau sao cho $V - E + F$ không đổi.
+- **Bước cơ sở:** Kiểm tra trực tiếp trên hình tứ diện ($$V = 4, E = 6, F = 4 \Rightarrow \chi = 2$$).
+- **Bước quy nạp:** Chứng minh rằng khi chia nhỏ hoặc bổ sung thêm mặt bằng các phép biến đổi sơ cấp trên đồ thị phẳng, số lượng đỉnh, cạnh và mặt thay đổi bù trừ nhau sao cho $$V - E + F$$ không đổi.
 
 ### 2. Hướng tô-pô
-1. Bề mặt của mọi khối đa diện lồi đều đồng phôi với mặt cầu $S^2$.
+1. Bề mặt của mọi khối đa diện lồi đều đồng phôi với mặt cầu $$S^2$$.
 2. Đặc trưng Euler của mặt cầu bằng $2$.
-3. Vì đặc trưng Euler là một bất biến tô-pô nên mọi khối đa diện lồi đều có $V - E + F = 2$.
+3. Vì đặc trưng Euler là một bất biến tô-pô nên mọi khối đa diện lồi đều có $$V - E + F = 2$$.
 
 ### 3. Hướng trải phẳng (phép chiếu lên mặt phẳng)
 1. Bỏ đi một mặt của đa diện lồi và trải phẳng phần còn lại lên mặt phẳng thành một đồ thị phẳng liên thông (mặt vừa bỏ tương ứng với miền vô hạn bên ngoài).
-2. Trên mặt phẳng, tổng $V - E + F_{\text{trong}} = 1$ (có thể kiểm chứng bằng cách rút dần về một cây khung gồm $V$ đỉnh và $V - 1$ cạnh).
-3. Cộng thêm mặt ngoài đã loại bỏ, ta thu được $V - E + F = 2$.
+2. Trên mặt phẳng, tổng $$V - E + F_{\text{trong}} = 1$$ (có thể kiểm chứng bằng cách rút dần về một cây khung gồm $$V$$ đỉnh và $$V - 1$$ cạnh).
+3. Cộng thêm mặt ngoài đã loại bỏ, ta thu được $$V - E + F = 2$$.
 
 ---
 
@@ -235,7 +235,7 @@ Kết quả khớp hoàn toàn với công thức $\chi = 2 - 2g$ tại $g = 1$.
 
 ### Ba khối đa diện đều còn lại
 
-- **Hình bát diện đều (octahedron):** $V = 6$, $E = 12$, $F = 8$ (mặt tam giác).
+- **Hình bát diện đều (octahedron):** $$V = 6$$, $$E = 12$$, $$F = 8$$ (mặt tam giác).
 $$
 \chi = 6 - 12 + 8 = 2
 $$
@@ -243,12 +243,12 @@ $$
 ![Octahedron](https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Octahedron.svg/500px-Octahedron.svg.png)  
 *Hình bát diện - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Octahedron.svg)*
 
-- **Hình thập nhị diện đều (dodecahedron):** $V = 20$, $E = 30$, $F = 12$ (mặt ngũ giác).
+- **Hình thập nhị diện đều (dodecahedron):** $$V = 20$$, $$E = 30$$, $$F = 12$$ (mặt ngũ giác).
 $$
 \chi = 20 - 30 + 12 = 2
 $$
 
-- **Hình nhị thập diện đều (icosahedron):** $V = 12$, $E = 30$, $F = 20$ (mặt tam giác).
+- **Hình nhị thập diện đều (icosahedron):** $$V = 12$$, $$E = 30$$, $$F = 20$$ (mặt tam giác).
 $$
 \chi = 12 - 30 + 20 = 2
 $$
@@ -266,40 +266,40 @@ Một câu hỏi trung tâm của tô-pô bề mặt là: làm thế nào nhận
 
 #### Định lý phân loại bề mặt (trường hợp định hướng được)
 
-**Định lý:** Mọi bề mặt đóng, liên thông và định hướng được đều được xác định duy nhất (sai khác phép đồng phôi) bởi đặc trưng Euler $\chi$ của nó (hay tương đương, bởi giống $g$ với $\chi = 2 - 2g$).
+**Định lý:** Mọi bề mặt đóng, liên thông và định hướng được đều được xác định duy nhất (sai khác phép đồng phôi) bởi đặc trưng Euler $$\chi$$ của nó (hay tương đương, bởi giống $$g$$ với $$\chi = 2 - 2g$$).
 
 Nói cách khác, với lớp bề mặt đóng, liên thông và định hướng được, đặc trưng Euler là một **bất biến đầy đủ**:
-- Hai bề mặt có cùng $\chi$ thì đồng phôi (ví dụ mọi bề mặt có $\chi = 2$ đều đồng phôi với mặt cầu; mọi bề mặt có $\chi = 0$ đều đồng phôi với mặt xuyến; mọi bề mặt có $\chi = -2$ đều đồng phôi với mặt 2 lỗ).
-- Hai bề mặt có $\chi$ khác nhau thì không thể đồng phôi.
+- Hai bề mặt có cùng $$\chi$$ thì đồng phôi (ví dụ mọi bề mặt có $$\chi = 2$$ đều đồng phôi với mặt cầu; mọi bề mặt có $$\chi = 0$$ đều đồng phôi với mặt xuyến; mọi bề mặt có $$\chi = -2$$ đều đồng phôi với mặt 2 lỗ).
+- Hai bề mặt có $$\chi$$ khác nhau thì không thể đồng phôi.
 
 #### Quy trình thực hành phân loại một bề mặt đóng định hướng được
 
 1. Kiểm tra bề mặt là đóng (không có biên), liên thông và định hướng được.
-2. Chia bề mặt thành các đa giác hợp lệ, đếm $V$, $E$, $F$ và tính $\chi = V - E + F$.
-3. Suy ra giống $g$ từ công thức $\chi = 2 - 2g$.
+2. Chia bề mặt thành các đa giác hợp lệ, đếm $$V$$, $$E$$, $$F$$ và tính $$\chi = V - E + F$$.
+3. Suy ra giống $$g$$ từ công thức $$\chi = 2 - 2g$$.
 
-**Ví dụ minh họa:** Giả sử bạn chia một bề mặt đóng, liên thông, định hướng được thành các tứ giác và đếm được $V = 10$, $E = 24$, $F = 12$ (thỏa mãn $4F = 2E = 48$). Khi đó:
-- $\chi = 10 - 24 + 12 = -2$.
-- Từ $-2 = 2 - 2g$, ta suy ra $g = 2$.
+**Ví dụ minh họa:** Giả sử bạn chia một bề mặt đóng, liên thông, định hướng được thành các tứ giác và đếm được $$V = 10$$, $$E = 24$$, $$F = 12$$ (thỏa mãn $$4F = 2E = 48$$). Khi đó:
+- $$\chi = 10 - 24 + 12 = -2$$.
+- Từ $$-2 = 2 - 2g$$, ta suy ra $$g = 2$$.
 - Vậy bề mặt đó đồng phôi với mặt xuyến 2 lỗ.
 
 ### Liên hệ với đồng điều (Homology) và số Betti
 
-Trong tô-pô đại số, đặc trưng Euler được biểu diễn tổng quát qua các nhóm đồng điều $H_n$:
+Trong tô-pô đại số, đặc trưng Euler được biểu diễn tổng quát qua các nhóm đồng điều $$H_n$$:
 
 $$
 \chi = \sum_{n=0}^{\infty} (-1)^n \beta_n
 $$
 
-trong đó $\beta_n = \mathrm{rank}(H_n)$ là các **số Betti**:
-- **$\beta_0$:** Số thành phần liên thông (với mặt cầu hay mặt xuyến liên thông, $\beta_0 = 1$).
-- **$\beta_1$:** Số lỗ một chiều độc lập (ví dụ đường tròn $S^1$ có $\beta_1 = 1$; mặt xuyến $T^2$ có $\beta_1 = 2$ tương ứng với vòng kinh tuyến và vòng vĩ tuyến).
-- **$\beta_2$:** Số khoang trống hai chiều (với mặt cầu đóng hoặc mặt xuyến đóng, $\beta_2 = 1$).
-- **$\beta_n$ ($n > 2$):** Số lỗ ở chiều cao hơn.
+trong đó $$\beta_n = \mathrm{rank}(H_n)$$ là các **số Betti**:
+- **$$\beta_0$$:** Số thành phần liên thông (với mặt cầu hay mặt xuyến liên thông, $$\beta_0 = 1$$).
+- **$$\beta_1$$:** Số lỗ một chiều độc lập (ví dụ đường tròn $$S^1$$ có $$\beta_1 = 1$$; mặt xuyến $$T^2$$ có $$\beta_1 = 2$$ tương ứng với vòng kinh tuyến và vòng vĩ tuyến).
+- **$$\beta_2$$:** Số khoang trống hai chiều (với mặt cầu đóng hoặc mặt xuyến đóng, $$\beta_2 = 1$$).
+- **$$\beta_n$$ ($$n > 2$$):** Số lỗ ở chiều cao hơn.
 
-Dấu đan xen $(-1)^n$ cộng các số Betti bậc chẵn và trừ các số Betti bậc lẻ:
-- **Mặt cầu $S^2$:** $\beta_0 = 1, \beta_1 = 0, \beta_2 = 1 \Rightarrow \chi = 1 - 0 + 1 = 2$.
-- **Mặt xuyến $T^2$:** $\beta_0 = 1, \beta_1 = 2, \beta_2 = 1 \Rightarrow \chi = 1 - 2 + 1 = 0$.
+Dấu đan xen $$(-1)^n$$ cộng các số Betti bậc chẵn và trừ các số Betti bậc lẻ:
+- **Mặt cầu $$S^2$$:** $$\beta_0 = 1, \beta_1 = 0, \beta_2 = 1 \Rightarrow \chi = 1 - 0 + 1 = 2$$.
+- **Mặt xuyến $$T^2$$:** $$\beta_0 = 1, \beta_1 = 2, \beta_2 = 1 \Rightarrow \chi = 1 - 2 + 1 = 0$$.
 
 ---
 
@@ -318,7 +318,7 @@ Dấu đan xen $(-1)^n$ cộng các số Betti bậc chẵn và trừ các số 
 ### Classic Works
 
 1. **Leonhard Euler** - *"Elementa doctrinae solidorum"* (1750)  
-   *Bài báo gốc của Euler về công thức $V - E + F = 2$*
+   *Bài báo gốc của Euler về công thức $$V - E + F = 2$$*
 
 2. **Henri Poincaré** - *"Analysis Situs"* (1895)  
    *Euler Characteristic trong topology hiện đại*
@@ -349,17 +349,17 @@ Dấu đan xen $(-1)^n$ cộng các số Betti bậc chẵn và trừ các số 
 
 ### Câu hỏi suy ngẫm
 
-1. **Tính toán trên đa diện:** Tính $V - E + F$ cho một số hình lăng trụ ($n$-giác) và hình chóp ($n$-giác). Nhận xét về kết quả thu được.
-2. **So sánh:** Giải thích vì sao mặt cầu có $\chi = 2$ còn mặt xuyến có $\chi = 0$ theo cả công thức $\chi = 2 - 2g$ lẫn công thức số Betti.
-3. **Kiểm chứng bất biến:** Chia một mặt của hình lập phương thành hai tam giác bằng đường chéo; đếm lại $V$, $E$, $F$ và kiểm tra xem $\chi$ có thay đổi không.
+1. **Tính toán trên đa diện:** Tính $$V - E + F$$ cho một số hình lăng trụ ($$n$$-giác) và hình chóp ($$n$$-giác). Nhận xét về kết quả thu được.
+2. **So sánh:** Giải thích vì sao mặt cầu có $$\chi = 2$$ còn mặt xuyến có $$\chi = 0$$ theo cả công thức $$\chi = 2 - 2g$$ lẫn công thức số Betti.
+3. **Kiểm chứng bất biến:** Chia một mặt của hình lập phương thành hai tam giác bằng đường chéo; đếm lại $$V$$, $$E$$, $$F$$ và kiểm tra xem $$\chi$$ có thay đổi không.
 4. **Liên hệ ứng dụng:** Nêu một ví dụ mà đặc trưng Euler hữu ích trong đồ họa máy tính, kỹ thuật hoặc vật lý.
 5. **Thử thách:** Tính đặc trưng Euler của một bề mặt đóng, định hướng được có 4 lỗ.
 
 ### Thử nghiệm thực tế
 
-1. Lấy hoặc gấp bằng giấy một vài khối đa diện lồi (tứ diện, lập phương, lăng trụ tam giác), đếm trực tiếp $V, E, F$ và kiểm chứng $V - E + F = 2$.
-2. Vẽ một mạng lưới tam giác trên quả bóng nhựa bằng bút xóa được, đếm $V, E, F$ và tính $\chi$.
-3. Dựng mô hình mặt xuyến từ một hình lập phương bị khoét thủng một lỗ vuông xuyên tâm, đếm $V, E, F$ và kiểm tra $\chi = 0$.
+1. Lấy hoặc gấp bằng giấy một vài khối đa diện lồi (tứ diện, lập phương, lăng trụ tam giác), đếm trực tiếp $$V, E, F$$ và kiểm chứng $$V - E + F = 2$$.
+2. Vẽ một mạng lưới tam giác trên quả bóng nhựa bằng bút xóa được, đếm $$V, E, F$$ và tính $$\chi$$.
+3. Dựng mô hình mặt xuyến từ một hình lập phương bị khoét thủng một lỗ vuông xuyên tâm, đếm $$V, E, F$$ và kiểm tra $$\chi = 0$$.
 
 ---
 
@@ -367,7 +367,7 @@ Dấu đan xen $(-1)^n$ cộng các số Betti bậc chẵn và trừ các số 
 
 Trong bài học này, chúng ta đã tìm hiểu:
 
-- **Công thức Euler cho đa diện lồi:** $V - E + F = 2$.
+- **Công thức Euler cho đa diện lồi:** $$V - E + F = 2$$.
 - **Đặc trưng Euler:** Một bất biến tô-pô không phụ thuộc vào cách phân chia đa giác.
-- **Phân loại bề mặt đóng, liên thông, định hướng được:** Công thức $\chi = 2 - 2g$ xác định duy nhất lớp đồng phôi của bề mặt.
-- **Liên hệ đại số:** $\chi = \sum_{n=0}^{\infty} (-1)^n \beta_n$, nối phép đếm hình học với các số Betti.
+- **Phân loại bề mặt đóng, liên thông, định hướng được:** Công thức $$\chi = 2 - 2g$$ xác định duy nhất lớp đồng phôi của bề mặt.
+- **Liên hệ đại số:** $$\chi = \sum_{n=0}^{\infty} (-1)^n \beta_n$$, nối phép đếm hình học với các số Betti.

@@ -14,7 +14,7 @@ description: "Optional notes: homology meets persistent homology, Ripser, giotto
 
 When Henri Poincaré invented homology in 1895, computing the holes of a 3D shape meant painstakingly writing out boundary matrices by hand. A century later, if you build a Vietoris–Rips complex on just 500 points from a protein crystal, there can be millions of triangles and tetrahedra—far too many to store naively in RAM! Yet today, a C++ library called **Ripser** computes the exact persistent homology barcodes of that dataset in milliseconds, and **giotto-tda** plugs them straight into a `scikit-learn` pipeline. How did classical algebraic topology—$$\partial_n \circ \partial_{n+1} = 0$$ and $$H_n = \ker\partial_n / \operatorname{im}\partial_{n+1}$$—become a high-speed industrial engine?
 
-**Optional notes.** Simplicial/singular homology, Mayer–Vietoris, and cohomology stay as in Chapter 07. We add a *filtration* and the 2021–2026 software stack that computes $H_n$ on data. The theory track is in Vietnamese; this English page holds recent-advance notes only.
+**Optional notes.** Simplicial/singular homology, Mayer–Vietoris, and cohomology stay as in Chapter 07. We add a *filtration* and the 2021–2026 software stack that computes $$H_n$$ on data. The theory track is in Vietnamese; this English page holds recent-advance notes only.
 
 ---
 
@@ -30,19 +30,19 @@ To understand what Ripser and `giotto-tda` are actually computing under the hood
 
 ## 📖 Overview
 
-Homology counts holes. Persistent homology tracks holes **through a nested family of spaces**. It is the same $H_n=\ker\partial_n/\operatorname{im}\partial_{n+1}$, repeated for each $X_{\varepsilon}$. The three practical pillars of 2021–2026 are: Ripser (and cubical / distributed heirs), the giotto-tda library, and stable vectorizations that feed barcodes to machine learning. Surveys in 2025 place PH in a larger picture — TDA is no longer identical with $H_n$.
+Homology counts holes. Persistent homology tracks holes **through a nested family of spaces**. It is the same $$H_n=\ker\partial_n/\operatorname{im}\partial_{n+1}$$, repeated for each $$X_{\varepsilon}$$. The three practical pillars of 2021–2026 are: Ripser (and cubical / distributed heirs), the giotto-tda library, and stable vectorizations that feed barcodes to machine learning. Surveys in 2025 place PH in a larger picture — TDA is no longer identical with $$H_n$$.
 
 ![Simplicial complex](https://upload.wikimedia.org/wikipedia/commons/5/50/Simplicial_complex_example.svg)
-*A simplicial complex: the object whose $H_n$ we compute, and also $X_{\varepsilon}$ in a Vietoris–Rips filtration. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Simplicial_complex_example.svg)*
+*A simplicial complex: the object whose $$H_n$$ we compute, and also $$X_{\varepsilon}$$ in a Vietoris–Rips filtration. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Simplicial_complex_example.svg)*
 
 ![Sampled torus](https://upload.wikimedia.org/wikipedia/commons/4/4c/Point_cloud_torus.gif)
-*A discrete torus: persistent $H_1$ must outlive noise. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Point_cloud_torus.gif)*
+*A discrete torus: persistent $$H_1$$ must outlive noise. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Point_cloud_torus.gif)*
 
 ---
 
 ## 🎯 Intuition
 
-At small $\varepsilon$ the complex is a pile of points: large $H_0$, vanishing $H_1$. At medium $\varepsilon$ true loops appear. At large $\varepsilon$ everything fills. The **barcode** records each class’s interval $[\varepsilon_{\mathrm{birth}},\varepsilon_{\mathrm{death}})$. Short bars are noise; long bars are holes. This is Chapter 07 with one extra parameter.
+At small $$\varepsilon$$ the complex is a pile of points: large $$H_0$$, vanishing $$H_1$$. At medium $$\varepsilon$$ true loops appear. At large $$\varepsilon$$ everything fills. The **barcode** records each class’s interval $$[\varepsilon_{\mathrm{birth}},\varepsilon_{\mathrm{death}})$$. Short bars are noise; long bars are holes. This is Chapter 07 with one extra parameter.
 
 ### Worked Example (Step by Step): Computing $$H_0$$ and $$H_1$$ Over $$\mathbb{F}_2$$ by Hand on a Triangle
 
@@ -89,13 +89,13 @@ $$
 
 ### 2. giotto-tda: homology inside scikit-learn
 
-Tauzin, Lupo, Tunstall, Hess, and coauthors (JMLR 2021; still the 2022–2026 on-ramp) wrap Ripser/GUDHI as a scikit-learn pipeline: point cloud → complex → barcode → vector. This is where Chapter 07 meets code without writing $\partial$ by hand.
+Tauzin, Lupo, Tunstall, Hess, and coauthors (JMLR 2021; still the 2022–2026 on-ramp) wrap Ripser/GUDHI as a scikit-learn pipeline: point cloud → complex → barcode → vector. This is where Chapter 07 meets code without writing $$\partial$$ by hand.
 
 - Guillaume Tauzin et al., *giotto-tda: A Topological Data Analysis Toolkit for Machine Learning and Data Exploration*, *JMLR* 22(39) (2021), arXiv:2004.02551.
 
 ### 3. Stable vectorization — including multiparameter
 
-A diagram is not a vector. Loiseaux–Scoccola–Carrière–Botnan (2023) vectorize multiparameter persistence via signed barcodes as measures; Xin–Mukherjee–Samaga–Dey (2023) propose GRIL; Luchinsky–Islambekov (2024) ship TDAvec. Without this step $H_n$ cannot enter gradient descent.
+A diagram is not a vector. Loiseaux–Scoccola–Carrière–Botnan (2023) vectorize multiparameter persistence via signed barcodes as measures; Xin–Mukherjee–Samaga–Dey (2023) propose GRIL; Luchinsky–Islambekov (2024) ship TDAvec. Without this step $$H_n$$ cannot enter gradient descent.
 
 - David Loiseaux et al., *Stable Vectorization of Multiparameter Persistent Homology using Signed Barcodes as Measures*, arXiv:2306.03801 (2023).
 - Cheng Xin, Soham Mukherjee, Shreyas N. Samaga, Tamal K. Dey, *GRIL: A 2-parameter Persistence Based Vectorization for Machine Learning*, arXiv:2304.04970 (2023).
@@ -117,7 +117,7 @@ Su, Liu, Bou Hamdan, Maroulas, Wu, Carlsson, and Wei (2025) review TDA “beyond
 
 ## 🔗 Applications
 
-A `VietorisRipsPersistence` call in giotto-tda on a protein cloud returns $H_1,H_2$ barcodes — the same groups as Lecture 07.00, with $\partial$ running in C++.
+A `VietorisRipsPersistence` call in giotto-tda on a protein cloud returns $$H_1,H_2$$ barcodes — the same groups as Lecture 07.00, with $$\partial$$ running in C++.
 
 ## Video tham khảo
 
@@ -126,6 +126,6 @@ A `VietorisRipsPersistence` call in giotto-tda on a protein cloud returns $H_1,H
 
 ## 🧩 Exercises
 
-1. For the 4 vertices of the unit square, estimate the $\varepsilon$ where $H_1$ is born and where it dies in VR.
-2. Distinguish a barcode from a static Betti number: which one is a functor in $\varepsilon$?
-3. Why does Morse sandwich compute $H_n$ on large 3D images more scalably than vanilla Ripser?
+1. For the 4 vertices of the unit square, estimate the $$\varepsilon$$ where $$H_1$$ is born and where it dies in VR.
+2. Distinguish a barcode from a static Betti number: which one is a functor in $$\varepsilon$$?
+3. Why does Morse sandwich compute $$H_n$$ on large 3D images more scalably than vanilla Ripser?

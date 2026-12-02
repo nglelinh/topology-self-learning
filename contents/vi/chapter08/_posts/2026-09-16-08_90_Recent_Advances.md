@@ -26,7 +26,7 @@ description: "Bài tùy chọn: π_n, bundle, Morse, manifold gặp TDL và Mors
 *Miền dữ liệu của TDL: không chỉ dừng ở đồ thị mà mở rộng sang các đơn hình ở mọi chiều. Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Simplicial_complex_example.svg)*
 
 ![Klein bottle](https://upload.wikimedia.org/wikipedia/commons/4/46/KleinBottle-01.png)
-*Một đa tạp không nhúng được vào $\mathbb{R}^3$: minh họa rằng khái niệm đa tạp ở Chương 08 rộng hơn các mặt thông thường trong không gian Euclid. Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:KleinBottle-01.png)*
+*Một đa tạp không nhúng được vào $$\mathbb{R}^3$$: minh họa rằng khái niệm đa tạp ở Chương 08 rộng hơn các mặt thông thường trong không gian Euclid. Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:KleinBottle-01.png)*
 
 ---
 

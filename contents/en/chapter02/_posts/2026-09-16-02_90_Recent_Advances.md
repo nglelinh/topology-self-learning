@@ -39,7 +39,7 @@ The two “most important” point-set properties — **cannot be split** and **
 
 ## 🎯 Intuition
 
-A connected space cannot be written $X=U\cup V$ with $U,V$ open, nonempty, and disjoint. In clustering that is the definition of “one cluster” at a fixed scale. $H_0$ persistence refines it: two points lie in the same component at radius $\varepsilon$ when a chain of intermediate points has steps of length $\le\varepsilon$. Compactness appears when we ask whether barcodes are stable: the space of persistence diagrams (bottleneck metric) is complete, and finite diagrams behave in a Heine–Borel “finite-like” way.
+A connected space cannot be written $$X=U\cup V$$ with $$U,V$$ open, nonempty, and disjoint. In clustering that is the definition of “one cluster” at a fixed scale. $$H_0$$ persistence refines it: two points lie in the same component at radius $$\varepsilon$$ when a chain of intermediate points has steps of length $$\le\varepsilon$$. Compactness appears when we ask whether barcodes are stable: the space of persistence diagrams (bottleneck metric) is complete, and finite diagrams behave in a Heine–Borel “finite-like” way.
 
 ### Worked Example (Step by Step): Testing Linear vs. Curved Mode Connectivity on Two Explicit Loss Surfaces
 
@@ -67,30 +67,30 @@ Let's test path-connectedness by hand on two concrete loss landscapes with minim
 
 ## 📐 Four concrete advances
 
-### 1. Persistent $H_0$ as a theory of components
+### 1. Persistent $$H_0$$ as a theory of components
 
 Bot–McInnes–Aerts (2025) and the 2025–2026 ToMATo line (see Lecture 01.90) turn connected components into **multiscale objects**. Formally, if
 $$
 X_{\varepsilon}=\bigsqcup_{\alpha} C_{\alpha}(\varepsilon)
 $$
-is the path-component partition of the $\varepsilon$-complex, then a death in the $H_0$ barcode is the moment two $C_{\alpha}$ merge. This is not a new Munkres theorem — it is connectedness, filtered.
+is the path-component partition of the $$\varepsilon$$-complex, then a death in the $$H_0$$ barcode is the moment two $$C_{\alpha}$$ merge. This is not a new Munkres theorem — it is connectedness, filtered.
 
 - Daniël Bot, Leland McInnes, Jan Aerts, *Persistent Multiscale Density-based Clustering*, arXiv:2512.16558 (2025).
 
 ### 2. Mode connectivity: path-connectedness of loss landscapes
 
-A network with weights $w\in\mathbb{R}^N$ and loss $L$ has sublevel sets
+A network with weights $$w\in\mathbb{R}^N$$ and loss $$L$$ has sublevel sets
 $$
 S_c=\{w:L(w)\le c\}.
 $$
-**Mode connectivity** asks whether $S_c$ is path-connected for large enough $c$. Work in 2025–2026 pushes this past classical classifiers: Yao, Zhang, and Tian (2026) find mode paths in generative and contrastive models; Cheng and Amiri (2026) read machine unlearning through the same path-connectedness lens.
+**Mode connectivity** asks whether $$S_c$$ is path-connected for large enough $$c$$. Work in 2025–2026 pushes this past classical classifiers: Yao, Zhang, and Tian (2026) find mode paths in generative and contrastive models; Cheng and Amiri (2026) read machine unlearning through the same path-connectedness lens.
 
 - Chengzheyi Yao, Yongzhao Zhang, Yongding Tian, *Mode Connectivity Beyond Classifiers: Evidence from Generative and Contrastive Models*, arXiv:2608.30366 (2026).
 - Jiali Cheng, Hadi Amiri, *Understanding Machine Unlearning Through the Lens of Mode Connectivity*, arXiv:2607.23970 (2026).
 
 ### 3. Linear mode connectivity at scale
 
-“Linear” mode connectivity means the segment $(1-t)w_0+tw_1$ stays inside $S_c$. That is path-connectedness with a very poor path — hence a stronger property. Li and Shen (2026) take it to billion-parameter transformers; Tran et al. (2026) analyse functional equivalence of attention as a reason modes connect.
+“Linear” mode connectivity means the segment $$(1-t)w_0+tw_1$$ stays inside $$S_c$$. That is path-connectedness with a very poor path — hence a stronger property. Li and Shen (2026) take it to billion-parameter transformers; Tran et al. (2026) analyse functional equivalence of attention as a reason modes connect.
 
 $$
 \gamma(t)=(1-t)w_0+tw_1,\qquad t\in[0,1],\qquad L(\gamma(t))\le c.
@@ -125,6 +125,6 @@ When two checkpoints of a large language model can be joined by a low-loss segme
 
 ## 🧩 Exercises
 
-1. Sketch $S_c$ for $L(x,y)=(x^2-1)^2+y^2$. For which $c$ is $S_c$ connected?
+1. Sketch $$S_c$$ for $$L(x,y)=(x^2-1)^2+y^2$$. For which $$c$$ is $$S_c$$ connected?
 2. Distinguish connected from path-connected with a sampled topologist’s sine curve.
 3. Why is a barcode with infinitely many long bars not “compact” in the Heine–Borel sense?

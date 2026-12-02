@@ -12,7 +12,7 @@ tags: [optional, recent-advances, clustering, topology-of-data, tda]
 description: "Bài tùy chọn: point-set topology gặp clustering và TDA (2022–2026). Không viết lại lý thuyết."
 ---
 
-**Bài tùy chọn.** Các định nghĩa về tập mở, cơ sở, bao đóng và ánh xạ liên tục của Chương 01 vẫn giữ nguyên. Bài này chỉ trình bày cách các khái niệm đó xuất hiện trong bài toán phân cụm và phân tích dữ liệu khi $X$ là một đám mây điểm.
+**Bài tùy chọn.** Các định nghĩa về tập mở, cơ sở, bao đóng và ánh xạ liên tục của Chương 01 vẫn giữ nguyên. Bài này chỉ trình bày cách các khái niệm đó xuất hiện trong bài toán phân cụm và phân tích dữ liệu khi $$X$$ là một đám mây điểm.
 
 ---
 
@@ -65,7 +65,7 @@ Khoảng cách giữa các cặp điểm kề nhau lần lượt là $$d(x_1, x_
 
 ## 🎯 Trực giác
 
-Theo định nghĩa tập mở, nếu $x \in U$ thì cả một vùng lân cận quanh $x$ cũng nằm trong $U$. Với dữ liệu thực tế, lân cận quanh $x$ thường được xấp xỉ bởi $k$ láng giềng gần nhất hoặc hình cầu bán kính $\varepsilon$. Khi $\varepsilon$ rất nhỏ, mỗi điểm tách thành một cụm riêng; khi $\varepsilon$ đủ lớn, toàn bộ dữ liệu gộp làm một. **Phân cụm bền vững** (*persistent clustering*) theo dõi sự xuất hiện và hợp nhất của các cụm khi thay đổi $\varepsilon$ — tương ứng trực tiếp với việc so sánh các tô-pô thô hơn và mịn hơn ở Bài 01.01.
+Theo định nghĩa tập mở, nếu $$x \in U$$ thì cả một vùng lân cận quanh $$x$$ cũng nằm trong $$U$$. Với dữ liệu thực tế, lân cận quanh $$x$$ thường được xấp xỉ bởi $$k$$ láng giềng gần nhất hoặc hình cầu bán kính $$\varepsilon$$. Khi $$\varepsilon$$ rất nhỏ, mỗi điểm tách thành một cụm riêng; khi $$\varepsilon$$ đủ lớn, toàn bộ dữ liệu gộp làm một. **Phân cụm bền vững** (*persistent clustering*) theo dõi sự xuất hiện và hợp nhất của các cụm khi thay đổi $$\varepsilon$$ — tương ứng trực tiếp với việc so sánh các tô-pô thô hơn và mịn hơn ở Bài 01.01.
 
 ---
 
@@ -73,7 +73,7 @@ Theo định nghĩa tập mở, nếu $x \in U$ thì cả một vùng lân cận
 
 ### 1. Phân cụm mật độ đa tỉ lệ bền vững
 
-Bot, McInnes và Aerts (2025) đề xuất *Persistent Multiscale Density-based Clustering*: thay vì chọn cố định một ngưỡng mật độ duy nhất, thuật toán theo dõi các thành phần liên thông của các tập siêu mức mật độ theo một phép lọc. Cách tiếp cận này chuyển trực tiếp khái niệm Chương 01 thành thuật toán: họ tập mở $\{x : \rho(x) > \lambda\}$ biến thiên theo $\lambda$ với sự thay đổi cấu trúc tô-pô được kiểm soát.
+Bot, McInnes và Aerts (2025) đề xuất *Persistent Multiscale Density-based Clustering*: thay vì chọn cố định một ngưỡng mật độ duy nhất, thuật toán theo dõi các thành phần liên thông của các tập siêu mức mật độ theo một phép lọc. Cách tiếp cận này chuyển trực tiếp khái niệm Chương 01 thành thuật toán: họ tập mở $$\{x : \rho(x) > \lambda\}$$ biến thiên theo $$\lambda$$ với sự thay đổi cấu trúc tô-pô được kiểm soát.
 
 - Daniël Bot, Leland McInnes, Jan Aerts, *Persistent Multiscale Density-based Clustering*, arXiv:2512.16558 (2025).
 
@@ -96,7 +96,7 @@ Ballester, Casacuberta và Escalera (2023) khảo sát việc ứng dụng TDA �
 
 - Rubén Ballester, Carles Casacuberta, Sergio Escalera, *Topological Data Analysis for Neural Network Analysis: A Comprehensive Survey*, arXiv:2312.05840 (2023).
 
-**Nhắc lại định nghĩa:** Nếu $f: X \to Y$ liên tục và $U \subset Y$ mở thì $f^{-1}(U)$ mở trong $X$. Trong một bộ mã hóa (*encoder*), tập mở thường được xấp xỉ bởi các hình cầu trong không gian tiềm ẩn; khi bộ mã hóa vi phạm tính liên tục theo nghĩa này, các cụm dữ liệu có thể bị xé rách.
+**Nhắc lại định nghĩa:** Nếu $$f: X \to Y$$ liên tục và $$U \subset Y$$ mở thì $$f^{-1}(U)$$ mở trong $$X$$. Trong một bộ mã hóa (*encoder*), tập mở thường được xấp xỉ bởi các hình cầu trong không gian tiềm ẩn; khi bộ mã hóa vi phạm tính liên tục theo nghĩa này, các cụm dữ liệu có thể bị xé rách.
 
 ---
 
@@ -119,5 +119,5 @@ Phân nhóm dữ liệu tế bào đơn (*single-cell*) thường kết hợp gi
 ## 🧩 Bài tập
 
 1. Xây dựng hai tô-pô trên cùng một tập gồm $5$ điểm: một tô-pô tách tập thành $2$ cụm mở rời nhau, tô-pô kia giữ cả $5$ điểm liên thông thành $1$ cụm. Trong hai tô-pô đó, tô-pô nào mịn hơn?
-2. Giải thích vì sao việc tăng tham số $k$ trong đồ thị $k$-láng giềng gần nhất ($k$-NN) có tác dụng tương tự việc chuyển sang một cấu trúc thô hơn.
-3. Xét một hàm mật độ $\rho$ trên $\mathbb{R}^2$ có hai đỉnh cực đại khác độ cao. Phác họa sự thay đổi của các tập siêu mức $\{\rho > \lambda\}$ khi $\lambda$ giảm dần.
+2. Giải thích vì sao việc tăng tham số $$k$$ trong đồ thị $$k$$-láng giềng gần nhất ($$k$$-NN) có tác dụng tương tự việc chuyển sang một cấu trúc thô hơn.
+3. Xét một hàm mật độ $$\rho$$ trên $$\mathbb{R}^2$$ có hai đỉnh cực đại khác độ cao. Phác họa sự thay đổi của các tập siêu mức $$\{\rho > \lambda\}$$ khi $$\lambda$$ giảm dần.

@@ -21,7 +21,7 @@ Hầu hết những không gian quan trọng nhất của vật lý và giải t
 Bài giảng này mở ra nghệ thuật "thuần hóa vô cực" trong tô-pô học qua ba khái niệm nối tiếp nhau: **không gian compact địa phương**, **compact hóa một điểm (Alexandroff)** — phép đóng gói gọn gàng nhất — và **compact hóa Stone–Čech**, phiên bản "lớn nhất và phổ dụng nhất" cho phép mở rộng mọi hàm liên tục bị chặn.
 
 ![One-point compactification of R](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Compactification.svg/400px-Compactification.svg.png)  
-*Compact hóa một điểm của $\mathbb{R}$ thành $S^1$ - Nguồn minh họa khái niệm*
+*Compact hóa một điểm của $$\mathbb{R}$$ thành $$S^1$$ - Nguồn minh họa khái niệm*
 
 **Mạch bài học:** Kiến thức cần nhớ (compact địa phương, compact hóa một điểm Alexandroff & compact hóa Stone–Čech) → Giải thích: cầm tay tính tọa độ phép chiếu nổi biến $$\mathbb{R} \cup \{\infty\}$$ thành đường tròn $$S^1$$ → Định nghĩa & Ví dụ kinh điển → Bài tập & Tóm tắt.
 
@@ -70,28 +70,28 @@ Hãy tự tay kiểm tra công thức này ở từng bước:
 
 <div class="textbook-definition" markdown="1">
 **Định nghĩa (Compact địa phương):**  
-Không gian tô-pô $X$ là **compact địa phương** (*locally compact*) nếu mỗi điểm $x \in X$ đều có ít nhất một **lân cận compact**, tức tồn tại tập compact $K$ và tập mở $U$ sao cho:
+Không gian tô-pô $$X$$ là **compact địa phương** (*locally compact*) nếu mỗi điểm $$x \in X$$ đều có ít nhất một **lân cận compact**, tức tồn tại tập compact $$K$$ và tập mở $$U$$ sao cho:
 
 $$
 \forall x \in X: \exists K \text{ compact}, \exists U \in \tau: x \in U \subseteq K
 $$
 </div>
 
-*(Trong không gian Hausdorff, điều kiện này tương đương với dạng mạnh hơn: với mọi $x \in X$ và mọi lân cận $V$ của $x$, tồn tại tập compact $K$ sao cho $x \in \text{int}(K) \subseteq K \subseteq V$.)*
+*(Trong không gian Hausdorff, điều kiện này tương đương với dạng mạnh hơn: với mọi $$x \in X$$ và mọi lân cận $$V$$ của $$x$$, tồn tại tập compact $$K$$ sao cho $$x \in \text{int}(K) \subseteq K \subseteq V$$.)*
 
 **Ví dụ:**
-- **$\mathbb{R}^n$:** Compact địa phương vì mọi điểm $x$ đều có hình cầu đóng $\overline{B}(x, 1)$ compact (theo Định lý Heine–Borel).
-- **Đa tạp $n$ chiều:** Mọi đa tạp đều compact địa phương vì cục bộ đồng phôi với $\mathbb{R}^n$.
-- **Không gian rời rạc:** Compact địa phương vì $\{x\}$ là lân cận compact của $x$.
+- **$$\mathbb{R}^n$$:** Compact địa phương vì mọi điểm $$x$$ đều có hình cầu đóng $$\overline{B}(x, 1)$$ compact (theo Định lý Heine–Borel).
+- **Đa tạp $$n$$ chiều:** Mọi đa tạp đều compact địa phương vì cục bộ đồng phôi với $$\mathbb{R}^n$$.
+- **Không gian rời rạc:** Compact địa phương vì $$\{x\}$$ là lân cận compact của $$x$$.
 
 **Phản ví dụ:**
-- **$\mathbb{Q}$ (với tô-pô con từ $\mathbb{R}$):** Không compact địa phương.
+- **$$\mathbb{Q}$$ (với tô-pô con từ $$\mathbb{R}$$):** Không compact địa phương.
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:** Mọi tập con compact $K$ của $\mathbb{Q}$ đều có phần trong rỗng trong $\mathbb{Q}$ (vì nếu $K$ chứa một khoảng $(a, b) \cap \mathbb{Q}$, ta chọn số vô tỉ $r \in (a, b)$ và một dãy trong $(a, b) \cap \mathbb{Q}$ hội tụ về $r \notin \mathbb{Q}$, trái với tính compact của $K$). Do đó không có điểm nào của $\mathbb{Q}$ có lân cận compact.
+**Chứng minh:** Mọi tập con compact $$K$$ của $$\mathbb{Q}$$ đều có phần trong rỗng trong $$\mathbb{Q}$$ (vì nếu $$K$$ chứa một khoảng $$(a, b) \cap \mathbb{Q}$$, ta chọn số vô tỉ $$r \in (a, b)$$ và một dãy trong $$(a, b) \cap \mathbb{Q}$$ hội tụ về $$r \notin \mathbb{Q}$$, trái với tính compact của $$K$$). Do đó không có điểm nào của $$\mathbb{Q}$$ có lân cận compact.
 </div>
 
-- **Không gian Hilbert vô hạn chiều $\ell^2$:** Không compact địa phương (theo định lý Riesz).
+- **Không gian Hilbert vô hạn chiều $$\ell^2$$:** Không compact địa phương (theo định lý Riesz).
 
 ---
 
@@ -99,12 +99,12 @@ $$
 
 <div class="textbook-theorem" markdown="1">
 **Định lý (Không gian con đóng):**  
-Nếu $X$ compact địa phương Hausdorff và $F \subseteq X$ đóng, thì $F$ compact địa phương.
+Nếu $$X$$ compact địa phương Hausdorff và $$F \subseteq X$$ đóng, thì $$F$$ compact địa phương.
 </div>
 
 <div class="textbook-theorem" markdown="1">
 **Định lý (Không gian con mở):**  
-Nếu $X$ compact địa phương Hausdorff và $U \subseteq X$ mở, thì $U$ compact địa phương.
+Nếu $$X$$ compact địa phương Hausdorff và $$U \subseteq X$$ mở, thì $$U$$ compact địa phương.
 </div>
 
 <div class="textbook-proof" markdown="1">
@@ -113,7 +113,7 @@ Nếu $X$ compact địa phương Hausdorff và $U \subseteq X$ mở, thì $U$ c
 
 <div class="textbook-theorem" markdown="1">
 **Định lý (Tích hữu hạn):**  
-Nếu $X$ và $Y$ compact địa phương, thì $X \times Y$ compact địa phương.
+Nếu $$X$$ và $$Y$$ compact địa phương, thì $$X \times Y$$ compact địa phương.
 </div>
 
 *(Lưu ý: tích vô hạn của các không gian compact địa phương nói chung không còn compact địa phương, trừ khi hầu hết các nhân tử đều compact.)*
@@ -124,14 +124,14 @@ Nếu $X$ và $Y$ compact địa phương, thì $X \times Y$ compact địa phư
 
 ### 1. Cách xây dựng (Alexandroff Compactification)
 
-Cho $X$ là không gian Hausdorff compact địa phương và **không compact**. Bổ sung một điểm mới $\infty \notin X$ và đặt:
+Cho $$X$$ là không gian Hausdorff compact địa phương và **không compact**. Bổ sung một điểm mới $$\infty \notin X$$ và đặt:
 $$
 X^* = X \cup \{\infty\}
 $$
 
-Ta trang bị cho $X^*$ tô-pô $\tau^*$ gồm:
-- Tất cả các tập mở $U \in \tau$ của $X$;
-- Các tập dạng $X^* \setminus K = \{\infty\} \cup (X \setminus K)$, với $K \subseteq X$ là tập con compact (và do đó đóng trong $X$).
+Ta trang bị cho $$X^*$$ tô-pô $$\tau^*$$ gồm:
+- Tất cả các tập mở $$U \in \tau$$ của $$X$$;
+- Các tập dạng $$X^* \setminus K = \{\infty\} \cup (X \setminus K)$$, với $$K \subseteq X$$ là tập con compact (và do đó đóng trong $$X$$).
 
 Viết gọn lại:
 $$
@@ -140,28 +140,28 @@ $$
 
 <div class="textbook-theorem" markdown="1">
 **Định lý:**  
-Không gian $X^*$ là một không gian **compact Hausdorff**, chứa $X$ như một không gian con mở và trù mật.
+Không gian $$X^*$$ là một không gian **compact Hausdorff**, chứa $$X$$ như một không gian con mở và trù mật.
 </div>
 
 <div class="textbook-proof" markdown="1">
 **Phác thảo chứng minh:**
 </div>
 
-- **Tính Hausdorff:** Hai điểm phân biệt trong $X$ được tách bằng tính Hausdorff của $X$. Nếu một điểm là $x \in X$ và điểm kia là $\infty$, chọn lân cận compact $K$ của $x$; khi đó $U = \text{int}(K)$ và $V = X^* \setminus K$ là hai tập mở rời nhau tách $x$ và $\infty$.
-- **Tính compact:** Cho $\{U_\alpha\}$ là một phủ mở của $X^*$. Chọn $U_{\alpha_0}$ chứa $\infty$; khi đó $U_{\alpha_0} = X^* \setminus K$ với $K \subseteq X$ compact. Phần còn lại $K$ được phủ bởi $\{U_\alpha\}_{\alpha \neq \alpha_0}$ nên có phủ con hữu hạn; hợp phủ con đó với $U_{\alpha_0}$ ta được phủ con hữu hạn của $X^*$. ∎
+- **Tính Hausdorff:** Hai điểm phân biệt trong $$X$$ được tách bằng tính Hausdorff của $$X$$. Nếu một điểm là $$x \in X$$ và điểm kia là $$\infty$$, chọn lân cận compact $$K$$ của $$x$$; khi đó $$U = \text{int}(K)$$ và $$V = X^* \setminus K$$ là hai tập mở rời nhau tách $$x$$ và $$\infty$$.
+- **Tính compact:** Cho $$\{U_\alpha\}$$ là một phủ mở của $$X^*$$. Chọn $$U_{\alpha_0}$$ chứa $$\infty$$; khi đó $$U_{\alpha_0} = X^* \setminus K$$ với $$K \subseteq X$$ compact. Phần còn lại $$K$$ được phủ bởi $$\{U_\alpha\}_{\alpha \neq \alpha_0}$$ nên có phủ con hữu hạn; hợp phủ con đó với $$U_{\alpha_0}$$ ta được phủ con hữu hạn của $$X^*$$. ∎
 
 ---
 
 ### 2. Các ví dụ kinh điển
 
-- **Đường thẳng thực $\mathbb{R}$:** $\mathbb{R}^* = \mathbb{R} \cup \{\infty\} \cong S^1$ thông qua phép chiếu nổi (ánh xạ $\infty$ vào cực Bắc của đường tròn).
+- **Đường thẳng thực $$\mathbb{R}$$:** $$\mathbb{R}^* = \mathbb{R} \cup \{\infty\} \cong S^1$$ thông qua phép chiếu nổi (ánh xạ $$\infty$$ vào cực Bắc của đường tròn).
 
 ![Stereographic projection](https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Stereoprojzero.svg/400px-Stereoprojzero.svg.png)  
-*Phép chiếu nổi: $\mathbb{R} \cup \{\infty\} \cong S^1$ - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stereoprojzero.svg)*
+*Phép chiếu nổi: $$\mathbb{R} \cup \{\infty\} \cong S^1$$ - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stereoprojzero.svg)*
 
-- **Không gian Euclid $\mathbb{R}^n$:** $(\mathbb{R}^n)^* \cong S^n$.
-- **Mặt phẳng phức $\mathbb{C}$:** $\mathbb{C}^* = \mathbb{C} \cup \{\infty\} \cong S^2$ được gọi là **mặt cầu Riemann** (*Riemann sphere*), công cụ trung tâm trong giải tích phức để nghiên cứu hàm phân hình.
-- **Đĩa mở đơn vị $D^2$:** Vì $D^2 \cong \mathbb{R}^2$, ta có $(D^2)^* \cong S^2$.
+- **Không gian Euclid $$\mathbb{R}^n$$:** $$(\mathbb{R}^n)^* \cong S^n$$.
+- **Mặt phẳng phức $$\mathbb{C}$$:** $$\mathbb{C}^* = \mathbb{C} \cup \{\infty\} \cong S^2$$ được gọi là **mặt cầu Riemann** (*Riemann sphere*), công cụ trung tâm trong giải tích phức để nghiên cứu hàm phân hình.
+- **Đĩa mở đơn vị $$D^2$$:** Vì $$D^2 \cong \mathbb{R}^2$$, ta có $$(D^2)^* \cong S^2$$.
 
 ---
 
@@ -169,11 +169,11 @@ Không gian $X^*$ là một không gian **compact Hausdorff**, chứa $X$ như m
 
 <div class="textbook-theorem" markdown="1">
 **Định lý (Tính duy nhất):**  
-Nếu $X$ là không gian Hausdorff compact địa phương không compact, thì compact hóa một điểm của $X$ là duy nhất sai khác một phép đồng phôi cố định trên $X$.
+Nếu $$X$$ là không gian Hausdorff compact địa phương không compact, thì compact hóa một điểm của $$X$$ là duy nhất sai khác một phép đồng phôi cố định trên $$X$$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Ghi chú chứng minh:** Nếu $Y$ là không gian compact Hausdorff chứa $X$ với $Y \setminus X = \{p\}$, thì ánh xạ đồng nhất trên $X$ và gửi $\infty \mapsto p$ là một phép đồng phôi $X^* \to Y$.
+**Ghi chú chứng minh:** Nếu $$Y$$ là không gian compact Hausdorff chứa $$X$$ với $$Y \setminus X = \{p\}$$, thì ánh xạ đồng nhất trên $$X$$ và gửi $$\infty \mapsto p$$ là một phép đồng phôi $$X^* \to Y$$.
 </div>
 
 ---
@@ -182,14 +182,14 @@ Nếu $X$ là không gian Hausdorff compact địa phương không compact, thì
 
 ### 1. Tính chất phổ dụng
 
-Compact hóa một điểm tuy đơn giản nhưng không bảo đảm mọi hàm thực liên tục bị chặn trên $X$ đều mở rộng liên tục lên $X^*$ (ví dụ $f(x) = \arctan(x)$ trên $\mathbb{R}$ có hai giới hạn khác nhau ở $+\infty$ và $-\infty$ nên không mở rộng được lên $\mathbb{R}^* = S^1$). **Compact hóa Stone–Čech** $\beta X$ khắc phục điều này bằng cách trở thành compact hóa Hausdorff "lớn nhất" có thể.
+Compact hóa một điểm tuy đơn giản nhưng không bảo đảm mọi hàm thực liên tục bị chặn trên $$X$$ đều mở rộng liên tục lên $$X^*$$ (ví dụ $$f(x) = \arctan(x)$$ trên $$\mathbb{R}$$ có hai giới hạn khác nhau ở $$+\infty$$ và $$-\infty$$ nên không mở rộng được lên $$\mathbb{R}^* = S^1$$). **Compact hóa Stone–Čech** $$\beta X$$ khắc phục điều này bằng cách trở thành compact hóa Hausdorff "lớn nhất" có thể.
 
 <div class="textbook-theorem" markdown="1">
 **Định lý (Stone–Čech):**  
-Với mọi không gian Tychonoff ($T_{3\frac{1}{2}}$) $X$, tồn tại một không gian compact Hausdorff $\beta X$ cùng một phép nhúng $i: X \to \beta X$ (với $i(X)$ trù mật trong $\beta X$) thỏa mãn tính chất phổ dụng sau:
+Với mọi không gian Tychonoff ($$T_{3\frac{1}{2}}$$) $$X$$, tồn tại một không gian compact Hausdorff $$\beta X$$ cùng một phép nhúng $$i: X \to \beta X$$ (với $$i(X)$$ trù mật trong $$\beta X$$) thỏa mãn tính chất phổ dụng sau:
 </div>
 
-**Tính chất phổ dụng:** Với mọi không gian compact Hausdorff $K$ và mọi ánh xạ liên tục $f: X \to K$, tồn tại **duy nhất** một ánh xạ liên tục mở rộng $\bar{f}: \beta X \to K$ sao cho $\bar{f} \circ i = f$.
+**Tính chất phổ dụng:** Với mọi không gian compact Hausdorff $$K$$ và mọi ánh xạ liên tục $$f: X \to K$$, tồn tại **duy nhất** một ánh xạ liên tục mở rộng $$\bar{f}: \beta X \to K$$ sao cho $$\bar{f} \circ i = f$$.
 
 ```
 X ---f---> K
@@ -203,31 +203,31 @@ v
 
 ### 2. Phác thảo cách xây dựng
 
-Xét tập $\mathcal{F} = C(X, [0, 1])$ tất cả các hàm liên tục từ $X$ vào $[0, 1]$. Định nghĩa ánh xạ đánh giá $e: X \to [0, 1]^{\mathcal{F}}$ bởi:
+Xét tập $$\mathcal{F} = C(X, [0, 1])$$ tất cả các hàm liên tục từ $$X$$ vào $$[0, 1]$$. Định nghĩa ánh xạ đánh giá $$e: X \to [0, 1]^{\mathcal{F}}$$ bởi:
 $$
 x \mapsto (\ldots, f(x), \ldots)
 $$
-Vì $X$ là không gian Tychonoff, $e$ là một phép nhúng. Lấy bao đóng $\beta X = \overline{e(X)}$ trong không gian compact $[0, 1]^{\mathcal{F}}$ (compact theo Định lý Tychonoff), ta thu được compact hóa Stone–Čech của $X$.
+Vì $$X$$ là không gian Tychonoff, $$e$$ là một phép nhúng. Lấy bao đóng $$\beta X = \overline{e(X)}$$ trong không gian compact $$[0, 1]^{\mathcal{F}}$$ (compact theo Định lý Tychonoff), ta thu được compact hóa Stone–Čech của $$X$$.
 
-Cách xây dựng này mang tính phi xây dựng (dựa trên Định lý Tychonoff / Tiên đề Lựa chọn) và tạo ra không gian rất lớn: chẳng hạn $|\beta\mathbb{N}| = 2^{2^{\aleph_0}}$, và phần dư $\beta\mathbb{N} \setminus \mathbb{N}$ đồng nhất với không gian các siêu lọc tự do trên $\mathbb{N}$.
+Cách xây dựng này mang tính phi xây dựng (dựa trên Định lý Tychonoff / Tiên đề Lựa chọn) và tạo ra không gian rất lớn: chẳng hạn $$|\beta\mathbb{N}| = 2^{2^{\aleph_0}}$$, và phần dư $$\beta\mathbb{N} \setminus \mathbb{N}$$ đồng nhất với không gian các siêu lọc tự do trên $$\mathbb{N}$$.
 
 ---
 
 ### 3. Một số ví dụ
 
-- **Không gian compact Hausdorff $X$:** Khi $X$ đã compact, $\beta X = X$.
-- **$\mathbb{N}$ (tô-pô rời rạc):** $|\beta\mathbb{N}| = 2^{2^{\aleph_0}}$, lớn hơn rất nhiều so với compact hóa một điểm $\mathbb{N}^* = \mathbb{N} \cup \{\infty\}$ (đếm được).
-- **Khoảng mở $(0, 1)$:** Mặc dù $[0, 1]$ là một compact hóa của $(0, 1)$, nhưng $\beta(0, 1) \neq [0, 1]$ vì hàm liên tục bị chặn $f(x) = \sin(1/x)$ trên $(0, 1)$ không thể mở rộng liên tục tại $0$; thực tế vì $(0, 1) \cong \mathbb{R}$ nên $\beta(0, 1) \cong \beta\mathbb{R}$.
-- **Đường thẳng thực $\mathbb{R}$:** $\beta\mathbb{R}$ khác và lớn hơn rất nhiều so với $\mathbb{R}^* \cong S^1$.
+- **Không gian compact Hausdorff $$X$$:** Khi $$X$$ đã compact, $$\beta X = X$$.
+- **$$\mathbb{N}$$ (tô-pô rời rạc):** $$|\beta\mathbb{N}| = 2^{2^{\aleph_0}}$$, lớn hơn rất nhiều so với compact hóa một điểm $$\mathbb{N}^* = \mathbb{N} \cup \{\infty\}$$ (đếm được).
+- **Khoảng mở $$(0, 1)$$:** Mặc dù $$[0, 1]$$ là một compact hóa của $$(0, 1)$$, nhưng $$\beta(0, 1) \neq [0, 1]$$ vì hàm liên tục bị chặn $$f(x) = \sin(1/x)$$ trên $$(0, 1)$$ không thể mở rộng liên tục tại $0$; thực tế vì $$(0, 1) \cong \mathbb{R}$$ nên $$\beta(0, 1) \cong \beta\mathbb{R}$$.
+- **Đường thẳng thực $$\mathbb{R}$$:** $$\beta\mathbb{R}$$ khác và lớn hơn rất nhiều so với $$\mathbb{R}^* \cong S^1$$.
 
 ---
 
 ## 🔗 Ứng dụng
 
-- **Tô-pô đại số — Đầu vô cực (*Ends*):** Phần dư của các phép compact hóa (như compact hóa Freudenthal và $\beta X \setminus X$) mô tả hành vi hình học ở vô cực: $\mathbb{R}$ có $2$ đầu vô cực ($\pm\infty$), còn $\mathbb{R}^n$ ($n \ge 2$) có $1$ đầu vô cực.
-- **Giải tích phức — Mặt cầu Riemann:** Hàm phân hình trên $\mathbb{C}$ được hiểu là ánh xạ chỉnh hình từ $\mathbb{C}$ vào mặt cầu Riemann $\mathbb{C}^*$, trong đó các cực điểm nhận giá trị $\infty$.
-- **Giải tích hàm — Đại số Banach:** Không gian các i-đê-an cực đại của đại số hàm liên tục bị chặn $C_b(X)$ đồng phôi với $\beta X$ (qua phép biến đổi Gelfand).
-- **Lý thuyết tập hợp và tổ hợp:** $\beta\mathbb{N} \setminus \mathbb{N}$ tương ứng với không gian các siêu lọc không chính (*non-principal ultrafilters*) trên $\mathbb{N}$.
+- **Tô-pô đại số — Đầu vô cực (*Ends*):** Phần dư của các phép compact hóa (như compact hóa Freudenthal và $$\beta X \setminus X$$) mô tả hành vi hình học ở vô cực: $$\mathbb{R}$$ có $2$ đầu vô cực ($$\pm\infty$$), còn $$\mathbb{R}^n$$ ($$n \ge 2$$) có $1$ đầu vô cực.
+- **Giải tích phức — Mặt cầu Riemann:** Hàm phân hình trên $$\mathbb{C}$$ được hiểu là ánh xạ chỉnh hình từ $$\mathbb{C}$$ vào mặt cầu Riemann $$\mathbb{C}^*$$, trong đó các cực điểm nhận giá trị $$\infty$$.
+- **Giải tích hàm — Đại số Banach:** Không gian các i-đê-an cực đại của đại số hàm liên tục bị chặn $$C_b(X)$$ đồng phôi với $$\beta X$$ (qua phép biến đổi Gelfand).
+- **Lý thuyết tập hợp và tổ hợp:** $$\beta\mathbb{N} \setminus \mathbb{N}$$ tương ứng với không gian các siêu lọc không chính (*non-principal ultrafilters*) trên $$\mathbb{N}$$.
 
 ---
 
@@ -241,25 +241,25 @@ Cách xây dựng này mang tính phi xây dựng (dựa trên Định lý Tycho
 
 ### Tính compact địa phương
 
-1. **Kiểm tra:** Chứng minh $\mathbb{R}^n$ là không gian compact địa phương.
-2. **$\mathbb{Q}$ không compact địa phương:** Trình bày chứng minh chi tiết rằng $\mathbb{Q}$ không compact địa phương.
-3. **Tích hữu hạn:** Chứng minh rằng nếu $X, Y$ compact địa phương thì $X \times Y$ compact địa phương.
+1. **Kiểm tra:** Chứng minh $$\mathbb{R}^n$$ là không gian compact địa phương.
+2. **$$\mathbb{Q}$$ không compact địa phương:** Trình bày chứng minh chi tiết rằng $$\mathbb{Q}$$ không compact địa phương.
+3. **Tích hữu hạn:** Chứng minh rằng nếu $$X, Y$$ compact địa phương thì $$X \times Y$$ compact địa phương.
 
 ### Compact hóa một điểm
 
-4. **Compact hóa của $\mathbb{R}$:** Mô tả các tập mở chứa $\infty$ trong $\mathbb{R}^* = \mathbb{R} \cup \{\infty\}$ và chứng minh $\mathbb{R}^* \cong S^1$.
-5. **Compact hóa của $\mathbb{R}^n$:** Xây dựng phép đồng phôi tường minh giữa $(\mathbb{R}^n)^*$ và $S^n$ bằng phép chiếu nổi.
-6. **Vai trò của tính compact địa phương:** Giải thích vì sao phép xây dựng $X^*$ trên $X = \mathbb{Q}$ không tạo ra không gian Hausdorff.
+4. **Compact hóa của $$\mathbb{R}$$:** Mô tả các tập mở chứa $$\infty$$ trong $$\mathbb{R}^* = \mathbb{R} \cup \{\infty\}$$ và chứng minh $$\mathbb{R}^* \cong S^1$$.
+5. **Compact hóa của $$\mathbb{R}^n$$:** Xây dựng phép đồng phôi tường minh giữa $$(\mathbb{R}^n)^*$$ và $$S^n$$ bằng phép chiếu nổi.
+6. **Vai trò của tính compact địa phương:** Giải thích vì sao phép xây dựng $$X^*$$ trên $$X = \mathbb{Q}$$ không tạo ra không gian Hausdorff.
 
 ### Compact hóa Stone–Čech
 
-7. **Tính chất phổ dụng:** Cho $f: \mathbb{N} \to [0, 1]$ xác định bởi $f(n) = 1/n$. Ánh xạ mở rộng $\bar{f}: \beta\mathbb{N} \to [0, 1]$ nhận giá trị bằng bao nhiêu trên phần dư $\beta\mathbb{N} \setminus \mathbb{N}$?
-8. **Lực lượng của $\beta\mathbb{N}$:** Tìm hiểu vì sao $|\beta\mathbb{N}| = 2^{2^{\aleph_0}}$ (*Gợi ý:* liên hệ với số siêu lọc trên $\mathbb{N}$).
+7. **Tính chất phổ dụng:** Cho $$f: \mathbb{N} \to [0, 1]$$ xác định bởi $$f(n) = 1/n$$. Ánh xạ mở rộng $$\bar{f}: \beta\mathbb{N} \to [0, 1]$$ nhận giá trị bằng bao nhiêu trên phần dư $$\beta\mathbb{N} \setminus \mathbb{N}$$?
+8. **Lực lượng của $$\beta\mathbb{N}$$:** Tìm hiểu vì sao $$|\beta\mathbb{N}| = 2^{2^{\aleph_0}}$$ (*Gợi ý:* liên hệ với số siêu lọc trên $$\mathbb{N}$$).
 
 ### Nâng cao
 
-9. **So sánh hai compact hóa:** So sánh $\mathbb{R}^*$ và $\beta\mathbb{R}$; nêu một hàm liên tục bị chặn trên $\mathbb{R}$ mở rộng được lên $\beta\mathbb{R}$ nhưng không mở rộng được lên $\mathbb{R}^*$.
-10. **Số đầu vô cực:** Giải thích trực quan vì sao $\mathbb{R}$ có $2$ đầu vô cực còn $\mathbb{R}^2$ và $\mathbb{R}^3$ chỉ có $1$ đầu vô cực.
+9. **So sánh hai compact hóa:** So sánh $$\mathbb{R}^*$$ và $$\beta\mathbb{R}$$; nêu một hàm liên tục bị chặn trên $$\mathbb{R}$$ mở rộng được lên $$\beta\mathbb{R}$$ nhưng không mở rộng được lên $$\mathbb{R}^*$$.
+10. **Số đầu vô cực:** Giải thích trực quan vì sao $$\mathbb{R}$$ có $2$ đầu vô cực còn $$\mathbb{R}^2$$ và $$\mathbb{R}^3$$ chỉ có $1$ đầu vô cực.
 
 ---
 
@@ -273,16 +273,16 @@ Cách xây dựng này mang tính phi xây dựng (dựa trên Định lý Tycho
 
 ## 🎓 Tóm tắt
 
-✅ **Compact địa phương:** Mọi điểm đều có một lân cận compact (ví dụ $\mathbb{R}^n$ và các đa tạp).  
-✅ **Compact hóa một điểm:** $X^* = X \cup \{\infty\}$ với tô-pô Alexandroff cho không gian compact Hausdorff duy nhất.  
-✅ **Các trường hợp chuẩn:** $(\mathbb{R}^n)^* \cong S^n$ qua phép chiếu nổi.  
-✅ **Compact hóa Stone–Čech $\beta X$:** Compact hóa phổ dụng cho không gian Tychonoff, cho phép mở rộng duy nhất mọi ánh xạ liên tục vào không gian compact Hausdorff.
+✅ **Compact địa phương:** Mọi điểm đều có một lân cận compact (ví dụ $$\mathbb{R}^n$$ và các đa tạp).  
+✅ **Compact hóa một điểm:** $$X^* = X \cup \{\infty\}$$ với tô-pô Alexandroff cho không gian compact Hausdorff duy nhất.  
+✅ **Các trường hợp chuẩn:** $$(\mathbb{R}^n)^* \cong S^n$$ qua phép chiếu nổi.  
+✅ **Compact hóa Stone–Čech $$\beta X$$:** Compact hóa phổ dụng cho không gian Tychonoff, cho phép mở rộng duy nhất mọi ánh xạ liên tục vào không gian compact Hausdorff.
 
 **Tiếp theo:** Chương 03 sẽ nghiên cứu các **Tiên đề tách** (*Separation Axioms*).
 
 ---
 
-🎯 **Hãy vẽ hình minh họa phép chiếu nổi biến $\mathbb{R}$ thành $S^1$ và $\mathbb{R}^2$ thành $S^2$.** 🎯
+🎯 **Hãy vẽ hình minh họa phép chiếu nổi biến $$\mathbb{R}$$ thành $$S^1$$ và $$\mathbb{R}^2$$ thành $$S^2$$.** 🎯
 
 ---
 

@@ -12,7 +12,7 @@ tags: [optional, recent-advances, hausdorff, embedding, stability]
 description: "Bài tùy chọn: tiên đề phân ly và metrization gặp ổn định TDA và phê bình UMAP. Không viết lại lý thuyết."
 ---
 
-**Bài tùy chọn.** Các tiên đề tách $T_0$–$T_4$, Bổ đề Urysohn và định lý mê-tric hóa của Chương 03 vẫn giữ nguyên. Bài này đặt câu hỏi: trong khoa học dữ liệu hiện đại, các dữ liệu và bất biến TDA "tách điểm" theo nghĩa nào?
+**Bài tùy chọn.** Các tiên đề tách $$T_0$$–$$T_4$$, Bổ đề Urysohn và định lý mê-tric hóa của Chương 03 vẫn giữ nguyên. Bài này đặt câu hỏi: trong khoa học dữ liệu hiện đại, các dữ liệu và bất biến TDA "tách điểm" theo nghĩa nào?
 
 ---
 
@@ -71,7 +71,7 @@ $$
 
 ## 🎯 Trực giác
 
-Bổ đề Urysohn khẳng định trong không gian chuẩn tắc, hai tập đóng rời nhau có thể tách bằng một hàm liên tục nhận giá trị trên $[0, 1]$. Các thuật toán như Mapper hay UMAP có thể nhìn như nỗ lực xấp xỉ các ánh xạ tách cấu trúc trên dữ liệu thực. Ngược lại, khi không gian nền không Hausdorff — chẳng hạn không gian Alexandroff hữu hạn trong công trình của Kayacan (Bài 00.90) — khả năng tách điểm bị giới hạn và các thuật toán nhúng dễ tạo ra khoảng cách giả tạo.
+Bổ đề Urysohn khẳng định trong không gian chuẩn tắc, hai tập đóng rời nhau có thể tách bằng một hàm liên tục nhận giá trị trên $$[0, 1]$$. Các thuật toán như Mapper hay UMAP có thể nhìn như nỗ lực xấp xỉ các ánh xạ tách cấu trúc trên dữ liệu thực. Ngược lại, khi không gian nền không Hausdorff — chẳng hạn không gian Alexandroff hữu hạn trong công trình của Kayacan (Bài 00.90) — khả năng tách điểm bị giới hạn và các thuật toán nhúng dễ tạo ra khoảng cách giả tạo.
 
 ---
 
@@ -79,24 +79,24 @@ Bổ đề Urysohn khẳng định trong không gian chuẩn tắc, hai tập đ
 
 ### 1. Không gian biểu đồ bền vững là không gian mê-tric (Hausdorff)
 
-Mê-tric nút cổ chai (*bottleneck metric*) $d_B$ trên không gian các biểu đồ bền vững thỏa mãn bất đẳng thức ổn định:
+Mê-tric nút cổ chai (*bottleneck metric*) $$d_B$$ trên không gian các biểu đồ bền vững thỏa mãn bất đẳng thức ổn định:
 $$
 d_B(\mathrm{Dgm}(X),\mathrm{Dgm}(Y))\le d_{GH}(X,Y)
 $$
-(dưới các giả thiết compact thích hợp). Vì $(\mathrm{Dgm}, d_B)$ là không gian mê-tric nên nó là không gian Hausdorff ($T_2$): hai biểu đồ khác nhau luôn tách được bởi các hình cầu mở rời nhau. Fu et al. (2025) mở rộng định lý ổn định Gromov–Hausdorff cho tập dữ liệu có nhãn, củng cố việc xem mỗi barcode như một điểm tách biệt trong không gian mê-tric.
+(dưới các giả thiết compact thích hợp). Vì $$(\mathrm{Dgm}, d_B)$$ là không gian mê-tric nên nó là không gian Hausdorff ($$T_2$$): hai biểu đồ khác nhau luôn tách được bởi các hình cầu mở rời nhau. Fu et al. (2025) mở rộng định lý ổn định Gromov–Hausdorff cho tập dữ liệu có nhãn, củng cố việc xem mỗi barcode như một điểm tách biệt trong không gian mê-tric.
 
 - Yaoying Fu et al., *Persistent Homology for Labeled Datasets: Gromov–Hausdorff Stability and Generalized Landscapes*, arXiv:2512.08794 (2025).
 
 ### 2. Phê bình UMAP: không phải mọi phép giảm chiều đều là phép nhúng tô-pô
 
-Yang (2026) chứng minh rằng UMAP, ở dạng thông dụng, thực chất hoạt động như **phân cụm phổ (*spectral clustering*) trên đồ thị láng giềng mờ** chứ không phải một phép nhúng tô-pô đúng nghĩa của đa tạp ẩn. Li và Zhang (2026) bổ sung các ràng buộc tiên nghiệm hình học và tô-pô (thuật toán JORC-UMAP) để khắc phục những điểm mà UMAP làm sai lệch cấu trúc tách cục bộ. Thông điệp từ Chương 03 rất rõ ràng: "biểu diễn được lên $\mathbb{R}^2$" không đồng nghĩa với "tồn tại một phép nhúng tô-pô".
+Yang (2026) chứng minh rằng UMAP, ở dạng thông dụng, thực chất hoạt động như **phân cụm phổ (*spectral clustering*) trên đồ thị láng giềng mờ** chứ không phải một phép nhúng tô-pô đúng nghĩa của đa tạp ẩn. Li và Zhang (2026) bổ sung các ràng buộc tiên nghiệm hình học và tô-pô (thuật toán JORC-UMAP) để khắc phục những điểm mà UMAP làm sai lệch cấu trúc tách cục bộ. Thông điệp từ Chương 03 rất rõ ràng: "biểu diễn được lên $$\mathbb{R}^2$$" không đồng nghĩa với "tồn tại một phép nhúng tô-pô".
 
 - Yang Yang, *UMAP Is Spectral Clustering on the Fuzzy Nearest-Neighbor Graph*, arXiv:2602.11662 (2026).
 - Xiaobin Li, Run Zhang, *Understanding and Improving UMAP with Geometric and Topological Priors: The JORC-UMAP Algorithm*, arXiv:2601.16552 (2026).
 
-### 3. Không gian hữu hạn $T_0$ như tầng tính toán trung gian
+### 3. Không gian hữu hạn $$T_0$$ như tầng tính toán trung gian
 
-Kayacan (2025) xây dựng homology bền vững trực tiếp trên không gian tô-pô hữu hạn $T_0$ (không Hausdorff). Điều này cho thấy trong thực hành TDA rời rạc, quy trình tính toán có thể đi qua các không gian trung gian không-$T_2$ trước khi xuất ra biểu đồ bền vững nằm trong không gian mê-tric Hausdorff.
+Kayacan (2025) xây dựng homology bền vững trực tiếp trên không gian tô-pô hữu hạn $$T_0$$ (không Hausdorff). Điều này cho thấy trong thực hành TDA rời rạc, quy trình tính toán có thể đi qua các không gian trung gian không-$$T_2$$ trước khi xuất ra biểu đồ bền vững nằm trong không gian mê-tric Hausdorff.
 
 - Selçuk Kayacan, *Persistent Homology via Finite Topological Spaces*, arXiv:2512.23348 (2025).
 
@@ -126,6 +126,6 @@ Khi một biểu đồ trực quan hóa UMAP tách hai nhóm bệnh nhân thành
 
 ## 🧩 Bài tập
 
-1. Xây dựng một không gian tô-pô $3$ điểm thỏa $T_0$ nhưng không thỏa $T_1$. Không gian này có thể xuất hiện làm tầng trung gian của một phép lọc hữu hạn không?
+1. Xây dựng một không gian tô-pô $3$ điểm thỏa $$T_0$$ nhưng không thỏa $$T_1$$. Không gian này có thể xuất hiện làm tầng trung gian của một phép lọc hữu hạn không?
 2. Giải thích vì sao mê-tric nút cổ chai biến không gian biểu đồ bền vững thành không gian Hausdorff.
 3. Đọc phần tóm tắt (*abstract*) bài báo của Yang (2026) và tóm gọn trong một câu: UMAP bảo toàn tính chất nào và không bảo toàn tính chất nào?

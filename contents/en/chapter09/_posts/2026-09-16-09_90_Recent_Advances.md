@@ -42,7 +42,7 @@ Chapter 09 teaches topology by pictures. Groups in 2022–2026 do the symmetric 
 
 ## 🎯 Intuition
 
-Euler’s $V-E+F$ counts the “holes” of a polyhedron. Persistent homology counts the holes of a graph or an atomic cloud *across scales*. No new formula is required: a filtration is. That is why Chapter 09 and Chapter 07 meet in the lab.
+Euler’s $$V-E+F$$ counts the “holes” of a polyhedron. Persistent homology counts the holes of a graph or an atomic cloud *across scales*. No new formula is required: a filtration is. That is why Chapter 09 and Chapter 07 meet in the lab.
 
 ### Worked Example (Step by Step): Hand-Checking Euler Characteristic $$\chi$$ on a Cube, a Torus Grid, and a 6-Node Connectome
 
@@ -87,7 +87,7 @@ Gisolf, Santos, and Wierstra (2023/24) use persistent homology to separate “si
 
 ### 3. TDA on graphs and on language
 
-Uchendu and Le (2024/26) survey TDA in NLP: sentences and corpora become graphs or semantic point clouds, then $H_0,H_1$ are measured. Grelier, Kaufmann, and Pfau (2026) draw Games Mapper — Mapper on Steam genres — a popular-science application in the spirit of Chapter 09.
+Uchendu and Le (2024/26) survey TDA in NLP: sentences and corpora become graphs or semantic point clouds, then $$H_0,H_1$$ are measured. Grelier, Kaufmann, and Pfau (2026) draw Games Mapper — Mapper on Steam genres — a popular-science application in the spirit of Chapter 09.
 
 - Adaku Uchendu, Thai Le, *Topological Data Analysis Applications in Natural Language Processing: A Survey*, arXiv:2411.10298 (2024).
 - Nicolas Grelier, Stéphane Kaufmann, Johannes Pfau, *Games Mapper: Topological Data Analysis of Steam Genres*, arXiv:2606.14376 (2026).
@@ -119,6 +119,6 @@ A porous-materials lab can replace “stare at an SEM image and guess stiffness�
 
 ## 🧩 Exercises
 
-1. In one sentence, why a connectome needs $H_1$ and not only a vertex/edge count (Königsberg).
-2. Take a 6-word sentence, draw a co-occurrence graph, and guess $H_0$.
+1. In one sentence, why a connectome needs $$H_1$$ and not only a vertex/edge count (Königsberg).
+2. Take a 6-word sentence, draw a co-occurrence graph, and guess $$H_0$$.
 3. Find in Wee–Jiang (2025) one protein TDA example and retell it in “cup / doughnut / hole” language.

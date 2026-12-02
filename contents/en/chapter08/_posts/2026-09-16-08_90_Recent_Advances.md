@@ -36,7 +36,7 @@ Topological deep learning (TDL) trains models on data supported by simplicial co
 *TDL’s domain: not only graphs, but simplices of every dimension. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Simplicial_complex_example.svg)*
 
 ![Klein bottle](https://upload.wikimedia.org/wikipedia/commons/4/46/KleinBottle-01.png)
-*A manifold that does not embed in $\mathbb{R}^3$: Chapter 08 manifolds are larger than surfaces in Euclidean space. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:KleinBottle-01.png)*
+*A manifold that does not embed in $$\mathbb{R}^3$$: Chapter 08 manifolds are larger than surfaces in Euclidean space. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:KleinBottle-01.png)*
 
 ---
 

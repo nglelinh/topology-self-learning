@@ -30,7 +30,7 @@ A university graduate opening a topology textbook starts with abstract sets $$X$
 
 ## 📖 Overview
 
-Chapter 00 starts every space from a **set** $X$ and a family of subsets. In modern practice $X$ is almost always finite: a point cloud $\{x_1,\ldots,x_N\}\subset\mathbb{R}^d$, a table, or a graph. The live question is no longer “is $\mathbb{R}$ complete?” but “from a finite set, how do we recover the shape of the continuum it samples?”
+Chapter 00 starts every space from a **set** $$X$$ and a family of subsets. In modern practice $$X$$ is almost always finite: a point cloud $$\{x_1,\ldots,x_N\}\subset\mathbb{R}^d$$, a table, or a graph. The live question is no longer “is $$\mathbb{R}$$ complete?” but “from a finite set, how do we recover the shape of the continuum it samples?”
 
 That is the bridge from set theory to **Topological Data Analysis (TDA)**. The four advances below turn Chapter 00 language into algorithms.
 
@@ -80,14 +80,14 @@ Reading off the complete barcode:
 
 ### 1. Persistent homology via finite topological spaces
 
-Kayacan (2025) shows that persistent homology can be phrased entirely on **finite (Alexandroff) spaces**: each filtration stage is a finite set whose topology is a preorder. Chapter 00 — sets, relations, functions — sits next to the computational pipeline: data need not be embedded in $\mathbb{R}^d$ before it has homology.
+Kayacan (2025) shows that persistent homology can be phrased entirely on **finite (Alexandroff) spaces**: each filtration stage is a finite set whose topology is a preorder. Chapter 00 — sets, relations, functions — sits next to the computational pipeline: data need not be embedded in $$\mathbb{R}^d$$ before it has homology.
 
 <div class="textbook-definition" markdown="1">
-**Definition (reminder, not a new theory):** a finite Alexandroff space has a minimal neighbourhood $U_x$ at each point. A finite filtration is a nested sequence
+**Definition (reminder, not a new theory):** a finite Alexandroff space has a minimal neighbourhood $$U_x$$ at each point. A finite filtration is a nested sequence
 $$
 X_0\subseteq X_1\subseteq\cdots\subseteq X_m,
 $$
-and persistent homology records classes $[z]\in H_n(X_i)$ that still live in $X_j$.
+and persistent homology records classes $$[z]\in H_n(X_i)$$ that still live in $$X_j$$.
 </div>
 
 - Selçuk Kayacan, *Persistent Homology via Finite Topological Spaces*, arXiv:2512.23348 (2025).
@@ -132,5 +132,5 @@ In cheminformatics a molecule is a finite set of atoms with a bonding relation. 
 ## 🧩 Exercises
 
 1. Take 8 points on a circle. Without a computer, say when a $1$-cycle appears in the “nearby points” complex.
-2. Why is a finite Alexandroff space always $T_0$ but rarely Hausdorff? Bridge Lecture 00.00 to Chapter 03.
+2. Why is a finite Alexandroff space always $$T_0$$ but rarely Hausdorff? Bridge Lecture 00.00 to Chapter 03.
 3. In words: what does Gromov–Hausdorff stability say about *adding one noisy point* to a cloud?

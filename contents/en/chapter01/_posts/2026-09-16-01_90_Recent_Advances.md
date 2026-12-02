@@ -14,7 +14,7 @@ description: "Optional notes: point-set topology meets clustering and TDA (2022�
 
 Every data scientist has had the same unsettling experience: you run a clustering algorithm on a biological dataset, tweak one neighborhood parameter by 10%, and suddenly two tidy cell populations shatter into five fragments—or fuse into one blob. Beneath that practical headache hides the very first definition of general topology: **what counts as an open neighborhood, and when does a map preserve nearness without tearing space apart?**
 
-**Optional notes.** Open sets, bases, closure, and continuity in Chapter 01 stay as they are. These notes show how they reappear when $X$ is a point cloud in 2022–2026 research. The theory track is in Vietnamese; this English page holds recent-advance notes only.
+**Optional notes.** Open sets, bases, closure, and continuity in Chapter 01 stay as they are. These notes show how they reappear when $$X$$ is a point cloud in 2022–2026 research. The theory track is in Vietnamese; this English page holds recent-advance notes only.
 
 ---
 
@@ -30,7 +30,7 @@ To a university graduate, the axioms of a topological space can feel oddly detac
 
 ## 📖 Overview
 
-A topology on $X$ is a way to say which points sit next to which, without a metric. Clustering is the same question written as an algorithm: which pieces of the data are natural “open chunks”? From 2022 to 2026, topological clustering left the appendix of TDA books and became multiscale, multiparameter, and stable.
+A topology on $$X$$ is a way to say which points sit next to which, without a metric. Clustering is the same question written as an algorithm: which pieces of the data are natural “open chunks”? From 2022 to 2026, topological clustering left the appendix of TDA books and became multiscale, multiparameter, and stable.
 
 ![Clustering](https://upload.wikimedia.org/wikipedia/commons/c/c8/Cluster-2.svg)
 *Two planar clusters: a discrete picture of disconnectedness. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cluster-2.svg)*
@@ -39,7 +39,7 @@ A topology on $X$ is a way to say which points sit next to which, without a metr
 
 ## 🎯 Intuition
 
-Recall an open set: if $x\in U$, a whole “region around $x$” stays in $U$. In data that region is usually $k$ neighbours or an $\varepsilon$-ball. Small $\varepsilon$ makes every point a cluster; large $\varepsilon$ glues everything. **Persistent clustering** watches clusters through $\varepsilon$ — the same spirit as comparing coarser/finer topologies in Lecture 01.01.
+Recall an open set: if $$x\in U$$, a whole “region around $$x$$” stays in $$U$$. In data that region is usually $$k$$ neighbours or an $$\varepsilon$$-ball. Small $$\varepsilon$$ makes every point a cluster; large $$\varepsilon$$ glues everything. **Persistent clustering** watches clusters through $$\varepsilon$$ — the same spirit as comparing coarser/finer topologies in Lecture 01.01.
 
 ### Worked Example (Step by Step): Tracking Superlevel-Set Clusters and Prominence on a 5-Point Density Profile
 
@@ -75,7 +75,7 @@ By the **Elder Rule** (the higher peak survives, the younger peak dies at the sa
 
 ### 1. Persistent multiscale density-based clustering
 
-Bot, McInnes, and Aerts (2025) introduce *Persistent Multiscale Density-based Clustering*: instead of one density threshold they track connected components of density superlevel sets as a filtration. Chapter 01 becomes an algorithm: the open sets $\{x:\rho(x)>\lambda\}$ move with $\lambda$, and the topology changes under control.
+Bot, McInnes, and Aerts (2025) introduce *Persistent Multiscale Density-based Clustering*: instead of one density threshold they track connected components of density superlevel sets as a filtration. Chapter 01 becomes an algorithm: the open sets $$\{x:\rho(x)>\lambda\}$$ move with $$\lambda$$, and the topology changes under control.
 
 - Daniël Bot, Leland McInnes, Jan Aerts, *Persistent Multiscale Density-based Clustering*, arXiv:2512.16558 (2025).
 
@@ -94,11 +94,11 @@ UMAP claims to preserve local topology. Dalmia and Sia (2021; still shaping 2022
 
 ### 4. Neural networks as topological spaces of data
 
-Ballester, Casacuberta, and Escalera (2023/24) survey TDA on neural networks: weights, activations, and datasets are treated as spaces. The forward pass is a map in the sense of Chapter 01, except $X$ has millions of points.
+Ballester, Casacuberta, and Escalera (2023/24) survey TDA on neural networks: weights, activations, and datasets are treated as spaces. The forward pass is a map in the sense of Chapter 01, except $$X$$ has millions of points.
 
 - Rubén Ballester, Carles Casacuberta, Sergio Escalera, *Topological Data Analysis for Neural Network Analysis: A Comprehensive Survey*, arXiv:2312.05840 (2023).
 
-**Formal reminder:** if $f:X\to Y$ is continuous and $U\subset Y$ is open, then $f^{-1}(U)$ is open. In an encoder, “open” is usually an ambient ball in latent space. When the encoder fails this, clusters tear.
+**Formal reminder:** if $$f:X\to Y$$ is continuous and $$U\subset Y$$ is open, then $$f^{-1}(U)$$ is open. In an encoder, “open” is usually an ambient ball in latent space. When the encoder fails this, clusters tear.
 
 ---
 
@@ -121,5 +121,5 @@ Single-cell grouping uses UMAP plus density clustering. These notes let you read
 ## 🧩 Exercises
 
 1. Draw two topologies on the same 5 points: one with 2 clusters, one with 1. Which is finer?
-2. Why does increasing $k$ in $k$-NN look like passing to a coarser topology?
-3. Take a density on $\mathbb{R}^2$ with two peaks. Sketch the filtration $\{\rho>\lambda\}$ as $\lambda$ drops.
+2. Why does increasing $$k$$ in $$k$$-NN look like passing to a coarser topology?
+3. Take a density on $$\mathbb{R}^2$$ with two peaks. Sketch the filtration $$\{\rho>\lambda\}$$ as $$\lambda$$ drops.

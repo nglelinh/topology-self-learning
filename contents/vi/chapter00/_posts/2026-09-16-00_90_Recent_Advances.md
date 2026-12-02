@@ -64,7 +64,7 @@ Khoảng cách giữa hai đỉnh kề nhau là $$1$$, còn khoảng cách hai �
 
 ## 🎯 Trực giác
 
-Hãy tưởng tượng bạn không nhìn thấy chiếc bánh donut, mà chỉ có một tập các hạt muối rắc trên bề mặt nó. Dù vậy, bạn vẫn có thể phát hiện ra "lỗ" ở giữa nếu nối các hạt nằm gần nhau thành cạnh và tam giác rồi tăng dần bán kính nối: một lỗ thực sự sẽ **tồn tại bền vững** qua một khoảng bán kính đủ rộng. Một tập hợp hữu hạn kèm quan hệ "gần nhau" đã đủ để mô tả đặc trưng lỗ mà chưa cần đến toàn bộ cấu trúc giải tích trên $\mathbb{R}^n$.
+Hãy tưởng tượng bạn không nhìn thấy chiếc bánh donut, mà chỉ có một tập các hạt muối rắc trên bề mặt nó. Dù vậy, bạn vẫn có thể phát hiện ra "lỗ" ở giữa nếu nối các hạt nằm gần nhau thành cạnh và tam giác rồi tăng dần bán kính nối: một lỗ thực sự sẽ **tồn tại bền vững** qua một khoảng bán kính đủ rộng. Một tập hợp hữu hạn kèm quan hệ "gần nhau" đã đủ để mô tả đặc trưng lỗ mà chưa cần đến toàn bộ cấu trúc giải tích trên $$\mathbb{R}^n$$.
 
 ---
 
@@ -72,21 +72,21 @@ Hãy tưởng tượng bạn không nhìn thấy chiếc bánh donut, mà chỉ 
 
 ### 1. Homology bền vững qua không gian tô-pô hữu hạn
 
-Kayacan (2025) chỉ ra rằng homology bền vững (*persistent homology*) có thể được diễn đạt hoàn toàn trên **không gian tô-pô hữu hạn** (không gian Alexandroff): mỗi bước lọc là một tập hữu hạn với tô-pô xác định bởi một quan hệ thứ tự. Cách tiếp cận này nối trực tiếp các khái niệm tập hợp, quan hệ và ánh xạ của Chương 00 với quy trình tính toán: dữ liệu không nhất thiết phải nhúng sẵn vào $\mathbb{R}^d$ mới xác định được homology.
+Kayacan (2025) chỉ ra rằng homology bền vững (*persistent homology*) có thể được diễn đạt hoàn toàn trên **không gian tô-pô hữu hạn** (không gian Alexandroff): mỗi bước lọc là một tập hữu hạn với tô-pô xác định bởi một quan hệ thứ tự. Cách tiếp cận này nối trực tiếp các khái niệm tập hợp, quan hệ và ánh xạ của Chương 00 với quy trình tính toán: dữ liệu không nhất thiết phải nhúng sẵn vào $$\mathbb{R}^d$$ mới xác định được homology.
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (nhắc lại, không thay thế lý thuyết):** Một không gian Alexandroff hữu hạn có cơ sở gồm các lân cận tối thiểu $U_x$. Một phép lọc (*filtration*) hữu hạn là một dãy đơn điệu
+**Định nghĩa (nhắc lại, không thay thế lý thuyết):** Một không gian Alexandroff hữu hạn có cơ sở gồm các lân cận tối thiểu $$U_x$$. Một phép lọc (*filtration*) hữu hạn là một dãy đơn điệu
 $$
 X_0\subseteq X_1\subseteq\cdots\subseteq X_m
 $$
-và homology bền vững theo dõi các lớp $[z]\in H_n(X_i)$ còn tồn tại khi chuyển sang $X_j$.
+và homology bền vững theo dõi các lớp $$[z]\in H_n(X_i)$$ còn tồn tại khi chuyển sang $$X_j$$.
 </div>
 
 - Selçuk Kayacan, *Persistent Homology via Finite Topological Spaces*, arXiv:2512.23348 (2025).
 
 ### 2. TDA như hình học của mẫu Euclid — khung làm việc cho khoa học dữ liệu
 
-Bài khảo sát của Chazal–Michel (vẫn là tài liệu nhập môn phổ biến trong giai đoạn 2022–2026) nhấn mạnh rằng mỗi điểm dữ liệu là một phần tử của tập hữu hạn, còn "hình dạng" được nắm bắt qua các bất biến của phức đơn hình xây từ khoảng cách Euclid. Su, Liu, Bou Hamdan, Maroulas, Wu, Carlsson và Wei (2025) cập nhật bức tranh rộng hơn: TDA hiện nay không chỉ dừng ở homology bền vững trên $\mathbb{R}^d$, mà mở rộng sang cả một họ bất biến (đồng luân, bó, phức tế bào) phát triển từ cùng nền tảng tập hợp và quan hệ.
+Bài khảo sát của Chazal–Michel (vẫn là tài liệu nhập môn phổ biến trong giai đoạn 2022–2026) nhấn mạnh rằng mỗi điểm dữ liệu là một phần tử của tập hữu hạn, còn "hình dạng" được nắm bắt qua các bất biến của phức đơn hình xây từ khoảng cách Euclid. Su, Liu, Bou Hamdan, Maroulas, Wu, Carlsson và Wei (2025) cập nhật bức tranh rộng hơn: TDA hiện nay không chỉ dừng ở homology bền vững trên $$\mathbb{R}^d$$, mà mở rộng sang cả một họ bất biến (đồng luân, bó, phức tế bào) phát triển từ cùng nền tảng tập hợp và quan hệ.
 
 - Frédéric Chazal, Bertrand Michel, *An introduction to Topological Data Analysis: fundamental and practical aspects for data scientists*, *Frontiers in Artificial Intelligence* (2021), arXiv:1710.04019.
 - Zhe Su et al., *Topological Data Analysis and Topological Deep Learning Beyond Persistent Homology — A Review*, arXiv:2507.19504 (2025).
@@ -124,5 +124,5 @@ Trong hóa tin học, một phân tử được biểu diễn như một tập h
 ## 🧩 Bài tập
 
 1. Lấy $8$ điểm phân bố đều trên một vòng tròn. Mô tả bằng lời (không dùng máy tính) khi nào phức xây từ quan hệ "gần nhau" xuất hiện một chu trình $1$-chiều ($1$-cycle).
-2. Vì sao một không gian Alexandroff hữu hạn xác định bởi một thứ tự bộ phận luôn thỏa mãn tiên đề $T_0$ nhưng hiếm khi Hausdorff (chỉ Hausdorff khi là không gian rời rạc)? Liên hệ Bài 00.00 với Chương 03.
+2. Vì sao một không gian Alexandroff hữu hạn xác định bởi một thứ tự bộ phận luôn thỏa mãn tiên đề $$T_0$$ nhưng hiếm khi Hausdorff (chỉ Hausdorff khi là không gian rời rạc)? Liên hệ Bài 00.00 với Chương 03.
 3. Giải thích bằng lời: tính ổn định Gromov–Hausdorff nói lên điều gì khi ta *thêm một điểm nhiễu* vào đám mây điểm?

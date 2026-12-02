@@ -20,7 +20,7 @@ description: "Bài tùy chọn: quotient/surfaces gặp Mapper, phê bình UMAP,
 
 > **Câu chuyện mở đầu:** Khi bạn ném một bảng dữ liệu y sinh gồm 20.000 chiều (biểu hiện gen của 10.000 tế bào) vào các công cụ vẽ biểu đồ 2D như **UMAP** hay **t-SNE**, màn hình hiện ra những cụm màu rất bắt mắt — nhưng liệu một cái vòng hay một nhánh phân tách trên hình có thật sự tồn tại trong dữ liệu, hay chỉ là ảo giác do phép chiếu ép phẳng gây ra? Đó là lý do **thuật toán Mapper** ra đời dựa trực tiếp trên **tô-pô thương của Chương 05**: thay vì cố ép dữ liệu vào tờ giấy 2D, Mapper xây dựng **thần kinh (nerve) của một phủ mở** để bảo toàn trung thực các nhánh và vòng lặp cốt lõi của dữ liệu!
 
-Thuật toán Mapper (ra đời năm 2007) mang bản chất của một phép lấy thương: chọn một hàm lọc (filter) $f:X\to\mathbb{R}^k$, phủ miền giá trị bằng các tập mở có chồng lấn, lấy các thành phần liên thông (hoặc cụm) trong từng nghịch ảnh, rồi dán chúng thành một đồ thị (hay phức đơn hình). Đây chính là ý tưởng "dán theo sợi" của Chapter 05 áp dụng cho dữ liệu hữu hạn. Giai đoạn 2022–2026 ghi nhận các khảo sát tổng hợp về Mapper, các khung đánh giá độ ổn định, cùng nhiều phân tích chỉ rõ rằng các phương pháp giảm chiều phổ biến như UMAP *không* phải là ánh xạ thương tô-pô.
+Thuật toán Mapper (ra đời năm 2007) mang bản chất của một phép lấy thương: chọn một hàm lọc (filter) $$f:X\to\mathbb{R}^k$$, phủ miền giá trị bằng các tập mở có chồng lấn, lấy các thành phần liên thông (hoặc cụm) trong từng nghịch ảnh, rồi dán chúng thành một đồ thị (hay phức đơn hình). Đây chính là ý tưởng "dán theo sợi" của Chapter 05 áp dụng cho dữ liệu hữu hạn. Giai đoạn 2022–2026 ghi nhận các khảo sát tổng hợp về Mapper, các khung đánh giá độ ổn định, cùng nhiều phân tích chỉ rõ rằng các phương pháp giảm chiều phổ biến như UMAP *không* phải là ánh xạ thương tô-pô.
 
 ![Torus](https://upload.wikimedia.org/wikipedia/commons/1/17/Torus.png)
 *Hình xuyến là thương của hình vuông sau khi dán cạnh — hình mẫu trực quan cho phép dán trong Mapper. Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Torus.png)*
@@ -29,7 +29,7 @@ Thuật toán Mapper (ra đời năm 2007) mang bản chất của một phép l
 
 ## 🎯 Trực giác
 
-Tương tự phép dán $S^1=[0,1]/\{0\sim 1\}$, Mapper xử lý một đám mây điểm bằng cách vẽ cạnh nối hai cụm địa phương nếu chúng có điểm chung nằm trong phần giao của hai tập lọc chồng lấn — tức thao tác *dán*. UMAP cũng xây dựng một đồ thị láng giềng rồi nhúng xuống $\mathbb{R}^2$, nhưng bước nhúng này không còn mang tính chất của ánh xạ thương. Phân biệt rõ hai cơ chế này là một bài học hữu ích từ Chapter 05 cho khoa học dữ liệu.
+Tương tự phép dán $$S^1=[0,1]/\{0\sim 1\}$$, Mapper xử lý một đám mây điểm bằng cách vẽ cạnh nối hai cụm địa phương nếu chúng có điểm chung nằm trong phần giao của hai tập lọc chồng lấn — tức thao tác *dán*. UMAP cũng xây dựng một đồ thị láng giềng rồi nhúng xuống $$\mathbb{R}^2$$, nhưng bước nhúng này không còn mang tính chất của ánh xạ thương. Phân biệt rõ hai cơ chế này là một bài học hữu ích từ Chapter 05 cho khoa học dữ liệu.
 
 ---
 
@@ -118,7 +118,7 @@ Yang (2026) chỉ ra rằng UMAP thông dụng tương đương với phân cụ
 
 Kibisi, Abawonse và Woukeng (2026) áp dụng Mapper vào phân tích sống còn ở bệnh nhân ung thư vú, sử dụng đồ thị thương như đặc trưng lâm sàng. Babus và Nasrin (2026) nghiên cứu học có cấu trúc trực tiếp trên biểu diễn Mapper, lấy không gian thương làm không gian nền cho mô hình học máy.
 
-Nếu $f:X\to\mathbb{R}$ là hàm lọc và $\mathcal{U}=\{U_i\}$ là một phủ của $f(X)$, thì thần kinh (nerve)
+Nếu $$f:X\to\mathbb{R}$$ là hàm lọc và $$\mathcal{U}=\{U_i\}$$ là một phủ của $$f(X)$$, thì thần kinh (nerve)
 $$
 N(\{C:C\text{ thành phần của }f^{-1}(U_i)\})
 $$
@@ -146,6 +146,6 @@ Trong phân tích dữ liệu đơn bào (single-cell), Mapper đôi khi giữ �
 
 ## 🧩 Bài tập
 
-1. Với $X=S^1$ và $f$ là hàm chiều cao, phác họa đồ thị Mapper khi phủ miền giá trị bằng $3$ khoảng mở chồng lấn.
+1. Với $$X=S^1$$ và $$f$$ là hàm chiều cao, phác họa đồ thị Mapper khi phủ miền giá trị bằng $3$ khoảng mở chồng lấn.
 2. Chỉ ra một phủ làm cho đồ thị Mapper của hình số $8$ suy biến thành một cạnh duy nhất (mất vòng khép kín).
 3. Viết một câu ngắn gọn phân biệt ánh xạ thương và phép nhúng UMAP.

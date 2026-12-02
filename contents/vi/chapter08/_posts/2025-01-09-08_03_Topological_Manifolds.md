@@ -18,12 +18,12 @@ description: "Topological manifolds: locally Euclidean spaces, smooth structures
 
 > **Câu chuyện mở đầu:** Suốt hàng nghìn năm, con người sống trên bề mặt Trái Đất mà đinh ninh nó phẳng — bởi trong phạm vi một thành phố vài chục kilômét, bề mặt hình cầu trông giống hệt một tờ giấy phẳng $$\mathbb{R}^2$$! Khi vẽ bản đồ thế giới, không có một tờ bản đồ phẳng duy nhất nào thể hiện trọn vẹn toàn bộ quả địa cầu mà không bị xé rách ở đâu đó; ta phải dùng cả một **cuốn tập bản đồ (atlas)** gồm nhiều trang chồng lấn lên nhau và đối chiếu tọa độ trên các vùng giao. Đó chính là định nghĩa thiên tài của **đa tạp (manifold)** — khung sườn trung tâm của toàn bộ hình học hiện đại, từ thuyết tương đối rộng 4 chiều đến không gian pha của cơ học lượng tử!
 
-Khóa học bắt đầu từ những không gian tô-pô trừu tượng và kết thúc với **đa tạp** (manifolds) — lớp không gian có tính chất địa phương giống như không gian Euclid $\mathbb{R}^n$: quanh mỗi điểm đều tồn tại một lân cận mở đồng phôi với một tập mở trong $\mathbb{R}^n$.
+Khóa học bắt đầu từ những không gian tô-pô trừu tượng và kết thúc với **đa tạp** (manifolds) — lớp không gian có tính chất địa phương giống như không gian Euclid $$\mathbb{R}^n$$: quanh mỗi điểm đều tồn tại một lân cận mở đồng phôi với một tập mở trong $$\mathbb{R}^n$$.
 
 ![Manifold charts](https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Atlas_on_a_manifold.svg/500px-Atlas_on_a_manifold.svg.png)  
 *Tập bản đồ (atlas) trên một đa tạp - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Atlas_on_a_manifold.svg)*
 
-Đa tạp tổng quát hóa khái niệm đường cong (1 chiều) và mặt (2 chiều) lên số chiều $n$ bất kỳ. Trong vật lý, không-thời gian của thuyết tương đối rộng là một đa tạp 4 chiều, còn không gian pha của cơ học cổ điển là một đa tạp symplectic. Trong hình học vi phân và tô-pô học, đa tạp là đối tượng trung tâm để nghiên cứu cấu trúc trơn, độ cong, các bất biến đại số và bài toán phân loại không gian.
+Đa tạp tổng quát hóa khái niệm đường cong (1 chiều) và mặt (2 chiều) lên số chiều $$n$$ bất kỳ. Trong vật lý, không-thời gian của thuyết tương đối rộng là một đa tạp 4 chiều, còn không gian pha của cơ học cổ điển là một đa tạp symplectic. Trong hình học vi phân và tô-pô học, đa tạp là đối tượng trung tâm để nghiên cứu cấu trúc trơn, độ cong, các bất biến đại số và bài toán phân loại không gian.
 
 Trong bài học này, ta sẽ tìm hiểu định nghĩa đa tạp tô-pô, bản đồ tọa độ (charts) và tập bản đồ (atlases), các ví dụ chuẩn (không gian Euclid, mặt cầu, hình xuyến, không gian xạ ảnh, nhóm Lie), cấu trúc trơn và sự khác biệt giữa tô-pô với vi phân, đa tạp có biên, kết quả phân loại theo số chiều, cùng các kết nối tới những lĩnh vực liên quan.
 
@@ -98,16 +98,16 @@ $$
 
 <div class="textbook-definition" markdown="1">
 **Định nghĩa (Euclid địa phương — Locally Euclidean):**  
-Một không gian tô-pô $M$ gọi là **Euclid địa phương chiều $n$** nếu với mọi điểm $p \in M$, tồn tại một lân cận mở $U$ chứa $p$ và một phép đồng phôi:
+Một không gian tô-pô $$M$$ gọi là **Euclid địa phương chiều $$n$$** nếu với mọi điểm $$p \in M$$, tồn tại một lân cận mở $$U$$ chứa $$p$$ và một phép đồng phôi:
 
 $$
 \phi : U \xrightarrow{\cong} \phi(U) \subseteq \mathbb{R}^n
 $$
 
-trong đó $\phi(U)$ là một tập mở trong $\mathbb{R}^n$.
+trong đó $$\phi(U)$$ là một tập mở trong $$\mathbb{R}^n$$.
 </div>
 
-Cặp $(U, \phi)$ được gọi là một **bản đồ tọa độ** (coordinate chart), cung cấp hệ tọa độ địa phương $(x_1, \ldots, x_n)$ cho các điểm gần $p$ giống như cách ta vẽ bản đồ phẳng cho từng vùng của bề mặt Trái Đất.
+Cặp $$(U, \phi)$$ được gọi là một **bản đồ tọa độ** (coordinate chart), cung cấp hệ tọa độ địa phương $$(x_1, \ldots, x_n)$$ cho các điểm gần $$p$$ giống như cách ta vẽ bản đồ phẳng cho từng vùng của bề mặt Trái Đất.
 
 ---
 
@@ -117,14 +117,14 @@ Chỉ riêng tính Euclid địa phương là chưa đủ để loại trừ cá
 
 <div class="textbook-definition" markdown="1">
 **Định nghĩa (Đa tạp tô-pô — Topological Manifold):**  
-Một không gian tô-pô $M$ gọi là **đa tạp tô-pô $n$-chiều** ($n$-manifold) nếu:
+Một không gian tô-pô $$M$$ gọi là **đa tạp tô-pô $$n$$-chiều** ($$n$$-manifold) nếu:
 
-1. **$M$ là Hausdorff:** Hai điểm phân biệt bất kỳ có hai lân cận mở rời nhau.
-2. **$M$ đếm được thứ hai (second countable):** Tô-pô của $M$ có một cơ sở đếm được.
-3. **$M$ là Euclid địa phương chiều $n$.**
+1. **$$M$$ là Hausdorff:** Hai điểm phân biệt bất kỳ có hai lân cận mở rời nhau.
+2. **$$M$$ đếm được thứ hai (second countable):** Tô-pô của $$M$$ có một cơ sở đếm được.
+3. **$$M$$ là Euclid địa phương chiều $$n$$.**
 </div>
 
-Điều kiện Hausdorff loại trừ những không gian bệnh lý như "đường thẳng có hai gốc tọa độ". Điều kiện đếm được thứ hai đảm bảo $M$ là không gian paracompact (tồn tại phân hoạch đơn vị), mêtric hóa được (theo Định lý mêtric hóa Urysohn), và có các nhóm đồng điều đếm được.
+Điều kiện Hausdorff loại trừ những không gian bệnh lý như "đường thẳng có hai gốc tọa độ". Điều kiện đếm được thứ hai đảm bảo $$M$$ là không gian paracompact (tồn tại phân hoạch đơn vị), mêtric hóa được (theo Định lý mêtric hóa Urysohn), và có các nhóm đồng điều đếm được.
 
 ---
 
@@ -132,14 +132,14 @@ Một không gian tô-pô $M$ gọi là **đa tạp tô-pô $n$-chiều** ($n$-m
 
 <div class="textbook-definition" markdown="1">
 **Định nghĩa (Atlas):**  
-Một **tập bản đồ** (atlas) $\mathcal{A} = \{(U_\alpha, \phi_\alpha)\}$ trên $M$ là một họ các bản đồ tọa độ phủ toàn bộ $M$:
+Một **tập bản đồ** (atlas) $$\mathcal{A} = \{(U_\alpha, \phi_\alpha)\}$$ trên $$M$$ là một họ các bản đồ tọa độ phủ toàn bộ $$M$$:
 
 $$
 M = \bigcup_\alpha U_\alpha
 $$
 </div>
 
-Khi hai bản đồ $(U_\alpha, \phi_\alpha)$ và $(U_\beta, \phi_\beta)$ có phần giao $U_\alpha \cap U_\beta \neq \emptyset$, **ánh xạ chuyển tiếp** (transition map) giữa hai hệ tọa độ là phép đồng phôi giữa hai tập mở của $\mathbb{R}^n$:
+Khi hai bản đồ $$(U_\alpha, \phi_\alpha)$$ và $$(U_\beta, \phi_\beta)$$ có phần giao $$U_\alpha \cap U_\beta \neq \emptyset$$, **ánh xạ chuyển tiếp** (transition map) giữa hai hệ tọa độ là phép đồng phôi giữa hai tập mở của $$\mathbb{R}^n$$:
 
 $$
 \phi_\beta \circ \phi_\alpha^{-1} : \phi_\alpha(U_\alpha \cap U_\beta) \to \phi_\beta(U_\alpha \cap U_\beta)
@@ -151,53 +151,53 @@ $$
 
 <div class="textbook-theorem" markdown="1">
 **Định lý (Tính bất biến của số chiều — Invariance of Dimension):**  
-Nếu không gian khác rỗng $M$ là Euclid địa phương của cả chiều $n$ và chiều $m$, thì $n = m$.
+Nếu không gian khác rỗng $$M$$ là Euclid địa phương của cả chiều $$n$$ và chiều $$m$$, thì $$n = m$$.
 </div>
 
-Chứng minh của định lý này dựa trên tính bất biến tô-pô của đồng điều địa phương (hoặc Định lý Brouwer về tính bất biến miền). Do đó số chiều $\dim(M) = n$ được xác định duy nhất.
+Chứng minh của định lý này dựa trên tính bất biến tô-pô của đồng điều địa phương (hoặc Định lý Brouwer về tính bất biến miền). Do đó số chiều $$\dim(M) = n$$ được xác định duy nhất.
 
 ---
 
 ## 📊 Các ví dụ chuẩn
 
-### Ví dụ 1: Không gian Euclid $\mathbb{R}^n$
+### Ví dụ 1: Không gian Euclid $$\mathbb{R}^n$$
 
-$\mathbb{R}^n$ là đa tạp $n$-chiều đơn giản nhất, được phủ bởi một bản đồ toàn cục duy nhất $(\mathbb{R}^n, \text{id})$.
+$$\mathbb{R}^n$$ là đa tạp $$n$$-chiều đơn giản nhất, được phủ bởi một bản đồ toàn cục duy nhất $$(\mathbb{R}^n, \text{id})$$.
 
 ---
 
-### Ví dụ 2: Mặt cầu $S^n$
+### Ví dụ 2: Mặt cầu $$S^n$$
 
-Mặt cầu $S^n = \{x \in \mathbb{R}^{n+1} : \|x\| = 1\}$ có thể phủ bằng đúng hai bản đồ sử dụng phép chiếu nổi (stereographic projection):
-- $U_N = S^n \setminus \{\text{cực bắc}\}$ với phép chiếu nổi $\phi_N: U_N \to \mathbb{R}^n$;
-- $U_S = S^n \setminus \{\text{cực nam}\}$ với phép chiếu nổi $\phi_S: U_S \to \mathbb{R}^n$.
+Mặt cầu $$S^n = \{x \in \mathbb{R}^{n+1} : \|x\| = 1\}$$ có thể phủ bằng đúng hai bản đồ sử dụng phép chiếu nổi (stereographic projection):
+- $$U_N = S^n \setminus \{\text{cực bắc}\}$$ với phép chiếu nổi $$\phi_N: U_N \to \mathbb{R}^n$$;
+- $$U_S = S^n \setminus \{\text{cực nam}\}$$ với phép chiếu nổi $$\phi_S: U_S \to \mathbb{R}^n$$.
 
-Ánh xạ chuyển tiếp $\phi_S \circ \phi_N^{-1}: \mathbb{R}^n \setminus \{0\} \to \mathbb{R}^n \setminus \{0\}$ có dạng phép nghịch đảo $x \mapsto x/\|x\|^2$, là ánh xạ trơn $C^\infty$. Do đó $S^n$ không chỉ là đa tạp tô-pô mà còn là đa tạp trơn.
+Ánh xạ chuyển tiếp $$\phi_S \circ \phi_N^{-1}: \mathbb{R}^n \setminus \{0\} \to \mathbb{R}^n \setminus \{0\}$$ có dạng phép nghịch đảo $$x \mapsto x/\|x\|^2$$, là ánh xạ trơn $$C^\infty$$. Do đó $$S^n$$ không chỉ là đa tạp tô-pô mà còn là đa tạp trơn.
 
 ![Stereographic projection](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Stereoprojzero.svg/400px-Stereoprojzero.svg.png)  
-*Phép chiếu nổi trên mặt cầu $S^2$ - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stereoprojzero.svg)*
+*Phép chiếu nổi trên mặt cầu $$S^2$$ - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stereoprojzero.svg)*
 
 ---
 
-### Ví dụ 3: Hình xuyến $T^n$
+### Ví dụ 3: Hình xuyến $$T^n$$
 
-Hình xuyến $n$-chiều $T^n = S^1 \times \cdots \times S^1$ ($n$ thừa số) là một đa tạp $n$-chiều vì tích hữu hạn của các đa tạp là một đa tạp có số chiều bằng tổng số chiều các thừa số.
+Hình xuyến $$n$$-chiều $$T^n = S^1 \times \cdots \times S^1$$ ($$n$$ thừa số) là một đa tạp $$n$$-chiều vì tích hữu hạn của các đa tạp là một đa tạp có số chiều bằng tổng số chiều các thừa số.
 
 ---
 
-### Ví dụ 4: Không gian xạ ảnh $\mathbb{R}P^n$, $\mathbb{C}P^n$
+### Ví dụ 4: Không gian xạ ảnh $$\mathbb{R}P^n$$, $$\mathbb{C}P^n$$
 
-Không gian xạ ảnh thực $\mathbb{R}P^n = (\mathbb{R}^{n+1} \setminus \{0\}) / \sim$ (với $v \sim \lambda v$, $\lambda \neq 0$) là không gian các đường thẳng qua gốc trong $\mathbb{R}^{n+1}$. Nó được phủ bởi $n+1$ bản đồ chuẩn $U_i = \{[x_0:\ldots:x_n] : x_i \neq 0\}$ cùng ánh xạ $\phi_i([x]) = (x_0/x_i, \ldots, \widehat{x_i/x_i}, \ldots, x_n/x_i) \in \mathbb{R}^n$, nên là đa tạp $n$-chiều. Tương tự, $\mathbb{C}P^n$ là đa tạp thực $2n$-chiều (hay đa tạp phức $n$-chiều).
+Không gian xạ ảnh thực $$\mathbb{R}P^n = (\mathbb{R}^{n+1} \setminus \{0\}) / \sim$$ (với $$v \sim \lambda v$$, $$\lambda \neq 0$$) là không gian các đường thẳng qua gốc trong $$\mathbb{R}^{n+1}$$. Nó được phủ bởi $$n+1$$ bản đồ chuẩn $$U_i = \{[x_0:\ldots:x_n] : x_i \neq 0\}$$ cùng ánh xạ $$\phi_i([x]) = (x_0/x_i, \ldots, \widehat{x_i/x_i}, \ldots, x_n/x_i) \in \mathbb{R}^n$$, nên là đa tạp $$n$$-chiều. Tương tự, $$\mathbb{C}P^n$$ là đa tạp thực $$2n$$-chiều (hay đa tạp phức $$n$$-chiều).
 
 ---
 
 ### Ví dụ 5: Nhóm Lie
 
 **Nhóm Lie** là một nhóm đồng thời là một đa tạp trơn sao cho phép nhân và phép lấy nghịch đảo là các ánh xạ trơn. Một số ví dụ quen thuộc:
-- **$GL(n, \mathbb{R})$:** Tập mở gồm các ma trận khả nghịch trong $\text{Mat}_n(\mathbb{R}) \cong \mathbb{R}^{n^2}$, có chiều $n^2$.
-- **$SO(n)$:** Nhóm các ma trận trực giao định thức $1$, có chiều $n(n-1)/2$.
-- **$SU(n)$:** Nhóm các ma trận unita định thức $1$, có chiều $n^2 - 1$.
-- **$S^1$ và $S^3$:** Tương ứng với nhóm $U(1)$ và nhóm các quaternion đơn vị.
+- **$$GL(n, \mathbb{R})$$:** Tập mở gồm các ma trận khả nghịch trong $$\text{Mat}_n(\mathbb{R}) \cong \mathbb{R}^{n^2}$$, có chiều $$n^2$$.
+- **$$SO(n)$$:** Nhóm các ma trận trực giao định thức $1$, có chiều $$n(n-1)/2$$.
+- **$$SU(n)$$:** Nhóm các ma trận unita định thức $1$, có chiều $$n^2 - 1$$.
+- **$$S^1$$ và $$S^3$$:** Tương ứng với nhóm $$U(1)$$ và nhóm các quaternion đơn vị.
 
 ---
 
@@ -209,13 +209,13 @@ Không gian xạ ảnh thực $\mathbb{R}P^n = (\mathbb{R}^{n+1} \setminus \{0\}
 
 <div class="textbook-definition" markdown="1">
 **Định nghĩa (Tập bản đồ trơn — Smooth Atlas):**  
-Một tập bản đồ $\mathcal{A} = \{(U_\alpha, \phi_\alpha)\}$ gọi là **trơn** nếu mọi ánh xạ chuyển tiếp:
+Một tập bản đồ $$\mathcal{A} = \{(U_\alpha, \phi_\alpha)\}$$ gọi là **trơn** nếu mọi ánh xạ chuyển tiếp:
 
 $$
 \phi_\beta \circ \phi_\alpha^{-1}
 $$
 
-đều là các ánh xạ khả vi vô hạn ($C^\infty$) giữa các tập mở của $\mathbb{R}^n$.
+đều là các ánh xạ khả vi vô hạn ($$C^\infty$$) giữa các tập mở của $$\mathbb{R}^n$$.
 </div>
 
 Một **đa tạp trơn** (smooth manifold) là một đa tạp tô-pô được trang bị một tập bản đồ trơn tối đại (cấu trúc trơn).
@@ -224,25 +224,25 @@ Một **đa tạp trơn** (smooth manifold) là một đa tạp tô-pô được
 
 ### 2. Bó tiếp tuyến
 
-Tại mỗi điểm $p$ của đa tạp trơn $M$, không gian tiếp tuyến $T_pM$ là không gian vectơ $n$-chiều gồm các vectơ vận tốc tại $p$. Hợp rời của tất cả các không gian tiếp tuyến lập thành **bó tiếp tuyến** $TM = \bigcup_{p \in M} T_pM$, là một bó vectơ hạng $n$ trên $M$ mà các lát cắt của nó là các trường vectơ trơn.
+Tại mỗi điểm $$p$$ của đa tạp trơn $$M$$, không gian tiếp tuyến $$T_pM$$ là không gian vectơ $$n$$-chiều gồm các vectơ vận tốc tại $$p$$. Hợp rời của tất cả các không gian tiếp tuyến lập thành **bó tiếp tuyến** $$TM = \bigcup_{p \in M} T_pM$$, là một bó vectơ hạng $$n$$ trên $$M$$ mà các lát cắt của nó là các trường vectơ trơn.
 
 ---
 
 ### 3. Cấu trúc trơn so với cấu trúc tô-pô
 
 Sự tồn tại và duy nhất của cấu trúc trơn phụ thuộc mạnh vào số chiều:
-- Với $\dim(M) \leq 3$: mọi đa tạp tô-pô đều thừa nhận một cấu trúc trơn duy nhất (lên đến vi phôi), theo các kết quả của Radó và Moise.
-- Với $\dim(M) \geq 4$: một đa tạp tô-pô có thể không có cấu trúc trơn nào, hoặc có nhiều cấu trúc trơn không vi phôi với nhau. Năm 1956, Milnor phát hiện các **mặt cầu kỳ lạ** (exotic spheres) đồng phôi nhưng không vi phôi với $S^7$ (Kervaire và Milnor chứng minh $S^7$ có đúng 28 cấu trúc trơn định hướng phân biệt). Ở chiều 4, kết hợp công trình của Donaldson và Freedman (và Taubes) cho thấy $\mathbb{R}^4$ có **vô số không đếm được** cấu trúc trơn không vi phôi với nhau.
+- Với $$\dim(M) \leq 3$$: mọi đa tạp tô-pô đều thừa nhận một cấu trúc trơn duy nhất (lên đến vi phôi), theo các kết quả của Radó và Moise.
+- Với $$\dim(M) \geq 4$$: một đa tạp tô-pô có thể không có cấu trúc trơn nào, hoặc có nhiều cấu trúc trơn không vi phôi với nhau. Năm 1956, Milnor phát hiện các **mặt cầu kỳ lạ** (exotic spheres) đồng phôi nhưng không vi phôi với $$S^7$$ (Kervaire và Milnor chứng minh $$S^7$$ có đúng 28 cấu trúc trơn định hướng phân biệt). Ở chiều 4, kết hợp công trình của Donaldson và Freedman (và Taubes) cho thấy $$\mathbb{R}^4$$ có **vô số không đếm được** cấu trúc trơn không vi phôi với nhau.
 
 ---
 
 ## 🧮 Đa tạp có biên
 
-Một **đa tạp có biên** (manifold with boundary) chiều $n$ là không gian Hausdorff, đếm được thứ hai mà mỗi điểm có một lân cận mở đồng phôi với một tập mở trong $\mathbb{R}^n$ hoặc trong nửa không gian $\mathbb{H}^n = \{x \in \mathbb{R}^n : x_n \geq 0\}$.
-- **Biên $\partial M$:** Tập các điểm ứng với siêu phẳng biên $x_n = 0$ trong $\mathbb{H}^n$.
-- **Phần trong:** Tập các điểm có lân cận đồng phôi với tập mở trong $\mathbb{R}^n$.
+Một **đa tạp có biên** (manifold with boundary) chiều $$n$$ là không gian Hausdorff, đếm được thứ hai mà mỗi điểm có một lân cận mở đồng phôi với một tập mở trong $$\mathbb{R}^n$$ hoặc trong nửa không gian $$\mathbb{H}^n = \{x \in \mathbb{R}^n : x_n \geq 0\}$$.
+- **Biên $$\partial M$$:** Tập các điểm ứng với siêu phẳng biên $$x_n = 0$$ trong $$\mathbb{H}^n$$.
+- **Phần trong:** Tập các điểm có lân cận đồng phôi với tập mở trong $$\mathbb{R}^n$$.
 
-**Ví dụ:** Đĩa $D^n$ có biên $\partial D^n = S^{n-1}$; hình trụ $S^1 \times [0,1]$ có biên gồm hai đường tròn; dải Möbius có biên gồm một đường tròn. Một đa tạp compact không có biên (như $S^n, T^n$) gọi là **đa tạp đóng** (closed manifold).
+**Ví dụ:** Đĩa $$D^n$$ có biên $$\partial D^n = S^{n-1}$$; hình trụ $$S^1 \times [0,1]$$ có biên gồm hai đường tròn; dải Möbius có biên gồm một đường tròn. Một đa tạp compact không có biên (như $$S^n, T^n$$) gọi là **đa tạp đóng** (closed manifold).
 
 ---
 
@@ -253,8 +253,8 @@ Một **đa tạp có biên** (manifold with boundary) chiều $n$ là không gi
 <div class="textbook-theorem" markdown="1">
 **Định lý:**  
 Mọi đa tạp $1$-chiều compact liên thông đều đồng phôi với:
-- **$S^1$** (đường tròn) nếu không có biên;
-- **$[0,1]$** (đoạn đóng) nếu có biên.
+- **$$S^1$$** (đường tròn) nếu không có biên;
+- **$$[0,1]$$** (đoạn đóng) nếu có biên.
 </div>
 
 ---
@@ -265,11 +265,11 @@ Mọi đa tạp $1$-chiều compact liên thông đều đồng phôi với:
 **Định lý (Phân loại mặt đóng):**  
 Mọi mặt đóng liên thông được phân loại hoàn toàn bởi hai bất biến:
 1. **Tính định hướng được** (định hướng được hoặc không định hướng được);
-2. **Đặc trưng Euler $\chi$**.
+2. **Đặc trưng Euler $$\chi$$**.
 </div>
 
-- **Định hướng được:** Mặt cầu $S^2$ ($\chi = 2$), hình xuyến $T^2$ ($\chi = 0$), mặt giống $g$ $\Sigma_g$ ($\chi = 2 - 2g$).
-- **Không định hướng được:** Mặt phẳng xạ ảnh $\mathbb{R}P^2$ ($\chi = 1$), chai Klein $K$ ($\chi = 0$), mặt không định hướng giống $g \geq 1$ ($\chi = 2 - g$).
+- **Định hướng được:** Mặt cầu $$S^2$$ ($$\chi = 2$$), hình xuyến $$T^2$$ ($$\chi = 0$$), mặt giống $$g$$ $$\Sigma_g$$ ($$\chi = 2 - 2g$$).
+- **Không định hướng được:** Mặt phẳng xạ ảnh $$\mathbb{R}P^2$$ ($$\chi = 1$$), chai Klein $$K$$ ($$\chi = 0$$), mặt không định hướng giống $$g \geq 1$$ ($$\chi = 2 - g$$).
 
 ---
 
@@ -280,15 +280,15 @@ Mọi mặt đóng liên thông được phân loại hoàn toàn bởi hai bấ
 Mọi $3$-đa tạp đóng đều phân rã được thành các mảnh, mỗi mảnh thừa nhận một trong 8 cấu trúc hình học chuẩn.
 </div>
 
-Một hệ quả đặc biệt là **Giả thuyết Poincaré** (đã được Perelman chứng minh): mọi $3$-đa tạp đóng đơn liên đều đồng phôi với mặt cầu $S^3$.
+Một hệ quả đặc biệt là **Giả thuyết Poincaré** (đã được Perelman chứng minh): mọi $3$-đa tạp đóng đơn liên đều đồng phôi với mặt cầu $$S^3$$.
 
 ---
 
-### Chiều $\geq 4$
+### Chiều $$\geq 4$$
 
 <div class="textbook-theorem" markdown="1">
 **Định lý (Markov 1958):**  
-Với mọi $n \geq 4$, không tồn tại thuật toán tổng quát để quyết định xem hai $n$-đa tạp đóng bất kỳ có đồng phôi với nhau hay không.
+Với mọi $$n \geq 4$$, không tồn tại thuật toán tổng quát để quyết định xem hai $$n$$-đa tạp đóng bất kỳ có đồng phôi với nhau hay không.
 </div>
 
 Từ chiều $4$ trở lên, bài toán phân loại đồng phôi là không quyết định được về mặt thuật toán, đồng thời xuất hiện sự khác biệt sâu sắc giữa đa tạp tô-pô và đa tạp trơn — đây vẫn là hướng nghiên cứu tích cực trong tô-pô học hiện đại.
@@ -328,16 +328,16 @@ Từ chiều $4$ trở lên, bài toán phân loại đồng phôi là không qu
 
 ## ⚖️ Đối ngẫu Poincaré (Poincaré Duality) trên Đa tạp Định hướng Đóng
 
-Theo Chương 8 của [*Algebraic Topology* (L. Maxim)](https://people.math.wisc.edu/~lmaxim/topbookf.pdf), một trong những định lý đẹp nhất gắn liền cấu trúc đa tạp $n$-chiều với tôpô đại số là **Đối ngẫu Poincaré**:
+Theo Chương 8 của [*Algebraic Topology* (L. Maxim)](https://people.math.wisc.edu/~lmaxim/topbookf.pdf), một trong những định lý đẹp nhất gắn liền cấu trúc đa tạp $$n$$-chiều với tôpô đại số là **Đối ngẫu Poincaré**:
 
 ![Đối ngẫu Poincaré qua phân rã tế bào đối ngẫu]({{ site.imgurl }}/chapter_img/chapter08/08_03_poincare_duality.png)
 
-- Nếu $M$ là đa tạp $n$-chiều compact, không biên và **định hướng được**, thì $H_n(M; \mathbb{Z}) \cong \mathbb{Z}$ có một phần tử sinh gọi là **lớp cơ bản (fundamental class)** $[M]$.
-- **Định lý Đối ngẫu Poincaré:** Ánh xạ tích cap với $[M]$:
+- Nếu $$M$$ là đa tạp $$n$$-chiều compact, không biên và **định hướng được**, thì $$H_n(M; \mathbb{Z}) \cong \mathbb{Z}$$ có một phần tử sinh gọi là **lớp cơ bản (fundamental class)** $$[M]$$.
+- **Định lý Đối ngẫu Poincaré:** Ánh xạ tích cap với $$[M]$$:
   $$D = - \frown [M] : H^k(M; \mathbb{Z}) \xrightarrow{\sim} H_{n-k}(M; \mathbb{Z})$$
-  là một đẳng cấu với mọi $0 \le k \le n$ (và với mọi đa tạp compact không định hướng, định lý vẫn đúng trên hệ số $\mathbb{Z}/2\mathbb{Z}$).
-- **Trực giác hình học qua lưới đối ngẫu:** Khi chia $M$ thành phức đơn hình, mỗi $k$-đơn hình $\sigma$ trong lưới gốc ứng với đúng một $(n-k)$-tế bào đối ngẫu $\sigma^*$ cắt ngang qua tâm của $\sigma$ (như minh hoạ ở trên).
-- **Hệ quả tức thì:** Mọi đa tạp định hướng đóng có số chiều **lẻ** ($n = 2m+1$) đều có **đặc trưng Euler $\chi(M) = 0$**, vì $\beta_k = \beta_{n-k}$ triệt tiêu từng cặp trong tổng đan dấu $\sum (-1)^k \beta_k$!
+  là một đẳng cấu với mọi $$0 \le k \le n$$ (và với mọi đa tạp compact không định hướng, định lý vẫn đúng trên hệ số $$\mathbb{Z}/2\mathbb{Z}$$).
+- **Trực giác hình học qua lưới đối ngẫu:** Khi chia $$M$$ thành phức đơn hình, mỗi $$k$$-đơn hình $$\sigma$$ trong lưới gốc ứng với đúng một $$(n-k)$$-tế bào đối ngẫu $$\sigma^*$$ cắt ngang qua tâm của $$\sigma$$ (như minh hoạ ở trên).
+- **Hệ quả tức thì:** Mọi đa tạp định hướng đóng có số chiều **lẻ** ($$n = 2m+1$$) đều có **đặc trưng Euler $$\chi(M) = 0$$**, vì $$\beta_k = \beta_{n-k}$$ triệt tiêu từng cặp trong tổng đan dấu $$\sum (-1)^k \beta_k$$!
 
 ## 🔗 Kết nối với các lĩnh vực khác
 
@@ -360,58 +360,58 @@ Dữ liệu nhiều chiều trong thực tế thường tập trung gần một 
 
 ## Video tham khảo
 
-- **xem trước** [Manifolds 1 | Introduction and Topology](https://www.youtube.com/watch?v=62WNNkoRCLE) — The Bright Side of Mathematics, tiếng Anh. Đa tạp tô-pô: Hausdorff, đếm được thứ hai và bản đồ đồng phôi với $\mathbb{R}^n$.
+- **xem trước** [Manifolds 1 | Introduction and Topology](https://www.youtube.com/watch?v=62WNNkoRCLE) — The Bright Side of Mathematics, tiếng Anh. Đa tạp tô-pô: Hausdorff, đếm được thứ hai và bản đồ đồng phôi với $$\mathbb{R}^n$$.
 - [What is a manifold?](https://www.youtube.com/watch?v=zIjBArHTPZ4) — GeometryForPhysicists, tiếng Anh. Cùng định nghĩa, trình bày ngắn gọn trước khi đi vào chuỗi ví dụ.
 
 ## 🧩 Bài tập
 
 ### Định nghĩa
 
-1. **Kiểm chứng:** Chứng minh $\mathbb{R}^n$ thỏa mãn điều kiện Hausdorff và đếm được thứ hai.
+1. **Kiểm chứng:** Chứng minh $$\mathbb{R}^n$$ thỏa mãn điều kiện Hausdorff và đếm được thứ hai.
 
-2. **Bản đồ tọa độ:** Viết công thức tường minh cho phép chiếu nổi trên $S^2$.
+2. **Bản đồ tọa độ:** Viết công thức tường minh cho phép chiếu nổi trên $$S^2$$.
 
-3. **Tập bản đồ:** Xây dựng một atlas cho $S^1$ gồm hai bản đồ (nửa đường tròn trên và dưới, hoặc hai cung mở phủ $S^1$).
+3. **Tập bản đồ:** Xây dựng một atlas cho $$S^1$$ gồm hai bản đồ (nửa đường tròn trên và dưới, hoặc hai cung mở phủ $$S^1$$).
 
 ### Ví dụ
 
-4. **Số chiều:** Chứng minh $T^2 = S^1 \times S^1$ là một đa tạp $2$-chiều.
+4. **Số chiều:** Chứng minh $$T^2 = S^1 \times S^1$$ là một đa tạp $2$-chiều.
 
-5. **Đường thẳng xạ ảnh $\mathbb{R}P^1$:** Chứng minh $\mathbb{R}P^1 \cong S^1$.
+5. **Đường thẳng xạ ảnh $$\mathbb{R}P^1$$:** Chứng minh $$\mathbb{R}P^1 \cong S^1$$.
 
-6. **Nhóm Lie:** Chỉ ra $GL(2, \mathbb{R}) \subseteq \text{Mat}_2(\mathbb{R}) \cong \mathbb{R}^4$ là một đa tạp $4$-chiều.
+6. **Nhóm Lie:** Chỉ ra $$GL(2, \mathbb{R}) \subseteq \text{Mat}_2(\mathbb{R}) \cong \mathbb{R}^4$$ là một đa tạp $4$-chiều.
 
 ### Cấu trúc trơn
 
-7. **Ánh xạ chuyển tiếp:** Kiểm tra tính trơn của ánh xạ chuyển tiếp giữa hai bản đồ chiếu nổi trên $S^n$.
+7. **Ánh xạ chuyển tiếp:** Kiểm tra tính trơn của ánh xạ chuyển tiếp giữa hai bản đồ chiếu nổi trên $$S^n$$.
 
-8. **Không gian tiếp tuyến:** Mô tả đẳng cấu tự nhiên $T_p\mathbb{R}^n \cong \mathbb{R}^n$.
+8. **Không gian tiếp tuyến:** Mô tả đẳng cấu tự nhiên $$T_p\mathbb{R}^n \cong \mathbb{R}^n$$.
 
 ### Đa tạp có biên
 
-9. **Đĩa:** Kiểm chứng $\partial D^n = S^{n-1}$ với $n = 2, 3$.
+9. **Đĩa:** Kiểm chứng $$\partial D^n = S^{n-1}$$ với $$n = 2, 3$$.
 
 10. **Dải Möbius:** Biên của dải Möbius đồng phôi với không gian nào? (Một đường tròn.)
 
 ### Phân loại
 
-11. **Đa tạp 1 chiều:** Trình bày ý tưởng chứng minh mọi $1$-đa tạp compact liên thông đều đồng phôi với $S^1$ hoặc $[0,1]$.
+11. **Đa tạp 1 chiều:** Trình bày ý tưởng chứng minh mọi $1$-đa tạp compact liên thông đều đồng phôi với $$S^1$$ hoặc $$[0,1]$$.
 
-12. **Các mặt:** Mặt đóng liên thông nào có $\chi = -2$? (Mặt định hướng giống 2 hoặc mặt không định hướng giống 4.)
+12. **Các mặt:** Mặt đóng liên thông nào có $$\chi = -2$$? (Mặt định hướng giống 2 hoặc mặt không định hướng giống 4.)
 
 ### Nâng cao
 
-13. **Mặt cầu kỳ lạ $S^7$:** Tìm hiểu về các cấu trúc trơn kỳ lạ trên $S^7$; có bao nhiêu cấu trúc như vậy?
+13. **Mặt cầu kỳ lạ $$S^7$$:** Tìm hiểu về các cấu trúc trơn kỳ lạ trên $$S^7$$; có bao nhiêu cấu trúc như vậy?
 
-14. **Giả thuyết Poincaré:** Phát biểu chính xác Giả thuyết Poincaré và nêu lý do vì sao trường hợp chiều 3 lại khó hơn các chiều $n \geq 5$.
+14. **Giả thuyết Poincaré:** Phát biểu chính xác Giả thuyết Poincaré và nêu lý do vì sao trường hợp chiều 3 lại khó hơn các chiều $$n \geq 5$$.
 
-15. **Đa tạp 4 chiều:** Tìm hiểu về các cấu trúc trơn kỳ lạ trên $\mathbb{R}^4$ và đặc thù của chiều 4.
+15. **Đa tạp 4 chiều:** Tìm hiểu về các cấu trúc trơn kỳ lạ trên $$\mathbb{R}^4$$ và đặc thù của chiều 4.
 
 ### Câu hỏi suy ngẫm
 
 16. **Vai trò của đa tạp:** Giải thích vì sao đa tạp là đối tượng trung tâm của hình học và vật lý.
 
-17. **Địa phương và toàn cục:** Nêu ví dụ các không gian đều giống $\mathbb{R}^n$ về mặt địa phương nhưng có tô-pô toàn cục khác nhau.
+17. **Địa phương và toàn cục:** Nêu ví dụ các không gian đều giống $$\mathbb{R}^n$$ về mặt địa phương nhưng có tô-pô toàn cục khác nhau.
 
 18. **Cấu trúc trơn và tô-pô:** Vì sao một đa tạp tô-pô có thể mang nhiều cấu trúc trơn không vi phôi với nhau?
 
@@ -470,7 +470,7 @@ Dữ liệu nhiều chiều trong thực tế thường tập trung gần một 
 ✅ Compact địa phương và compact hóa  
 
 **Chương 03: Tiên đề tách và Mêtric hóa (4 bài)**
-✅ Các tiên đề tách $T_0, T_1, T_2$ (Hausdorff)  
+✅ Các tiên đề tách $$T_0, T_1, T_2$$ (Hausdorff)  
 ✅ Không gian chính quy và chuẩn tắc  
 ✅ Các tiên đề đếm được  
 ✅ Định lý mêtric hóa Urysohn  
@@ -489,8 +489,8 @@ Dữ liệu nhiều chiều trong thực tế thường tập trung gần một 
 
 **Chương 06: Nhóm cơ bản (5 bài)**
 ✅ Đồng luân và đồng luân đường đi  
-✅ Nhóm cơ bản $\pi_1(X, x_0)$  
-✅ Tính toán $\pi_1$ trên các ví dụ chuẩn  
+✅ Nhóm cơ bản $$\pi_1(X, x_0)$$  
+✅ Tính toán $$\pi_1$$ trên các ví dụ chuẩn  
 ✅ Không gian phủ  
 ✅ Định lý Seifert–van Kampen  
 
@@ -502,7 +502,7 @@ Dữ liệu nhiều chiều trong thực tế thường tập trung gần một 
 ✅ Nhập môn đối đồng điều  
 
 **Chương 08: Các chủ đề nâng cao (4 bài)**
-✅ Nhóm đồng luân bậc cao $\pi_n$  
+✅ Nhóm đồng luân bậc cao $$\pi_n$$  
 ✅ Bó thớ và bó vectơ  
 ✅ Lý thuyết Morse  
 ✅ Đa tạp tô-pô  
@@ -528,7 +528,7 @@ Dữ liệu nhiều chiều trong thực tế thường tập trung gần một 
 
 > **"Topology reveals what persists through continuous deformation."**
 
-Xuyên suốt khóa học, các khái niệm từ tập hợp, tính liên tục, đồng phôi cho tới các bất biến đại số ($\pi_1$, $H_n$, $H^n$, $\pi_n$), bó thớ, lý thuyết Morse và đa tạp đều hội tụ quanh một câu hỏi chung: những đặc trưng nào của không gian được bảo toàn qua biến dạng liên tục, và làm thế nào để liên kết tính chất địa phương với cấu trúc toàn cục.
+Xuyên suốt khóa học, các khái niệm từ tập hợp, tính liên tục, đồng phôi cho tới các bất biến đại số ($$\pi_1$$, $$H_n$$, $$H^n$$, $$\pi_n$$), bó thớ, lý thuyết Morse và đa tạp đều hội tụ quanh một câu hỏi chung: những đặc trưng nào của không gian được bảo toàn qua biến dạng liên tục, và làm thế nào để liên kết tính chất địa phương với cấu trúc toàn cục.
 
 ---
 

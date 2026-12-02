@@ -30,7 +30,7 @@ Chapter 04 teaches that a metric $$d(x,y)$$ frees geometry from Cartesian coordi
 
 ## 📖 Overview
 
-A metric on $X$ measures pairs of points. Modern data science needs a second layer: measuring pairs of **spaces**. Gromov–Hausdorff, bottleneck, Wasserstein on diagrams, and interleaving on persistence modules are these “space-level” metrics — and they exploded in 2023–2026.
+A metric on $$X$$ measures pairs of points. Modern data science needs a second layer: measuring pairs of **spaces**. Gromov–Hausdorff, bottleneck, Wasserstein on diagrams, and interleaving on persistence modules are these “space-level” metrics — and they exploded in 2023–2026.
 
 ![Hausdorff distance](https://upload.wikimedia.org/wikipedia/commons/2/21/Hausdorff_distance_sample.svg)
 *Hausdorff distance between two sets in one ambient space — the step before Gromov–Hausdorff. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hausdorff_distance_sample.svg)*
@@ -39,7 +39,7 @@ A metric on $X$ measures pairs of points. Modern data science needs a second lay
 
 ## 🎯 Intuition
 
-Hausdorff $d_H(A,B)$ asks: how well is every point of $A$ approximated by $B$ (and conversely)? Gromov–Hausdorff drops the demand that $A$ and $B$ already sit in one space: we may *choose a placement* before measuring $d_H$. That is Lecture 04.02’s “equivalent metrics”, lifted one level.
+Hausdorff $$d_H(A,B)$$ asks: how well is every point of $$A$$ approximated by $$B$$ (and conversely)? Gromov–Hausdorff drops the demand that $$A$$ and $$B$$ already sit in one space: we may *choose a placement* before measuring $$d_H$$. That is Lecture 04.02’s “equivalent metrics”, lifted one level.
 
 ### Worked Example (Step by Step): Computing $$d_H$$ vs. $$d_{GH}$$ by Hand on Tiny Point Sets
 
@@ -81,7 +81,7 @@ Fu et al. (2025) prove that persistent homology of labeled sets is Gromov–Haus
 
 ### 2. GH-type metrics for coloured / molecular data
 
-Wee, Gong, Tuschmann, and Xia (2024) use a cohomology-based Gromov–Hausdorff metric to quantify molecular similarity. Draganov, Rosenmeier, and Zava (2025) define GH distance between *chromatic metric pairs* and prove stability for “six-pack” invariants. The metric is no longer Euclidean on $\mathbb{R}^d$ — the Chapter 04 slogan “many metrics, one topology”.
+Wee, Gong, Tuschmann, and Xia (2024) use a cohomology-based Gromov–Hausdorff metric to quantify molecular similarity. Draganov, Rosenmeier, and Zava (2025) define GH distance between *chromatic metric pairs* and prove stability for “six-pack” invariants. The metric is no longer Euclidean on $$\mathbb{R}^d$$ — the Chapter 04 slogan “many metrics, one topology”.
 
 - JunJie Wee, Xue Gong, Wilderich Tuschmann, Kelin Xia, *A cohomology-based Gromov–Hausdorff metric approach for quantifying molecular similarity*, arXiv:2411.13887 (2024).
 - Ondřej Draganov, Sophie Rosenmeier, Nicolò Zava, *Gromov–Hausdorff distance between chromatic metric pairs and stability of the six-pack*, arXiv:2507.17994 (2025).
@@ -113,7 +113,7 @@ Borde, Arroyo, Morales, Posner, and Dong (2023) use GH to *infer* products of mo
 
 ## 🔗 Applications
 
-Comparing two proteins that do not share a $\mathbb{R}^3$ frame (different alignments) requires GH or an alignment-invariant metric — the reason Chapter 04 separates “metric” from “coordinates”.
+Comparing two proteins that do not share a $$\mathbb{R}^3$$ frame (different alignments) requires GH or an alignment-invariant metric — the reason Chapter 04 separates “metric” from “coordinates”.
 
 ## Video tham khảo
 
@@ -123,6 +123,6 @@ Comparing two proteins that do not share a $\mathbb{R}^3$ frame (different align
 
 ## 🧩 Exercises
 
-1. Compute $d_H$ between $\{0,1\}$ and $\{0,1,2\}$ in $\mathbb{R}$.
-2. In words, distinguish $d_H$ from $d_{GH}$ for two unit equilateral triangles in two different planes.
-3. Why does $d_I$ use an $\inf$ rather than a $\min$? Relate this to completeness.
+1. Compute $$d_H$$ between $$\{0,1\}$$ and $$\{0,1,2\}$$ in $$\mathbb{R}$$.
+2. In words, distinguish $$d_H$$ from $$d_{GH}$$ for two unit equilateral triangles in two different planes.
+3. Why does $$d_I$$ use an $$\inf$$ rather than a $$\min$$? Relate this to completeness.
