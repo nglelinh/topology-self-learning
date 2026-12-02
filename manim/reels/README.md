@@ -14,6 +14,10 @@ Chỉ render trên máy dựng của Linh (môi trường `~/teaching/.venv-mani
   trong HUD), `captions()`, `ring_pulse()`, `min_self_distance()` (kiểm tra biến dạng không tự cắt), `TimelineScene`.
   Không dùng `ThreeDScene`/`Surface`: với Cairo, Surface dạng ống vừa chậm vừa sai thứ tự sâu ở chỗ giao, còn OpenGL thì
   khó khoá HUD khi render headless. Tự chiếu bằng numpy nhanh (~5 khung/giây/tiến trình ở 1080x1920) và ổn định.
+- `fxsdf.py`: mặt cong đặc dựng bằng ray marching (numpy) trên hàm khoảng cách có dấu (SDF), đi kèm `OrthoCam`:
+  `render_sdf()` (đèn chính + đèn phụ + viền fresnel + che khuất AO, trả ảnh RGBA và bản đồ độ sâu), `sdf_image()`,
+  `visible_mask()` (vòng sáng vẽ sau mặt bị che đúng), các SDF cơ bản `sd_round_cyl`, `sd_torus_y`, `sd_sphere`, `smin`, `smax`.
+  Dùng cho biến hình mặt kín mượt (cốc → xuyến) mà lưới đa giác Cairo không vẽ nổi; ~1–2 khung/giây/tiến trình.
 - Mọi thứ là hàm của thời gian T: `FX_T=40 manim -s -qh file.py Scene` dựng đúng một khung để xem trước,
   `FX_RANGE=86,120` chỉ render một đoạn.
 
