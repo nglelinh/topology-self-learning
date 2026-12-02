@@ -81,6 +81,8 @@ $$
 
 Video dài khoảng 16 giây (phong cách không gian 3D phát sáng + sóng tham số đồng bộ): biến hình mượt đường tròn S¹ → hình vuông → sao 3 cánh → vòng sóng 3D cùng 3 đồ thị tọa độ đồng bộ x(t), y(t), z(t) — bảo toàn toàn bộ bất biến tô-pô.
 
+Muốn xem một phép đồng phôi trên mặt cong 3D? Video **cốc cà phê biến thành bánh donut** (khoảng 2 phút 30 giây) nằm ở [Bài 09.01]({{ site.baseurl }}/contents/vi/chapter09/09_01_Coffee_Donut/).
+
 ## 🎯 Từ trực giác đến hình thức
 
 ### Hình học tấm cao su
