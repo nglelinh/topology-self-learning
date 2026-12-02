@@ -153,6 +153,15 @@ Về bản chất, topoisomerase thực hiện các phép biến đổi tô-pô 
 
 ---
 
+
+### Video ngắn: Một Nút Ba Lá — Ba Hình Chiếu Không Gian (xy, xz, yz)
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0804-trefoil-three-shadows.mp4"></video>
+</div>
+
+Video dài khoảng 26 giây (phong cách không gian 3D phát sáng + sóng tham số đồng bộ): trực quan hóa nút ba lá Trefoil 3D qua 3 góc nhìn xy, xz, yz cùng 3 đồ thị tham số đồng bộ — minh họa trực giác về nút không tầm thường trong không gian 3 chiều.
+
 ## 🧮 Các đại lượng tô-pô của DNA
 
 ### Số liên kết (Linking Number)

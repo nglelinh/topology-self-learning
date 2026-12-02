@@ -72,6 +72,15 @@ $$
 
 ---
 
+
+### Video ngắn: Phép Đồng Phôi: Kéo Giãn Liên Tục — Không Cắt Dán
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0103-homeomorphism-morph.mp4"></video>
+</div>
+
+Video dài khoảng 16 giây (phong cách không gian 3D phát sáng + sóng tham số đồng bộ): biến hình mượt đường tròn S¹ → hình vuông → sao 3 cánh → vòng sóng 3D cùng 3 đồ thị tọa độ đồng bộ x(t), y(t), z(t) — bảo toàn toàn bộ bất biến tô-pô.
+
 ## 🎯 Từ trực giác đến hình thức
 
 ### Hình học tấm cao su
