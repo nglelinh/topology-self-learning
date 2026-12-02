@@ -174,6 +174,12 @@ Chứng minh này tạo ra hai luồng quan điểm trong giới toán học: m�
 
 ### Chuyển bản đồ thành đồ thị
 
+#### Video ngắn: Định Lý Bốn Màu & Đồ Thị Đối Ngẫu Phẳng K₄
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0905-four-color-map.mp4"></video>
+
+Video dài khoảng 9 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): minh họa 4 quốc gia tiếp giáp đôi một (K₄) cần đủ 4 màu và không thể nhúng phẳng K₅.
+
 Ta có thể chuyển mọi bài toán tô màu bản đồ sang ngôn ngữ **lý thuyết đồ thị** (đồ thị đối ngẫu):
 - Mỗi quốc gia (vùng) tương ứng với một **đỉnh** (vertex).
 - Hai đỉnh được nối với nhau bằng một **cạnh** (edge) nếu hai vùng tương ứng có chung đoạn biên giới.

@@ -39,6 +39,12 @@ Công thức Euler $$V-E+F$$ giúp đo cấu trúc "lỗ" của một khối đa
 ## 🗺️ Kiến thức cần nhớ: Tô-pô đại chúng bước vào Khoa học Dữ liệu (TDA) như thế nào?
 
 ### 1. Đường cong Đặc trưng Euler (ECC) & Vật liệu Xốp
+
+#### Video ngắn: Đường Cong Đặc Trưng Euler (ECC) Trên Lưới Vật Liệu Xốp
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0990-euler-curve-ecc.mp4"></video>
+
+Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): lọc dần các ô vật liệu theo mật độ t để thấy χ(t) chuyển từ 4 mảnh rời sang vòng lỗ xốp β₁ = 1 (χ = 0).
 - **Bản chất:** Với một ảnh chụp CT 3D của đá xốp, xương hoặc vật liệu tổng hợp, mỗi điểm ảnh (voxel) có một cường độ $$f(x)$$. Quét ngưỡng $$t$$ từ thấp lên cao và ghi lại $$\chi(\{x : f(x) \le t\})$$ tạo thành **Đường cong Đặc trưng Euler** — một chữ ký tô-pô cực nhanh giúp dự đoán độ bền cơ học và độ thấm chất lỏng!
 
 ### 2. Đồng điều bền vững trên Mạng Thần kinh & Ngôn ngữ (NLP)

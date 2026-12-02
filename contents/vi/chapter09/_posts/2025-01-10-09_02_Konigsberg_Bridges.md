@@ -117,6 +117,12 @@ Dù thử xuất phát từ bất kỳ vùng đất nào, người đi bộ luô
 
 ## 🧮 Lời giải của Euler
 
+### Video ngắn: Bảy Cây Cầu Königsberg — 4 Đỉnh Bậc Lẻ Vô Nghiệm
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0902-konigsberg-bridges.mp4"></video>
+
+Video dài khoảng 9 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): rút gọn bản đồ 4 vùng đất và 7 cây cầu thành đồ thị 4 đỉnh bậc lẻ (3, 3, 3, 5) chứng minh không tồn tại đường đi Euler.
+
 ### Cách tiếp cận của Euler
 
 Thay vì liệt kê từng lộ trình cụ thể, Euler nhận ra ba điểm chính:

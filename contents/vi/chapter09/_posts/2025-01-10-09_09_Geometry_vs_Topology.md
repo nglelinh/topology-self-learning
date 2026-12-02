@@ -82,6 +82,12 @@ Các bài toán lớn nhất (Gauss–Bonnet, Atiyah–Singer, Perelman, TDA) đ
 
 ## Cùng một vật thể, hai góc nhìn khác nhau
 
+### Video ngắn: Hình Học vs Tô-pô Trên Hai Mặt Cầu R₁ = 1 Và R₂ = 3
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0909-geometry-vs-topology.mp4"></video>
+
+Video dài khoảng 12 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): so sánh hai mặt cầu khác độ cong hình học nhưng đồng phôi hoàn toàn dưới phép co giãn f(x) = 3x.
+
 ![Hình vuông](https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Square.svg/500px-Square.svg.png)
 
 *Hình vuông: độ dài cạnh, góc vuông và diện tích là các thuộc tính hình học. Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Square.svg).*

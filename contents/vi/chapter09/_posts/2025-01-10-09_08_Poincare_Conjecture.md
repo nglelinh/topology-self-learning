@@ -40,6 +40,12 @@ Trong bài học này, chúng ta sẽ tìm hiểu phát biểu chính xác của
 - **Bản chất:** Thay vì chỉ nhận diện riêng $$S^3$$, William Thurston đề xuất một bức tranh vĩ đại hơn nhiều: *mọi đa tạp 3 chiều đóng đều có thể cắt dọc theo các mặt cầu và hình xuyến thành những mảnh cơ bản, mỗi mảnh mang đúng một trong **8 hình học chuẩn** (cầu, Euclid, hyperbolic...)* — trong đó trường hợp đơn liên ép toàn bộ phải là hình học cầu $$S^3$$!
 
 ### 3. Giải tích Hình học & Dòng Ricci có Phẫu thuật (Hamilton–Perelman)
+
+#### Video ngắn: Giả Thuyết Poincaré & Dòng Ricci Làm Tròn Đa Tạp S³
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0908-poincare-ricci-flow.mp4"></video>
+
+Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): trực quan hóa dòng Ricci thắt cổ chai và làm tròn mượt mà đa tạp 3D đơn liên về mặt cầu S³.
 - **Bản chất:** Ý tưởng táo bạo của Richard Hamilton (1982) là biến bài toán tô-pô thuần túy thành một phương trình đạo hàm riêng tiến hóa metric: **$$\frac{\partial g}{\partial t} = -2\operatorname{Ric}(g)$$** (làm phẳng các nếp nhăn độ cong giống như phương trình truyền nhiệt làm đều nhiệt độ!). Grigori Perelman (2002–2003) đã phát minh **phiếm hàm entropy $$\mathcal{W}$$** để phân loại mọi kỳ dị và hoàn tất **phẫu thuật dòng Ricci**.
 
 ---

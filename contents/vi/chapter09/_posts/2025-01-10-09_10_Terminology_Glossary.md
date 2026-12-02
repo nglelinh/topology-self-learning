@@ -52,6 +52,12 @@ Toàn bộ các bảng thuật ngữ bên dưới được tổ chức theo đú
 
 ## 🧮 Ví dụ tính tay làm từng bước: "Khám sức khỏe" toàn bộ 3 tầng thuật ngữ trên Hình xuyến $$T^2 = S^1 \times S^1$$
 
+### Video ngắn: Khám Sức Khỏe 3 Tầng Thuật Ngữ Trên Hình Xuyến T²
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0910-three-layers-torus.mp4"></video>
+
+Video dài khoảng 12 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): tổng hợp trên T² cả 3 tầng: Tập hợp (Hausdorff, Compact), Đại số (π₁=ℤ², H₁=ℤ²) và Đa tạp (χ=0).
+
 Để thực hành tra cứu từ điển hiệu quả nhất, hãy chọn đúng **một** không gian quen thuộc là **hình xuyến $$T^2 = S^1 \times S^1$$** và tự kiểm chứng 6 nhãn thuật ngữ đại diện cho cả 3 tầng:
 
 1. **Tô-pô tập hợp (Chương 01–04):** Vì $$S^1$$ là tập đóng, bị chặn trong $$\mathbb{R}^2$$ nên $$S^1$$ **Hausdorff**, **compact** và **liên thông**. Theo định lý Tychonoff và tính bảo toàn tích hữu hạn, $$T^2 = S^1 \times S^1$$ lập tức kế thừa cả 3 tính chất: **Hausdorff, compact, liên thông**!

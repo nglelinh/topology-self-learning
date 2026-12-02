@@ -57,3 +57,13 @@ Bộ video dọc 9:16 (`1080×1920`, 30fps) dựng bằng engine `topo_studio.py
 | `topo_0805_spectral_sequences.py` | `SpectralSequences` | `public/videos/reels/topo-0805-spectral-sequences.mp4` | 10.2s | `contents/vi/chapter08/_posts/2026-11-26-08_05_Spectral_Sequences.md` |
 | `topo_0806_spin_double_cover.py` | `SpinDoubleCover` | `public/videos/reels/topo-0806-spin-double-cover.mp4` | 12.8s | `contents/vi/chapter08/_posts/2026-11-26-08_06_Dirac_Operators_Index_Theorem.md` |
 | `topo_0890_hodge_laplacian.py` | `HodgeLaplacian` | `public/videos/reels/topo-0890-hodge-laplacian.mp4` | 12.1s | `contents/vi/chapter08/_posts/2026-09-16-08_90_Recent_Advances.md` |
+| `topo_0900_intro_invariants.py` | `IntroInvariants` | `public/videos/reels/topo-0900-intro-invariants.mp4` | 10.3s | `contents/vi/chapter09/_posts/2025-01-10-09_00_Introduction.md` |
+| `topo_0901_coffee_donut_genus.py` | `CoffeeDonutGenus` | `public/videos/reels/topo-0901-coffee-donut-genus.mp4` | 12.0s | `contents/vi/chapter09/_posts/2025-01-10-09_01_Coffee_Donut.md` |
+| `topo_0902_konigsberg_bridges.py` | `KonigsbergBridges` | `public/videos/reels/topo-0902-konigsberg-bridges.mp4` | 8.8s | `contents/vi/chapter09/_posts/2025-01-10-09_02_Konigsberg_Bridges.md` |
+| `topo_0904_euler_polyhedra.py` | `EulerPolyhedra` | `public/videos/reels/topo-0904-euler-polyhedra.mp4` | 11.6s | `contents/vi/chapter09/_posts/2025-01-10-09_04_Euler_Characteristic.md` |
+| `topo_0905_four_color_map.py` | `FourColorMap` | `public/videos/reels/topo-0905-four-color-map.mp4` | 8.8s | `contents/vi/chapter09/_posts/2025-01-10-09_05_Four_Color_Theorem.md` |
+| `topo_0907_physics_ssh_winding.py` | `PhysicsSshWinding` | `public/videos/reels/topo-0907-physics-ssh-winding.mp4` | 12.0s | `contents/vi/chapter09/_posts/2025-01-10-09_07_Physics_Topology.md` |
+| `topo_0908_poincare_ricci_flow.py` | `PoincareRicciFlow` | `public/videos/reels/topo-0908-poincare-ricci-flow.mp4` | 12.7s | `contents/vi/chapter09/_posts/2025-01-10-09_08_Poincare_Conjecture.md` |
+| `topo_0909_geometry_vs_topology.py` | `GeometryVsTopology` | `public/videos/reels/topo-0909-geometry-vs-topology.mp4` | 12.2s | `contents/vi/chapter09/_posts/2025-01-10-09_09_Geometry_vs_Topology.md` |
+| `topo_0910_three_layers_torus.py` | `ThreeLayersTorus` | `public/videos/reels/topo-0910-three-layers-torus.mp4` | 11.8s | `contents/vi/chapter09/_posts/2025-01-10-09_10_Terminology_Glossary.md` |
+| `topo_0990_euler_curve_ecc.py` | `EulerCurveEcc` | `public/videos/reels/topo-0990-euler-curve-ecc.mp4` | 12.6s | `contents/vi/chapter09/_posts/2026-09-16-09_90_Recent_Advances.md` |

@@ -46,6 +46,12 @@ Trong bài học này, chúng ta sẽ tìm hiểu pha tô-pô của vật chất
 
 ## 🧮 Ví dụ tính tay làm từng bước: Số quấn tô-pô trong mô hình SSH 1 chiều
 
+### Video ngắn: Số Quấn Tô-pô Trong Mô Hình SSH 1D (W = 0 vs W = 1)
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0907-physics-ssh-winding.mp4"></video>
+
+Video dài khoảng 12 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): dịch chuyển vòng tròn Hamiltonian qua gốc O khi |w| vượt |v| để thấy sự chuyển pha từ cách điện thường (W=0) sang cách điện tô-pô (W=1).
+
 Mô hình **Su–Schrieffer–Heeger (SSH)** là mô hình đơn giản nhất thế giới minh họa **chất cách điện tô-pô**: một chuỗi nguyên tử 1D có hai hằng số nhảy electron xen kẽ $$v > 0$$ (trong ô đơn vị) và $$w > 0$$ (giữa hai ô kề nhau).
 
 Trong không gian động lượng $$k \in [-\pi, \pi]$$ (hai đầu $$-\pi$$ và $$+\pi$$ dán lại thành đường tròn $$S^1$$!), ma trận Hamiltonian $$2\times 2$$ có dạng:

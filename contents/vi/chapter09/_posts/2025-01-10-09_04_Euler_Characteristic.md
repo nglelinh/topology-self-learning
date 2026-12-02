@@ -147,6 +147,12 @@ $$
 
 ### Định lý Euler cho đa diện lồi
 
+#### Video ngắn: Đặc Trưng Euler V - E + F = 2 Trên Khối Lập Phương 3D
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0904-euler-polyhedra.mp4"></video>
+
+Video dài khoảng 12 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): xoay khối lập phương 3D với 8 đỉnh, 12 cạnh, 6 mặt kiểm chứng bất biến V - E + F = 2.
+
 **Định lý Euler (1750):** Đối với mọi khối đa diện lồi (convex polyhedron), ta luôn có:
 
 $$
