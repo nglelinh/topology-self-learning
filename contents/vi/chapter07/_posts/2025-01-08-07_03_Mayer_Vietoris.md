@@ -42,6 +42,12 @@ Trong bài học này, ta sẽ ôn lại khái niệm dãy khớp, phát biểu 
   - $$0 \to A \xrightarrow{f} B \xrightarrow{g} C \to 0$$ khớp (dãy khớp ngắn) $$\iff f$$ đơn ánh, $$g$$ toàn ánh và $$C \cong B/f(A)$$!
 
 ### 2. Dãy khớp dài Mayer–Vietoris (Phiên bản Đồng điều của Nguyên lý Bù–Trừ)
+
+#### Video ngắn: Dãy Khớp Dài Mayer–Vietoris Tính H₂(S²) ≅ H₁(S¹) ≅ ℤ
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0703-mayer-vietoris.mp4"></video>
+
+Video dài khoảng 10 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): tách S² = U ∪ V giao nhau ở vành xích đạo S¹ để thấy đồng cấu nối ∂ biến lỗ 2D thành chu trình 1D.
 - **Bản chất:** Khi $$X = \operatorname{int}(A) \cup \operatorname{int}(B)$$, ta muốn đếm số lỗ của $$A \cup B$$ bằng cách cộng lỗ của $$A$$ với lỗ của $$B$$ rồi trừ phần bị đếm lặp trong $$A \cap B$$ — cộng thêm hiệu ứng tinh tế: **hai đường mở hở trong $$A$$ và $$B$$ nối chung biên trong $$A \cap B$$ có thể khép lại thành một lỗ MỚI ở bậc cao hơn** (chính là ánh xạ biên nối $$\partial_*: H_n(X) \to H_{n-1}(A \cap B)$$!):
   $$
   \cdots \to H_n(A \cap B) \xrightarrow{\Phi} H_n(A) \oplus H_n(B) \xrightarrow{\Psi} H_n(X) \xrightarrow{\partial_*} H_{n-1}(A \cap B) \to \cdots

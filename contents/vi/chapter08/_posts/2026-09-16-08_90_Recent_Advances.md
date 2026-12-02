@@ -55,6 +55,12 @@ Một mạng nơ-ron đồ thị (GNN) chỉ trao đổi thông tin dọc theo c
 
 ## 🧮 Ví dụ tính tay làm từng bước: Hodge Laplacian $$L_1$$ phân biệt Tam giác rỗng vs. Tam giác đặc
 
+### Video ngắn: Hodge Laplacian L₁ Phân Biệt Tam Giác Rỗng Và Mặt Đặc
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0890-hodge-laplacian.mp4"></video>
+
+Video dài khoảng 12 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): dòng xoáy điều hòa ứng với λ = 0 trên tam giác rỗng biến mất ngay khi lấp đầy mặt 2-đơn hình.
+
 Xét 3 đỉnh $$v_1, v_2, v_3$$ và 3 cạnh có hướng $$e_1 = [v_1, v_2],\; e_2 = [v_2, v_3],\; e_3 = [v_3, v_1]$$. Ma trận biên $$B_1$$ (cỡ $$3\times 3$$, hàng là đỉnh, cột là cạnh) là:
 $$
 B_1 = \begin{pmatrix} -1 & 0 & 1 \\ 1 & -1 & 0 \\ 0 & 1 & -1 \end{pmatrix}.

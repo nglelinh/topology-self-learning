@@ -68,6 +68,12 @@ $$
 - Trên $$S^2$$ ($$n=2$$ chẵn): $$\deg(a) = (-1)^3 = -1$$ (không thể biến dạng liên tục phép đối tâm thành đồng nhất!).
 
 ### 2. Chứng minh Định lý Quả bóng có lông cho $$S^{2k}$$ bằng tay
+
+#### Video ngắn: Định Lý Quả Bóng Có Lông & Bậc deg(-id) Trên S²
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0702-hairy-ball-degree.mp4"></video>
+
+Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): chải mượt trường vectơ trên S¹ (χ = 0) đối chiếu với điểm xoáy bắt buộc trên S² (χ = 2).
 Giả sử tồn tại một trường vectơ tiếp tuyến liên tục $$v(x) \neq 0$$ tại mọi $$x \in S^n$$ (vuông góc với $$x$$). Chuẩn hóa $$u(x) = v(x)/\|v(x)\|$$ (nên $$\|u(x)\|=1$$ và $$x \cdot u(x) = 0$$). Xét đường đi cung tròn đẩy mỗi điểm $$x$$ dọc theo $$u(x)$$ tới đúng điểm đối tâm $$-x$$:
 $$
 H(x, t) = \cos(\pi t)\,x + \sin(\pi t)\,u(x), \qquad t \in [0, 1].

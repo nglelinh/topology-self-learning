@@ -46,6 +46,12 @@ Trong bài học này, ta sẽ lần lượt tìm hiểu đơn hình chuẩn $$\
 ## 🗺️ Kiến thức cần nhớ: Đồng điều Kỳ dị là gì và tại sao nó là "bất biến tô-pô tự động"?
 
 ### 1. Từ "Cắt không gian" sang "Dò không gian bằng ánh xạ liên tục"
+
+#### Video ngắn: Đồng Điều Kỳ Dị — Dò Không Gian Bằng Ánh Xạ σ: Δ² → X
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0701-singular-homology.mp4"></video>
+
+Video dài khoảng 10 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): ánh xạ liên tục đơn hình chuẩn Δ² lên mặt cầu để định nghĩa đồng điều bất biến đồng luân.
 - **Bản chất:** Một **$$n$$-đơn hình kỳ dị** trong $$X$$ đơn giản là một ánh xạ liên tục bất kỳ $$\sigma: \Delta^n \to X$$ (có thể bóp méo, gấp nếp, thậm chí co cả tam giác về 1 điểm — vì thế mới gọi là *kỳ dị*!).
 - **Tự động là bất biến tô-pô:** Vì định nghĩa chỉ dùng ánh xạ liên tục mà không hề nhắc tới phép tam giác hóa nào, mọi ánh xạ liên tục $$f: X \to Y$$ lập tức đẩy đơn hình $$\sigma$$ thành $$f \circ \sigma$$, cảm sinh đồng cấu $$f_*: H_n(X) \to H_n(Y)$$!
 

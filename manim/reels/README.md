@@ -43,3 +43,17 @@ Bộ video dọc 9:16 (`1080×1920`, 30fps) dựng bằng engine `topo_studio.py
 | `topo_0604_van_kampen.py` | `VanKampen` | `public/videos/reels/topo-0604-van-kampen.mp4` | 11.4s | `contents/vi/chapter06/_posts/2025-01-07-06_04_Van_Kampen_Theorem.md` |
 | `topo_0605_hawaiian_earring.py` | `HawaiianEarring` | `public/videos/reels/topo-0605-hawaiian-earring.mp4` | 11.3s | `contents/vi/chapter06/_posts/2026-11-26-06_05_Wild_Topology_Bestiary.md` |
 | `topo_0690_loss_sublevel_pi0.py` | `LossSublevelPi0` | `public/videos/reels/topo-0690-loss-sublevel-pi0.mp4` | 14.3s | `contents/vi/chapter06/_posts/2026-09-16-06_90_Recent_Advances.md` |
+| `topo_0700_simplicial_homology.py` | `SimplicialHomology` | `public/videos/reels/topo-0700-simplicial-homology.mp4` | 12.6s | `contents/vi/chapter07/_posts/2025-01-08-07_00_Simplicial_Homology.md` |
+| `topo_0701_singular_homology.py` | `SingularHomology` | `public/videos/reels/topo-0701-singular-homology.mp4` | 9.8s | `contents/vi/chapter07/_posts/2025-01-08-07_01_Singular_Homology.md` |
+| `topo_0702_hairy_ball_degree.py` | `HairyBallDegree` | `public/videos/reels/topo-0702-hairy-ball-degree.mp4` | 12.5s | `contents/vi/chapter07/_posts/2025-01-08-07_02_Homology_Computations.md` |
+| `topo_0703_mayer_vietoris.py` | `MayerVietoris` | `public/videos/reels/topo-0703-mayer-vietoris.mp4` | 9.8s | `contents/vi/chapter07/_posts/2025-01-08-07_03_Mayer_Vietoris.md` |
+| `topo_0704_cohomology_cup_product.py` | `CohomologyCupProduct` | `public/videos/reels/topo-0704-cohomology-cup-product.mp4` | 8.8s | `contents/vi/chapter07/_posts/2025-01-08-07_04_Cohomology_Introduction.md` |
+| `topo_0705_sperner_distributed.py` | `SpernerDistributed` | `public/videos/reels/topo-0705-sperner-distributed.mp4` | 9.9s | `contents/vi/chapter07/_posts/2026-11-26-07_05_Combinatorial_Topology_Distributed_Computing.md` |
+| `topo_0790_persistence_diagram.py` | `PersistenceDiagram` | `public/videos/reels/topo-0790-persistence-diagram.mp4` | 9.6s | `contents/vi/chapter07/_posts/2026-09-16-07_90_Recent_Advances.md` |
+| `topo_0800_hopf_fibration.py` | `HopfFibration` | `public/videos/reels/topo-0800-hopf-fibration.mp4` | 12.6s | `contents/vi/chapter08/_posts/2025-01-09-08_00_Higher_Homotopy_Groups.md` |
+| `topo_0801_fiber_bundles_mobius.py` | `FiberBundlesMobius` | `public/videos/reels/topo-0801-fiber-bundles-mobius.mp4` | 12.3s | `contents/vi/chapter08/_posts/2025-01-09-08_01_Fiber_Bundles.md` |
+| `topo_0802_morse_theory_torus.py` | `MorseTheoryTorus` | `public/videos/reels/topo-0802-morse-theory-torus.mp4` | 15.0s | `contents/vi/chapter08/_posts/2025-01-09-08_02_Morse_Theory.md` |
+| `topo_0803_manifold_atlas.py` | `ManifoldAtlas` | `public/videos/reels/topo-0803-manifold-atlas.mp4` | 9.6s | `contents/vi/chapter08/_posts/2025-01-09-08_03_Topological_Manifolds.md` |
+| `topo_0805_spectral_sequences.py` | `SpectralSequences` | `public/videos/reels/topo-0805-spectral-sequences.mp4` | 10.2s | `contents/vi/chapter08/_posts/2026-11-26-08_05_Spectral_Sequences.md` |
+| `topo_0806_spin_double_cover.py` | `SpinDoubleCover` | `public/videos/reels/topo-0806-spin-double-cover.mp4` | 12.8s | `contents/vi/chapter08/_posts/2026-11-26-08_06_Dirac_Operators_Index_Theorem.md` |
+| `topo_0890_hodge_laplacian.py` | `HodgeLaplacian` | `public/videos/reels/topo-0890-hodge-laplacian.mp4` | 12.1s | `contents/vi/chapter08/_posts/2026-09-16-08_90_Recent_Advances.md` |

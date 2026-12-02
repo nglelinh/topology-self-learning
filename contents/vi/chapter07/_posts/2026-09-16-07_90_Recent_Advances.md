@@ -43,6 +43,12 @@ Khi tham số $$\varepsilon$$ nhỏ, phức chỉ là tập các điểm rời n
 - **Lĩnh vực nghiên cứu:** Theo dõi cách ánh xạ bao hàm $$\iota: \mathrm{VR}_{\varepsilon_1} \hookrightarrow \mathrm{VR}_{\varepsilon_2}$$ cảm sinh đồng cấu giữa các nhóm đồng điều $$H_n(\mathrm{VR}_{\varepsilon_1}) \to H_n(\mathrm{VR}_{\varepsilon_2})$$.
 
 ### 2. Barcode & Biểu đồ bền vững (Persistence Diagram)
+
+#### Video ngắn: Biểu Đồ Bền Vững (Birth, Death) — Tách Tín Hiệu Khỏi Nhiễu
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0790-persistence-diagram.mp4"></video>
+
+Video dài khoảng 10 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): ánh xạ các thanh Barcode lên mặt phẳng (Birth, Death) để phân biệt tín hiệu bền vững xa đường chéo.
 - **Bản chất:** Mỗi lỗ (thành phần liên thông $$H_0$$, vòng khép kín $$H_1$$, khoang rỗng $$H_2$$) ra đời tại một ngưỡng $$\varepsilon_{\text{birth}}$$ và bị lấp kín tại ngưỡng $$\varepsilon_{\text{death}}$$. Tập các khoảng $$[\varepsilon_{\text{birth}}, \varepsilon_{\text{death}})$$ tạo thành **barcode**.
 - **Định lý Ổn định (Stability Theorem):** Nếu dữ liệu bị nhiễu nhẹ một lượng $$\eta$$, các điểm trên biểu đồ bền vững dịch chuyển không quá $$\eta$$ theo khoảng cách bottleneck — bảo chứng toán học khiến TDA chống nhiễu cực tốt!
 

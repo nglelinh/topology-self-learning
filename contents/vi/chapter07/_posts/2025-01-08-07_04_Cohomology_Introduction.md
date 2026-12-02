@@ -46,6 +46,12 @@ Nếu bạn tốt nghiệp đại học ngành toán, lý hoặc kỹ thuật, b
 - **Tính phản biến:** Một ánh xạ liên tục $$f: X \to Y$$ đẩy các mảnh hình học xuôi chiều ($$f_*: H_n(X) \to H_n(Y)$$), nhưng kéo ngược các hàm đo đạc theo chiều ngược lại ($$f^*: H^n(Y) \to H^n(X)$$).
 
 ### 2. Tích Cup & Cấu trúc Vành phân bậc $$H^*(X)$$
+
+#### Video ngắn: Tích Cup α ⌣ β Phân Biệt T² Với S¹ ∨ S¹ ∨ S²
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0704-cohomology-cup-product.mp4"></video>
+
+Video dài khoảng 9 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): hai vòng đối chu trình α, β trên hình xuyến T² cắt nhau tại 1 điểm tạo nên tích cup khác 0.
 - **Bản chất:** Giống như hai hàm số $$\alpha(x), \beta(x)$$ có thể nhân với nhau thành hàm $$(\alpha\cdot\beta)(x)$$, hai đối xích bậc $$p$$ và $$q$$ có thể nhân với nhau bằng **tích cup** $$\alpha \cup \beta$$ để tạo thành đối xích bậc $$p+q$$.
 - **Lĩnh vực nghiên cứu:** Biến hệ bất biến tô-pô từ những nhóm Abel rời rạc thành một **vành đại số phân bậc** $$H^*(X)$$, đủ sức phân biệt các không gian có nhóm đồng điều y hệt nhau và mã hóa cách các mặt con giao nhau bên trong đa tạp.
 

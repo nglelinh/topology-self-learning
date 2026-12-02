@@ -49,6 +49,12 @@ Trong bài học này, ta sẽ xây dựng đồng điều đơn hình theo trì
 - **Định luật cốt lõi ("Biên của một biên luôn bằng 0"):** $$\partial^2 = 0$$ bảo đảm mọi **biên** ($$B_n = \operatorname{im}\partial_{n+1}$$) đều tự động là một **chu trình** ($$Z_n = \ker\partial_n$$), tức $$B_n \subseteq Z_n$$!
 
 ### 3. Nhóm Đồng điều $$H_n(K) = Z_n / B_n$$ & Số Betti $$\beta_n$$
+
+#### Video ngắn: Đồng Điều Đơn Hình Hₙ = Zₙ / Bₙ Trên Tam Giác Rỗng vs Đặc
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0700-simplicial-homology.mp4"></video>
+
+Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): đối chiếu chu trình trên tam giác rỗng (β₁ = 1) với tam giác đặc được mặt 2-đơn hình lấp kín (β₁ = 0).
 - **Bản chất:** Một chu trình $$n$$ chiều (không có biên, như một vòng khép kín hay vỏ cầu rỗng) nhưng **không phải là biên của bất kỳ khối $$(n+1)$$ chiều nào** chính là một **lỗ $$n$$ chiều thực sự**! Thương $$H_n(K) = \ker\partial_n / \operatorname{im}\partial_{n+1}$$ đo chính xác số lượng (số Betti $$\beta_n$$) và độ xoắn của các lỗ đó!
 
 ---

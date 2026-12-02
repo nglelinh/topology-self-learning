@@ -32,6 +32,12 @@ description: "Tôpô Tổ hợp ứng dụng trong Tính toán Phân tán: Phứ
 
 ## 🧮 Ví dụ tính tay làm từng bước: Bổ đề Sperner chứng minh Không thể Đồng thuận 2 tiến trình
 
+### Video ngắn: Bổ Đề Sperner & Bất Khả Đồng Thuận Bất Đồng Bộ
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0705-sperner-distributed.mp4"></video>
+
+Video dài khoảng 10 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): tô màu Sperner luôn tạo ra số lẻ tam giác con đủ 3 màu, chặn đứng giao thức đồng thuận liên tục.
+
 Xét 2 tiến trình $$P_0$$ (màu đỏ) và $$P_1$$ (màu xanh) với đầu vào nhị phân $$\{0, 1\}$$:
 1. **Phức đầu vào $$I$$ và Phức đầu ra $$O$$:**
    - Phức đầu vào cho đồng thuận nhị phân gồm các khả năng đầu vào $$(0,0), (0,1), (1,0), (1,1)$$ — liên thông đường.

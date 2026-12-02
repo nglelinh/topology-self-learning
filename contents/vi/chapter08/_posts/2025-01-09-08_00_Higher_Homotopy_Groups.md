@@ -52,6 +52,12 @@ Trong bài học này, ta sẽ tìm hiểu định nghĩa và cấu trúc nhóm 
 ## 🧮 Ví dụ tính tay làm từng bước
 
 ### Ví dụ 1: Kiểm tra bằng tay Phân thớ Hopf $$h: S^3 \to S^2$$ và suy ra $$\pi_3(S^2) \cong \mathbb{Z}$$
+
+#### Video ngắn: Phân Thớ Hopf S³ → S² & Nguồn Gốc π₃(S²) ≅ ℤ
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0800-hopf-fibration.mp4"></video>
+
+Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): hai sợi tròn S¹ móc xích bậc 1 trong không gian 3D giải thích đồng luân bậc cao π₃(S²) ≅ ℤ.
 Xem mặt cầu 3 chiều là $$S^3 = \{(z_1, z_2) \in \mathbb{C}^2 : \lvert z_1\rvert^2 + \lvert z_2\rvert^2 = 1\}$$ và xét ánh xạ Hopf tường minh:
 $$
 h(z_1, z_2) = \Bigl(2\operatorname{Re}(z_1\bar{z}_2),\; 2\operatorname{Im}(z_1\bar{z}_2),\; \lvert z_1\rvert^2 - \lvert z_2\rvert^2\Bigr) \in \mathbb{R}^3.

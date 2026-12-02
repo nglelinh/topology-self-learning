@@ -36,6 +36,12 @@ Trong bài học này, ta sẽ tìm hiểu định nghĩa đa tạp tô-pô, b�
 - **Lĩnh vực nghiên cứu:** Phân loại mọi hình dáng có thể có của đa tạp ở từng số chiều $$n$$, đồng thời khảo sát sự tương tác giữa cấu trúc tô-pô (liên tục) và cấu trúc vi phân (khả vi trơn).
 
 ### 2. Tập bản đồ (Atlas) & Ánh xạ chuyển tiếp
+
+#### Video ngắn: Tập Bản Đồ Trơn Trên Đường Tròn S¹ & Hàm Chuyển Tiếp 1/u
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0803-manifold-atlas.mp4"></video>
+
+Video dài khoảng 10 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): phủ S¹ bằng hai bản đồ phép chiếu nổi φ_N, φ_S với ánh xạ chuyển tiếp trơn φ_S ∘ φ_N⁻¹(u) = 1/u.
 - **Bản chất:** Một **atlas** phủ toàn bộ đa tạp $$M$$ bằng các bản đồ $$(U_\alpha, \phi_\alpha)$$. Trên vùng giao $$U_\alpha \cap U_\beta$$, **ánh xạ chuyển tiếp** $$\phi_\beta \circ \phi_\alpha^{-1}$$ dịch tọa độ từ trang bản đồ này sang trang bản đồ kia.
 - **Tô-pô vs. Trơn:** Nếu các ánh xạ chuyển tiếp chỉ cần liên tục (đồng phôi), ta có **đa tạp tô-pô**. Nếu chúng khả vi vô hạn ($$C^\infty$$), ta có **đa tạp trơn** — nơi ta làm được giải tích, đạo hàm, phương trình vi phân và độ cong!
 

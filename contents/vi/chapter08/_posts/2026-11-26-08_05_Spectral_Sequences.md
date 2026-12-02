@@ -37,6 +37,12 @@ Theo Chương 10 của [*Algebraic Topology: A Comprehensive Introduction* (L. M
 
 ## 🧮 Ví dụ tính tay làm từng bước: Tính $$H^*(\Omega S^n; \mathbb{Z})$$ bằng Dãy phổ Leray–Serre
 
+### Video ngắn: Dãy Phổ E₂ → E₃ → E∞ & Các Vi Phân Nhảy Bậc d_r
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0805-spectral-sequences.mp4"></video>
+
+Video dài khoảng 10 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): các mũi tên vi phân d_r nhảy bậc (r, 1-r) khử dần các cặp hạng tử cho tới trang giới hạn E∞.
+
 Xét phân thớ đường đi (path-loop fibration) trên mặt cầu $$S^n$$ ($$n \ge 2$$):
 $$\Omega S^n \hookrightarrow PS^n \longrightarrow S^n,$$
 trong đó không gian đường $$PS^n$$ **khả rút** ($$H^k(PS^n) = 0$$ với mọi $$k > 0$$)!

@@ -33,6 +33,12 @@ description: "Cầu nối Tôpô – Hình học Vi phân – Giải tích: Đ�
 
 ## 🧮 Ví dụ tính tay làm từng bước: Phủ kép $$\operatorname{Spin}(2) \to SO(2)$$ trong $$\operatorname{Cliff}(\mathbb{R}^2)$$
 
+### Video ngắn: Phủ Kép Spin(2) → SO(2) — Bí Ẩn Vòng Xoay 720°
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0806-spin-double-cover.mp4"></video>
+
+Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): kim SO(2) quay đủ 360° nhưng kim Spin(2) mới đi nửa vòng 180°, phải quay 720° mới về vị trí cũ.
+
 Theo Mục 2.1 của [`DiracNotes.pdf`](https://people.math.harvard.edu/~dafr/DiracNotes.pdf), hãy kiểm tra trực tiếp phủ kép của $$SO(2)$$:
 1. **Cơ sở của $$\operatorname{Cliff}(\mathbb{R}^2)$$:** Với cơ sở trực chuẩn $$\{e_1, e_2\}$$, ta có $$e_1^2 = e_2^2 = -1$$ và $$e_1 e_2 = -e_2 e_1$$. Đặt $$J = e_1 e_2$$; khi đó:
    $$J^2 = e_1 e_2 e_1 e_2 = -e_1^2 e_2^2 = -(-1)(-1) = -1.$$
