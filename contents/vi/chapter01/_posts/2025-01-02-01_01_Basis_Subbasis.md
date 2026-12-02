@@ -28,6 +28,12 @@ Bài giảng này trang bị hai công cụ sinh tô-pô hiệu quả nhất: **
 
 ### 1. Cơ sở (Basis): hai điều kiện để một họ tập con "sinh" được tô-pô
 
+#### Video ngắn: Cơ Sở & Tiền Cơ Sở — So Sánh Đĩa Tròn Và Hình Vuông
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0101-basis-subbasis.mp4"></video>
+
+Video dài khoảng 16 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): giao 2 dải tiền cơ sở thành hình chữ nhật mở và lồng đĩa tròn – hình vuông để chứng minh hai cơ sở tương đương.
+
 Không phải họ tập con $$\mathcal{B}$$ nào cũng làm cơ sở được. Để họ mọi phép hợp của các phần tử trong $$\mathcal{B}$$ tự động thỏa mãn 3 tiên đề tô-pô, $$\mathcal{B}$$ cần đúng hai tính chất: (1) **phủ kín $$X$$** (mọi điểm $$x \in X$$ đều nằm trong ít nhất một $$B \in \mathcal{B}$$), và (2) **khép kín cục bộ dưới phép giao** (nếu $$x \in B_1 \cap B_2$$ thì luôn nhét được một viên gạch nhỏ hơn $$B_3 \in \mathcal{B}$$ sao cho $$x \in B_3 \subseteq B_1 \cap B_2$$).
 
 ### 2. Tiền cơ sở (Subbasis): sinh tô-pô theo quy trình 2 bước

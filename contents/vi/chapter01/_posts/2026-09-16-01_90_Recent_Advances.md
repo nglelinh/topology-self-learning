@@ -33,6 +33,12 @@ Một tô-pô trên $$X$$ mô tả cấu trúc lân cận mà không cần cố 
 
 ### 1. Phân cụm liên kết đơn (Single-Linkage) chính là $$H_0$$ bền vững
 
+#### Video ngắn: Phân Cụm Liên Kết Đơn = Homology Bền Vững H₀
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0190-tda-clustering-h0.mp4"></video>
+
+Video dài khoảng 17 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): theo dõi số thành phần liên thông β₀ giảm dần từ 5 → 2 → 1 khi tăng ngưỡng ε, làm nổi bật cấu trúc 2 cụm bền vững.
+
 Nếu ta nối cạnh giữa hai điểm dữ liệu bất kỳ cách nhau $$\le r$$ rồi cho $$r$$ tăng dần từ $$0 \to \infty$$, số thành phần liên thông giảm dần từ $$N$$ xuống $$1$$. Mỗi lần hai cụm nhập làm một, cụm "non hơn" kết thúc vòng đời. Tập hợp các khoảng sống $$[0, r_{\text{death}})$$ chính là **biểu đồ bền vững bậc 0** — giúp nhận ra số cụm tự nhiên mà không cần đoán trước $$K$$ như K-means!
 
 ### 2. Phân cụm theo mật độ (ToMATo) và tính ổn định trước nhiễu

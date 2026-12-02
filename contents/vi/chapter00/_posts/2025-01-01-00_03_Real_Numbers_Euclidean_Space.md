@@ -42,6 +42,12 @@ Mỗi mê-tric $$d$$ sinh ra một họ tập mở thông qua các hình cầu m
 
 ### Giải thích: Cầm tay so sánh 3 thước đo $$d_1, d_2, d_\infty$$ trên mặt phẳng $$\mathbb{R}^2$$
 
+#### Video ngắn: Ba Thước Đo d₁, d₂, d∞ Trên Mặt Phẳng ℝ²
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0003-metric-balls-norms.mp4"></video>
+
+Video dài khoảng 23 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): biến hình liên tục quả cầu đơn vị từ hình thoi d₁ sang hình tròn d₂ đến hình vuông d∞ và lồng nhau chứng minh chúng sinh cùng tô-pô.
+
 Xét gốc tọa độ $$O = (0, 0)$$ và điểm $$P = (0.6,\; 0.6) \in \mathbb{R}^2$$. Hãy tính khoảng cách từ $$O$$ tới $$P$$ theo 3 mê-tric kinh điển trên $$\mathbb{R}^2$$:
 
 1. **Tính cụ thể tại $$P = (0.6,\; 0.6)$$:**

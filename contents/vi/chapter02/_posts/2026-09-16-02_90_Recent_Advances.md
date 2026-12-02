@@ -37,6 +37,12 @@ Thay vì hỏi dữ liệu có liên thông tại một ngưỡng cố định h
 
 ### 2. Mode Connectivity & Linear Mode Connectivity (LMC)
 
+#### Video ngắn: Mode Connectivity Trong Cảnh Quan Hàm Mất Mát
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0290-mode-connectivity.mp4"></video>
+
+Video dài khoảng 17 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): so sánh đường thẳng nối w₁ → w₂ vướng đỉnh loss cao với đường cong thung lũng giữ loss thấp đều.
+
 Trong không gian tham số $$\mathbb{R}^P$$ của mạng nơ-ron, tập siêu mức dưới $$S_\varepsilon = \{w \in \mathbb{R}^P : L(w) \le \varepsilon\}$$ là một không gian con. **Mode Connectivity** nói rằng các nghiệm tối ưu nằm trong cùng một **thành phần liên thông đường** của $$S_\varepsilon$$. Thậm chí **Linear Mode Connectivity** (sau khi căn chỉnh đối xứng hoán vị nơ-ron, như thuật toán Git Re-Basin năm 2022–2023) cho thấy ngay cả *đoạn thẳng* nối hai mô hình cũng giữ nguyên mức mất mát thấp — mở đường cho kỹ thuật **trộn mô hình (model merging)**!
 
 ### 3. Tính compact đảm bảo định lý tồn tại và ổn định trong TDA

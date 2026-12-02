@@ -32,6 +32,12 @@ Phần lớn định lý tô-pô có dạng *"Nếu không gian $$X$$ có tính 
 
 ### 2. Lượng từ lồng nhau ($$\forall, \exists$$) và quy tắc phủ định cơ học
 
+#### Video ngắn: Thứ Tự Lượng Từ ∀x ∃y Khác Hoàn Toàn ∃y ∀x
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0002-logic-quantifiers.mp4"></video>
+
+Video dài khoảng 20 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): trực quan hóa trên lưới P(x, y) sự khác biệt giữa mỗi cột x tự chọn y riêng (∀x ∃y) và một hàng y duy nhất phủ mọi x (∃y ∀x).
+
 Định nghĩa không gian Hausdorff (*"$$\forall x \neq y,\; \exists U, V$$ mở sao cho $$x \in U, y \in V, U \cap V = \emptyset$$"*) hay tính compact (*"$$\forall$$ phủ mở, $$\exists$$ phủ con hữu hạn"*) đều là chuỗi lượng từ lồng nhau. Nắm vững quy tắc đổi $$\neg(\forall x, P(x)) \equiv \exists x, \neg P(x)$$ và $$\neg(\exists x, P(x)) \equiv \forall x, \neg P(x)$$ giúp bạn viết ra **chính xác điều kiện để tìm phản ví dụ** mà không bao giờ đoán mò.
 
 ### 3. Bốn công cụ chứng minh chủ lực

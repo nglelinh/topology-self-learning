@@ -32,6 +32,12 @@ Qua định luật De Morgan, mọi phát biểu về tập mở đều có "b�
 
 ### 2. Bốn vai trò của một điểm so với tập $$A$$
 
+#### Video ngắn: Phần Trong int(A), Biên ∂A Và Bao Đóng cl(A)
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0102-closure-interior-boundary.mp4"></video>
+
+Video dài khoảng 18 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): di chuyển điểm x cùng lân cận tròn U(x) qua phần trong, biên và phần ngoài của tập A.
+
 - **Điểm trong** ($$x \in \operatorname{int}(A)$$): có một lân cận mở quanh $$x$$ nằm trọn trong $$A$$.
 - **Điểm biên** ($$x \in \partial A$$): mọi lân cận mở quanh $$x$$ đều cắt cả $$A$$ lẫn $$X \setminus A$$.
 - **Điểm tụ** ($$x \in A'$$): mọi lân cận mở quanh $$x$$ đều chứa ít nhất một điểm của $$A$$ *khác $$x$$*.

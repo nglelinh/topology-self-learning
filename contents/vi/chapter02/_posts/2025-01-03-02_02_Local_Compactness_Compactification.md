@@ -35,6 +35,12 @@ Một không gian Hausdorff $$X$$ là **compact địa phương** nếu mọi đ
 
 ### 2. Compact hóa một điểm (Alexandroff): phép đóng gói "nhỏ nhất"
 
+#### Video ngắn: Compact Hóa Một Điểm ℝ ∪ {∞} ≅ S¹
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0202-one-point-compactification.mp4"></video>
+
+Video dài khoảng 17 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): phép chiếu nổi từ cực Bắc ∞ xuống đường thẳng thực ℝ cho thấy hai đầu ±∞ khép kín thành đường tròn compact S¹.
+
 Với mọi không gian Hausdorff compact địa phương nhưng không compact $$X$$, ta thêm đúng một điểm $$\infty \notin X$$ và quy ước các lân cận mở của $$\infty$$ chính là phần bù $$X^* \setminus K$$ của các tập compact $$K \subseteq X$$. Kết quả $$X^* = X \cup \{\infty\}$$ là không gian **compact và Hausdorff**, chứa $$X$$ như một tập con mở trù mật: $$\mathbb{R}^* \cong S^1$$, $$\mathbb{R}^2 \cup \{\infty\} \cong S^2$$, và tổng quát $$(\mathbb{R}^n)^* \cong S^n$$!
 
 ### 3. Compact hóa Stone–Čech $$\beta X$$: phép đóng gói "lớn nhất"

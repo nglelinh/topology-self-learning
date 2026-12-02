@@ -32,6 +32,12 @@ Khi xét tập con $$Y \subseteq X$$, ta định nghĩa tập mở trong $$Y$$ l
 
 ### 2. Tô-pô tích và Tính chất phổ dụng của các ánh xạ chiếu
 
+#### Video ngắn: Tô-pô Tích S¹ × S¹ = Mặt Xuyến T² Phát Sáng 3D
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0104-subspace-product-topology.mp4"></video>
+
+Video dài khoảng 15 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): hình dung không gian tích S¹ × S¹ như mặt xuyến T² với hai ánh xạ chiếu liên tục và mở.
+
 Với tích $$X \times Y$$, tô-pô tích được thiết kế vừa đủ mịn để hai ánh xạ chiếu $$\pi_1(x, y) = x$$ và $$\pi_2(x, y) = y$$ liên tục — và không mịn hơn một chút nào! Nhờ đó ta có **tính chất phổ dụng** cực kỳ tiện lợi: một ánh xạ $$f: Z \to X \times Y$$ (với $$f(z) = (f_1(z), f_2(z))$$) liên tục **khi và chỉ khi** từng hàm tọa độ $$f_1, f_2$$ đều liên tục.
 
 ### 3. Tích vô hạn: vì sao Tô-pô tích đánh bại Tô-pô hộp?

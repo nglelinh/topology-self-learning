@@ -34,6 +34,12 @@ Nếu cho phép gom mọi đối tượng tùy ý thành một tập hợp, ta l
 
 ### 2. Ánh xạ và sức mạnh đặc biệt của ảnh ngược $$f^{-1}$$
 
+#### Video ngắn: Vì Sao Tô-pô Dùng Ảnh Ngược f⁻¹ Thay Vì Ảnh Xuôi f?
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0000-set-theory-preimage.mp4"></video>
+
+Video dài khoảng 17 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): đối chiếu ảnh xuôi f(A ∩ B) ≠ f(A) ∩ f(B) bị mất thông tin với ảnh ngược f⁻¹ bảo toàn hoàn toàn phép giao và phép hợp.
+
 Trong giải tích, ta hay nhìn hàm số theo chiều thuận $$x \mapsto f(x)$$. Trong tô-pô, nhân vật chính lại là **ảnh ngược** $$f^{-1}(B) = \{x \in X : f(x) \in B\}$$ vì lý do cực kỳ sâu sắc: ảnh ngược **bảo toàn tuyệt đối** mọi phép toán tập hợp (hợp, giao, hiệu, phần bù), trong khi ảnh trực tiếp $$f(A)$$ lại thất bại ở phép giao và phần bù! Chính nhờ tính chất này mà định nghĩa ánh xạ liên tục trong tô-pô được phát biểu gọn gàng qua $$f^{-1}$$.
 
 ### 3. Quan hệ tương đương (phép dán không gian) và Lực lượng vô hạn

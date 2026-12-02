@@ -33,6 +33,12 @@ Chương 00 cho thấy mọi không gian tô-pô đều bắt đầu từ một 
 
 ### 1. Từ đám mây điểm rời rạc đến Phức đơn hình Vietoris–Rips
 
+#### Video ngắn: Phức Vietoris–Rips & Mã Vạch Bền Vững H₁
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0090-tda-vietoris-rips.mp4"></video>
+
+Video dài khoảng 17 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): tăng dần bán kính ε quanh đám mây điểm để thấy cạnh, tam giác hình thành và vòng H₁ xuất hiện rồi tắt trên mã vạch.
+
 Một tập hữu hạn các điểm rời rạc trong $$\mathbb{R}^d$$ chỉ có tô-pô rời rạc tầm thường (không có vòng, không có khoang rỗng). Để khôi phục hình dạng liên tục ẩn sau dữ liệu, TDA "thổi phồng" quanh mỗi điểm một hình cầu bán kính $$r/2$$ (tức nối cạnh giữa hai điểm bất kỳ có khoảng cách $$\le r$$, tô đầy tam giác khi 3 điểm đôi một cách nhau $$\le r$$) để tạo thành **phức đơn hình Vietoris–Rips** $$\operatorname{VR}(X, r)$$.
 
 ### 2. Homology bền vững (Persistent Homology) và Mã vạch (Barcode)

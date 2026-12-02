@@ -36,6 +36,12 @@ Tiên đề Lựa chọn khẳng định tích Đề-các của mọi họ tập
 
 ### 3. Bổ đề Zorn và nghệ thuật tìm "đối tượng cực đại"
 
+#### Video ngắn: Bổ Đề Zorn — Xích Tăng Dần Và Phần Tử Cực Đại
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0001-cartesian-products-zorn.mp4"></video>
+
+Video dài khoảng 15 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): minh họa biểu đồ Hasse của tập sắp thứ tự bộ phận, nơi các xích có chặn trên đều dẫn tới phần tử cực đại.
+
 Trong thực hành chứng minh, các nhà toán học hiếm khi dùng AC trực tiếp mà dùng dạng tương đương tiện lợi hơn là **Bổ đề Zorn**: *nếu trong một tập sắp thứ tự bộ phận (poset), mọi xích (tập con sắp thứ tự toàn phần) đều có chặn trên, thì tập đó có ít nhất một phần tử cực đại.* Nhờ Bổ đề Zorn, ta chứng minh gọn gàng sự tồn tại của cơ sở Hamel cho mọi không gian vector, i-đê-an cực đại trong đại số, và **siêu lọc (ultrafilter)** trong tô-pô.
 
 ---
