@@ -10,3 +10,7 @@ _site/
 # Python bytecode
 __pycache__/
 *.pyc
+
+# Manim reels (render output)
+manim/reels/media/
+manim/reels/_parts/
