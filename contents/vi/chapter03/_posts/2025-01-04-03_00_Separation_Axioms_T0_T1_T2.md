@@ -42,6 +42,12 @@ Bài giảng này khai mở ba nấc thang đầu tiên — **$$T_0$$ (Kolmogoro
 
 ### 2. $$T_2$$ (Hausdorff): hai "bong bóng mở" không chạm nhau
 
+#### Video ngắn: Không Gian Hausdorff (T₂) vs Đường Thẳng Hai Gốc
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0300-separation-axioms.mp4"></video>
+
+Video dài khoảng 15 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): minh họa hai lân cận mở tách rời trong không gian Hausdorff T₂ và phản ví dụ đường thẳng hai gốc (T₁ nhưng không T₂).
+
 Một không gian $$T_1$$ vẫn có thể rất kỳ dị (như đường thẳng có hai gốc tọa độ, hoặc tô-pô đồng hữu hạn). **Tiên đề Hausdorff ($$T_2$$)** đòi hỏi mạnh hơn hẳn: với mọi $$x \neq y$$, hai lân cận mở $$U \ni x$$ và $$V \ni y$$ phải **rời nhau hoàn toàn** ($$U \cap V = \emptyset$$).
 
 ### 3. Vì sao hầu hết hình học và giải tích đều giả thiết không gian là Hausdorff?

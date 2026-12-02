@@ -38,6 +38,12 @@ Trong bài học này, chúng ta sẽ tìm hiểu định nghĩa và các ví d�
 - **Lưu ý tô-pô quan trọng:** Tính đầy đủ là tính chất **metric**, KHÔNG phải bất biến tô-pô! (Khoảng mở $$(0, 1)$$ đồng phôi với $$\mathbb{R}$$, nhưng $$\mathbb{R}$$ đầy đủ còn $$(0, 1)$$ bị thủng hai đầu mút nên không đầy đủ!)
 
 ### 2. Nguyên lý Ánh xạ co Banach (Banach Fixed-Point Theorem)
+
+#### Video ngắn: Ánh Xạ Co Banach & Quỹ Đạo Hội Tụ Về Điểm Bất Động
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0401-banach-fixed-point.mp4"></video>
+
+Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): biểu đồ mạng nhện cho thấy quỹ đạo lặp xₙ₊₁ = T(xₙ) xoắn ốc hội tụ chắc chắn về điểm bất động duy nhất x*.
 - **Bản chất:** Nếu $$T: X \to X$$ co mọi khoảng cách lại theo tỉ lệ $$k < 1$$ ($$d(Tx, Ty) \le k\,d(x, y)$$) trên một không gian **đầy đủ**, thì lặp lại $$x_{n+1} = T(x_n)$$ tạo ra một dãy Cauchy — và tính đầy đủ bảo đảm tồn tại **duy nhất một điểm bất động $$x^* = T(x^*)$$**! Đây là động cơ đứng sau định lý tồn tại nghiệm phương trình vi phân Picard–Lindelöf và thuật toán giải hệ phương trình số.
 
 ### 3. Định lý Phạm trù Baire (Baire Category Theorem)

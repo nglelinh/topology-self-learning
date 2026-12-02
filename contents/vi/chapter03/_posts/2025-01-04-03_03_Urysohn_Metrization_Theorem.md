@@ -39,6 +39,12 @@ Ta nói $$(X, \tau)$$ **mê-tric hóa được** nếu tồn tại *ít nhất m
 
 ### 2. Chiến lược thiên tài của Urysohn: nhúng vào khối lập phương Hilbert $$[0, 1]^\omega$$
 
+#### Video ngắn: Phép Nhúng Vào Khối Lập Phương Hilbert [0, 1]^ω
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0303-urysohn-metrization.mp4"></video>
+
+Video dài khoảng 14 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): minh họa định lý mê-tric hóa Urysohn nhúng không gian T₃ + C₂ vào khối lập phương Hilbert để kéo ngược khoảng cách về X.
+
 Làm sao tự tạo ra một thước đo $$d(x, y)$$ từ hai bàn tay trắng? Urysohn không tự chế thước đo trực tiếp trên $$X$$, mà dùng giả thiết $$T_3 + C_2$$ (kéo theo chuẩn tắc $$T_4$$!) cùng **Bổ đề Urysohn** để dựng một họ đếm được các hàm liên tục $$f_1, f_2, f_3, \dots : X \to [0, 1]$$ tách điểm và tập đóng. Sau đó ông ghép chúng thành một ánh xạ nhúng:
 $$
 F: X \longrightarrow [0, 1]^\omega, \qquad F(x) = \bigl(f_1(x),\; f_2(x),\; f_3(x),\; \dots\bigr).

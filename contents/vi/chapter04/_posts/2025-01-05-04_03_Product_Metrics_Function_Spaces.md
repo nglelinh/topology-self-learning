@@ -47,6 +47,12 @@ Trong bài học này, chúng ta sẽ tìm hiểu cách xây dựng metric trên
 
 ## 🧮 Ví dụ tính tay làm từng bước: Vì sao $$f_n(x) = x^n$$ hội tụ từng điểm nhưng KHÔNG hội tụ đều?
 
+### Video ngắn: Hội Tụ Từng Điểm vs Hội Tụ Đều Với fₙ(x) = xⁿ
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0403-pointwise-vs-uniform.mp4"></video>
+
+Video dài khoảng 14 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): tăng dần n = 1 → 35 trên fₙ(x) = xⁿ để thấy giới hạn đứt gãy tại x = 1 với sai số sup không giảm.
+
 Xét dãy hàm liên tục $$f_n(x) = x^n$$ trên đoạn đóng $$[0, 1]$$:
 1. **Hội tụ từng điểm:**
    - Nếu $$0 \le x < 1$$: $$x^n \to 0$$ khi $$n \to \infty$$.

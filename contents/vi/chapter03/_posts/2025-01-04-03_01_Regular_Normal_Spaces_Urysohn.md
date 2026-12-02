@@ -41,6 +41,12 @@ $$
 
 ### 2. Bổ đề Urysohn: "điều kỳ diệu tạo hàm liên tục từ hư không"
 
+#### Video ngắn: Bổ Đề Urysohn — Tạo Hàm Liên Tục Từ Hai Tập Đóng
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0301-urysohn-lemma.mp4"></video>
+
+Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): trực quan hóa các vỏ mở lồng nhau theo tỉ lệ nhị phân tạo thành hàm liên tục chuyển tiếp từ 0 trên A lên 1 trên B.
+
 Trong một không gian $$T_4$$ bất kỳ, ta chưa hề có thước đo khoảng cách hay tọa độ — vậy mà Pavel Urysohn (1925) chứng minh được bằng phép xây dựng lồng tập mở theo các phân số nhị phân $$p/2^n$$ rằng: **$$X$$ chuẩn tắc $$\iff$$ mọi cặp tập đóng rời nhau $$A, B$$ đều tách được bởi một hàm liên tục $$f: X \to [0, 1]$$** ($$f\vert_A = 0, f\vert_B = 1$$)!
 
 ### 3. Định lý mở rộng Tietze: kéo dài hàm liên tục từ tập đóng ra toàn không gian

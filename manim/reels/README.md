@@ -23,3 +23,13 @@ Bộ video dọc 9:16 (`1080×1920`, 30fps) dựng bằng engine `topo_studio.py
 | `topo_0190_tda_clustering_h0.py` | `TdaClusteringH0` | `public/videos/reels/topo-0190-tda-clustering-h0.mp4` | 17.0s | `contents/vi/chapter01/_posts/2026-09-16-01_90_Recent_Advances.md` |
 | `topo_0202_one_point_compactification.py` | `OnePointCompactification` | `public/videos/reels/topo-0202-one-point-compactification.mp4` | 17.3s | `contents/vi/chapter02/_posts/2025-01-03-02_02_Local_Compactness_Compactification.md` |
 | `topo_0290_mode_connectivity.py` | `ModeConnectivity` | `public/videos/reels/topo-0290-mode-connectivity.mp4` | 16.8s | `contents/vi/chapter02/_posts/2026-09-16-02_90_Recent_Advances.md` |
+| `topo_0300_separation_axioms.py` | `SeparationAxioms` | `public/videos/reels/topo-0300-separation-axioms.mp4` | 14.6s | `contents/vi/chapter03/_posts/2025-01-04-03_00_Separation_Axioms_T0_T1_T2.md` |
+| `topo_0301_urysohn_lemma.py` | `UrysohnLemma` | `public/videos/reels/topo-0301-urysohn-lemma.mp4` | 13.2s | `contents/vi/chapter03/_posts/2025-01-04-03_01_Regular_Normal_Spaces_Urysohn.md` |
+| `topo_0302_countability_axioms.py` | `CountabilityAxioms` | `public/videos/reels/topo-0302-countability-axioms.mp4` | 16.0s | `contents/vi/chapter03/_posts/2025-01-04-03_02_Countability_Axioms.md` |
+| `topo_0303_urysohn_metrization.py` | `UrysohnMetrization` | `public/videos/reels/topo-0303-urysohn-metrization.mp4` | 13.9s | `contents/vi/chapter03/_posts/2025-01-04-03_03_Urysohn_Metrization_Theorem.md` |
+| `topo_0390_hausdorff_stability.py` | `HausdorffStability` | `public/videos/reels/topo-0390-hausdorff-stability.mp4` | 12.8s | `contents/vi/chapter03/_posts/2026-09-16-03_90_Recent_Advances.md` |
+| `topo_0400_metric_open_balls.py` | `MetricOpenBalls` | `public/videos/reels/topo-0400-metric-open-balls.mp4` | 11.4s | `contents/vi/chapter04/_posts/2025-01-05-04_00_Metric_Spaces_Fundamentals.md` |
+| `topo_0401_banach_fixed_point.py` | `BanachFixedPoint` | `public/videos/reels/topo-0401-banach-fixed-point.mp4` | 12.9s | `contents/vi/chapter04/_posts/2025-01-05-04_01_Completeness_Baire_Category.md` |
+| `topo_0402_uniform_continuity.py` | `UniformContinuity` | `public/videos/reels/topo-0402-uniform-continuity.mp4` | 13.0s | `contents/vi/chapter04/_posts/2025-01-05-04_02_Equivalent_Metrics_Uniform_Continuity.md` |
+| `topo_0403_pointwise_vs_uniform.py` | `PointwiseVsUniform` | `public/videos/reels/topo-0403-pointwise-vs-uniform.mp4` | 13.9s | `contents/vi/chapter04/_posts/2025-01-05-04_03_Product_Metrics_Function_Spaces.md` |
+| `topo_0490_gromov_hausdorff.py` | `GromovHausdorff` | `public/videos/reels/topo-0490-gromov-hausdorff.mp4` | 12.3s | `contents/vi/chapter04/_posts/2026-09-16-04_90_Recent_Advances.md` |

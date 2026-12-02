@@ -40,6 +40,12 @@ Không gian metric là nền tảng trực tiếp của giải tích thực (gi�
 - **Lĩnh vực nghiên cứu:** Không chỉ đo điểm trong $$\mathbb{R}^n$$, metric còn đo khoảng cách giữa hai **chuỗi DNA** (khoảng cách Hamming/Levenshtein), hai **hàm số** ($$L^2, L^\infty$$), hai **xác suất** (Wasserstein) hay hai **hình dạng** (Gromov–Hausdorff).
 
 ### 2. Quả cầu mở & Tô-pô sinh bởi Metric
+
+#### Video ngắn: Vì Sao Mọi Quả Cầu Mở B(x, R) Đều Là Tập Mở?
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0400-metric-open-balls.mp4"></video>
+
+Video dài khoảng 11 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): dùng bất đẳng thức tam giác đặt quả cầu con B(y, R - d(x, y)) lọt thỏm bên trong B(x, R) tại mọi điểm y.
 - **Bản chất:** Khi đã có thước đo $$d$$, ta lập tức định nghĩa **quả cầu mở** $$B_d(x, r) = \{y \in X : d(x, y) < r\}$$. Họ các hợp tùy ý của những quả cầu mở tạo thành **tô-pô metric** $$\tau_d$$ — tự động thỏa mãn tính chất tách rất đẹp (mọi không gian metric đều là Hausdorff, chuẩn tắc và đếm được thứ nhất!).
 
 ### 3. Giới hạn dãy & Sự khác biệt với Tô-pô tổng quát

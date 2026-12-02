@@ -35,6 +35,12 @@ Câu trả lời nằm ở bốn **tiên đề đếm được (countability axi
 
 ### 1. Đếm được thứ nhất ($$C_1$$): ranh giới để dãy số còn đủ sức đặc trưng tô-pô
 
+#### Video ngắn: Tiên Đề Đếm Được C₁ (Tại Điểm) vs C₂ (Toàn Không Gian)
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0302-countability-axioms.mp4"></video>
+
+Video dài khoảng 16 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): đối chiếu họ lân cận đồng tâm đếm được B(x, 1/n) tại một điểm (C₁) với cơ sở hữu tỉ phủ toàn không gian (C₂).
+
 Mọi không gian mê-tric đều đếm được thứ nhất vì quanh mỗi điểm $$x$$ có họ đếm được các hình cầu mở $$B(x, 1/n)$$ ($$n \in \mathbb{N}^*$$). Trong mọi không gian $$C_1$$, ta được phép dùng dãy như trong giải tích: $$x \in \operatorname{cl}(A) \iff$$ tồn tại dãy $$(x_n) \subset A$$ hội tụ về $$x$$, và $$f$$ liên tục $$\iff f$$ bảo toàn giới hạn dãy!
 
 ### 2. Đếm được thứ hai ($$C_2$$): điều kiện mạnh nhất kéo theo cả ba điều kiện còn lại

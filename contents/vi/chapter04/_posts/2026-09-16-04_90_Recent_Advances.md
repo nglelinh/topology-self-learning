@@ -42,6 +42,12 @@ Khoảng cách Hausdorff $$d_H(A,B)$$ đo xem mỗi điểm của $$A$$ gần t�
   $$
 
 ### 2. Khoảng cách Gromov–Hausdorff $$d_{GH}(X, Y)$$ (so sánh hai không gian ĐỘC LẬP)
+
+#### Video ngắn: Khoảng Cách Gromov–Hausdorff d_GH Giữa Hai Không Gian Độc Lập
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0490-gromov-hausdorff.mp4"></video>
+
+Video dài khoảng 12 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): nhúng đẳng cự và xoay khớp hai hình dạng X, Y trong cùng không gian Z để tìm khoảng cách Hausdorff nhỏ nhất.
 - **Bản chất:** Khi $$X$$ và $$Y$$ không nằm chung không gian (hai đám mây điểm, hai đa tạp trừu tượng), ta thử **mọi** phép nhúng đẳng cự $$\varphi: X \hookrightarrow Z,\; \psi: Y \hookrightarrow Z$$ vào một không gian metric chung $$Z$$ rồi lấy cận dưới của $$d_H(\varphi(X), \psi(Y))$$! Kết quả là $$d_{GH}(X, Y) = 0$$ khi và chỉ khi $$X$$ và $$Y$$ **đẳng cự** với nhau!
 
 ### 3. Khoảng cách Xen kẽ (Interleaving Distance $$d_I$$) trên Module Bền vững

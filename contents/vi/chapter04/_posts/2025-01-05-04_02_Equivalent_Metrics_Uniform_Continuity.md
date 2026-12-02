@@ -39,6 +39,12 @@ Trong bài học này, chúng ta sẽ khảo sát các tiêu chuẩn nhận bi�
 - **Tương đương tô-pô (Topologically equivalent):** Sinh cùng họ tập mở $$\tau_{d_1} = \tau_{d_2}$$ — bảo toàn hội tụ và liên tục, nhưng có thể **phá vỡ tính đầy đủ**!
 
 ### 2. Liên tục tại điểm vs. Liên tục Đều (Uniform Continuity)
+
+#### Video ngắn: Liên Tục Tại Điểm vs Liên Tục Đều Trên f(x) = x²
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0402-uniform-continuity.mp4"></video>
+
+Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): trượt hộp (δ, ε) dọc đồ thị f(x) = x² để thấy δ bị bóp nghẹt về 0 khi x lớn dần.
 - **Bản chất:** Ở tính liên tục thường, bán kính $$\delta$$ phụ thuộc vào cả $$\varepsilon$$ **lẫn vị trí điểm $$x$$** (nơi hàm dốc đứng, $$\delta$$ phải co nhỏ xíu!). Ở **liên tục đều**, chỉ cần **một $$\delta(\varepsilon)$$ duy nhất** dùng chung cho *toàn bộ* không gian $$X$$!
 
 ### 3. Định lý Heine–Cantor & Mở rộng Hàm Liên tục Đều

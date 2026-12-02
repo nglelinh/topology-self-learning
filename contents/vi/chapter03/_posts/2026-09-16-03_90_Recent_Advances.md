@@ -47,6 +47,12 @@ Tính liên tục chỉ nói *"nhiễu đủ nhỏ thì đầu ra đổi nhỏ"*
 
 ### Giải thích: Cầm tay tính khoảng cách Hausdorff $$d_H(A, B)$$ và thấy rõ độ nhạy với nhiễu
 
+#### Video ngắn: Khoảng Cách Hausdorff d_H Và Độ Nhạy Với Nhiễu Ngoại Lai
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0390-hausdorff-stability.mp4"></video>
+
+Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): cho thấy chỉ một điểm nhiễu ngoại lai cũng làm khoảng cách Hausdorff nhảy vọt, lý giải vai trò của khoảng cách Wasserstein trong TDA.
+
 Cho hai tập con compact khác rỗng $$A, B$$ của không gian mê-tric $$(X, d)$$, **khoảng cách Hausdorff** được định nghĩa là giá trị lớn hơn giữa hai khoảng cách có hướng:
 $$
 d_H(A, B) = \max\!\Bigl(\,\sup_{a \in A} d(a, B),\;\; \sup_{b \in B} d(b, A)\,\Bigr).
