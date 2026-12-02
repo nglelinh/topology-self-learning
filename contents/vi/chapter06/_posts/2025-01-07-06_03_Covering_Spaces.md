@@ -27,6 +27,14 @@ Trong bài học này, chúng ta xây dựng có hệ thống các nội dung ch
 
 Lý thuyết này là công cụ quan trọng để tính nhóm cơ bản, nghiên cứu mặt Riemann trong giải tích phức, và tạo ra sự tương đồng cấu trúc nổi tiếng với lý thuyết Galois trong đại số.
 
+### Video ngắn: Lò xo trên vòng tròn — phủ và nâng đường đi
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#10121a;" src="{{ site.baseurl }}/public/videos/reels/covering-helix-lifting_vi.mp4"></video>
+</div>
+
+*Video khoảng 2 phút 30 giây (không lời).* Phủ phổ dụng $$p: \mathbb{R} \to S^1,\ t \mapsto (\cos 2\pi t, \sin 2\pi t)$$ được vẽ thành một lò xo đứng trên vòng tròn, $$p$$ là phép chiếu thẳng xuống. Video cho thấy lân cận phủ đều (phía trên một cung $$U$$ là các mảnh rời nhau, mỗi mảnh đồng phôi với $$U$$), nâng đường đi (đi một vòng thì leo một tầng, hai vòng leo hai tầng, đi rồi quay lại thì về chỗ cũ), nâng đồng luân (biến dạng đường đi nhưng điểm cuối vẫn ở tầng 1, nên $$\pi_1(S^1) \cong \mathbb{Z}$$), phép biến đổi phủ (dịch lò xo lên một tầng) và phủ 3 lá $$z \mapsto z^3$$.
+
 ---
 
 ## 🗺️ Kiến thức cần nhớ: Lý thuyết Không gian Phủ là gì và nghiên cứu những gì?
