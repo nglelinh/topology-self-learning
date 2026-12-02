@@ -20,7 +20,7 @@ Hầu hết những không gian quan trọng nhất của vật lý và giải t
 
 Bài giảng này mở ra nghệ thuật "thuần hóa vô cực" trong tô-pô học qua ba khái niệm nối tiếp nhau: **không gian compact địa phương**, **compact hóa một điểm (Alexandroff)** — phép đóng gói gọn gàng nhất — và **compact hóa Stone–Čech**, phiên bản "lớn nhất và phổ dụng nhất" cho phép mở rộng mọi hàm liên tục bị chặn.
 
-![One-point compactification of R](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Compactification.svg/400px-Compactification.svg.png)  
+![One-point compactification of R]({{ site.baseurl }}/public/images/diagrams/compactification.png)  
 *Compact hóa một điểm của $$\mathbb{R}$$ thành $$S^1$$ - Nguồn minh họa khái niệm*
 
 **Mạch bài học:** Kiến thức cần nhớ (compact địa phương, compact hóa một điểm Alexandroff & compact hóa Stone–Čech) → Giải thích: cầm tay tính tọa độ phép chiếu nổi biến $$\mathbb{R} \cup \{\infty\}$$ thành đường tròn $$S^1$$ → Định nghĩa & Ví dụ kinh điển → Bài tập & Tóm tắt.
@@ -162,7 +162,7 @@ Không gian $$X^*$$ là một không gian **compact Hausdorff**, chứa $$X$$ nh
 
 - **Đường thẳng thực $$\mathbb{R}$$:** $$\mathbb{R}^* = \mathbb{R} \cup \{\infty\} \cong S^1$$ thông qua phép chiếu nổi (ánh xạ $$\infty$$ vào cực Bắc của đường tròn).
 
-![Stereographic projection](https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Stereoprojzero.svg/400px-Stereoprojzero.svg.png)  
+![Stereographic projection]({{ site.baseurl }}/public/images/diagrams/stereoprojzero.png)  
 *Phép chiếu nổi: $$\mathbb{R} \cup \{\infty\} \cong S^1$$ - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stereoprojzero.svg)*
 
 - **Không gian Euclid $$\mathbb{R}^n$$:** $$(\mathbb{R}^n)^* \cong S^n$$.

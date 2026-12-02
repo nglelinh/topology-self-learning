@@ -214,7 +214,7 @@ là ánh xạ liên tục. Bổ đề này cho phép ghép các ánh xạ liên 
 
 Ký hiệu $$X \cong Y$$ (hoặc $$X \simeq Y$$) nếu tồn tại phép đồng phôi giữa $$X$$ và $$Y$$. Phép đồng phôi đóng vai trò như đẳng cấu trong tô-pô: hai không gian đồng phôi có cùng hoàn toàn cấu trúc tập mở.
 
-![Homeomorphism examples](https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Homeomorphism-cont-bis.svg/400px-Homeomorphism-cont-bis.svg.png)  
+![Homeomorphism examples]({{ site.baseurl }}/public/images/diagrams/homeomorphism_cont_bis.png)  
 *Minh họa phép đồng phôi giữa các khoảng - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Homeomorphism-cont-bis.svg)*
 
 **Ví dụ 1: Phép co giãn tuyến tính**  

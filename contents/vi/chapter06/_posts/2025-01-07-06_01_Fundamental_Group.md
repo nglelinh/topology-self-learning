@@ -24,7 +24,7 @@ Từ khái niệm đồng luân đường ở bài học trước, chúng ta xâ
 
 Cách tiếp cận do Henri Poincaré khởi xướng năm 1895 chuyển câu hỏi hình học về không gian thành câu hỏi đại số về nhóm. Nhóm cơ bản có thể tính toán được cho nhiều lớp không gian, cho phép phân biệt các không gian không đồng phôi, chứng minh các định lý như định lý điểm bất động Brouwer và định lý đường cong Jordan, đồng thời mở đường cho lý thuyết không gian phủ, đồng điều và các nhóm đồng luân bậc cao.
 
-![Fundamental group visualization](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Fundamental_group.svg/500px-Fundamental_group.svg.png)  
+![Fundamental group visualization]({{ site.baseurl }}/public/images/diagrams/fundamental_group.png)  
 *Minh họa các vòng khép kín và cấu trúc nhóm cơ bản*
 
 Trong bài học này, chúng ta sẽ xây dựng tường minh $$\pi_1(X, x_0)$$, kiểm chứng các tiên đề nhóm với phép nối đường đi, phân tích một số ví dụ cơ bản ($$\mathbb{R}^n$$, $$S^1$$, $$S^n$$ với $$n \ge 2$$, $$T^2$$), chứng minh tính độc lập (sai khác đẳng cấu) đối với điểm cơ sở trên không gian liên thông đường, đồng thời thiết lập tính hàm tử (functoriality) và tính bất biến đồng luân của $$\pi_1$$.
@@ -117,7 +117,7 @@ $$
 
 Hai vòng $$\gamma, \delta \in \Omega(X, x_0)$$ được gọi là **đồng luân đường** ($$\gamma \simeq_p \delta$$) nếu tồn tại ánh xạ liên tục $$F: [0,1] \times [0,1] \to X$$ sao cho $$F(s,0) = \gamma(s)$$, $$F(s,1) = \delta(s)$$ và $$F(0,t) = F(1,t) = x_0$$ với mọi $$s, t \in [0,1]$$.
 
-![Path homotopy loops](https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Homotopy_of_loops.svg/400px-Homotopy_of_loops.svg.png)  
+![Path homotopy loops]({{ site.baseurl }}/public/images/diagrams/homotopy_of_loops.png)  
 *Đồng luân đường giữa hai vòng khép kín – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Homotopy_of_loops.svg)*
 
 Ký hiệu $$[\gamma]$$ là lớp đồng luân đường của $$\gamma$$. Tập thương:
@@ -220,7 +220,7 @@ Các lớp đồng luân của vòng trên $$S^1$$ được phân loại duy nh�
 
 **Ý tưởng chứng minh:** Dùng ánh xạ phủ $$p: \mathbb{R} \to S^1$$, $$p(t) = e^{2\pi it}$$. Mỗi vòng $$\gamma$$ tại $$1 \in S^1$$ được nâng duy nhất lên một đường đi $$\tilde{\gamma}: [0,1] \to \mathbb{R}$$ xuất phát tại $$\tilde{\gamma}(0) = 0$$; điểm cuối $$\tilde{\gamma}(1) \in \mathbb{Z}$$ chỉ phụ thuộc vào lớp $$[\gamma]$$ và cảm sinh đẳng cấu nhóm $$\pi_1(S^1, 1) \to \mathbb{Z}$$. Phần tử sinh của nhóm là lớp của vòng $$\gamma_1(t) = e^{2\pi it}$$.
 
-![S1 fundamental group](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Winding_number.svg/400px-Winding_number.svg.png)  
+![S1 fundamental group]({{ site.baseurl }}/public/images/diagrams/winding_number.png)  
 *Minh họa chỉ số vòng quanh đường tròn – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Winding_number.svg)*
 
 ---

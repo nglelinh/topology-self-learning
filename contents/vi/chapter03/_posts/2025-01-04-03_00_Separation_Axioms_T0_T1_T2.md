@@ -24,7 +24,7 @@ $$
 T_4 \subset T_{3.5} \subset T_3 \subset T_2 \subset T_1 \subset T_0
 $$
 
-![Separation axioms hierarchy](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Separation_axioms.svg/500px-Separation_axioms.svg.png)  
+![Separation axioms hierarchy]({{ site.baseurl }}/public/images/diagrams/separation_axioms.png)  
 *Hệ phân tầng các tiên đề tách - Nguồn minh họa khái niệm*
 
 Bài giảng này khai mở ba nấc thang đầu tiên — **$$T_0$$ (Kolmogorov)**, **$$T_1$$ (Fréchet)** và đặc biệt là **$$T_2$$ (Hausdorff)**, điều kiện vàng bảo đảm giới hạn là duy nhất và mọi tập con compact đều đóng.
@@ -87,7 +87,7 @@ Xét hai điểm phân biệt $$x$$ và $$y$$:
 - **$$T_1$$ (Fréchet):** $$x$$ có lân cận mở không chứa $$y$$, **và** $$y$$ có lân cận mở không chứa $$x$$ (phân biệt đối xứng, nhưng hai lân cận vẫn có thể giao nhau).
 - **$$T_2$$ (Hausdorff):** $$x$$ và $$y$$ có hai lân cận mở **hoàn toàn rời nhau**.
 
-![T0 T1 T2 illustration](https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/T0-T2_spaces.svg/600px-T0-T2_spaces.svg.png)  
+![T0 T1 T2 illustration]({{ site.baseurl }}/public/images/diagrams/t0_t2_spaces.png)  
 *Minh họa các không gian $$T_0$$, $$T_1$$, $$T_2$$ - Nguồn minh họa khái niệm*
 
 ---
@@ -158,7 +158,7 @@ $$
 $$
 </div>
 
-![Hausdorff property](https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Hausdorff_space.svg/400px-Hausdorff_space.svg.png)  
+![Hausdorff property]({{ site.baseurl }}/public/images/diagrams/hausdorff_space.png)  
 *Tính chất Hausdorff: hai lân cận mở rời nhau - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hausdorff_space.svg)*
 
 **Ví dụ 1: Không gian mê-tric**

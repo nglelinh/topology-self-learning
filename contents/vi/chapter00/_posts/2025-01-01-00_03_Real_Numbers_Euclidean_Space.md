@@ -175,7 +175,7 @@ Một **mê-tric** (*metric*) trên tập $$X$$ là ánh xạ $$d: X \times X \t
 
 **Trực giác:** Giá trị $$d(x, y)$$ đóng vai trò khoảng cách giữa hai điểm $$x$$ và $$y$$.
 
-![Triangle inequality visualization](https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Triangle_inequality.svg/400px-Triangle_inequality.svg.png)  
+![Triangle inequality visualization]({{ site.baseurl }}/public/images/diagrams/triangle_inequality.png)  
 *Bất đẳng thức tam giác - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Triangle_inequality.svg)*
 
 **Các ví dụ quan trọng:**
@@ -206,7 +206,7 @@ $$
 d(x, y) = \begin{cases} 0 & \text{if } x = y \\ 1 & \text{if } x \neq y \end{cases}
 $$
 
-![Different metrics on R2](https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Manhattan_distance.svg/400px-Manhattan_distance.svg.png)  
+![Different metrics on R2]({{ site.baseurl }}/public/images/diagrams/manhattan_distance.png)  
 *So sánh khoảng cách Euclid và khoảng cách Manhattan - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Manhattan_distance.svg)*
 
 ---
@@ -233,7 +233,7 @@ $$
 
 **Trực giác:** Xung quanh mỗi điểm thuộc $$U$$ đều có một vùng lân cận nhỏ nằm trọn bên trong $$U$$.
 
-![Open set visualization](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Open_set_-_example.svg/400px-Open_set_-_example.svg.png)  
+![Open set visualization]({{ site.baseurl }}/public/images/diagrams/open_set_example.png)  
 *Tập mở trong mặt phẳng - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Open_set_-_example.svg)*
 
 **Ví dụ trong $$\mathbb{R}$$:** Khoảng mở $$(a, b)$$ là tập mở; đoạn đóng $$[a, b]$$ không mở (vì không có khoảng mở nào chứa đầu mút $$a$$ mà nằm trọn trong $$[a, b]$$); toàn bộ $$\mathbb{R}$$ là tập mở; và tập rỗng $$\emptyset$$ cũng là tập mở (theo chân lý rỗng).
@@ -279,7 +279,7 @@ $$
 
 **Ví dụ trong $$\mathbb{R}^2$$:** Một hình chữ nhật mở có dạng $$(1, 3) \times (2, 5) = \{(x, y) : 1 < x < 3, \; 2 < y < 5\}$$.
 
-![Open rectangle in R2](https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Open_rectangle.svg/300px-Open_rectangle.svg.png)  
+![Open rectangle in R2]({{ site.baseurl }}/public/images/diagrams/open_rectangle.png)  
 *Hình chữ nhật mở làm phần tử cơ sở - Nguồn: Minh họa khái niệm*
 
 **Các tính chất tô-pô quan trọng của $$\mathbb{R}^n$$:**

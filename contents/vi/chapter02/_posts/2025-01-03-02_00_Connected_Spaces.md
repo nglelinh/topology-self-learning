@@ -20,7 +20,7 @@ Bạn có thể kéo giãn một đoạn dây thun $$[0, 1]$$ thành dài gấp 
 
 Điều bất ngờ là chỉ từ định nghĩa *"không thể tách $$X$$ thành hai tập mở rời nhau khác rỗng"*, ta không chỉ chứng minh được **Định lý Giá trị Trung gian** nổi tiếng của giải tích trong vài dòng, mà còn phân biệt được một cách dễ dàng những hình dạng tưởng chừng rất giống nhau — như đoạn thẳng $$[0, 1]$$, đường tròn $$S^1$$ và chữ số 8!
 
-![Connected vs Disconnected](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Connected_and_disconnected_spaces.svg/500px-Connected_and_disconnected_spaces.svg.png)  
+![Connected vs Disconnected]({{ site.baseurl }}/public/images/diagrams/connected_and_disconnected_spaces.png)  
 *Không gian liên thông (trái) và không liên thông (phải) - Nguồn minh họa khái niệm*
 
 **Mạch bài học:** Kiến thức cần nhớ (liên thông qua tập vừa đóng vừa mở, liên thông đường vs. liên thông thường & bất biến "bỏ 1 điểm") → Giải thích: cầm tay chứng minh đoạn $$[0, 1]$$ không đồng phôi với đường tròn $$S^1$$ bằng kỹ thuật bỏ 1 điểm → Trực giác & Định nghĩa hình thức → Định lý Giá trị Trung gian & Thành phần liên thông → Bài tập & Tóm tắt.
@@ -183,7 +183,7 @@ Giả sử phản chứng $$f(X)$$ có phép phân ly $$\{U, V\}$$ (mở trong $
 Cho $$\{A_\alpha\}_{\alpha \in I}$$ là một họ các không gian con liên thông của $$X$$. Nếu $$\bigcap_{\alpha \in I} A_\alpha \neq \emptyset$$, thì hợp $$\bigcup_{\alpha \in I} A_\alpha$$ là không gian liên thông.
 </div>
 
-![Union of connected spaces](https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Connected_union.svg/400px-Connected_union.svg.png)  
+![Union of connected spaces]({{ site.baseurl }}/public/images/diagrams/connected_union.png)  
 *Hợp của các tập liên thông có điểm chung - Nguồn minh họa khái niệm*
 
 <div class="textbook-proof textbook-proof-marked" markdown="1">
@@ -251,7 +251,7 @@ $$
 Vì $$X$$ liên thông và $$f$$ liên tục nên $$f(X) \subseteq \mathbb{R}$$ là một tập liên thông, do đó là một khoảng. Vì $$f(x), f(y) \in f(X)$$, toàn bộ khoảng $$(f(x), f(y))$$ phải nằm trong $$f(X)$$, suy ra với mọi $$r \in (f(x), f(y))$$ tồn tại $$z \in X$$ sao cho $$f(z) = r$$. ∎
 </div>
 
-![Intermediate Value Theorem](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Intermediate_value_theorem.svg/400px-Intermediate_value_theorem.svg.png)  
+![Intermediate Value Theorem]({{ site.baseurl }}/public/images/diagrams/intermediate_value_theorem.png)  
 *Minh họa Định lý Giá trị Trung gian - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Intermediate_value_theorem.svg)*
 
 **Ví dụ áp dụng:** Phương trình $$f(x) = x^3 - x + 1 = 0$$ có nghiệm trong $$(-2, 0)$$ vì $$f$$ liên tục trên $$[-2, 0]$$, $$f(-2) = -5 < 0$$ và $$f(0) = 1 > 0$$.
@@ -274,7 +274,7 @@ $$
 Không gian $$X$$ là **liên thông đường** nếu giữa hai điểm bất kỳ $$x, y \in X$$ luôn tồn tại một đường đi nối $$x$$ với $$y$$.
 </div>
 
-![Path connected space](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Path-connectedness.svg/400px-Path-connectedness.svg.png)  
+![Path connected space]({{ site.baseurl }}/public/images/diagrams/path_connectedness.png)  
 *Không gian liên thông đường - Nguồn minh họa khái niệm*
 
 **Ví dụ:** $$\mathbb{R}^n$$ liên thông đường qua đoạn thẳng $$\gamma(t) = (1 - t)x + ty$$; đường tròn $$S^1$$ liên thông đường qua các cung tròn; còn $$[0, 1] \cup [2, 3]$$ không liên thông đường.
@@ -299,7 +299,7 @@ $$
 
 Đặt $$S = \{(x, \sin(1/x)) : 0 < x \le 1\}$$. Khi đó $$S$$ liên thông (là ảnh liên tục của $$(0, 1]$$) và $$S \subseteq A \subseteq \text{cl}(S)$$, nên $$A$$ **liên thông**. Tuy nhiên, $$A$$ **không liên thông đường** vì không có đường đi liên tục nào nối $$(0, 0)$$ với một điểm thuộc $$S$$.
 
-![Topologist's sine curve](https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Topologist%27s_sine_curve.svg/400px-Topologist%27s_sine_curve.svg.png)  
+![Topologist's sine curve]({{ site.baseurl }}/public/images/diagrams/topologist_s_sine_curve.png)  
 *Đường cong sin của nhà tô-pô - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Topologist%27s_sine_curve.svg)*
 
 ---

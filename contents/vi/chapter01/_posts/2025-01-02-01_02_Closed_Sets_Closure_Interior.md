@@ -76,7 +76,7 @@ Hãy hình dung một vùng đất $$A$$ trên bản đồ. Mọi điểm trên 
 - **Phần ngoài (Exterior):** Các điểm nằm hoàn toàn bên ngoài $$A$$.
 - **Bao đóng (Closure):** Gồm toàn bộ $$A$$ cộng thêm các điểm biên của nó.
 
-![Interior, Boundary, Exterior](https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Interior_Boundary_Exterior.svg/500px-Interior_Boundary_Exterior.svg.png)  
+![Interior, Boundary, Exterior]({{ site.baseurl }}/public/images/diagrams/interior_boundary_exterior.png)  
 *Phần trong (xanh), Biên (đỏ), Phần ngoài (trắng) - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Interior_Boundary_Exterior.svg)*
 
 **Ví dụ cụ thể trong $$\mathbb{R}$$:** Xét nửa khoảng $$A = [0, 1)$$.
@@ -213,7 +213,7 @@ Nói bằng lời, mọi lân cận mở của $$x$$ đều chứa ít nhất m�
 1. Với $$A = (0, 1)$$, mọi điểm $$x \in [0, 1]$$ đều là điểm tụ của $$A$$ (kể cả $0$ và $1$, vì mọi khoảng mở quanh $0$ đều chứa điểm thuộc $$(0, 1)$$); các điểm ngoài $$[0, 1]$$ không phải điểm tụ.
 2. Với $$A = \{1/n : n \in \mathbb{N}\}$$, $0$ là điểm tụ duy nhất của $$A$$; mọi điểm $$1/n$$ đều không phải điểm tụ vì đều có khoảng mở đủ nhỏ chỉ chứa duy nhất điểm đó của $$A$$.
 
-![Limit points visualization](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Limit_point_illustration.svg/400px-Limit_point_illustration.svg.png)  
+![Limit points visualization]({{ site.baseurl }}/public/images/diagrams/limit_point_illustration.png)  
 *Điểm tụ của một tập hợp - Nguồn minh họa khái niệm*
 
 <div class="textbook-definition" markdown="1">
@@ -353,7 +353,7 @@ $$
 
 **Ví dụ:** Trong $$\mathbb{R}$$, cả $$\mathbb{Q}$$ và tập số vô tỉ $$\mathbb{R} \setminus \mathbb{Q}$$ đều trù mật; $$(0, 1)$$ trù mật trong $$[0, 1]$$; còn $$\{0, 1\}$$ không trù mật trong $$\mathbb{R}$$ vì $$\text{cl}(\{0, 1\}) = \{0, 1\} \neq \mathbb{R}$$.
 
-![Dense set illustration](https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Dense_set_rationals.svg/400px-Dense_set_rationals.svg.png)  
+![Dense set illustration]({{ site.baseurl }}/public/images/diagrams/dense_set_rationals.png)  
 *Tập số hữu tỉ $$\mathbb{Q}$$ trù mật trong $$\mathbb{R}$$ - Nguồn minh họa khái niệm*
 
 <div class="textbook-definition" markdown="1">

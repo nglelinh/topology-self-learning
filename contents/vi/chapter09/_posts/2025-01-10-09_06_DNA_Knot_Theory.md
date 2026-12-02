@@ -105,7 +105,7 @@ Cấu trúc này giúp phân tử DNA bền vững về mặt hóa học, thuậ
 
 Khi một phân tử DNA xoắn kép khép vòng (hoặc bị cố định hai đầu) tiếp tục bị xoắn quanh trục của chính nó, nó tạo thành cấu trúc **siêu xoắn** (supercoil) — tương tự hiện tượng sợi dây điện thoại xoắn chồng lên nhau thành nhiều vòng cuộn.
 
-![DNA supercoiling](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/DNA_supercoiling.svg/500px-DNA_supercoiling.svg.png)  
+![DNA supercoiling]({{ site.baseurl }}/public/images/diagrams/dna_supercoiling.png)  
 *Supercoiling của DNA - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DNA_supercoiling.svg)*
 
 **Hai dạng siêu xoắn:**
@@ -127,7 +127,7 @@ Trong tô-pô, một **nút** (knot) là một đường cong khép kín đơn n
 - **Nút ba lá (trefoil knot):** Nút không tầm thường đơn giản nhất, có số giao điểm tối thiểu bằng 3.
 - **Nút số tám (figure-eight knot):** Nút có số giao điểm tối thiểu bằng 4.
 
-![Mathematical knots](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Knot_table.svg/500px-Knot_table.svg.png)  
+![Mathematical knots]({{ site.baseurl }}/public/images/diagrams/knot_table.png)  
 *Các loại nút toán học cơ bản - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Knot_table.svg)*
 
 ### Sự hình thành nút thắt trên DNA
@@ -142,7 +142,7 @@ Tế bào giải quyết vấn đề nút thắt và siêu xoắn nhờ nhóm en
 2. **Thay đổi cấu trúc tô-pô:** Cho phép mạch DNA xoay giảm ứng suất xoắn hoặc cho một đoạn xoắn kép khác đi xuyên qua khe cắt để tháo nút.
 3. **Nối lại:** Hàn kín lại mạch DNA mà không làm thay đổi trình tự cặp base.
 
-![Topoisomerase mechanism](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Topoisomerase_I_mechanism.svg/500px-Topoisomerase_I_mechanism.svg.png)  
+![Topoisomerase mechanism]({{ site.baseurl }}/public/images/diagrams/topoisomerase_i_mechanism.png)  
 *Cơ chế hoạt động của Topoisomerase - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Topoisomerase_I_mechanism.svg)*
 
 **Hai nhóm chính:**

@@ -24,7 +24,7 @@ Nhiều người đã thử tìm lộ trình bằng cách mò mẫm nhưng đề
 
 Trong bài học này, chúng ta sẽ phân tích bài toán bảy cây cầu ở Königsberg, tìm hiểu chứng minh của Euler, phân biệt **đường đi Euler** với **chu trình Euler**, và thấy cách bài toán này gắn với tính liên thông trong tô-pô.
 
-![Seven Bridges of Königsberg](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/7_bridges.svg/500px-7_bridges.svg.png)  
+![Seven Bridges of Königsberg]({{ site.baseurl }}/public/images/diagrams/7_bridges.png)  
 *Bảy cây cầu ở Königsberg - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:7_bridges.svg)*
 
 **Vì sao bài toán này quan trọng?** Nó minh họa sức mạnh của việc gạt bỏ các chi tiết hình học không cần thiết (độ dài cầu, diện tích bờ sông) để giữ lại duy nhất cấu trúc kết nối — tinh thần cốt lõi của lý thuyết đồ thị và tô-pô.
@@ -177,7 +177,7 @@ Với bài toán Königsberg:
 - **Đỉnh:** Bốn vùng đất A, B, C, D.
 - **Cạnh:** Bảy cây cầu nối giữa chúng.
 
-![Graph representation of Königsberg bridges](https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Konigsberg_bridges.png/500px-Konigsberg_bridges.png)  
+![Graph representation of Königsberg bridges]({{ site.baseurl }}/public/images/diagrams/konigsberg_bridges.png)  
 *Biểu diễn đồ thị của bài toán bảy cây cầu - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Konigsberg_bridges.png)*
 
 ### Mối liên hệ với tô-pô
@@ -232,7 +232,7 @@ Xét đồ thị bốn đỉnh dưới đây:
     D
 ```
 
-![Simple graph example](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/6n-graph.svg/300px-6n-graph.svg.png)  
+![Simple graph example]({{ site.baseurl }}/public/images/diagrams/6n_graph.png)  
 *Ví dụ về một đồ thị đơn giản - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:6n-graph.svg)*
 
 **Bậc của từng đỉnh:**

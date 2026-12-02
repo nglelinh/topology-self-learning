@@ -79,7 +79,7 @@ Nhắc lại rằng trong $$\mathbb{R}$$ với mê-tric Euclid, một tập $$U$
 
 Điểm mấu chốt là ba tính chất này chỉ liên quan đến cấu trúc tập hợp của họ các tập mở, không cần nhắc tới công thức khoảng cách. Năm 1914, Felix Hausdorff đã phát triển ý tưởng chọn trực tiếp một họ tập con thỏa mãn các tiên đề thích hợp để định nghĩa không gian tô-pô mà không cần xuất phát từ mê-tric.
 
-![Felix Hausdorff](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Hausdorff_1913.jpg/300px-Hausdorff_1913.jpg)  
+![Felix Hausdorff]({{ site.baseurl }}/public/images/diagrams/hausdorff_1913.jpg)  
 *Felix Hausdorff (1868–1942) - Một trong những người đặt nền móng cho tô-pô đại cương - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hausdorff_1913.jpg)*
 
 ---
@@ -144,7 +144,7 @@ $$
 
 Mọi tập con của $$X$$ đều là tập mở, nên (T1), (T2), (T3) tự động thỏa mãn. Về trực giác, mọi điểm đều "cô lập" khỏi các điểm còn lại. Ví dụ với $$X = \{a, b\}$$, ta có $$\tau = \{\emptyset, \{a\}, \{b\}, \{a, b\}\}$$. Tô-pô rời rạc chính là tô-pô cảm sinh bởi mê-tric rời rạc.
 
-![Discrete vs Trivial topology](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Topological_structures.svg/500px-Topological_structures.svg.png)  
+![Discrete vs Trivial topology]({{ site.baseurl }}/public/images/diagrams/topological_structures.png)  
 *So sánh các cấu trúc tô-pô - Nguồn minh họa khái niệm*
 
 ---
@@ -244,7 +244,7 @@ Nói cách khác, $$F$$ đóng khi và chỉ khi phần bù của $$F$$ là tậ
 
 **Lưu ý:** Một tập có thể vừa mở vừa đóng (ví dụ $$\emptyset$$ và $$X$$), và cũng có thể không mở cũng không đóng (ví dụ $$[0, 1)$$ trong $$\mathbb{R}$$).
 
-![Open vs Closed sets](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Open_closed_sets.svg/500px-Open_closed_sets.svg.png)  
+![Open vs Closed sets]({{ site.baseurl }}/public/images/diagrams/open_closed_sets.png)  
 *Phân biệt tập mở và tập đóng - Nguồn minh họa khái niệm*
 
 ---

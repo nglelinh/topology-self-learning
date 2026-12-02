@@ -24,7 +24,7 @@ Năm 2000, Viện Toán học Clay công bố danh sách bảy **Bài toán Thi�
 
 Trong bài học này, chúng ta sẽ tìm hiểu phát biểu chính xác của Giả thuyết Poincaré, lý do không gian ba chiều phức tạp hơn nhiều so với bề mặt hai chiều, phương pháp dòng Ricci có phẫu thuật của Perelman và ý nghĩa của kết quả này.
 
-![Poincaré](https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Henri_Poincare.jpg/300px-Henri_Poincare.jpg)  
+![Poincaré]({{ site.baseurl }}/public/images/diagrams/henri_poincare.png)  
 *Henri Poincaré - người đề xuất conjecture - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Henri_Poincare.jpg)*
 
 **Vì sao kiến thức này quan trọng?** Chứng minh của Perelman không chỉ khép lại một bài toán tồn tại gần 100 năm mà còn hoàn tất chương trình hình học hóa của William Thurston cho các đa tạp ba chiều, đồng thời phát triển nhiều công cụ giải tích hình học có sức ảnh hưởng lâu dài.
@@ -117,7 +117,7 @@ Mọi đa tạp ba chiều đóng, **đơn liên** (simply connected) đều đ�
 
 Ở chiều 2, khẳng định tương tự đã được biết từ thế kỷ 19: mọi bề mặt hai chiều đóng, đơn liên đều đồng phôi với mặt cầu hai chiều $$S^2$$ (vì mặt cầu $$S^2$$ là bề mặt đóng duy nhất không có lỗ và định hướng được). Khi chuyển lên chiều 3, việc hình dung trực quan trở nên khó khăn vì ta sống trong không gian ba chiều và không thể đặt một mặt cầu $$S^3$$ trọn vẹn vào $$\mathbb{R}^3$$ để quan sát từ bên ngoài như cách ta nhìn $$S^2$$.
 
-![3-sphere](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Hopf_Fibration.png/500px-Hopf_Fibration.png)  
+![3-sphere]({{ site.baseurl }}/public/images/diagrams/hopf_fibration.png)  
 *Hình cầu ba chiều (3-sphere) - một không gian phức tạp khó hình dung - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hopf_Fibration.png)*
 
 ---

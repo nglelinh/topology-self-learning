@@ -20,7 +20,7 @@ description: "Topological manifolds: locally Euclidean spaces, smooth structures
 
 Khóa học bắt đầu từ những không gian tô-pô trừu tượng và kết thúc với **đa tạp** (manifolds) — lớp không gian có tính chất địa phương giống như không gian Euclid $$\mathbb{R}^n$$: quanh mỗi điểm đều tồn tại một lân cận mở đồng phôi với một tập mở trong $$\mathbb{R}^n$$.
 
-![Manifold charts](https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Atlas_on_a_manifold.svg/500px-Atlas_on_a_manifold.svg.png)  
+![Manifold charts]({{ site.baseurl }}/public/images/diagrams/atlas_on_a_manifold.png)  
 *Tập bản đồ (atlas) trên một đa tạp - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Atlas_on_a_manifold.svg)*
 
 Đa tạp tổng quát hóa khái niệm đường cong (1 chiều) và mặt (2 chiều) lên số chiều $$n$$ bất kỳ. Trong vật lý, không-thời gian của thuyết tương đối rộng là một đa tạp 4 chiều, còn không gian pha của cơ học cổ điển là một đa tạp symplectic. Trong hình học vi phân và tô-pô học, đa tạp là đối tượng trung tâm để nghiên cứu cấu trúc trơn, độ cong, các bất biến đại số và bài toán phân loại không gian.
@@ -180,7 +180,7 @@ Mặt cầu $$S^n = \{x \in \mathbb{R}^{n+1} : \|x\| = 1\}$$ có thể phủ b�
 
 Ánh xạ chuyển tiếp $$\phi_S \circ \phi_N^{-1}: \mathbb{R}^n \setminus \{0\} \to \mathbb{R}^n \setminus \{0\}$$ có dạng phép nghịch đảo $$x \mapsto x/\|x\|^2$$, là ánh xạ trơn $$C^\infty$$. Do đó $$S^n$$ không chỉ là đa tạp tô-pô mà còn là đa tạp trơn.
 
-![Stereographic projection](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Stereoprojzero.svg/400px-Stereoprojzero.svg.png)  
+![Stereographic projection]({{ site.baseurl }}/public/images/diagrams/stereoprojzero.png)  
 *Phép chiếu nổi trên mặt cầu $$S^2$$ - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stereoprojzero.svg)*
 
 ---

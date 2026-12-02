@@ -27,7 +27,7 @@ Lý thuyết đồng điều mang lại các tính chất cơ bản sau:
 - **Tính hàm tử (functoriality):** Mỗi ánh xạ liên tục $$f: X \to Y$$ cảm sinh một đồng cấu nhóm $$f_*: H_n(X) \to H_n(Y)$$, xác định một hàm tử từ phạm trù các không gian tô-pô sang phạm trù các nhóm Abel.
 - **Bất biến đồng luân (homotopy invariance):** Nếu $$X \simeq Y$$ thì $$H_n(X) \cong H_n(Y)$$, tức là các nhóm đồng điều chỉ phụ thuộc vào kiểu đồng luân của không gian.
 
-![Homology detecting holes](https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Simplicial_complex_example.svg/500px-Simplicial_complex_example.svg.png)  
+![Homology detecting holes]({{ site.baseurl }}/public/images/diagrams/simplicial_complex_example.png)  
 *Cấu trúc phức đơn hình - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Simplicial_complex_example.svg)*
 
 Có hai cách tiếp cận chính đối với đồng điều:
@@ -134,7 +134,7 @@ Các điểm $$v_0, \ldots, v_n$$ được gọi là các **đỉnh** (vertices)
 - **$3$-đơn hình:** $$[v_0, v_1, v_2, v_3]$$ là tứ diện đặc (bao gồm cả phần thể tích bên trong).
 - **$$n$$-đơn hình:** Dạng tổng quát của tam giác đặc trong không gian $$n$$-chiều.
 
-![Simplices](https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Simplexes.svg/500px-Simplexes.svg.png)  
+![Simplices]({{ site.baseurl }}/public/images/diagrams/simplexes.png)  
 *Các đơn hình chiều 0, 1, 2, 3 - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Simplexes.svg)*
 
 ---
@@ -255,7 +255,7 @@ $$
 
 Đây là tổng ba cạnh của tam giác với định hướng cảm sinh phù hợp khi đi một vòng quanh chu vi.
 
-![Triangle boundary](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Triangle_boundary.svg/300px-Triangle_boundary.svg.png)  
+![Triangle boundary]({{ site.baseurl }}/public/images/diagrams/triangle_boundary.png)  
 *Biên có định hướng của tam giác - Nguồn concept*
 
 **Ví dụ 3 (Tứ diện):** Với tứ diện $$\sigma = [v_0, v_1, v_2, v_3]$$:

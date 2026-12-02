@@ -24,7 +24,7 @@ $$
 T_4 \subset T_{3.5} \subset T_3 \subset T_2
 $$
 
-![Regular and Normal spaces](https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Normal_space.svg/500px-Normal_space.svg.png)  
+![Regular and Normal spaces]({{ site.baseurl }}/public/images/diagrams/normal_space.png)  
 *Không gian chuẩn tắc: hai tập đóng rời nhau có hai lân cận mở rời nhau - Nguồn minh họa khái niệm*
 
 **Mạch bài học:** Kiến thức cần nhớ (từ tách điểm sang tách tập đóng $$T_3, T_{3.5}, T_4$$, ý nghĩa của Bổ đề Urysohn & Định lý mở rộng Tietze) → Giải thích: cầm tay dựng hàm Urysohn tường minh trên $$\mathbb{R}$$ tách $$(-\infty, 0]$$ và $$[2, +\infty)$$ → Định nghĩa hình thức & Chứng minh → Bài tập & Tóm tắt.
@@ -91,7 +91,7 @@ $$
 Theo quy ước phổ biến trong giáo trình (như Munkres), $$X$$ là **$$T_3$$** nếu $$X$$ vừa **chính quy** vừa **$$T_1$$**.
 </div>
 
-![Regular space illustration](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Regular_space.svg/400px-Regular_space.svg.png)  
+![Regular space illustration]({{ site.baseurl }}/public/images/diagrams/regular_space.png)  
 *Không gian chính quy: tách điểm và tập đóng bằng hai tập mở rời nhau - Nguồn minh họa khái niệm*
 
 **Ví dụ 1: Không gian mê-tric**
@@ -140,7 +140,7 @@ $$
 $$X$$ là **$$T_4$$** nếu $$X$$ vừa **chuẩn tắc** vừa **$$T_1$$**.
 </div>
 
-![Normal space illustration](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/T4_space.svg/400px-T4_space.svg.png)  
+![Normal space illustration]({{ site.baseurl }}/public/images/diagrams/t4_space.png)  
 *Không gian chuẩn tắc: hai tập đóng rời nhau có hai lân cận mở rời nhau - Nguồn minh họa khái niệm*
 
 **Ví dụ 1: Không gian mê-tric**
@@ -179,7 +179,7 @@ Cho $$A, B$$ là hai tập đóng rời nhau khác rỗng. Đặt $$d_A(x) = \in
 > **Nếu $$X$$ là không gian chuẩn tắc và $$A, B \subseteq X$$ là hai tập đóng rời nhau, thì tồn tại hàm liên tục $$f: X \to [0, 1]$$ sao cho:**
 > $$f(A) = \{0\}, \quad f(B) = \{1\}$$
 
-![Urysohn Lemma visualization](https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Urysohn_function.svg/500px-Urysohn_function.svg.png)  
+![Urysohn Lemma visualization]({{ site.baseurl }}/public/images/diagrams/urysohn_function.png)  
 *Hàm Urysohn tách hai tập đóng rời nhau - Nguồn minh họa khái niệm*
 
 Bổ đề Urysohn chuyển một tính chất thuần túy tập hợp (tách hai tập đóng bằng tập mở) thành sự tồn tại của hàm số liên tục, đóng vai trò then chốt trong định lý mở rộng Tietze và định lý mê-tric hóa Urysohn.

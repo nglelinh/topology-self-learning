@@ -22,7 +22,7 @@ Lý thuyết **không gian phủ** (covering spaces) mô tả cấu trúc toàn 
 
 Trong bài học này, chúng ta xây dựng có hệ thống các nội dung chính: định nghĩa không gian phủ qua lân cận phủ đều, các ví dụ tiêu chuẩn ($$\mathbb{R} \to S^1$$, $$z \mapsto z^n$$, $$S^n \to \mathbb{R}P^n$$, $$\mathbb{R}^2 \to T^2$$, cây vô hạn phủ hình số $8$), các định lý nâng (nâng đường đi, nâng đồng luân và tiêu chuẩn nâng), không gian phủ phổ dụng (universal cover), nhóm các phép biến đổi phủ (deck transformations) và Định lý phân loại không gian phủ — tương ứng song ánh giữa các không gian phủ liên thông của $$X$$ với các lớp liên hợp của nhóm con của $$\pi_1(X)$$.
 
-![Covering space visualization](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Covering_space.svg/500px-Covering_space.svg.png)  
+![Covering space visualization]({{ site.baseurl }}/public/images/diagrams/covering_space.png)  
 *Minh họa không gian phủ với nhiều lá xếp chồng lên không gian đáy*
 
 Lý thuyết này là công cụ quan trọng để tính nhóm cơ bản, nghiên cứu mặt Riemann trong giải tích phức, và tạo ra sự tương đồng cấu trúc nổi tiếng với lý thuyết Galois trong đại số.
@@ -112,7 +112,7 @@ là hợp rời khác rỗng của các tập mở $$V_\alpha \subseteq \tilde{X
 
 **Thuật ngữ:** $$\tilde{X}$$ là không gian phủ (không gian toàn phần), $$X$$ là không gian đáy (base space), $$p$$ là ánh xạ phủ, và các tập $$V_\alpha$$ là các **lá** (sheets) phía trên $$U$$.
 
-![Evenly covered neighborhood](https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Covering_map.svg/400px-Covering_map.svg.png)  
+![Evenly covered neighborhood]({{ site.baseurl }}/public/images/diagrams/covering_map.png)  
 *Minh họa lân cận phủ đều – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Covering_map.svg)*
 
 ---
@@ -193,7 +193,7 @@ Cho ánh xạ phủ $$p: \tilde{X} \to X$$, một đường đi $$\gamma: [0,1] 
 
 **Phác thảo chứng minh:** Bằng bổ đề số Lebesgue, chia $$[0,1]$$ thành hữu hạn đoạn nhỏ sao cho ảnh của mỗi đoạn nằm trong một lân cận phủ đều; nâng duy nhất từng đoạn qua nghịch đảo địa phương của $$p$$ và dán liên tiếp. Tính duy nhất trên toàn $$[0,1]$$ suy từ tính liên thông của $$[0,1]$$.
 
-![Path lifting](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Covering_space_path_lifting.svg/400px-Covering_space_path_lifting.svg.png)  
+![Path lifting]({{ site.baseurl }}/public/images/diagrams/covering_space_path_lifting.png)  
 *Minh họa nâng đường đi duy nhất lên không gian phủ*
 
 ---

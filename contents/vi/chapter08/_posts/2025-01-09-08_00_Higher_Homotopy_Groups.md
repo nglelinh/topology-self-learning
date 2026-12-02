@@ -26,7 +26,7 @@ Các nhóm đồng luân bậc cao có hai đặc điểm nổi bật:
 
 Bên cạnh vai trò nền tảng trong tô-pô đại số, các nhóm đồng luân bậc cao còn xuất hiện trong lý thuyết chướng ngại (kiểm soát khả năng mở rộng ánh xạ qua các khung của phức CW), lý thuyết bó vectơ (phân loại bó qua các không gian Grassmann), và lý thuyết đồng luân ổn định (liên hệ với lý thuyết cobordism và $$K$$-theory).
 
-![Higher homotopy groups](https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Hopf_Fibration.png/400px-Hopf_Fibration.png)  
+![Higher homotopy groups]({{ site.baseurl }}/public/images/diagrams/hopf_fibration.png)  
 *Phân thớ Hopf — ví dụ kinh điển cho thấy $$\pi_3(S^2) = \mathbb{Z}$$, minh họa rằng mặt cầu chiều cao hơn có thể ánh xạ không tầm thường vào mặt cầu chiều thấp hơn - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hopf_Fibration.png)*
 
 Tuy nhiên, khác với đồng điều, việc tính toán $$\pi_n(X)$$ rất khó khăn: ngay cả các nhóm $$\pi_n(S^m)$$ của các mặt cầu vẫn chưa có công thức đóng tổng quát, và $$\pi_n(S^m)$$ có thể khác không ngay cả khi $$n > m$$ (chẳng hạn $$\pi_3(S^2) = \mathbb{Z}$$).
@@ -133,7 +133,7 @@ $$(f + g)(t_1, t_2, \ldots, t_n) = \begin{cases} f(2t_1, t_2, \ldots, t_n) & \te
 
 Tại siêu phẳng chung $$t_1 = 1/2$$, cả hai vế đều nhận giá trị $$x_0$$ nên $$f + g$$ liên tục. Phép toán $$[f] + [g] = [f + g]$$ xác định tốt trên các lớp đồng luân và thỏa mãn các tiên đề nhóm:
 
-![Group operation](https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Sum_in_homotopy_groups.svg/400px-Sum_in_homotopy_groups.svg.png)  
+![Group operation]({{ site.baseurl }}/public/images/diagrams/sum_in_homotopy_groups.png)  
 *Phép cộng trong $$\pi_n$$ xây dựng bằng cách chia miền thành hai phần cho $$f$$ và $$g$$ - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sum_in_homotopy_groups.svg)*
 
 - **Phần tử đơn vị:** Lớp $$[c]$$ của ánh xạ hằng $$c(I^n) = \{x_0\}$$. Trong $$f + c$$, ta có thể co giãn liên tục miền của $$f$$ ra toàn bộ $$[0,1]$$ nên $$[f] + [c] = [f]$$.
@@ -155,7 +155,7 @@ Với mọi $$n \geq 2$$, nhóm đồng luân $$\pi_n(X, x_0)$$ là **nhóm Abel
 
 **Ý tưởng chứng minh:** Vì $$n \geq 2$$, trong khối lập phương $$I^n$$ ta có ít nhất hai tọa độ tự do. Xuất phát từ cấu hình của $$f + g$$ (miền của $$f$$ ở nửa trái, miền của $$g$$ ở nửa phải), ta thu nhỏ miền tác động của $$f$$ và $$g$$ thành hai hình vuông con rời nhau nằm trong $$I^n$$ (phần còn lại ánh xạ vào $$x_0$$), sau đó trượt hai hình vuông con này vòng qua nhau trong mặt phẳng hai tọa độ $$(t_1, t_2)$$ rồi phóng lớn trở lại thành cấu hình của $$g + f$$.
 
-![Eckmann-Hilton argument visualization](https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Sum_in_homotopy_groups.svg/400px-Sum_in_homotopy_groups.svg.png)  
+![Eckmann-Hilton argument visualization]({{ site.baseurl }}/public/images/diagrams/sum_in_homotopy_groups.png)  
 *Minh họa phép trượt hai miền ánh xạ trong lý luận Eckmann–Hilton - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sum_in_homotopy_groups.svg)*
 
 Cách làm này không thực hiện được khi $$n = 1$$ vì trên đoạn thẳng $$[0,1]$$ hai đoạn con không thể trượt vượt qua nhau mà không cắt nhau. Theo cách phát biểu đại số của lý luận Eckmann–Hilton, với $$n \geq 2$$ ta có thể định nghĩa phép cộng dọc theo tọa độ thứ nhất hoặc tọa độ thứ hai; hai phép toán này tương thích với nhau và có cùng phần tử đơn vị, suy ra chúng trùng nhau và giao hoán.
@@ -208,7 +208,7 @@ Trái với đồng điều (nơi $$H_k(S^n) = 0$$ với mọi $$k > n$$), các 
 
 Ví dụ kinh điển đầu tiên là **$$\pi_3(S^2) \cong \mathbb{Z}$$**, sinh bởi **phân thớ Hopf** (Hopf fibration) $$S^1 \to S^3 \to S^2$$. Ở các bậc tiếp theo ta còn gặp các nhóm xoắn như **$$\pi_4(S^3) \cong \mathbb{Z}/2\mathbb{Z}$$** và **$$\pi_5(S^3) \cong \mathbb{Z}/2\mathbb{Z}$$**.
 
-![Hopf fibration](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Hopf_Fibration_showing_Hopf_coordinate_system.png/500px-Hopf_Fibration_showing_Hopf_coordinate_system.png)  
+![Hopf fibration]({{ site.baseurl }}/public/images/diagrams/hopf_fibration_showing_hopf_coordinate_system.png)  
 *Phân thớ Hopf ánh xạ $$S^3$$ lên $$S^2$$ với các thớ là đường tròn $$S^1$$ - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hopf_Fibration_showing_Hopf_coordinate_system.png)*
 
 Một quy luật quan trọng được cho bởi **Định lý treo Freudenthal** (Freudenthal Suspension Theorem): với mỗi $$k \geq 0$$ cố định, khi $$k \leq n - 2$$ (tức $$n + k \leq 2n - 2$$), dãy nhóm đồng luân ổn định:

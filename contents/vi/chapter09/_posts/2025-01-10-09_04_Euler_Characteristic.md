@@ -30,7 +30,7 @@ Kết quả luôn bằng **2**. Đây không phải sự trùng hợp ngẫu nhi
 
 Trong bài học này, chúng ta sẽ tìm hiểu định nghĩa công thức $$V - E + F$$, vì sao nó là một bất biến tô-pô, vai trò của nó trong định lý phân loại bề mặt và mối liên hệ với các số Betti trong tô-pô đại số.
 
-![Euler's polyhedron formula](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Euler%27s_formula.svg/500px-Euler%27s_formula.svg.png)  
+![Euler's polyhedron formula]({{ site.baseurl }}/public/images/diagrams/euler_s_formula.png)  
 *Công thức Euler cho polyhedra - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Euler%27s_formula.svg)*
 
 **Vì sao kiến thức này quan trọng?** Đặc trưng Euler là cây cầu nối giữa hình học tổ hợp (đếm đỉnh, cạnh, mặt) với tô-pô đại số, cho phép phân loại trực tiếp các bề mặt đóng, định hướng được.
@@ -131,7 +131,7 @@ $$
 \chi = V - E + F = 8 - 12 + 6 = 2
 $$
 
-![Cube](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Cube.svg/500px-Cube.svg.png)  
+![Cube]({{ site.baseurl }}/public/images/diagrams/cube.png)  
 *Hình lập phương với 8 đỉnh, 12 cạnh, 6 mặt - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cube.svg)*
 
 ### Ví dụ: Hình tứ diện
@@ -142,7 +142,7 @@ $$
 \chi = V - E + F = 4 - 6 + 4 = 2
 $$
 
-![Tetrahedron](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Regular_tetrahedron.svg/500px-Regular_tetrahedron.svg.png)  
+![Tetrahedron]({{ site.baseurl }}/public/images/diagrams/regular_tetrahedron.png)  
 *Hình tứ diện với 4 đỉnh, 6 cạnh, 4 mặt - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Regular_tetrahedron.svg)*
 
 ### Định lý Euler cho đa diện lồi
@@ -214,7 +214,7 @@ $$
 $$
 Kết quả khớp hoàn toàn với công thức $$\chi = 2 - 2g$$ tại $$g = 1$$.
 
-![Torus](https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Torus.png/500px-Torus.png)  
+![Torus]({{ site.baseurl }}/public/images/diagrams/torus.png)  
 *Torus (bánh donut) với Euler Characteristic $$= 0$$ - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Torus.png)*
 
 ---
@@ -246,7 +246,7 @@ $$
 \chi = 6 - 12 + 8 = 2
 $$
 
-![Octahedron](https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Octahedron.svg/500px-Octahedron.svg.png)  
+![Octahedron]({{ site.baseurl }}/public/images/diagrams/octahedron.png)  
 *Hình bát diện - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Octahedron.svg)*
 
 - **Hình thập nhị diện đều (dodecahedron):** $$V = 20$$, $$E = 30$$, $$F = 12$$ (mặt ngũ giác).

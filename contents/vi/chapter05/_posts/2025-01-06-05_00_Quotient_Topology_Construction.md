@@ -22,7 +22,7 @@ Trong các chương trước, chúng ta đã tìm hiểu những cách cơ bản
 
 Không gian thương cho phép tạo ra nhiều đối tượng hình học quan trọng từ các không gian đơn giản: dán các cạnh của hình vuông để thu được hình xuyến (torus), chai Klein (Klein bottle) hay dải Möbius; co một tập con về một điểm duy nhất; đồng nhất các điểm đối cực trên mặt cầu để xây dựng không gian xạ ảnh thực $$\mathbb{R}P^n$$; hay mô hình hóa phép lấy thương đại số như $$\mathbb{Z}/n\mathbb{Z}$$.
 
-![Quotient space visualization](https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Quotient_group_diagram.svg/400px-Quotient_group_diagram.svg.png)  
+![Quotient space visualization]({{ site.baseurl }}/public/images/diagrams/quotient_group_diagram.png)  
 *Minh họa khái niệm phép lấy thương – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Quotient_group_diagram.svg)*
 
 Ý tưởng cốt lõi rất trực quan: xuất phát từ một không gian tô-pô $$X$$ và một quan hệ tương đương $$\sim$$ chỉ rõ những điểm nào cần đồng nhất với nhau, ta lập tập hợp các lớp tương đương $$X/{\sim}$$ và trang bị cho nó tô-pô mịn nhất sao cho ánh xạ chiếu $$\pi: X \to X/{\sim}$$ liên tục.
@@ -321,7 +321,7 @@ Xét hình vuông $$X = [0,1] \times [0,1]$$ với hai phép dán cạnh đối 
 
 Kết quả thu được là hình xuyến $$T^2$$.
 
-![Torus from square](https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Torus_from_rectangle.gif/400px-Torus_from_rectangle.gif)  
+![Torus from square]({{ site.baseurl }}/public/images/diagrams/torus_from_rectangle.png)  
 *Dán các cạnh hình vuông để tạo hình xuyến – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Torus_from_rectangle.gif)*
 
 Hình xuyến có thể nhúng vào $$\mathbb{R}^3$$ dưới dạng mặt tròn xoay với tham số hóa ($$R > r > 0$$):
@@ -339,7 +339,7 @@ Trên $$X = [0,1] \times [0,1]$$, nếu chỉ đồng nhất $$(0, t) \sim (1, t
 
 Trên $$X = [0,1] \times [0,1]$$, đồng nhất $$(0, t) \sim (1, 1-t)$$ (dán cạnh trái với cạnh phải sau khi xoắn ngược chiều). Kết quả là một mặt không định hướng được (chỉ có một phía duy nhất).
 
-![Möbius strip](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/M%C3%B6bius_strip.jpg/400px-M%C3%B6bius_strip.jpg)  
+![Möbius strip]({{ site.baseurl }}/public/images/diagrams/m_bius_strip.png)  
 *Dải Möbius – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:M%C3%B6bius_strip.jpg)*
 
 ---

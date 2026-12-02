@@ -24,7 +24,7 @@ Câu trả lời nằm ở bốn **tiên đề đếm được (countability axi
 3. **Khả ly (Separable):** Tồn tại tập con trù mật đếm được.
 4. **Lindelöf:** Mọi phủ mở đều có phủ con đếm được.
 
-![Countability hierarchy](https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Separation_and_countability.svg/500px-Separation_and_countability.svg.png)  
+![Countability hierarchy]({{ site.baseurl }}/public/images/diagrams/separation_and_countability.png)  
 *Quan hệ giữa các tính chất đếm được - Nguồn minh họa khái niệm*
 
 **Mạch bài học:** Kiến thức cần nhớ (vì sao cần 4 mức đếm được, mối liên hệ với dãy số & sự trùng khớp trong không gian mê-tric) → Giải thích: cầm tay dựng cơ sở đếm được của $$\mathbb{R}$$ và chứng minh đường thẳng Sorgenfrey khả ly nhưng không đếm được thứ hai → Định nghĩa hình thức & Quan hệ bao hàm → Bài tập & Tóm tắt.

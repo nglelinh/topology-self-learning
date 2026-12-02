@@ -85,7 +85,7 @@ Khi $$A \subseteq X$$, ta muốn $$A$$ kế thừa cấu trúc tô-pô từ khô
 **Nguyên tắc chung:**
 > **$$U$$ mở trong $$A \iff U = V \cap A$$ với một tập mở $$V$$ nào đó trong $$X$$.**
 
-![Subspace topology illustration](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Subspace_topology.svg/400px-Subspace_topology.svg.png)  
+![Subspace topology illustration]({{ site.baseurl }}/public/images/diagrams/subspace_topology.png)  
 *Tô-pô con: $$U$$ mở trong $$A$$ khi $$U = V \cap A$$ - Nguồn minh họa khái niệm*
 
 ---
@@ -94,7 +94,7 @@ Khi $$A \subseteq X$$, ta muốn $$A$$ kế thừa cấu trúc tô-pô từ khô
 
 Trong $$\mathbb{R}^2$$, mỗi điểm có hai tọa độ $$(x, y)$$. Một hình chữ nhật mở $$(a, b) \times (c, d)$$ chiếu xuống trục hoành thành khoảng mở $$(a, b)$$ và chiếu xuống trục tung thành khoảng mở $$(c, d)$$. Nguyên tắc định nghĩa tô-pô tích là chọn **tô-pô thô nhất** trên tích Đề-các sao cho mọi ánh xạ chiếu lên từng thành phần đều liên tục.
 
-![Product topology visualization](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Cartesian-coordinate-system.svg/400px-Cartesian-coordinate-system.svg.png)  
+![Product topology visualization]({{ site.baseurl }}/public/images/diagrams/cartesian_coordinate_system.png)  
 *Không gian tích với các phép chiếu tọa độ - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cartesian-coordinate-system.svg)*
 
 ---
@@ -198,12 +198,12 @@ Mỗi phần tử cơ sở có dạng "hình chữ nhật mở" $$U \times V$$.
 
 **Ví dụ 2 ($$S^1 \times [0, 1]$$ — Mặt trụ):** Cơ sở gồm các tích của một cung mở trên $$S^1$$ với một khoảng mở tương đối trong $$[0, 1]$$.
 
-![Cylinder as product](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Cylinder_geometry.svg/300px-Cylinder_geometry.svg.png)  
+![Cylinder as product]({{ site.baseurl }}/public/images/diagrams/cylinder_geometry.png)  
 *Mặt trụ $$S^1 \times [0, 1]$$ - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cylinder_geometry.svg)*
 
 **Ví dụ 3 ($$S^1 \times S^1$$ — Hình xuyến):** Cơ sở gồm các tích của hai cung mở trên $$S^1$$.
 
-![Torus as product](https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Torus.png/300px-Torus.png)  
+![Torus as product]({{ site.baseurl }}/public/images/diagrams/torus.png)  
 *Hình xuyến $$T^2 = S^1 \times S^1$$ - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Torus.png)*
 
 <div class="textbook-theorem" markdown="1">

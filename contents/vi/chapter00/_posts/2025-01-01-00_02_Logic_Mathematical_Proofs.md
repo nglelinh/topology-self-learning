@@ -126,7 +126,7 @@ Cấu trúc suy luận đơn giản này chính là khuôn mẫu cơ bản cho m
 
 **Ví dụ:** Mệnh đề "Nếu $$1 + 1 = 3$$ thì tôi là Napoleon" là mệnh đề ĐÚNG theo bảng chân trị vì giả thiết "$$1 + 1 = 3$$" sai.
 
-![Logic gates visualization](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Venn_diagram_for_OR.svg/300px-Venn_diagram_for_OR.svg.png)  
+![Logic gates visualization]({{ site.baseurl }}/public/images/diagrams/venn_diagram_for_or.png)  
 *Biểu đồ Venn cho phép tuyển (OR) - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Venn_diagram_for_OR.svg)*
 
 ---
@@ -278,7 +278,7 @@ Do đó $$q^2$$ chẵn $$\Rightarrow q$$ chẵn.
 
 Vậy $$\sqrt{2}$$ là số vô tỉ. ∎
 
-![Proof by contradiction flowchart](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Proof_by_Contradiction_Diagram.svg/400px-Proof_by_Contradiction_Diagram.svg.png)  
+![Proof by contradiction flowchart]({{ site.baseurl }}/public/images/diagrams/proof_by_contradiction_diagram.png)  
 *Sơ đồ chứng minh phản chứng - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Proof_by_Contradiction_Diagram.svg)*
 
 **Khi nào dùng:** Khi khó chứng minh trực tiếp, đặc biệt với các mệnh đề khẳng định tính duy nhất hoặc sự "không tồn tại".
@@ -330,7 +330,7 @@ $$
 
 Vậy công thức đúng với mọi số nguyên $$n \ge 1$$. ∎
 
-![Mathematical induction dominoes](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Dominoeffect.png/400px-Dominoeffect.png)  
+![Mathematical induction dominoes]({{ site.baseurl }}/public/images/diagrams/dominoeffect.png)  
 *Hiệu ứng domino minh họa quy nạp - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dominoeffect.png)*
 
 **Các biến thể thường gặp:**

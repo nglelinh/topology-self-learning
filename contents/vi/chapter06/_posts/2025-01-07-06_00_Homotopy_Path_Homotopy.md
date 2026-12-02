@@ -24,7 +24,7 @@ Lý thuyết đồng luân (homotopy theory) là nền tảng của tô-pô đ�
 
 Phép biến dạng liên tục đó được gọi là **đồng luân** (homotopy). Khái niệm này cho phép phân loại không gian theo *kiểu đồng luân* (yếu hơn đồng phôi nhưng dễ nghiên cứu hơn bằng đại số), xây dựng nhóm cơ bản $$\pi_1$$ từ các lớp đồng luân của vòng khép kín, và chứng minh nhiều kết quả kinh điển như định lý điểm bất động Brouwer hay định lý quả bóng có lông.
 
-![Homotopy visualization](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Homotopy_Illustration.svg/500px-Homotopy_Illustration.svg.png)  
+![Homotopy visualization]({{ site.baseurl }}/public/images/diagrams/homotopy_illustration.png)  
 *Minh họa phép biến dạng liên tục (đồng luân) – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Homotopy_Illustration.svg)*
 
 Trong bài học này, chúng ta sẽ tìm hiểu định nghĩa đồng luân giữa hai ánh xạ, tương đương đồng luân, không gian co rút được (contractible), đường đi và vòng khép kín, đồng luân đường (path homotopy), cũng như các khái niệm bổ trợ như tính chất mở rộng đồng luân (HEP) và co rút biến dạng (deformation retract).
@@ -253,7 +253,7 @@ thỏa mãn $$F(s,0) = \gamma(s)$$, $$F(s,1) = \delta(s)$$ với mọi $$s \in [
 
 Việc giữ cố định hai đầu mút trong suốt quá trình biến dạng là cần thiết để phép nối đường đi cảm sinh một phép toán nhóm xác định tốt trên các lớp đồng luân của vòng khép kín.
 
-![Path homotopy](https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Path_homotopy.svg/400px-Path_homotopy.svg.png)  
+![Path homotopy]({{ site.baseurl }}/public/images/diagrams/path_homotopy.png)  
 *Minh họa đồng luân đường với hai đầu mút cố định*
 
 ---

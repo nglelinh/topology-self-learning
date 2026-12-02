@@ -73,7 +73,7 @@ Xét một ví dụ quen thuộc: giả sử bạn thiết kế áo thun với t
 
 Về mặt hình học, nếu đặt $$C$$ trên trục hoành và $$S$$ trên trục tung, thì $$C \times S$$ tương ứng với toàn bộ các điểm nút của một lưới $$3 \times 3$$. Mặt phẳng $$\mathbb{R}^2$$ cũng được xây dựng theo đúng cách này từ hai đường thẳng $$\mathbb{R}$$: mỗi điểm $$(x, y)$$ là một cặp có thứ tự với hoành độ $$x$$ thuộc trục thứ nhất và tung độ $$y$$ thuộc trục thứ hai.
 
-![Cartesian product visualization](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Cartesian_Product_qtl1.svg/400px-Cartesian_Product_qtl1.svg.png)  
+![Cartesian product visualization]({{ site.baseurl }}/public/images/diagrams/cartesian_product_qtl1.png)  
 *Tích Đề-các của hai tập hợp - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cartesian_Product_qtl1.svg)*
 
 ### Từ hữu hạn đến vô hạn
@@ -134,7 +134,7 @@ $$
 
 **Ví dụ về tích vô hạn:** $$\mathbb{R}^{\mathbb{N}}$$ (tích của đếm được bản sao của $$\mathbb{R}$$) là tập tất cả các dãy số thực vô hạn — mỗi dãy $$(x_1, x_2, x_3, \dots)$$ là một ánh xạ chọn $$x_i \in \mathbb{R}$$ ứng với mỗi chỉ số $$i \in \mathbb{N}$$. Tương tự, $$\{0, 1\}^{\mathbb{N}}$$ là tập tất cả các dãy nhị phân vô hạn, một đối tượng cơ bản trong tô-pô được gọi là không gian Cantor.
 
-![Infinite product visualization](https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Binary_tree_structure.svg/400px-Binary_tree_structure.svg.png)  
+![Infinite product visualization]({{ site.baseurl }}/public/images/diagrams/binary_tree_structure.png)  
 *Cây nhị phân biểu diễn $$\{0,1\}^{\mathbb{N}}$$ - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Binary_tree_structure.svg)*
 
 ---
@@ -204,7 +204,7 @@ $$
 \left(\forall \text{ chain } C \subseteq A: \exists u \in A: \forall c \in C: c \leq u\right) \implies \exists m \in A: m \text{ is maximal}
 $$
 
-![Zorn's Lemma visualization](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Hasse_diagram_of_powerset_of_3.svg/300px-Hasse_diagram_of_powerset_of_3.svg.png)  
+![Zorn's Lemma visualization]({{ site.baseurl }}/public/images/diagrams/hasse_diagram_of_powerset_of_3.png)  
 *Biểu đồ Hasse minh họa phần tử cực đại - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hasse_diagram_of_powerset_of_3.svg)*
 
 **Trực giác:** Nếu dọc theo mọi con đường đi lên (xích) trong $$A$$ ta luôn tìm được một điểm chặn ở phía trên trong $$A$$, thì phải tồn tại ít nhất một "đỉnh" mà từ đó không thể đi cao hơn nữa.

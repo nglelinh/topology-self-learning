@@ -30,7 +30,7 @@ Các nhóm đồng điều $$H_n(X)$$ cung cấp một hệ bất biến nhóm A
 
 ✅ **Đối ngẫu Poincaré:** Liên hệ trực tiếp $$H^k(M)$$ và $$H_{n-k}(M)$$ trên các đa tạp đóng định hướng được.
 
-![Cohomology cup product](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Cup_product.svg/400px-Cup_product.svg.png)  
+![Cohomology cup product]({{ site.baseurl }}/public/images/diagrams/cup_product.png)  
 *Minh họa tích cup - Nguồn concept*
 
 Trong bài học này, ta sẽ lần lượt tìm hiểu phức đối xích và toán tử đối biên, nhóm đối đồng điều $$H^n(X; G)$$, tích cup và cấu trúc vành $$H^*(X)$$, Định lý Hệ số Phổ quát (Universal Coefficient Theorem), Đối ngẫu Poincaré cùng các ví dụ chuẩn (điểm, mặt cầu, hình xuyến, $$\mathbb{R}P^2$$) và ứng dụng trong lý thuyết chướng ngại cũng như các lớp đặc trưng.

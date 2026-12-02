@@ -26,7 +26,7 @@ Khi phân rã không gian thành hợp của hai tập mở $$X = A \cup B$$, d�
 - **Giảm độ phức tạp:** Quy việc tính đồng điều của không gian phức tạp $$X$$ về các mảnh đơn giản hơn.
 - **Tính hệ thống và quy nạp:** Thông qua đồng cấu nối $$\partial$$, ta có thể tính $$H_n$$ quy nạp theo $$H_{n-1}$$.
 
-![Mayer-Vietoris decomposition](https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Mayer-Vietoris.svg/500px-Mayer-Vietoris.svg.png)  
+![Mayer-Vietoris decomposition]({{ site.baseurl }}/public/images/diagrams/mayer_vietoris.png)  
 *Phân rã không gian cho dãy Mayer–Vietoris - Nguồn concept*
 
 Trong bài học này, ta sẽ ôn lại khái niệm dãy khớp, phát biểu định lý Mayer–Vietoris, tìm hiểu ý nghĩa hình học của đồng cấu nối $$\partial$$, áp dụng vào các ví dụ kinh điển ($$S^2$$, $$S^n$$, $$T^2$$, $$\mathbb{R}P^2$$) và phác thảo chứng minh qua Bổ đề con rắn (Snake Lemma). Dãy Mayer–Vietoris bổ sung cho đồng điều tế bào, giúp chứng minh nhiều định lý tổng quát và là bước đệm sang dãy phổ (spectral sequences).

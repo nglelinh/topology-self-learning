@@ -36,7 +36,7 @@ Thay vì chia $$X$$ thành các đơn hình, ta xét **tất cả các ánh xạ
 - **Tương thích với đồng điều đơn hình:** Trên các phức đơn hình, đồng điều kỳ dị đẳng cấu với đồng điều đơn hình.
 - **Tính chuẩn mực:** Là định nghĩa tiêu chuẩn dùng cho hầu hết các định lý lớn trong tô-pô đại số hiện đại và có thể tính toán thông qua phức CW.
 
-![Singular simplices](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Singular_simplex.svg/400px-Singular_simplex.svg.png)  
+![Singular simplices]({{ site.baseurl }}/public/images/diagrams/singular_simplex.png)  
 *Các đơn hình kỳ dị ánh xạ vào không gian - Nguồn concept*
 
 Trong bài học này, ta sẽ lần lượt tìm hiểu đơn hình chuẩn $$\Delta^n$$ và các ánh xạ mặt, đơn hình kỳ dị $$\sigma: \Delta^n \to X$$, nhóm xích kỳ dị $$C_n(X)$$, toán tử biên $$\partial$$, nhóm đồng điều kỳ dị $$H_n(X)$$, tính hàm tử và tính bất biến đồng luân.

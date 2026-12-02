@@ -22,7 +22,7 @@ description: "Group actions trên topological spaces, orbit spaces, và applicat
 
 Một tác động của nhóm $$G$$ lên không gian $$X$$ gán cho mỗi phần tử $$g \in G$$ một phép biến đổi (đồng phôi) của $$X$$, tương thích với phép toán nhóm. **Không gian quỹ đạo** (orbit space) $$X/G$$ là không gian thương thu được bằng cách đồng nhất các điểm nằm trên cùng một quỹ đạo của tác động.
 
-![Group action visualization](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Hexagonal_tiling_3-color.svg/400px-Hexagonal_tiling_3-color.svg.png)  
+![Group action visualization]({{ site.baseurl }}/public/images/diagrams/hexagonal_tiling_3_color.png)  
 *Minh họa tác động của nhóm đối xứng trên lát gạch lục giác – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hexagonal_tiling_3-color.svg)*
 
 Nhiều không gian quen thuộc xuất hiện tự nhiên dưới dạng không gian quỹ đạo $$X/G$$:
@@ -324,7 +324,7 @@ Về trực quan, $$F$$ là một "mảnh đại diện" cắt mỗi quỹ đạ
 - **$$\mathbb{Z}^2$$ tác động lên $$\mathbb{R}^2$$:** Miền cơ bản là hình vuông đơn vị $$[0,1]^2$$; thương là hình xuyến $$T^2$$.
 - **Các nhóm giấy dán tường (Wallpaper Groups):** Có đúng $17$ nhóm đối xứng lát mặt phẳng Euclid; mỗi nhóm có một miền cơ bản lát kín mặt phẳng.
 
-![Wallpaper group](https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Wallpaper_group-p4m-2.jpg/400px-Wallpaper_group-p4m-2.jpg)  
+![Wallpaper group]({{ site.baseurl }}/public/images/diagrams/wallpaper_group_p4m_2.png)  
 *Nhóm giấy dán tường p4m – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wallpaper_group-p4m-2.jpg)*
 
 ---

@@ -22,7 +22,7 @@ Các bài học trước tập trung chủ yếu vào những không gian metric
 
 Việc trang bị metric trên không gian hàm cho phép định nghĩa sự hội tụ của dãy hàm số, phục vụ trực tiếp cho nghiên cứu phương trình vi phân đạo hàm riêng (PDE), giải tích hàm (không gian Banach, không gian Hilbert), cơ học lượng tử và xử lý tín hiệu.
 
-![Function space visualization](https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Uniform_convergence.gif/400px-Uniform_convergence.gif)  
+![Function space visualization]({{ site.baseurl }}/public/images/diagrams/uniform_convergence.png)  
 *Minh họa sự hội tụ đều của dãy hàm*
 
 Trong bài học này, chúng ta sẽ tìm hiểu cách xây dựng metric trên tích hữu hạn và tích vô hạn đếm được của các không gian metric, khảo sát các metric quan trọng trên không gian hàm (metric đều và metric $$L^1$$), phân biệt hội tụ đều với hội tụ từng điểm, đồng thời giới thiệu các không gian dãy $$\ell^p$$, không gian hàm $$L^p$$, không gian Banach và không gian Hilbert.

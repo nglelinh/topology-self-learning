@@ -22,7 +22,7 @@ Trong $$\mathbb{R}^n$$, Định lý Heine–Borel cho ta cách nhận diện nha
 
 > **Một không gian tô-pô là compact nếu mọi phủ mở của nó đều có một phủ con hữu hạn.**
 
-![Open cover illustration](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Compact_space.svg/400px-Compact_space.svg.png)  
+![Open cover illustration]({{ site.baseurl }}/public/images/diagrams/compact_space.png)  
 *Không gian compact: mọi phủ mở đều trích ra được phủ con hữu hạn - Nguồn minh họa khái niệm*
 
 **Mạch bài học:** Kiến thức cần nhớ (trực giác "phủ mở – phủ con hữu hạn", Heine–Borel vs. không gian vô hạn chiều & bộ ba định lý vàng của compact) → Giải thích: cầm tay dựng phủ mở cụ thể chứng minh $$(0, 1]$$ và $$\mathbb{R}$$ không compact → Trực giác & Định nghĩa hình thức → Compact dãy, số Lebesgue & Tychonoff → Bài tập & Tóm tắt.
@@ -185,7 +185,7 @@ $$
 Vì $$X$$ compact và $$f$$ liên tục nên $$f(X) \subseteq \mathbb{R}$$ compact, suy ra $$f(X)$$ đóng và bị chặn (theo Heine–Borel). Do bị chặn và khác rỗng nên $$\sup f(X)$$ và $$\inf f(X)$$ tồn tại hữu hạn; do $$f(X)$$ đóng nên hai giá trị này thuộc $$f(X)$$.
 </div>
 
-![Extreme Value Theorem](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Extreme_value_theorem.svg/400px-Extreme_value_theorem.svg.png)  
+![Extreme Value Theorem]({{ site.baseurl }}/public/images/diagrams/extreme_value_theorem.png)  
 *Định lý Giá trị Cực trị: hàm liên tục trên không gian compact đạt cực đại và cực tiểu - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Extreme_value_theorem.svg)*
 
 ---

@@ -24,7 +24,7 @@ Một trong những kết quả kinh điển của tô-pô học là **Định l
 
 Kết quả này cho một phân loại đầy đủ theo phép đồng phôi — điều rất hiếm gặp trong tô-pô chiều cao (từ chiều $3$ trở lên, việc phân loại hoàn chỉnh các đa tạp tổng quát phức tạp hơn nhiều, và ở chiều $4$ bài toán nhận diện đồng phôi là không giải được bằng thuật toán).
 
-![Surface examples](https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Spot_the_cow_topology.gif/400px-Spot_the_cow_topology.gif)  
+![Surface examples]({{ site.baseurl }}/public/images/diagrams/spot_the_cow_topology.png)  
 *Minh họa sự tương đương tô-pô của các mặt – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Spot_the_cow_topology.gif)*
 
 Danh sách chuẩn tắc gồm hai họ:
@@ -129,7 +129,7 @@ $$
 
 $$S^2$$ là mặt compact (đóng và bị chặn trong $$\mathbb{R}^3$$), liên thông, định hướng được, có giống $$g = 0$$ và đặc trưng Euler $$\chi = 2$$.
 
-![Sphere](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Sphere_wireframe_10deg_6r.svg/400px-Sphere_wireframe_10deg_6r.svg.png)  
+![Sphere]({{ site.baseurl }}/public/images/diagrams/sphere_wireframe_10deg_6r.png)  
 *Mặt cầu $$S^2$$ – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sphere_wireframe_10deg_6r.svg)*
 
 ---
@@ -140,7 +140,7 @@ $$S^2$$ là mặt compact (đóng và bị chặn trong $$\mathbb{R}^3$$), liên
 
 **Tính chất:** $$T^2$$ nhúng được vào $$\mathbb{R}^3$$ như một mặt tròn xoay, là mặt compact, liên thông, định hướng được, có giống $$g = 1$$ và đặc trưng Euler $$\chi = 0$$.
 
-![Torus](https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Torus.png/400px-Torus.png)  
+![Torus]({{ site.baseurl }}/public/images/diagrams/torus.png)  
 *Hình xuyến $$T^2$$ – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Torus.png)*
 
 ---
@@ -154,7 +154,7 @@ $$S^2$$ là mặt compact (đóng và bị chặn trong $$\mathbb{R}^3$$), liên
 
 Các mặt $$\Sigma_g$$ đều compact, liên thông, định hướng được và có đặc trưng Euler $$\chi = 2 - 2g$$.
 
-![Genus 2 surface](https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Double_torus_illustration.png/400px-Double_torus_illustration.png)  
+![Genus 2 surface]({{ site.baseurl }}/public/images/diagrams/double_torus_illustration.png)  
 *Mặt giống $2$ – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Double_torus_illustration.png)*
 
 ---
@@ -173,7 +173,7 @@ Các mặt $$\Sigma_g$$ đều compact, liên thông, định hướng được 
 
 **Tính chất:** $$K$$ compact, liên thông, có $$\chi = 0$$ giống hình xuyến nhưng **không định hướng được**. Giống $$\mathbb{R}P^2$$, chai Klein không nhúng được vào $$\mathbb{R}^3$$ mà cần không gian $$\mathbb{R}^4$$; mọi hình vẽ trong $$\mathbb{R}^3$$ đều là phép dìm có tự cắt.
 
-![Klein bottle](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Klein_bottle.svg/400px-Klein_bottle.svg.png)  
+![Klein bottle]({{ site.baseurl }}/public/images/diagrams/klein_bottle.png)  
 *Phép dìm chai Klein trong $$\mathbb{R}^3$$ – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Klein_bottle.svg)*
 
 ---

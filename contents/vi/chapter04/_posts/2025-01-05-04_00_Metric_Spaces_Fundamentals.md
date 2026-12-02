@@ -22,7 +22,7 @@ Sau khi nghiên cứu không gian tô-pô ở mức độ tổng quát, chúng t
 
 Không gian metric sở hữu nhiều tính chất thuận lợi mà không gian tô-pô tổng quát không nhất thiết có. Trước hết, khoảng cách cho phép định lượng mức độ xa gần giữa hai điểm thay vì chỉ xét quan hệ lân cận. Thứ hai, các dãy điểm đủ để mô tả cấu trúc tô-pô mà không cần dùng đến lưới (net) hay bộ lọc (filter) tổng quát. Thứ ba, tính đầy đủ (completeness) — tức mọi dãy Cauchy đều hội tụ — mở ra nhiều công cụ giải tích hữu ích. Ngoài ra, phần lớn các đối tượng quen thuộc trong giải tích như $$\mathbb{R}^n$$, không gian hàm $$C([0,1])$$ hay các không gian xác suất đều mang cấu trúc metric.
 
-![Metric space visualization](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Metric_space_illustration.svg/500px-Metric_space_illustration.svg.png)  
+![Metric space visualization]({{ site.baseurl }}/public/images/diagrams/metric_space_illustration.png)  
 *Minh họa không gian metric với hàm khoảng cách – Nguồn: Wikimedia Commons*
 
 Mối liên hệ giữa không gian metric và không gian tô-pô có tính một chiều. Mọi metric đều sinh ra một tô-pô tự nhiên thông qua các quả cầu mở, nên mọi không gian metric đều là không gian tô-pô. Tuy nhiên, chiều ngược lại không đúng: không phải mọi không gian tô-pô đều sinh bởi một metric (các không gian *metric hóa được* – metrizable – chỉ là một lớp con thực sự). Định lý metric hóa Urysohn đưa ra tiêu chuẩn đặc trưng cho lớp không gian này và sẽ được xem xét trong các bài sau.
@@ -137,7 +137,7 @@ Cặp $$(X, d)$$ được gọi là một **không gian metric** (metric space).
 - **(M2):** Khoảng cách từ $$x$$ đến $$y$$ bằng khoảng cách từ $$y$$ đến $$x$$.
 - **(M3):** Độ dài đường đi trực tiếp không vượt quá độ dài đường đi qua một điểm trung gian.
 
-![Triangle inequality](https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Triangle_inequality.svg/400px-Triangle_inequality.svg.png)  
+![Triangle inequality]({{ site.baseurl }}/public/images/diagrams/triangle_inequality.png)  
 *Bất đẳng thức tam giác: $$d(x,z) \le d(x,y) + d(y,z)$$ – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Triangle_inequality.svg)*
 
 ---
@@ -169,7 +169,7 @@ Tên gọi xuất phát từ hình ảnh khoảng cách di chuyển dọc theo l
 
 Chẳng hạn trong $$\mathbb{R}^2$$, ta có $$d_1((0,0), (3,4)) = |3| + |4| = 7$$, trong khi với metric Euclid thì $$d_2((0,0), (3,4)) = 5$$.
 
-![Manhattan vs Euclidean](https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Manhattan_distance.svg/400px-Manhattan_distance.svg.png)  
+![Manhattan vs Euclidean]({{ site.baseurl }}/public/images/diagrams/manhattan_distance.png)  
 *Minh họa khoảng cách Manhattan – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Manhattan_distance.svg)*
 
 ---

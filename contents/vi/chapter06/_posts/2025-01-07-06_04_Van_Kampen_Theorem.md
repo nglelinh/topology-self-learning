@@ -24,7 +24,7 @@ Bên cạnh phương pháp không gian phủ và tương đương đồng luân,
 
 Định lý này (do Herbert Seifert thiết lập năm 1931 và Egbert van Kampen tổng quát hóa năm 1933) đặc biệt hữu ích khi tính nhóm cơ bản của tổng chụm (wedge sum), các mặt đóng, phức CW và phần bù của nút trong $$S^3$$.
 
-![Van Kampen decomposition](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Seifert-van_Kampen.svg/500px-Seifert-van_Kampen.svg.png)  
+![Van Kampen decomposition]({{ site.baseurl }}/public/images/diagrams/seifert_van_kampen.png)  
 *Minh họa phân tách không gian $$X = A \cup B$$ trong định lý Seifert–van Kampen*
 
 Trong bài học này, chúng ta sẽ nhắc lại khái niệm tích tự do và tích tự do có hợp nhất, phát biểu Định lý Seifert–van Kampen cùng các hệ quả đặc biệt, trình bày các ứng dụng tiêu chuẩn (hình số $8$, tổng chụm $$n$$ đường tròn, hình xuyến, mặt giống $$g$$, $$\mathbb{R}P^2$$) và phác thảo ý tưởng chứng minh.
@@ -186,7 +186,7 @@ $$
 
 (nhóm tự do trên hai phần tử sinh).
 
-![Figure-eight fundamental group](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Wedge_of_circles.svg/400px-Wedge_of_circles.svg.png)  
+![Figure-eight fundamental group]({{ site.baseurl }}/public/images/diagrams/wedge_of_circles.png)  
 *Minh họa hình số 8 và các vòng sinh*
 
 ---

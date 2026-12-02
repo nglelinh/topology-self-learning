@@ -22,7 +22,7 @@ Tính đầy đủ (completeness) là một trong những khái niệm trung tâ
 
 Định lý phạm trù Baire (Baire Category Theorem) phát biểu rằng một không gian metric đầy đủ khác rỗng không thể biểu diễn thành hợp đếm được của các tập không đâu trù mật (nowhere dense). Phát biểu này cho thấy các không gian metric đầy đủ là "lớn" theo nghĩa phạm trù Baire — chúng không thể bị phân rã thành đếm được các phần "mỏng".
 
-![Complete vs incomplete space visualization](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Cauchy_sequence_illustration.svg/500px-Cauchy_sequence_illustration.svg.png)  
+![Complete vs incomplete space visualization]({{ site.baseurl }}/public/images/diagrams/cauchy_sequence_illustration.png)  
 *Minh họa dãy Cauchy hội tụ trong không gian đầy đủ – Nguồn: Wikimedia Commons*
 
 Tính đầy đủ và định lý Baire giữ vai trò nền tảng vì nhiều lý do. Thứ nhất, định lý điểm bất động Banach cần tính đầy đủ để đảm bảo dãy lặp từ một ánh xạ co hội tụ đến điểm bất động duy nhất. Thứ hai, không gian Banach — đối tượng cơ bản của giải tích hàm — được định nghĩa chính là không gian vector định chuẩn đầy đủ. Thứ ba, định lý Baire thường được dùng để chứng minh sự tồn tại của các đối tượng có tính chất "điển hình" (generic), chẳng hạn hàm liên tục nhưng không đâu khả vi. Cuối cùng, định lý Baire cho thấy sự khác biệt giữa các cách hiểu về "độ lớn" của một tập hợp: một tập có thể trù mật (dense) nhưng vẫn gầy (meager), như trường hợp của $$\mathbb{Q}$$ trong $$\mathbb{R}$$.

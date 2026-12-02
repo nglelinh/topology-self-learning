@@ -88,11 +88,11 @@ Các bài toán lớn nhất (Gauss–Bonnet, Atiyah–Singer, Perelman, TDA) đ
 
 Video dài khoảng 12 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): so sánh hai mặt cầu khác độ cong hình học nhưng đồng phôi hoàn toàn dưới phép co giãn f(x) = 3x.
 
-![Hình vuông](https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Square.svg/500px-Square.svg.png)
+![Hình vuông]({{ site.baseurl }}/public/images/diagrams/square.png)
 
 *Hình vuông: độ dài cạnh, góc vuông và diện tích là các thuộc tính hình học. Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Square.svg).*
 
-![Hình cầu](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Sphere_wireframe_10deg_6r.svg/500px-Sphere_wireframe_10deg_6r.svg.png)
+![Hình cầu]({{ site.baseurl }}/public/images/diagrams/sphere_wireframe_10deg_6r.png)
 
 *Hình cầu: bán kính và thể tích là các thuộc tính hình học. Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sphere_wireframe_10deg_6r.svg).*
 

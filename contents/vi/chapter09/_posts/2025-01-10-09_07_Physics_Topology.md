@@ -24,7 +24,7 @@ Một hướng phát triển nổi bật trong vài thập kỷ gần đây là 
 
 Trong bài học này, chúng ta sẽ tìm hiểu pha tô-pô của vật chất, pha hình học Berry và lý thuyết trường lượng tử tô-pô (TQFT), vai trò của tô-pô trong lý thuyết dây, cùng các ứng dụng trong chất cách điện tô-pô và máy tính lượng tử.
 
-![Topological insulator](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Topological_insulator_surface_state.svg/500px-Topological_insulator_surface_state.svg.png)  
+![Topological insulator]({{ site.baseurl }}/public/images/diagrams/topological_insulator_surface_state.png)  
 *Topological insulator - một loại vật liệu mới với tính chất topology đặc biệt - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Topological_insulator_surface_state.svg)*
 
 **Vì sao kiến thức này quan trọng?** Các khái niệm tô-pô không chỉ giúp hệ thống hóa những hiện tượng lượng tử mới phát hiện, mà còn gợi mở hướng chế tạo vật liệu điện tử thế hệ mới và kiến trúc lưu trữ thông tin lượng tử ít nhạy với nhiễu.
@@ -109,7 +109,7 @@ Trong vật lý cổ điển, **pha** (phase) mô tả một trạng thái vật
 - **Chất siêu dẫn tô-pô (topological superconductor):** Vật liệu siêu dẫn có các trạng thái biên đặc biệt được bảo vệ bởi tô-pô.
 - **Hiệu ứng Hall lượng tử (Quantum Hall effect):** Độ dẫn Hall bị lượng tử hóa rất chính xác theo bội nguyên của hằng số cơ bản, gắn với một bất biến tô-pô (số Chern).
 
-![Quantum Hall effect](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Quantum_Hall_effect.svg/500px-Quantum_Hall_effect.svg.png)  
+![Quantum Hall effect]({{ site.baseurl }}/public/images/diagrams/quantum_hall_effect.png)  
 *Quantum Hall effect - một hiện tượng với tính chất topology - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Quantum_Hall_effect.svg)*
 
 ---

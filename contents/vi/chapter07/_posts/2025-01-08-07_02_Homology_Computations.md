@@ -28,7 +28,7 @@ Việc tính trực tiếp $$H_n(X)$$ từ định nghĩa đồng điều kỳ d
 
 Bài học này tập trung vào các ví dụ kinh điển (điểm, không gian co rút được, mặt cầu $$S^n$$, hình xuyến $$T^2$$, mặt định hướng $$\Sigma_g$$), đồng điều tế bào trên phức CW, đặc trưng Euler và các số Betti.
 
-![CW complex structure](https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/CW-komplex-1.svg/400px-CW-komplex-1.svg.png)  
+![CW complex structure]({{ site.baseurl }}/public/images/diagrams/cw_komplex_1.png)  
 *Phức CW xây dựng từ các tế bào - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CW-komplex-1.svg)*
 
 Nắm vững các ví dụ chuẩn và thuật toán đồng điều tế bào giúp nhận diện cấu trúc lỗ của các không gian quen thuộc, đồng thời xây dựng nền tảng cho các công cụ tính toán tổng quát hơn ở các bài tiếp theo.
@@ -226,7 +226,7 @@ Từ đây ta có các số Betti $$\beta_0 = 1, \beta_1 = 2, \beta_2 = 1$$ và 
 
 ### Cấu trúc CW
 
-![Genus surfaces](https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Torus_cycles.png/400px-Torus_cycles.png)  
+![Genus surfaces]({{ site.baseurl }}/public/images/diagrams/torus_cycles.png)  
 *Hình xuyến với các chu trình cơ bản - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Torus_cycles.png)*
 
 Mặt đóng định hướng giống $$g$$ ($$\Sigma_g$$) có cấu trúc CW gồm:

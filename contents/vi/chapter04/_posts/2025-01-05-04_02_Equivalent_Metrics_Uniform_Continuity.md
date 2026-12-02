@@ -22,7 +22,7 @@ Trên cùng một tập hợp có thể tồn tại nhiều metric khác nhau nh
 
 **Tính liên tục đều** (uniform continuity) là điều kiện mạnh hơn tính liên tục thông thường: hằng số $$\delta$$ chỉ phụ thuộc vào $$\varepsilon$$, không phụ thuộc vào điểm $$x$$ đang xét. Nhờ đó, ta kiểm soát được độ biến thiên của hàm một cách đồng nhất trên toàn miền xác định, cho phép thác triển hàm từ một tập con trù mật hoặc tận dụng tính compact qua định lý Heine–Cantor.
 
-![Uniform continuity visualization](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Nonuniform_continuity.svg/500px-Nonuniform_continuity.svg.png)  
+![Uniform continuity visualization]({{ site.baseurl }}/public/images/diagrams/nonuniform_continuity.png)  
 *Minh họa hàm liên tục nhưng không liên tục đều – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nonuniform_continuity.svg)*
 
 Một lớp đặc biệt của hàm liên tục đều là hàm **Lipschitz** và **ánh xạ co** (contraction mapping). Định lý điểm bất động Banach khẳng định mọi ánh xạ co trên một không gian metric đầy đủ đều có duy nhất một điểm bất động, và dãy lặp xuất phát từ bất kỳ điểm nào cũng hội tụ về điểm bất động đó.

@@ -73,7 +73,7 @@ Cho tiền cơ sở $$\mathcal{S} = \bigl\{\{1, 2\},\; \{2, 3\}\bigr\}$$ (hiển
 
 Có thể hình dung cơ sở của một tô-pô giống như các mảnh ghép LEGO cơ bản: ta không cần chuẩn bị sẵn mọi mô hình phức tạp, mà chỉ cần một tập hợp mảnh ghép chuẩn rồi ghép chúng lại với nhau. Trong tô-pô, các phần tử cơ sở (như các khoảng mở $$(a, b)$$ trong $$\mathbb{R}$$) là những mảnh ghép cơ bản, còn mọi tập mở bất kỳ đều thu được bằng phép lấy hợp. Chẳng hạn, tập mở $$U = (0, 1) \cup (2, 5) \cup (7, 10)$$ đơn giản là hợp của ba phần tử cơ sở $$(0, 1)$$, $$(2, 5)$$ và $$(7, 10)$$.
 
-![LEGO analogy for basis](https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Lego_Color_Bricks.jpg/400px-Lego_Color_Bricks.jpg)  
+![LEGO analogy for basis]({{ site.baseurl }}/public/images/diagrams/lego_color_bricks.png)  
 *Các mảnh ghép LEGO minh họa cho phần tử cơ sở - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lego_Color_Bricks.jpg)*
 
 ---
@@ -130,7 +130,7 @@ $$
 
 Về trực giác, (B2) bảo đảm rằng quanh mỗi điểm nằm trong phần giao của hai phần tử cơ sở luôn có một phần tử cơ sở nhỏ hơn nằm trọn trong phần giao đó.
 
-![Basis intersection property](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Basis_for_a_Topology_%28Illustration%29.svg/500px-Basis_for_a_Topology_%28Illustration%29.svg.png)  
+![Basis intersection property]({{ site.baseurl }}/public/images/diagrams/basis_for_a_topology_illustration.png)  
 *Tính chất giao của cơ sở - Nguồn minh họa khái niệm*
 
 <div class="textbook-proof" markdown="1">
@@ -178,7 +178,7 @@ $$
 
 Đây là họ tất cả các hình hộp mở (*open boxes*). Chẳng hạn trong $$\mathbb{R}^2$$, mỗi phần tử cơ sở là một hình chữ nhật mở $$(a_1, b_1) \times (a_2, b_2) = \{(x, y) : a_1 < x < b_1, \; a_2 < y < b_2\}$$.
 
-![Open rectangle in R2](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Open_rectangle.svg/300px-Open_rectangle.svg.png)  
+![Open rectangle in R2]({{ site.baseurl }}/public/images/diagrams/open_rectangle.png)  
 *Hình chữ nhật mở là phần tử cơ sở trong $$\mathbb{R}^2$$ - Nguồn minh họa khái niệm*
 
 Đĩa mở $$B((0, 0), 1) = \{(x, y) : x^2 + y^2 < 1\}$$ trong $$\mathbb{R}^2$$ không phải là hình chữ nhật mở, nhưng vẫn là tập mở vì nó là hợp của tất cả các hình chữ nhật mở nằm bên trong nó:

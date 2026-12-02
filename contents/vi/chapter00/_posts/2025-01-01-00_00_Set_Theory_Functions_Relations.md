@@ -78,7 +78,7 @@ Tuy nhiên, không phải mọi "bộ sưu tập" tùy ý đều tạo thành m�
 
 Nếu $$R \in R$$ (tức $$R$$ chứa chính nó), thì theo định nghĩa của $$R$$, nó chỉ gồm những tập hợp không chứa chính nó, suy ra $$R \notin R$$ — mâu thuẫn. Ngược lại, nếu $$R \notin R$$, thì $$R$$ thỏa mãn điều kiện để trở thành phần tử của $$R$$, suy ra $$R \in R$$ — lại mâu thuẫn. Lập luận rơi vào bế tắc logic không thể hóa giải.
 
-![Russell's Paradox illustration](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Russell%27s_paradox.svg/400px-Russell%27s_paradox.svg.png)  
+![Russell's Paradox illustration]({{ site.baseurl }}/public/images/diagrams/russell_s_paradox.png)  
 *Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Russell%27s_paradox.svg)*
 
 Nghịch lý này không phải trò chơi chữ, mà là một vấn đề nghiêm trọng đối với nền móng toán học. Nó cho thấy ta không thể định nghĩa tập hợp một cách ngây thơ là "bất kỳ bộ sưu tập nào mô tả được bằng một tính chất". Lý thuyết tập hợp ngây thơ của Cantor và Frege tuy trực quan nhưng tiềm ẩn mâu thuẫn nội tại. Để khắc phục, toán học hiện đại phải xây dựng lại lý thuyết tập hợp dựa trên một hệ **tiên đề** (*axioms*) chặt chẽ nhằm bảo đảm tính nhất quán, cho thấy ngay cả những khái niệm tưởng chừng hiển nhiên nhất cũng cần được hình thức hóa cẩn thận.
@@ -126,7 +126,7 @@ $$
 \mathcal{P}(A) = \{\emptyset, \{1\}, \{2\}, \{1,2\}\}
 $$
 
-![Power set visualization](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Hasse_diagram_of_powerset_of_3.svg/300px-Hasse_diagram_of_powerset_of_3.svg.png)  
+![Power set visualization]({{ site.baseurl }}/public/images/diagrams/hasse_diagram_of_powerset_of_3.png)  
 *Biểu đồ Hasse của $$\mathcal{P}(\{1,2,3\})$$ - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hasse_diagram_of_powerset_of_3.svg)*
 
 ---
@@ -174,7 +174,7 @@ $$
 f \text{ is bijective} \iff f \text{ is injective and surjective}
 $$
 
-![Function types visualization](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Injective_composition.svg/500px-Injective_composition.svg.png)  
+![Function types visualization]({{ site.baseurl }}/public/images/diagrams/injective_composition.png)  
 *Các loại ánh xạ - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Injective_composition.svg)*
 
 **Vai trò trong tô-pô:** Sự phân biệt giữa đơn ánh, toàn ánh và song ánh phản ánh trực tiếp các tính chất hình học và cấu trúc của không gian. **Phép đồng phôi** (*homeomorphism*), khái niệm trung tâm của tô-pô, là một song ánh liên tục có ánh xạ ngược cũng liên tục, qua đó bảo toàn cấu trúc tô-pô theo cả hai chiều. Ánh xạ đơn ánh bảo toàn tính phân biệt giữa các điểm (không có hai điểm phân biệt nào bị gộp làm một), đóng vai trò thiết yếu khi nhúng (*embed*) một không gian vào không gian khác. Ngược lại, ánh xạ toàn ánh bảo đảm ảnh phủ toàn bộ không gian đích, rất quan trọng khi xét ánh xạ thương (*quotient map*) và không gian phủ (*covering space*).
@@ -210,7 +210,7 @@ $$
 **Phân hoạch (Partition):**  
 Tập hợp các lớp tương đương chia $$A$$ thành các tập con đôi một rời nhau, khác rỗng, có hợp bằng $$A$$.
 
-![Equivalence classes visualization](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Equivalence_relation_on_set.svg/400px-Equivalence_relation_on_set.svg.png)  
+![Equivalence classes visualization]({{ site.baseurl }}/public/images/diagrams/equivalence_relation_on_set.png)  
 *Phân hoạch bởi quan hệ tương đương - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Equivalence_relation_on_set.svg)*
 
 **Vai trò trong tô-pô:**  
