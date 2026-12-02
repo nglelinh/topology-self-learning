@@ -29,6 +29,12 @@ description: "Tôpô Hoang dã (Wild Topology): Hawaiian Earring, Warsaw Circle,
 
 ## 🧮 Ví dụ tính tay làm từng bước: So sánh $$\bigvee_{n=1}^\infty S^1$$ và Khuyên tai Hawaii $$\mathbb{E}$$
 
+### Video ngắn: Khuyên Tai Hawaii — Vô Hạn Vòng Tròn Thu Nhỏ Về Gốc O
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0605-hawaiian-earring.mp4"></video>
+
+Video dài khoảng 11 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): dựng họ đường tròn bán kính 1/n tiếp xúc tại O, minh họa tính không bán đơn liên địa phương.
+
 Xét hai không gian có cùng tập điểm nền là hợp của vô hạn đường tròn $$C_n$$ ($$n \ge 1$$) chung nhau đúng một điểm $$p$$:
 
 1. **Trường hợp 1 — Bó vô hạn đường tròn $$W = \bigvee_{n=1}^\infty S^1$$ (tôpô CW yếu):**

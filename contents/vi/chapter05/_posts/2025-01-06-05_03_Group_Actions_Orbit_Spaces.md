@@ -41,6 +41,12 @@ Trong bài học này, chúng ta sẽ tìm hiểu định nghĩa tác động nh
 - **Bản chất:** Một tác động trái $$G \times X \to X,\; (g, x) \mapsto g\cdot x$$ gán cho mỗi phần tử $$g \in G$$ một phép đồng phôi của $$X$$ tuân theo luật kết hợp $$(gh)\cdot x = g\cdot(h\cdot x)$$ và $$e\cdot x = x$$.
 
 ### 2. Quỹ đạo (Orbit) & Nhóm Ổn định hóa (Stabilizer)
+
+#### Video ngắn: Quỹ Đạo G·x Và Nhóm Ổn Định Hóa Stab(x) Dưới Tác Động SO(2)
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0503-group-actions-orbits.mp4"></video>
+
+Video dài khoảng 12 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): đối chiếu điểm x ≠ 0 có quỹ đạo tròn S¹ (Stab={e}) với gốc O đứng yên (Stab=SO(2)).
 - **Quỹ đạo $$G\cdot x = \{g\cdot x : g \in G\}$$:** Tập tất cả các vị trí mà điểm $$x$$ có thể bị đẩy tới dưới tác động của nhóm $$G$$.
 - **Nhóm ổn định hóa $$G_x = \{g \in G : g\cdot x = x\}$$:** Tập các phép đối xứng giữ nguyên điểm $$x$$. (Liên hệ đại số kinh điển: $$G/G_x \leftrightarrow G\cdot x$$!)
 - **Tác động tự do (Free action):** Mọi điểm đều có $$G_x = \{e\}$$ (không có điểm bất động nào ngoài phần tử đơn vị).

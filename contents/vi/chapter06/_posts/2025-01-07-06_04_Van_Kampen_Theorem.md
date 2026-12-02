@@ -34,6 +34,12 @@ Trong bài học này, chúng ta sẽ nhắc lại khái niệm tích tự do v�
 ## 🗺️ Kiến thức cần nhớ: Định lý Seifert–van Kampen (SVK) là gì và dùng để làm gì?
 
 ### 1. Tư tưởng "Chia để trị" (Divide and Conquer) trong Tô-pô Đại số
+
+#### Video ngắn: Định Lý Seifert–van Kampen Trên Mặt Cầu S²
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0604-van-kampen.mp4"></video>
+
+Video dài khoảng 11 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): tách S² thành hai nắp mở U, V đơn liên có giao U ∩ V liên thông để suy ra π₁(S²) = 0.
 - **Bản chất:** Phủ $$X = U \cup V$$ bằng hai tập mở liên thông đường sao cho phần giao $$U \cap V$$ **khác rỗng và liên thông đường**. Khi đó mọi vòng lặp phức tạp trong $$X$$ đều có thể cắt nhỏ thành tích các vòng nằm trọn trong $$U$$ hoặc trong $$V$$!
 
 ### 2. Tích tự do ($$G * H$$) & Tích tự do Hợp nhất ($$G *_K H$$)

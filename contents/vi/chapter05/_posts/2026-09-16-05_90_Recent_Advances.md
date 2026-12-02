@@ -36,6 +36,12 @@ Tương tự phép dán $$S^1=[0,1]/\{0\sim 1\}$$, Mapper xử lý một đám m
 ## 🗺️ Kiến thức cần nhớ: Mapper, Thần kinh (Nerve) và Phê bình UMAP
 
 ### 1. Bổ đề Thần kinh (Nerve Lemma) & Phép lấy thương theo sợi
+
+#### Video ngắn: Thuật Toán Mapper & Đồ Thị Thần Kinh (Nerve)
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0590-mapper-nerve.mp4"></video>
+
+Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): phủ đám mây điểm vòng tròn bằng 3 dải chồng lấn, phân cụm theo sợi và nối cạnh thành đồ thị Nerve.
 - **Bản chất:** Phủ một không gian $$X$$ bằng các tập mở tốt $$\mathcal{U} = \{U_i\}$$. **Thần kinh $$N(\mathcal{U})$$** là phức đơn hình gán 1 đỉnh cho mỗi tập $$U_i$$, 1 cạnh cho mỗi cặp $$U_i \cap U_j \neq \emptyset$$, 1 tam giác cho giao 3 tập... Bổ đề Thần kinh bảo đảm $$N(\mathcal{U}) \simeq X$$!
 - **Thuật toán Mapper:** Chọn hàm lọc $$f: X \to \mathbb{R}^k$$, phủ miền giá trị bằng các khoảng chồng lấn $$\{I_j\}$$, gom cụm trên từng lát cắt $$f^{-1}(I_j)$$, rồi lấy thần kinh của hệ cụm đó — chính là phiên bản rời rạc hóa của không gian thương Reeb!
 

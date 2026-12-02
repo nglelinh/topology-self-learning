@@ -43,6 +43,12 @@ Các bất biến $$\chi$$ và tính định hướng được xác định duy 
 - **Bản chất:** Một **mặt đóng** là đa tạp 2 chiều, compact, liên thông và không có biên. Phép **tổng liên thông $$M_1 \# M_2$$** khoét một đĩa nhỏ trên mỗi mặt rồi dán hai đường biên tròn lại với nhau — giống như "phép cộng" các bề mặt (trong đó mặt cầu $$S^2$$ đóng vai trò số $$0$$: $$M \# S^2 \cong M$$!).
 
 ### 2. Đa giác Dán cạnh (Polygonal Presentation) & Từ Biên
+
+#### Video ngắn: Đa Giác Dán Cạnh & Đặc Trưng Euler χ = 2 - 2g
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0501-classification-surfaces.mp4"></video>
+
+Video dài khoảng 14 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): dán đa giác 8 cạnh aba⁻¹b⁻¹cdc⁻¹d⁻¹ thành mặt xuyến 2 lỗ với χ = -2.
 - **Bản chất:** Mọi mặt đóng đều có thể cắt mở thành một đa giác phẳng với các cạnh được gán nhãn chữ cái có hướng (như $$aba^{-1}b^{-1}$$ cho hình xuyến $$T^2$$, hay $$aa$$ cho $$\mathbb{R}P^2$$). Các phép cắt–dán tổ hợp trên đa giác rút gọn mọi mặt phức tạp về đúng dạng chuẩn!
 
 ### 3. Hai Bất biến Đầy đủ: Tính Định hướng & Đặc trưng Euler $$\chi$$

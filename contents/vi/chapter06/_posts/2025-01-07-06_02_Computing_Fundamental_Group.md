@@ -34,6 +34,12 @@ Trong bài học này, chúng ta trình bày chi tiết chứng minh $$\pi_1(S^1
 ## 🗺️ Kiến thức cần nhớ: Cách tính $$\pi_1(S^1)$$ và Sức mạnh của các Hệ quả kinh điển
 
 ### 1. Kỹ thuật Nâng Đường đi (Path Lifting) qua Ánh xạ Phủ $$p: \mathbb{R} \to S^1$$
+
+#### Video ngắn: Nâng Đường Đi Lên Xoắn Ốc 3D Để Tính π₁(S¹) ≅ ℤ
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0602-computing-pi1.mp4"></video>
+
+Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): mở xoắn vòng lặp 2 vòng trên S¹ lên đường xoắn ốc ℝ dừng ở cao độ z = 2 ∈ ℤ.
 - **Bản chất:** Ánh xạ $$p(t) = e^{2\pi i t} = (\cos 2\pi t, \sin 2\pi t)$$ cuộn đường thẳng $$\mathbb{R}$$ vô số vòng lên đường tròn $$S^1$$. Nhờ hai bổ đề vàng (**Nâng đường đi** và **Nâng đồng luân**), mọi vòng $$\gamma$$ trên $$S^1$$ xuất phát từ $$(1,0)$$ đều có duy nhất một đường nâng $$\tilde{\gamma}: [0,1] \to \mathbb{R}$$ bắt đầu tại $$0$$, và điểm kết thúc $$\tilde{\gamma}(1) \in \mathbb{Z}$$ chính là **số quấn** (bất biến dưới đồng luân)!
 
 ### 2. Tại sao $$\pi_1(S^n) = 0$$ với mọi $$n \ge 2$$?

@@ -32,6 +32,12 @@ Lý thuyết này là công cụ quan trọng để tính nhóm cơ bản, nghi�
 ## 🗺️ Kiến thức cần nhớ: Lý thuyết Không gian Phủ là gì và nghiên cứu những gì?
 
 ### 1. Ánh xạ Phủ (Covering Map) & Lân cận Được phủ đều
+
+#### Video ngắn: Ánh Xạ Phủ 3 Lá p₃(z) = z³ : S¹ → S¹
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0603-covering-spaces.mp4"></video>
+
+Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): cho thấy 1 cung mở dưới đáy S¹ được phủ đều bởi 3 lá đồng phôi quay đồng bộ 1:3 phía trên.
 - **Bản chất:** Ánh xạ toàn ánh liên tục $$p: \tilde{X} \to X$$ gọi là **ánh xạ phủ** nếu quanh mọi điểm $$x \in X$$ đều có lân cận mở $$U$$ sao cho nghịch ảnh $$p^{-1}(U)$$ tách thành một chồng các "tờ bánh kếp" mở rời nhau $$\bigsqcup V_\alpha$$, mỗi tờ đồng phôi hoàn hảo với $$U$$ qua $$p$$! Số lượng tờ gọi là **số lá (bậc)** của phủ.
 
 ### 2. Hai Tính chất Nâng (Lifting Properties) & Tiêu chuẩn Nâng

@@ -33,3 +33,13 @@ Bộ video dọc 9:16 (`1080×1920`, 30fps) dựng bằng engine `topo_studio.py
 | `topo_0402_uniform_continuity.py` | `UniformContinuity` | `public/videos/reels/topo-0402-uniform-continuity.mp4` | 13.0s | `contents/vi/chapter04/_posts/2025-01-05-04_02_Equivalent_Metrics_Uniform_Continuity.md` |
 | `topo_0403_pointwise_vs_uniform.py` | `PointwiseVsUniform` | `public/videos/reels/topo-0403-pointwise-vs-uniform.mp4` | 13.9s | `contents/vi/chapter04/_posts/2025-01-05-04_03_Product_Metrics_Function_Spaces.md` |
 | `topo_0490_gromov_hausdorff.py` | `GromovHausdorff` | `public/videos/reels/topo-0490-gromov-hausdorff.mp4` | 12.3s | `contents/vi/chapter04/_posts/2026-09-16-04_90_Recent_Advances.md` |
+| `topo_0501_classification_surfaces.py` | `ClassificationSurfaces` | `public/videos/reels/topo-0501-classification-surfaces.mp4` | 13.6s | `contents/vi/chapter05/_posts/2025-01-06-05_01_Classification_Surfaces.md` |
+| `topo_0502_cw_complexes.py` | `CwComplexes` | `public/videos/reels/topo-0502-cw-complexes.mp4` | 14.4s | `contents/vi/chapter05/_posts/2025-01-06-05_02_CW_Complexes.md` |
+| `topo_0503_group_actions_orbits.py` | `GroupActionsOrbits` | `public/videos/reels/topo-0503-group-actions-orbits.mp4` | 12.3s | `contents/vi/chapter05/_posts/2025-01-06-05_03_Group_Actions_Orbit_Spaces.md` |
+| `topo_0590_mapper_nerve.py` | `MapperNerve` | `public/videos/reels/topo-0590-mapper-nerve.mp4` | 12.7s | `contents/vi/chapter05/_posts/2026-09-16-05_90_Recent_Advances.md` |
+| `topo_0600_homotopy_deformation.py` | `HomotopyDeformation` | `public/videos/reels/topo-0600-homotopy-deformation.mp4` | 12.2s | `contents/vi/chapter06/_posts/2025-01-07-06_00_Homotopy_Path_Homotopy.md` |
+| `topo_0602_computing_pi1.py` | `ComputingPi1` | `public/videos/reels/topo-0602-computing-pi1.mp4` | 13.1s | `contents/vi/chapter06/_posts/2025-01-07-06_02_Computing_Fundamental_Group.md` |
+| `topo_0603_covering_spaces.py` | `CoveringSpaces` | `public/videos/reels/topo-0603-covering-spaces.mp4` | 13.4s | `contents/vi/chapter06/_posts/2025-01-07-06_03_Covering_Spaces.md` |
+| `topo_0604_van_kampen.py` | `VanKampen` | `public/videos/reels/topo-0604-van-kampen.mp4` | 11.4s | `contents/vi/chapter06/_posts/2025-01-07-06_04_Van_Kampen_Theorem.md` |
+| `topo_0605_hawaiian_earring.py` | `HawaiianEarring` | `public/videos/reels/topo-0605-hawaiian-earring.mp4` | 11.3s | `contents/vi/chapter06/_posts/2026-11-26-06_05_Wild_Topology_Bestiary.md` |
+| `topo_0690_loss_sublevel_pi0.py` | `LossSublevelPi0` | `public/videos/reels/topo-0690-loss-sublevel-pi0.mp4` | 14.3s | `contents/vi/chapter06/_posts/2026-09-16-06_90_Recent_Advances.md` |

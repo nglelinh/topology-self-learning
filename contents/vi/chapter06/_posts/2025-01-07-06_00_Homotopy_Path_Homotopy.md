@@ -36,6 +36,12 @@ Các bài học tiếp theo trong chương sẽ xây dựng nhóm cơ bản $$\p
 ## 🗺️ Kiến thức cần nhớ: Đồng luân và Tương đương Đồng luân là gì?
 
 ### 1. Đồng luân giữa hai Ánh xạ: Một "đoạn phim" liên tục $$H(x, t)$$
+
+#### Video ngắn: Đoạn Phim Đồng Luân H(x, t) Biến Hình f Sang g
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0600-homotopy-deformation.mp4"></video>
+
+Video dài khoảng 12 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): minh họa phép biến hình liên tục H(x, t) = (1-t)f(x) + tg(x) giữ cố định hai đầu mút.
 - **Bản chất:** Hai ánh xạ liên tục $$f, g: X \to Y$$ gọi là **đồng luân** ($$f \simeq g$$) nếu tồn tại ánh xạ liên tục $$H: X \times [0, 1] \to Y$$ sao cho tại khung hình đầu $$H(x, 0) = f(x)$$ và tại khung hình cuối $$H(x, 1) = g(x)$$.
 
 ### 2. Tương đương Đồng luân (Homotopy Equivalence) vs. Đồng phôi
