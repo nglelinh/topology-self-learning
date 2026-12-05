@@ -127,9 +127,11 @@ Tuy nhiên, bốn điều kiện cần trên **chưa đủ**. Phản ví dụ ki
 
 ### 1. Phát biểu
 
+<div class="textbook-theorem" markdown="1">
 **Định lý Mê-tric hóa Urysohn:**
 
 > **Mọi không gian tô-pô $$T_3$$ (chính quy + $$T_1$$) và thỏa mãn tiên đề đếm được thứ hai đều mê-tric hóa được.**
+</div>
 
 $$
 (X \text{ regular} \land X \text{ second countable}) \implies X \text{ metrizable}
@@ -196,9 +198,11 @@ Mọi không gian compact Hausdorff đếm được thứ hai đều mê-tric h�
 
 ### 1. Định lý Mê-tric hóa Nagata–Smirnov
 
+<div class="textbook-theorem" markdown="1">
 **Định lý Nagata–Smirnov:**
 
 > **Không gian $$X$$ mê-tric hóa được $$\iff X$$ là $$T_3$$ (chính quy + $$T_1$$) và có một cơ sở hữu hạn địa phương đếm được (*countably locally finite / $$\sigma$$-locally finite basis*).**
+</div>
 
 <div class="textbook-definition" markdown="1">
 **Định nghĩa (Hữu hạn địa phương — Locally Finite):**  
@@ -207,9 +211,11 @@ Một họ tập hợp $$\{U_\alpha\}$$ là **hữu hạn địa phương** nế
 
 ### 2. Định lý Mê-tric hóa Bing
 
+<div class="textbook-theorem" markdown="1">
 **Định lý Bing:**
 
 > **Không gian $$X$$ mê-tric hóa được $$\iff X$$ là $$T_3$$ và có một cơ sở $$\sigma$$-rời rạc (*$$\sigma$$-discrete basis*).**
+</div>
 
 <div class="textbook-definition" markdown="1">
 **Định nghĩa ($$\sigma$$-rời rạc):**  

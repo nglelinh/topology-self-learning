@@ -153,11 +153,13 @@ $$
 
 Video dài khoảng 12 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): xoay khối lập phương 3D với 8 đỉnh, 12 cạnh, 6 mặt kiểm chứng bất biến V - E + F = 2.
 
+<div class="textbook-theorem" markdown="1">
 **Định lý Euler (1750):** Đối với mọi khối đa diện lồi (convex polyhedron), ta luôn có:
 
 $$
 V - E + F = 2
 $$
+</div>
 
 ### Vì sao kết quả luôn bằng 2?
 
@@ -272,7 +274,9 @@ Một câu hỏi trung tâm của tô-pô bề mặt là: làm thế nào nhận
 
 #### Định lý phân loại bề mặt (trường hợp định hướng được)
 
+<div class="textbook-theorem" markdown="1">
 **Định lý:** Mọi bề mặt đóng, liên thông và định hướng được đều được xác định duy nhất (sai khác phép đồng phôi) bởi đặc trưng Euler $$\chi$$ của nó (hay tương đương, bởi giống $$g$$ với $$\chi = 2 - 2g$$).
+</div>
 
 Nói cách khác, với lớp bề mặt đóng, liên thông và định hướng được, đặc trưng Euler là một **bất biến đầy đủ**:
 - Hai bề mặt có cùng $$\chi$$ thì đồng phôi (ví dụ mọi bề mặt có $$\chi = 2$$ đều đồng phôi với mặt cầu; mọi bề mặt có $$\chi = 0$$ đều đồng phôi với mặt xuyến; mọi bề mặt có $$\chi = -2$$ đều đồng phôi với mặt 2 lỗ).

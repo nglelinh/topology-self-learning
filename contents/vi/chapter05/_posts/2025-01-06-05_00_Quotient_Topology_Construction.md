@@ -246,7 +246,9 @@ Nếu $$f$$ liên tục và $$\pi$$ liên tục thì hợp $$f \circ \pi$$ liên
 Giả sử $$f \circ \pi$$ liên tục. Với mọi tập mở $$V \subseteq Y$$, ta có $$(f \circ \pi)^{-1}(V) = \pi^{-1}(f^{-1}(V))$$ mở trong $$X$$. Theo định nghĩa tô-pô thương, $$f^{-1}(V)$$ mở trong $$X/{\sim}$$. Do đó $$f$$ liên tục.
 </div>
 
+<div class="textbook-theorem" markdown="1">
 **Hệ quả:** Tô-pô thương là tô-pô **mịn nhất** (chứa nhiều tập mở nhất) trên $$X/{\sim}$$ làm cho $$\pi$$ liên tục.
+</div>
 
 ---
 

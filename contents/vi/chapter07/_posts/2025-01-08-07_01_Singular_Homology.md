@@ -68,7 +68,7 @@ Video dài khoảng 10 giây (phong cách không gian 3D phát sáng + nhạc n�
 
 Với không gian chỉ gồm đúng 1 điểm $$X = \{p\}$$, ở mỗi bậc $$n \ge 0$$ chỉ có **duy nhất 1 ánh xạ liên tục** $$\sigma_n: \Delta^n \to \{p\}$$ (ánh xạ hằng đưa mọi điểm về $$p$$). Do đó $$C_n(\{p\}) = \mathbb{Z}\cdot \sigma_n \cong \mathbb{Z}$$ với mọi $$n \ge 0$$!
 
-Bây giờ hãy tính tường minh toán tử biên $$\partial_n(\sigma_n) = \sum_{i=0}^n (-1)^i (\sigma_n |_{[v_0, \dots, \hat{v}_i, \dots, v_n]})$$. Vì mọi mặt của ánh xạ hằng vẫn là ánh xạ hằng $$\sigma_{n-1}$$, ta có:
+Bây giờ hãy tính tường minh toán tử biên $$\partial_n(\sigma_n) = \sum_{i=0}^n (-1)^i (\sigma_n \vert_{[v_0, \dots, \hat{v}_i, \dots, v_n]})$$. Vì mọi mặt của ánh xạ hằng vẫn là ánh xạ hằng $$\sigma_{n-1}$$, ta có:
 $$
 \partial_n(\sigma_n) = \sum_{i=0}^{n} (-1)^i \sigma_{n-1} = \bigl(1 - 1 + 1 - 1 + \cdots + (-1)^n\bigr)\sigma_{n-1} = \begin{cases} 0 & \text{nếu } n \text{ lẻ}, \\ \sigma_{n-1} & \text{nếu } n \text{ chẵn } (n \ge 2)! \end{cases}
 $$
@@ -467,7 +467,7 @@ $$H_0(S^1) = \mathbb{Z}$$ (liên thông), $$H_1(S^1) = \mathbb{Z}$$ (sinh bởi 
 
 ### So sánh
 
-13. **Đơn hình và kỳ dị:** Với phức đơn hình $$K$$, hãy giải thích vì sao $$H_n^{\text{simplicial}}(K) \cong H_n^{\text{singular}}(|K|)$$.
+13. **Đơn hình và kỳ dị:** Với phức đơn hình $$K$$, hãy giải thích vì sao $$H_n^{\text{simplicial}}(K) \cong H_n^{\text{singular}}(\vert K\vert)$$.
 
 ### Nâng cao
 

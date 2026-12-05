@@ -174,10 +174,12 @@ Cho $$A, B$$ là hai tập đóng rời nhau khác rỗng. Đặt $$d_A(x) = \in
 
 ### 3. Bổ đề Urysohn (Urysohn's Lemma)
 
+<div class="textbook-theorem" markdown="1">
 **Bổ đề Urysohn:**
 
 > **Nếu $$X$$ là không gian chuẩn tắc và $$A, B \subseteq X$$ là hai tập đóng rời nhau, thì tồn tại hàm liên tục $$f: X \to [0, 1]$$ sao cho:**
 > $$f(A) = \{0\}, \quad f(B) = \{1\}$$
+</div>
 
 ![Urysohn Lemma visualization]({{ site.baseurl }}/public/images/diagrams/urysohn_function.png)  
 *Hàm Urysohn tách hai tập đóng rời nhau - Nguồn minh họa khái niệm*
@@ -211,9 +213,11 @@ $$
 
 ### 4. Định lý mở rộng Tietze (Tietze Extension Theorem)
 
+<div class="textbook-theorem" markdown="1">
 **Định lý mở rộng Tietze:**
 
-> **Nếu $$X$$ là không gian chuẩn tắc, $$A \subseteq X$$ là tập con đóng và $$f: A \to [a, b]$$ là hàm liên tục, thì tồn tại hàm liên tục mở rộng $$F: X \to [a, b]$$ sao cho $$F|_A = f$$.**
+> **Nếu $$X$$ là không gian chuẩn tắc, $$A \subseteq X$$ là tập con đóng và $$f: A \to [a, b]$$ là hàm liên tục, thì tồn tại hàm liên tục mở rộng $$F: X \to [a, b]$$ sao cho $$F\vert_A = f$$.**
+</div>
 
 ```
 A ---f---> [a,b]
@@ -231,9 +235,9 @@ X ---F---> [a,b]
 
 Không mất tính tổng quát, co giãn miền giá trị về $$[-1, 1]$$, tức $$f: A \to [-1, 1]$$.
 1. Đặt $$A_1 = f^{-1}([-1, -1/3])$$ và $$A_2 = f^{-1}([1/3, 1])$$ (hai tập đóng rời nhau trong $$A$$, do đó đóng trong $$X$$). Áp dụng Bổ đề Urysohn (sau khi co giãn về $$[-1/3, 1/3]$$), tồn tại hàm liên tục $$g_1: X \to [-1/3, 1/3]$$ thỏa $$g_1(A_1) = -1/3$$ và $$g_1(A_2) = 1/3$$.
-2. Đặt $$f_1 = f - g_1|_A$$; khi đó $$|f_1(x)| \le 2/3$$ với mọi $$x \in A$$.
-3. Lặp lại quy trình, ta xây dựng dãy hàm liên tục $$g_n: X \to \mathbb{R}$$ thỏa $$|g_n(x)| \le \frac{1}{3}\left(\frac{2}{3}\right)^{n-1}$$ và $$\left|f(x) - \sum_{k=1}^n g_k(x)\right| \le \left(\frac{2}{3}\right)^n$$ trên $$A$$.
-4. Chuỗi $$F(x) = \sum_{n=1}^{\infty} g_n(x)$$ hội tụ đều trên $$X$$ (theo tiêu chuẩn Weierstrass M-test) về một hàm liên tục $$F: X \to [-1, 1]$$ thỏa $$F|_A = f$$.
+2. Đặt $$f_1 = f - g_1\vert_A$$; khi đó $$\vert f_1(x)\vert \le 2/3$$ với mọi $$x \in A$$.
+3. Lặp lại quy trình, ta xây dựng dãy hàm liên tục $$g_n: X \to \mathbb{R}$$ thỏa $$\vert g_n(x)\vert \le \frac{1}{3}\left(\frac{2}{3}\right)^{n-1}$$ và $$\left\vert f(x) - \sum_{k=1}^n g_k(x)\right\vert \le \left(\frac{2}{3}\right)^n$$ trên $$A$$.
+4. Chuỗi $$F(x) = \sum_{n=1}^{\infty} g_n(x)$$ hội tụ đều trên $$X$$ (theo tiêu chuẩn Weierstrass M-test) về một hàm liên tục $$F: X \to [-1, 1]$$ thỏa $$F\vert_A = f$$.
 
 ---
 

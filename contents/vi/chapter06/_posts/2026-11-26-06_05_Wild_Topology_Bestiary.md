@@ -44,7 +44,7 @@ Xét hai không gian có cùng tập điểm nền là hợp của vô hạn đ�
 2. **Trường hợp 2 — Khuyên tai Hawaii $$\mathbb{E} = \bigcup_{n=1}^\infty C_n \subset \mathbb{R}^2$$ với $$C_n = \{(x,y) : (x - \frac{1}{n})^2 + y^2 = \frac{1}{n^2}\}$$:**
    - Trong tôpô không gian con của $$\mathbb{R}^2$$, mọi quả cầu mở $$B(p, \varepsilon)$$ đều chứa trọn mọi $$C_n$$ với $$n > 2/\varepsilon$$.
    - Ta có thể dựng một vòng liên tục $$\gamma: [0,1] \to \mathbb{E}$$ đi qua vòng $$C_1$$ trên $$[0, 1/2]$$, vòng $$C_2$$ trên $$[1/2, 3/4]$$, vòng $$C_n$$ trên $$[1 - 2^{-(n-1)}, 1 - 2^{-n}]$$, và dừng tại $$p$$ ở $$t=1$$ (liên tục vì bán kính $$1/n \to 0$$).
-   - Tương ứng mỗi dãy nhị phân $$(a_n) \in \{0,1\}^{\mathbb{N}}$$ với vòng đi qua $$C_n$$ nếu $$a_n = 1$$, phép chiếu rút $$r_n: \mathbb{E} \to C_n$$ chứng minh các lớp đồng luân của chúng phân biệt đôi một. Vì $$|\{0,1\}^{\mathbb{N}}| = \mathfrak{c}$$, nhóm $$\pi_1(\mathbb{E}, p)$$ **không đếm được**!
+   - Tương ứng mỗi dãy nhị phân $$(a_n) \in \{0,1\}^{\mathbb{N}}$$ với vòng đi qua $$C_n$$ nếu $$a_n = 1$$, phép chiếu rút $$r_n: \mathbb{E} \to C_n$$ chứng minh các lớp đồng luân của chúng phân biệt đôi một. Vì $$\vert\{0,1\}^{\mathbb{N}}\vert = \mathfrak{c}$$, nhóm $$\pi_1(\mathbb{E}, p)$$ **không đếm được**!
 
 ## 🦁 Bộ sưu tập Kinh điển từ Wild Topology Bestiary
 

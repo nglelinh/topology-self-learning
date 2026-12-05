@@ -363,7 +363,9 @@ Tập $$A$$ được gọi là **không đâu trù mật** nếu $$\text{int}(\t
 
 Về trực giác, $$A$$ "mỏng" đến mức ngay cả bao đóng của nó cũng không chứa bất kỳ tập mở khác rỗng nào. Ví dụ trong $$\mathbb{R}$$ gồm $$\mathbb{N}$$, tập Cantor và $$\{1/n : n \in \mathbb{N}\}$$.
 
+<div class="textbook-theorem" markdown="1">
 **Định lý phạm trù Baire (gợi mở):** Trong một không gian mê-tric đầy đủ, hợp đếm được các tập không đâu trù mật luôn có phần trong rỗng.
+</div>
 
 <div class="textbook-theorem" markdown="1">
 **Hệ quả:** $$\mathbb{R}$$ không thể biểu diễn thành hợp đếm được của các tập không đâu trù mật.

@@ -142,7 +142,7 @@ $$
 
 là một không gian metric đầy đủ. Nếu $$(f_n)$$ là dãy Cauchy theo $$d_\infty$$, thì với mỗi $$x \in [0,1]$$, dãy số thực $$(f_n(x))$$ là Cauchy nên hội tụ đến một giá trị $$f(x)$$. Hơn nữa, tính chất Cauchy đều kéo theo $$f_n \to f$$ đều trên $$[0,1]$$, và giới hạn đều của một dãy hàm liên tục là hàm liên tục, nên $$f \in C([0,1])$$.
 
-Cuối cùng, với mọi $$p \geq 1$$, không gian dãy $$\ell^p$$ gồm các dãy số $$(x_n)$$ thỏa mãn $$\sum_{n=1}^\infty |x_n|^p < \infty$$, trang bị metric:
+Cuối cùng, với mọi $$p \geq 1$$, không gian dãy $$\ell^p$$ gồm các dãy số $$(x_n)$$ thỏa mãn $$\sum_{n=1}^\infty \vert x_n\vert^p < \infty$$, trang bị metric:
 
 $$
 d((x_n), (y_n)) = \left(\sum_{n=1}^\infty |x_n - y_n|^p\right)^{1/p}

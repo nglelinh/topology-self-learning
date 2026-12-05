@@ -69,7 +69,7 @@ với quan hệ thứ tự là phép bao hàm $$\subseteq$$:
 
 ### Khái niệm tích Đề-các
 
-Xét một ví dụ quen thuộc: giả sử bạn thiết kế áo thun với tập màu sắc $$C = \{\text{đỏ}, \text{xanh}, \text{vàng}\}$$ và tập kích cỡ $$S = \{\text{nhỏ}, \text{vừa}, \text{lớn}\}$$. Tập hợp tất cả các cách ghép một màu với một kích cỡ chính là tích Đề-các: $$C \times S = \{(\text{đỏ}, \text{nhỏ}), (\text{đỏ}, \text{vừa}), (\text{đỏ}, \text{lớn}), (\text{xanh}, \text{nhỏ}), \dots\}$$, gồm tất cả $$|C \times S| = 3 \times 3 = 9$$ cặp.
+Xét một ví dụ quen thuộc: giả sử bạn thiết kế áo thun với tập màu sắc $$C = \{\text{đỏ}, \text{xanh}, \text{vàng}\}$$ và tập kích cỡ $$S = \{\text{nhỏ}, \text{vừa}, \text{lớn}\}$$. Tập hợp tất cả các cách ghép một màu với một kích cỡ chính là tích Đề-các: $$C \times S = \{(\text{đỏ}, \text{nhỏ}), (\text{đỏ}, \text{vừa}), (\text{đỏ}, \text{lớn}), (\text{xanh}, \text{nhỏ}), \dots\}$$, gồm tất cả $$\vert C \times S\vert = 3 \times 3 = 9$$ cặp.
 
 Về mặt hình học, nếu đặt $$C$$ trên trục hoành và $$S$$ trên trục tung, thì $$C \times S$$ tương ứng với toàn bộ các điểm nút của một lưới $$3 \times 3$$. Mặt phẳng $$\mathbb{R}^2$$ cũng được xây dựng theo đúng cách này từ hai đường thẳng $$\mathbb{R}$$: mỗi điểm $$(x, y)$$ là một cặp có thứ tự với hoành độ $$x$$ thuộc trục thứ nhất và tung độ $$y$$ thuộc trục thứ hai.
 
@@ -95,10 +95,12 @@ $$
 $$
 </div>
 
+<div class="textbook-statement" markdown="1">
 **Tính chất đặc trưng:**
 $$
 (a, b) = (c, d) \iff (a = c) \land (b = d)
 $$
+</div>
 
 **Trực giác:** Thứ tự các thành phần đóng vai trò quyết định, chẳng hạn $$(1, 2) \neq (2, 1)$$.
 
@@ -113,7 +115,7 @@ $$
 
 **Ví dụ cụ thể:** $$\mathbb{R} \times \mathbb{R} = \mathbb{R}^2$$ là mặt phẳng tọa độ; $$\mathbb{R} \times \mathbb{R} \times \mathbb{R} = \mathbb{R}^3$$ là không gian ba chiều; và $$\{0, 1\} \times \{0, 1\} = \{(0, 0), (0, 1), (1, 0), (1, 1)\}$$ là tập gồm $4$ cặp nhị phân.
 
-**Một số tính chất cơ bản:** Thứ nhất, tích Đề-các không giao hoán: $$A \times B \neq B \times A$$ (trừ khi $$A = B$$ hoặc một trong hai tập rỗng) vì $$(a, b) \neq (b, a)$$ khi $$a \neq b$$. Thứ hai, lực lượng của tích bằng tích các lực lượng: $$|A \times B| = |A| \cdot |B|$$ với tập hữu hạn (và mở rộng sang trường hợp vô hạn theo phép nhân lực lượng). Thứ ba, tích với tập rỗng luôn rỗng: $$A \times \emptyset = \emptyset$$, vì không thể lập được cặp có thứ tự nào khi một thành phần không có phần tử.
+**Một số tính chất cơ bản:** Thứ nhất, tích Đề-các không giao hoán: $$A \times B \neq B \times A$$ (trừ khi $$A = B$$ hoặc một trong hai tập rỗng) vì $$(a, b) \neq (b, a)$$ khi $$a \neq b$$. Thứ hai, lực lượng của tích bằng tích các lực lượng: $$\vert A \times B\vert = \vert A\vert \cdot \vert B\vert$$ với tập hữu hạn (và mở rộng sang trường hợp vô hạn theo phép nhân lực lượng). Thứ ba, tích với tập rỗng luôn rỗng: $$A \times \emptyset = \emptyset$$, vì không thể lập được cặp có thứ tự nào khi một thành phần không có phần tử.
 
 ---
 
@@ -152,7 +154,9 @@ $$
 
 **Ví dụ minh họa của Bertrand Russell:** Giả sử bạn có vô hạn đôi giày; ta có thể chọn một chiếc từ mỗi đôi mà không cần Tiên đề Lựa chọn nhờ một quy tắc tường minh: "luôn chọn chiếc bên trái". Nhưng nếu thay bằng vô hạn đôi tất hoàn toàn giống nhau (không phân biệt trái phải), ta không có quy tắc rõ ràng nào để chọn một chiếc từ mỗi đôi. Khi đó, ta cần Tiên đề Lựa chọn để khẳng định rằng một hàm lựa chọn như vậy vẫn tồn tại, dù tiên đề này không chỉ ra cách xây dựng cụ thể hàm đó.
 
+<div class="textbook-theorem" markdown="1">
 **Hệ quả tương đương:**
+</div>
 
 <div class="textbook-theorem" markdown="1">
 **Định lý:**  
@@ -196,9 +200,11 @@ Phần tử $$m \in A$$ là **phần tử cực đại** (*maximal element*) n�
 
 **Lưu ý:** Phần tử cực đại (*maximal*) khác với phần tử lớn nhất (*maximum*). Một poset có thể có nhiều phần tử cực đại mà không có phần tử lớn nhất.
 
+<div class="textbook-theorem" markdown="1">
 **Bổ đề Zorn (Zorn's Lemma):**
 
 > **Nếu mọi xích trong poset $$(A, \le)$$ đều có ít nhất một cận trên trong $$A$$, thì $$A$$ có ít nhất một phần tử cực đại.**
+</div>
 
 $$
 \left(\forall \text{ chain } C \subseteq A: \exists u \in A: \forall c \in C: c \leq u\right) \implies \exists m \in A: m \text{ is maximal}
@@ -226,7 +232,9 @@ Một tập $$A$$ với quan hệ thứ tự toàn phần $$\le$$ là **sắp th
 
 **Ví dụ về thứ tự tốt:** Tập số tự nhiên $$(\mathbb{N}, \le)$$ được sắp thứ tự tốt — mọi tập con khác rỗng của $$\mathbb{N}$$ đều có phần tử nhỏ nhất, và đó là cơ sở của phép quy nạp toán học. Ngược lại, tập số nguyên $$(\mathbb{Z}, \le)$$ không sắp thứ tự tốt vì bản thân $$\mathbb{Z}$$ không có phần tử nhỏ nhất. Tương tự, $$(\mathbb{R}, \le)$$ không sắp thứ tự tốt vì khoảng mở $$(0, 1)$$ không có phần tử nhỏ nhất.
 
+<div class="textbook-theorem" markdown="1">
 **Hệ quả của WOP:** Tồn tại một quan hệ thứ tự $$\preceq$$ trên $$\mathbb{R}$$ (khác thứ tự $$\le$$ thông thường) sao cho $$(\mathbb{R}, \preceq)$$ là tập sắp thứ tự tốt, dù không thể viết ra một cách tường minh.
+</div>
 
 **Nhận xét:** WOP thoạt nhìn rất xa lạ với trực giác, nhưng lại tương đương logic với AC — một tiên đề thường được chấp nhận khá tự nhiên.
 
@@ -249,8 +257,10 @@ Mọi họ tập con $$\mathcal{F}_0$$ của $$X$$ có tính chất giao hữu h
 
 **Ứng dụng 2: Định lý Tychonoff**
 
+<div class="textbook-theorem" markdown="1">
 **Định lý Tychonoff:**  
 Tích tùy ý của các không gian compact là một không gian compact (với tô-pô tích).
+</div>
 
 **Lưu ý:** Chứng minh định lý Tychonoff sử dụng trực tiếp Bổ đề Zorn (thông qua họ cực đại có tính chất giao hữu hạn ở Ứng dụng 1); hơn nữa, trong ZF, định lý Tychonoff tương đương với Tiên đề Lựa chọn.
 

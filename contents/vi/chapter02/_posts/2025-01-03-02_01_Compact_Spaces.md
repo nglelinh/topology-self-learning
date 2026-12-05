@@ -167,7 +167,9 @@ Nếu $$f: X \to Y$$ liên tục và $$X$$ compact, thì ảnh **$$f(X)$$ compac
 Cho $$\{V_\alpha\}$$ là một phủ của $$f(X)$$ bởi các tập mở trong $$Y$$. Do $$f$$ liên tục, $$\{f^{-1}(V_\alpha)\}$$ là phủ mở của $$X$$, nên có phủ con hữu hạn $$f^{-1}(V_{\alpha_1}), \dots, f^{-1}(V_{\alpha_n})$$. Suy ra $$f(X) \subseteq V_{\alpha_1} \cup \dots \cup V_{\alpha_n}$$. ∎
 </div>
 
+<div class="textbook-theorem" markdown="1">
 **Hệ quả:** Tính compact là một **bất biến tô-pô**.
+</div>
 
 ---
 
@@ -192,8 +194,10 @@ Vì $$X$$ compact và $$f$$ liên tục nên $$f(X) \subseteq \mathbb{R}$$ compa
 
 ### 3. Định lý Heine–Borel
 
+<div class="textbook-theorem" markdown="1">
 **Định lý Heine–Borel:**  
 Trong **$$\mathbb{R}^n$$** với tô-pô Euclid, một tập con $$K \subseteq \mathbb{R}^n$$ là compact khi và chỉ khi $$K$$ **đóng và bị chặn**.
+</div>
 
 <div class="textbook-proof" markdown="1">
 **Phác thảo chứng minh trong $$\mathbb{R}$$:**
@@ -271,20 +275,24 @@ Với mọi $$\varepsilon > 0$$, không gian $$X$$ có thể phủ được bở
 
 Chẳng hạn, $$[0, 1]$$ đầy đủ và hoàn toàn bị chặn nên compact; $$\mathbb{R}$$ đầy đủ nhưng không hoàn toàn bị chặn; còn $$(0, 1)$$ hoàn toàn bị chặn nhưng không đầy đủ.
 
+<div class="textbook-theorem" markdown="1">
 **Bổ đề số Lebesgue (Lebesgue Number Lemma):**  
 Nếu $$(X, d)$$ là không gian mê-tric compact và $$\{U_\alpha\}$$ là một phủ mở của $$X$$, thì tồn tại số $$\delta > 0$$ (gọi là *số Lebesgue* của phủ mở) sao cho mọi tập con có đường kính nhỏ hơn $$\delta$$ đều nằm trọn trong ít nhất một tập của phủ mở:
 
 $$
 \forall A \subseteq X: \text{diam}(A) < \delta \implies \exists \alpha: A \subseteq U_\alpha
 $$
+</div>
 
 ---
 
 ### 7. Định lý Tychonoff (Phát biểu)
 
+<div class="textbook-theorem" markdown="1">
 **Định lý Tychonoff:**
 
 > **Tích tùy ý của các không gian compact là compact** (đối với tô-pô tích).
+</div>
 
 $$
 \forall i \in I: X_i \text{ compact} \implies \prod_{i \in I} X_i \text{ compact}

@@ -253,9 +253,9 @@ Còn gọi là chuẩn supremum hay chuẩn đều, ký hiệu $$\|f - g\|_\inft
 
 <div class="textbook-proof" markdown="1">
 **Chứng minh:**
-- (M1): $$\sup |f - g| \geq 0$$, và bằng $0$ khi và chỉ khi $$f = g$$.
+- (M1): $$\sup \vert f - g\vert \geq 0$$, và bằng $0$ khi và chỉ khi $$f = g$$.
 - (M2): Đối xứng hiển nhiên.
-- (M3): $$\sup |f - h| \leq \sup |f - g| + \sup |g - h|$$.
+- (M3): $$\sup \vert f - h\vert \leq \sup \vert f - g\vert + \sup \vert g - h\vert$$.
 </div>
 
 ---
@@ -346,7 +346,7 @@ Hội tụ đều $$\Rightarrow$$ hội tụ từng điểm.
 
 **Chiều ngược lại không đúng.** Xét $$f_n(x) = x^n$$ trên $$[0,1]$$:
 - Hội tụ từng điểm về hàm $$f(x) = 0$$ với $$x < 1$$ và $$f(1) = 1$$.
-- Không hội tụ đều vì $$\sup_{x \in [0,1]} |f_n(x) - f(x)| = 1$$ với mọi $$n$$.
+- Không hội tụ đều vì $$\sup_{x \in [0,1]} \vert f_n(x) - f(x)\vert = 1$$ với mọi $$n$$.
 
 ---
 
@@ -452,7 +452,7 @@ Cho $$V$$ là một không gian vector (trên $$\mathbb{R}$$ hoặc $$\mathbb{C}
 </div>
 
 - **(N1) Xác định dương:** $$\|x\| \geq 0$$, và $$\|x\| = 0 \iff x = 0$$.
-- **(N2) Thuần nhất:** $$\|\lambda x\| = |\lambda| \cdot \|x\|$$.
+- **(N2) Thuần nhất:** $$\|\lambda x\| = \vert\lambda\vert \cdot \|x\|$$.
 - **(N3) Bất đẳng thức tam giác:** $$\|x + y\| \leq \|x\| + \|y\|$$.
 
 <div class="textbook-definition" markdown="1">
@@ -473,10 +473,10 @@ Mọi chuẩn đều sinh ra một metric qua công thức $$d(x,y) = \|x - y\|$
 ---
 
 **Ví dụ:**
-- **$$\mathbb{R}^n$$:** $$\|x\|_1 = \sum |x_i|$$, $$\|x\|_2 = \left(\sum x_i^2\right)^{1/2}$$, $$\|x\|_\infty = \max_i |x_i|$$.
-- **$$C([0,1])$$:** $$\|f\|_\infty = \sup_{x \in [0,1]} |f(x)|$$.
-- **$$\ell^p$$:** $$\|(x_n)\|_p = \left(\sum |x_n|^p\right)^{1/p}$$.
-- **$$L^p$$:** $$\|f\|_p = \left(\int |f|^p\right)^{1/p}$$.
+- **$$\mathbb{R}^n$$:** $$\|x\|_1 = \sum \vert x_i\vert$$, $$\|x\|_2 = \left(\sum x_i^2\right)^{1/2}$$, $$\|x\|_\infty = \max_i \vert x_i\vert$$.
+- **$$C([0,1])$$:** $$\|f\|_\infty = \sup_{x \in [0,1]} \vert f(x)\vert$$.
+- **$$\ell^p$$:** $$\|(x_n)\|_p = \left(\sum \vert x_n\vert^p\right)^{1/p}$$.
+- **$$L^p$$:** $$\|f\|_p = \left(\int \vert f\vert^p\right)^{1/p}$$.
 
 ---
 

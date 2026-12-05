@@ -195,7 +195,9 @@ Compact hóa một điểm tuy đơn giản nhưng không bảo đảm mọi hà
 Với mọi không gian Tychonoff ($$T_{3\frac{1}{2}}$$) $$X$$, tồn tại một không gian compact Hausdorff $$\beta X$$ cùng một phép nhúng $$i: X \to \beta X$$ (với $$i(X)$$ trù mật trong $$\beta X$$) thỏa mãn tính chất phổ dụng sau:
 </div>
 
+<div class="textbook-statement" markdown="1">
 **Tính chất phổ dụng:** Với mọi không gian compact Hausdorff $$K$$ và mọi ánh xạ liên tục $$f: X \to K$$, tồn tại **duy nhất** một ánh xạ liên tục mở rộng $$\bar{f}: \beta X \to K$$ sao cho $$\bar{f} \circ i = f$$.
+</div>
 
 ```
 X ---f---> K
@@ -215,14 +217,14 @@ x \mapsto (\ldots, f(x), \ldots)
 $$
 Vì $$X$$ là không gian Tychonoff, $$e$$ là một phép nhúng. Lấy bao đóng $$\beta X = \overline{e(X)}$$ trong không gian compact $$[0, 1]^{\mathcal{F}}$$ (compact theo Định lý Tychonoff), ta thu được compact hóa Stone–Čech của $$X$$.
 
-Cách xây dựng này mang tính phi xây dựng (dựa trên Định lý Tychonoff / Tiên đề Lựa chọn) và tạo ra không gian rất lớn: chẳng hạn $$|\beta\mathbb{N}| = 2^{2^{\aleph_0}}$$, và phần dư $$\beta\mathbb{N} \setminus \mathbb{N}$$ đồng nhất với không gian các siêu lọc tự do trên $$\mathbb{N}$$.
+Cách xây dựng này mang tính phi xây dựng (dựa trên Định lý Tychonoff / Tiên đề Lựa chọn) và tạo ra không gian rất lớn: chẳng hạn $$\vert\beta\mathbb{N}\vert = 2^{2^{\aleph_0}}$$, và phần dư $$\beta\mathbb{N} \setminus \mathbb{N}$$ đồng nhất với không gian các siêu lọc tự do trên $$\mathbb{N}$$.
 
 ---
 
 ### 3. Một số ví dụ
 
 - **Không gian compact Hausdorff $$X$$:** Khi $$X$$ đã compact, $$\beta X = X$$.
-- **$$\mathbb{N}$$ (tô-pô rời rạc):** $$|\beta\mathbb{N}| = 2^{2^{\aleph_0}}$$, lớn hơn rất nhiều so với compact hóa một điểm $$\mathbb{N}^* = \mathbb{N} \cup \{\infty\}$$ (đếm được).
+- **$$\mathbb{N}$$ (tô-pô rời rạc):** $$\vert\beta\mathbb{N}\vert = 2^{2^{\aleph_0}}$$, lớn hơn rất nhiều so với compact hóa một điểm $$\mathbb{N}^* = \mathbb{N} \cup \{\infty\}$$ (đếm được).
 - **Khoảng mở $$(0, 1)$$:** Mặc dù $$[0, 1]$$ là một compact hóa của $$(0, 1)$$, nhưng $$\beta(0, 1) \neq [0, 1]$$ vì hàm liên tục bị chặn $$f(x) = \sin(1/x)$$ trên $$(0, 1)$$ không thể mở rộng liên tục tại $0$; thực tế vì $$(0, 1) \cong \mathbb{R}$$ nên $$\beta(0, 1) \cong \beta\mathbb{R}$$.
 - **Đường thẳng thực $$\mathbb{R}$$:** $$\beta\mathbb{R}$$ khác và lớn hơn rất nhiều so với $$\mathbb{R}^* \cong S^1$$.
 
@@ -260,7 +262,7 @@ Cách xây dựng này mang tính phi xây dựng (dựa trên Định lý Tycho
 ### Compact hóa Stone–Čech
 
 7. **Tính chất phổ dụng:** Cho $$f: \mathbb{N} \to [0, 1]$$ xác định bởi $$f(n) = 1/n$$. Ánh xạ mở rộng $$\bar{f}: \beta\mathbb{N} \to [0, 1]$$ nhận giá trị bằng bao nhiêu trên phần dư $$\beta\mathbb{N} \setminus \mathbb{N}$$?
-8. **Lực lượng của $$\beta\mathbb{N}$$:** Tìm hiểu vì sao $$|\beta\mathbb{N}| = 2^{2^{\aleph_0}}$$ (*Gợi ý:* liên hệ với số siêu lọc trên $$\mathbb{N}$$).
+8. **Lực lượng của $$\beta\mathbb{N}$$:** Tìm hiểu vì sao $$\vert\beta\mathbb{N}\vert = 2^{2^{\aleph_0}}$$ (*Gợi ý:* liên hệ với số siêu lọc trên $$\mathbb{N}$$).
 
 ### Nâng cao
 

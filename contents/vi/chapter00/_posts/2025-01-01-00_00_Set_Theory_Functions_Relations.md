@@ -140,10 +140,12 @@ Trong tô-pô, hàm số (hay ánh xạ) là công cụ để so sánh và liên
 Một **hàm số** (hay **ánh xạ**) từ tập $$A$$ đến tập $$B$$ là một quy tắc $$f$$ gán cho mỗi phần tử của $$A$$ đúng một phần tử của $$B$$. Ký hiệu: $$f: A \to B$$, trong đó $$A$$ được gọi là miền xác định (*domain*), $$B$$ là miền đích (*codomain*), và với mỗi $$a \in A$$, ta có $$f(a) \in B$$.
 </div>
 
+<div class="textbook-definition" markdown="1">
 **Định nghĩa hình thức:** Một hàm $$f: A \to B$$ là một tập con của $$A \times B$$ sao cho:
 $$
 \forall a \in A: \exists! b \in B: (a, b) \in f
 $$
+</div>
 
 **Ý nghĩa của định nghĩa hình thức:** Cách định nghĩa này quy khái niệm hàm số về một tập hợp các cặp có thứ tự thỏa mãn điều kiện chặt chẽ: mỗi phần tử trong $$A$$ xuất hiện đúng một lần ở tọa độ thứ nhất. Điều này bảo đảm tính xác định — mỗi đầu vào tương ứng với đúng một đầu ra. Ngược lại, điều kiện này không đối xứng: nhiều đầu vào khác nhau có thể cùng ánh xạ đến một đầu ra (ví dụ $$f(2) = f(-2) = 4$$ với $$f(x) = x^2$$), nhưng một đầu vào không thể có nhiều đầu ra.
 
@@ -227,7 +229,7 @@ Một trong những phát hiện có ảnh hưởng lớn của Georg Cantor là
 Hai tập $$A$$ và $$B$$ có **cùng lực lượng** (*same cardinality*) nếu tồn tại một song ánh $$f: A \to B$$.
 </div>
 
-Ký hiệu: $$|A| = |B|$$ hoặc $$A \sim B$$.
+Ký hiệu: $$\vert A\vert = \vert B\vert$$ hoặc $$A \sim B$$.
 
 **Trực giác:** Hai tập có cùng lực lượng khi ta có thể ghép đôi 1–1 mọi phần tử của tập này với tập kia.
 
@@ -236,7 +238,7 @@ Ký hiệu: $$|A| = |B|$$ hoặc $$A \sim B$$.
 **Đếm được (Countable):**  
 Một tập $$A$$ là **vô hạn đếm được** (thường gọi gọn là **đếm được**, *countable*; theo nghĩa rộng còn bao gồm cả tập hữu hạn) nếu $$|A| = |\mathbb{N}|$$, tức tồn tại song ánh giữa $$A$$ và tập số tự nhiên.
 
-**Ví dụ về tập đếm được:** Tập số nguyên $$\mathbb{Z} = \{\dots, -2, -1, 0, 1, 2, \dots\}$$ là tập đếm được dù về trực giác có vẻ "lớn hơn" $$\mathbb{N}$$. Với quy ước $$\mathbb{N} = \{0, 1, 2, \dots\}$$, ta có thể xây dựng một song ánh tường minh $$f: \mathbb{N} \to \mathbb{Z}$$ bởi $$f(n) = n/2$$ nếu $$n$$ chẵn, và $$f(n) = -(n+1)/2$$ nếu $$n$$ lẻ. Ánh xạ này cho $$0 \mapsto 0, 1 \mapsto -1, 2 \mapsto 1, 3 \mapsto -2, 4 \mapsto 2, \dots$$, phủ toàn bộ $$\mathbb{Z}$$. Đáng chú ý hơn, tập số hữu tỉ $$\mathbb{Q}$$ cũng đếm được: Cantor đã chứng minh bằng cách sắp xếp các phân số theo bảng hai chiều rồi đếm lần lượt theo đường chéo ziczac. Kết quả này đi ngược trực giác thông thường vì $$\mathbb{Q}$$ trù mật (*dense*) trong $$\mathbb{R}$$ (giữa hai số hữu tỉ bất kỳ luôn có vô số số hữu tỉ khác), nhưng lực lượng của nó vẫn chỉ bằng $$|\mathbb{N}|$$.
+**Ví dụ về tập đếm được:** Tập số nguyên $$\mathbb{Z} = \{\dots, -2, -1, 0, 1, 2, \dots\}$$ là tập đếm được dù về trực giác có vẻ "lớn hơn" $$\mathbb{N}$$. Với quy ước $$\mathbb{N} = \{0, 1, 2, \dots\}$$, ta có thể xây dựng một song ánh tường minh $$f: \mathbb{N} \to \mathbb{Z}$$ bởi $$f(n) = n/2$$ nếu $$n$$ chẵn, và $$f(n) = -(n+1)/2$$ nếu $$n$$ lẻ. Ánh xạ này cho $$0 \mapsto 0, 1 \mapsto -1, 2 \mapsto 1, 3 \mapsto -2, 4 \mapsto 2, \dots$$, phủ toàn bộ $$\mathbb{Z}$$. Đáng chú ý hơn, tập số hữu tỉ $$\mathbb{Q}$$ cũng đếm được: Cantor đã chứng minh bằng cách sắp xếp các phân số theo bảng hai chiều rồi đếm lần lượt theo đường chéo ziczac. Kết quả này đi ngược trực giác thông thường vì $$\mathbb{Q}$$ trù mật (*dense*) trong $$\mathbb{R}$$ (giữa hai số hữu tỉ bất kỳ luôn có vô số số hữu tỉ khác), nhưng lực lượng của nó vẫn chỉ bằng $$\vert\mathbb{N}\vert$$.
 
 ![Cantor's diagonal argument for rationals](https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Diagonal_argument.svg/500px-Diagonal_argument.svg.png)  
 *Chứng minh $$\mathbb{Q}$$ đếm được - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Diagonal_argument.svg)*
@@ -369,7 +371,9 @@ Như vậy, tồn tại nhiều mức độ vô hạn khác nhau.
 
 Trong bài giảng này, ta đã xây dựng bốn khái niệm nền tảng cho tô-pô học. Thứ nhất là **lý thuyết tập hợp**, nơi nghịch lý Russell cho thấy trực giác ngây thơ là chưa đủ và cần đến hệ tiên đề ZF để bảo đảm tính nhất quán. Thứ hai là **ánh xạ** cùng ba phân loại cơ bản (đơn ánh, toàn ánh, song ánh), vốn gắn trực tiếp với các phép nhúng, ánh xạ thương và phép đồng phôi trong tô-pô. Thứ ba là **quan hệ tương đương**, dẫn đến lớp tương đương và phân hoạch — cơ sở cho phép xây dựng không gian thương. Cuối cùng là **lực lượng**, cho thấy tồn tại các mức độ vô hạn khác nhau, trong đó các tập đếm được (như $$\mathbb{N}, \mathbb{Z}, \mathbb{Q}$$) có lực lượng nhỏ hơn tập không đếm được như $$\mathbb{R}$$.
 
+<div class="textbook-statement" markdown="1">
 **Ý chính cần ghi nhớ:** Tập hợp là đơn vị cấu thành cơ bản của toán học hiện đại và cần được tiên đề hóa chặt chẽ; song ánh là tiêu chuẩn so sánh lực lượng giữa các tập hợp kể cả khi vô hạn; quan hệ tương đương hình thức hóa khái niệm đồng nhất và tạo nền cho không gian thương; và bất đẳng thức $$|\mathbb{N}| < |\mathbb{R}|$$ phản ánh sự phân tầng lực lượng sẽ được dùng nhiều trong các chương sau.
+</div>
 
 **Tiếp theo:** Trong Bài 00.01, ta sẽ tìm hiểu về **Tích Đề-các** (*Cartesian Product*) và **Bổ đề Zorn** — công cụ quan trọng để chứng minh sự tồn tại của nhiều đối tượng trong tô-pô.
 

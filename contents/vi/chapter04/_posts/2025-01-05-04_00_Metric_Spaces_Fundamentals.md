@@ -152,7 +152,7 @@ $$
 
 Kiểm tra các tiên đề:
 - (M1): Hiển nhiên từ tính không âm của tổng bình phương.
-- (M2): Suy trực tiếp từ $$|x_i - y_i| = |y_i - x_i|$$.
+- (M2): Suy trực tiếp từ $$\vert x_i - y_i\vert = \vert y_i - x_i\vert$$.
 - (M3): Suy từ bất đẳng thức Minkowski trong đại số tuyến tính.
 
 Đây là metric thông thường trên $$\mathbb{R}^n$$.
@@ -167,7 +167,7 @@ $$
 
 Tên gọi xuất phát từ hình ảnh khoảng cách di chuyển dọc theo lưới đường vuông góc như ở khu Manhattan.
 
-Chẳng hạn trong $$\mathbb{R}^2$$, ta có $$d_1((0,0), (3,4)) = |3| + |4| = 7$$, trong khi với metric Euclid thì $$d_2((0,0), (3,4)) = 5$$.
+Chẳng hạn trong $$\mathbb{R}^2$$, ta có $$d_1((0,0), (3,4)) = \vert3\vert + \vert4\vert = 7$$, trong khi với metric Euclid thì $$d_2((0,0), (3,4)) = 5$$.
 
 ![Manhattan vs Euclidean]({{ site.baseurl }}/public/images/diagrams/manhattan_distance.png)  
 *Minh họa khoảng cách Manhattan – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Manhattan_distance.svg)*

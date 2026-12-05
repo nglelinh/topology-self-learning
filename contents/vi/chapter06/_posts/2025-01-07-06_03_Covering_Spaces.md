@@ -108,7 +108,7 @@ p^{-1}(U) = \bigsqcup_{\alpha \in A} V_\alpha
 $$
 </div>
 
-là hợp rời khác rỗng của các tập mở $$V_\alpha \subseteq \tilde{X}$$, và với mỗi $$\alpha \in A$$, hạn chế $$p|_{V_\alpha}: V_\alpha \to U$$ là một phép đồng phôi.
+là hợp rời khác rỗng của các tập mở $$V_\alpha \subseteq \tilde{X}$$, và với mỗi $$\alpha \in A$$, hạn chế $$p\vert_{V_\alpha}: V_\alpha \to U$$ là một phép đồng phôi.
 
 **Thuật ngữ:** $$\tilde{X}$$ là không gian phủ (không gian toàn phần), $$X$$ là không gian đáy (base space), $$p$$ là ánh xạ phủ, và các tập $$V_\alpha$$ là các **lá** (sheets) phía trên $$U$$.
 

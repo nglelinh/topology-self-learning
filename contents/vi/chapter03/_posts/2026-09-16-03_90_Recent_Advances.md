@@ -71,7 +71,9 @@ $$
    → $$\max_{b \in B} d(b, A) = \max(0, 1, 3) = \mathbf{3}$$!
 3. **Lấy cực đại hai chiều:** $$d_H(A, B) = \max(1, 3) = \mathbf{3}$$!
 
+<div class="textbook-statement" markdown="1">
 **Bài học trực quan cho khoa học dữ liệu:** Hai tập $$A = \{0, 2\}$$ và $$\{0, 1\}$$ ban đầu chỉ cách nhau $$1$$, nhưng chỉ cần **một điểm nhiễu ngoại lai duy nhất** là $$5$$ lọt vào $$B$$ đã kéo vọt khoảng cách Hausdorff lên $$3$$! Chính vì thế, các bài toán dữ liệu thực tế năm 2022–2026 thường kết hợp khoảng cách Hausdorff với khoảng cách Wasserstein hoặc lọc theo mật độ để chống ngoại lai.
+</div>
 
 ---
 

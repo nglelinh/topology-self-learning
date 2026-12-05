@@ -109,11 +109,13 @@ $$
 
 Về trực quan, một **mặt** (surface) là không gian tô-pô mà xung quanh mỗi điểm trông cục bộ giống mặt phẳng $$\mathbb{R}^2$$.
 
+<div class="textbook-definition" markdown="1">
 **Định nghĩa chính thức:**  
 Một **mặt** (hay **2-đa tạp tô-pô không biên**) là không gian tô-pô $$X$$ thỏa mãn:
 1. **Hausdorff**,
 2. **Thỏa mãn tiên đề đếm được thứ hai** (second countable),
 3. **Euclid địa phương chiều 2:** với mọi $$x \in X$$, tồn tại lân cận mở $$U$$ của $$x$$ đồng phôi với một tập con mở của $$\mathbb{R}^2$$.
+</div>
 
 Trong bài học này, chúng ta tập trung vào các **mặt đóng liên thông**, tức các mặt compact, liên thông và không có biên.
 
@@ -388,7 +390,7 @@ Theo giáo trình [*Algebraic Topology: A Comprehensive Introduction*](https://p
 
 ![Sơ đồ dán nhãn đa giác tạo mặt Xuyến và Chai Klein]({{ site.imgurl }}/chapter_img/chapter05/05_01_surface_labeling.png)
 
-- **Mặt xuyến $$T^2$$** tương ứng với từ biên $$aba^{-1}b^{-1}$$: bốn đỉnh của hình vuông bị đồng nhất thành đúng một điểm $$x_0$$, hai cạnh $$a, b$$ trở thành hai vòng khép kín tạo thành $S^1 ee S^1$, và mặt trong hình vuông được dán theo $$aba^{-1}b^{-1}$$, cho:
+- **Mặt xuyến $$T^2$$** tương ứng với từ biên $$aba^{-1}b^{-1}$$: bốn đỉnh của hình vuông bị đồng nhất thành đúng một điểm $$x_0$$, hai cạnh $$a, b$$ trở thành hai vòng khép kín tạo thành $$S^1 \vee S^1$$, và mặt trong hình vuông được dán theo $$aba^{-1}b^{-1}$$, cho:
   $$\pi_1(T^2) \cong \langle a, b \mid aba^{-1}b^{-1} = 1 \rangle \cong \mathbb{Z} \times \mathbb{Z}.$$
 - **Mặt có giống $$g \ge 1$$ định hướng được $$\Sigma_g$$** có từ biên chuẩn $$a_1 b_1 a_1^{-1} b_1^{-1} \cdots a_g b_g a_g^{-1} b_g^{-1}$$, dẫn tới nhóm cơ bản:
   $$\pi_1(\Sigma_g) \cong \langle a_1, b_1, \dots, a_g, b_g \mid \prod_{i=1}^g [a_i, b_i] = 1 \rangle.$$

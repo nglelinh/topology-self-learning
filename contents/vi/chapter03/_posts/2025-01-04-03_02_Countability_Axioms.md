@@ -159,7 +159,7 @@ Mọi không gian hữu hạn với tô-pô bất kỳ, cũng như mọi tập �
 
 **Phản ví dụ 1:** Tập không đếm được với tô-pô rời rạc không đếm được thứ hai, vì mọi cơ sở đều phải chứa mọi tập đơn điểm $$\{x\}$$.
 
-**Phản ví dụ 2:** Đường thẳng Sorgenfrey $$\mathbb{R}_\ell$$ (cơ sở $$\{[a, b)\}$$) không đếm được thứ hai vì với mỗi $$x \in \mathbb{R}$$, bất kỳ cơ sở nào cũng phải chứa một phần tử có dạng $$B_x \subseteq [x, x+1)$$ nhận $$x$$ làm phần tử nhỏ nhất, dẫn đến cơ sở có lực lượng ít nhất bằng $$|\mathbb{R}|$$.
+**Phản ví dụ 2:** Đường thẳng Sorgenfrey $$\mathbb{R}_\ell$$ (cơ sở $$\{[a, b)\}$$) không đếm được thứ hai vì với mỗi $$x \in \mathbb{R}$$, bất kỳ cơ sở nào cũng phải chứa một phần tử có dạng $$B_x \subseteq [x, x+1)$$ nhận $$x$$ làm phần tử nhỏ nhất, dẫn đến cơ sở có lực lượng ít nhất bằng $$\vert\mathbb{R}\vert$$.
 
 ---
 

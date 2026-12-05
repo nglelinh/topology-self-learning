@@ -171,17 +171,17 @@ Trên $$\mathbb{R}^n$$, ba metric sau tương đương với nhau:
 </div>
 
 1. **Metric Euclid:** $$d_2(x,y) = \left(\sum_{i=1}^n (x_i - y_i)^2\right)^{1/2}$$
-2. **Metric Manhattan:** $$d_1(x,y) = \sum_{i=1}^n |x_i - y_i|$$
-3. **Metric cực đại:** $$d_\infty(x,y) = \max_{1 \le i \le n} |x_i - y_i|$$
+2. **Metric Manhattan:** $$d_1(x,y) = \sum_{i=1}^n \vert x_i - y_i\vert$$
+3. **Metric cực đại:** $$d_\infty(x,y) = \max_{1 \le i \le n} \vert x_i - y_i\vert$$
 
 <div class="textbook-proof" markdown="1">
 **Chứng minh:**  
 Ta chứng minh chuỗi bất đẳng thức $$d_\infty \leq d_2 \leq d_1 \leq n \cdot d_\infty$$.
 </div>
 
-- **Bước 1 ($$d_\infty \leq d_2$$):** Với mọi $$i$$, $$|x_i - y_i| \leq \left(\sum_{j=1}^n (x_j - y_j)^2\right)^{1/2}$$, nên lấy cực đại theo $$i$$ cho $$d_\infty \leq d_2$$.
-- **Bước 2 ($$d_2 \leq d_1$$):** Bình phương hai vế ta thấy $$\sum_{i=1}^n (x_i - y_i)^2 \leq \left(\sum_{i=1}^n |x_i - y_i|\right)^2$$, nên $$d_2 \leq d_1$$.
-- **Bước 3 ($$d_1 \leq n \cdot d_\infty$$):** Mỗi số hạng thỏa mãn $$|x_i - y_i| \leq d_\infty(x,y)$$, cộng $$n$$ số hạng cho $$d_1 \leq n \cdot d_\infty$$.
+- **Bước 1 ($$d_\infty \leq d_2$$):** Với mọi $$i$$, $$\vert x_i - y_i\vert \leq \left(\sum_{j=1}^n (x_j - y_j)^2\right)^{1/2}$$, nên lấy cực đại theo $$i$$ cho $$d_\infty \leq d_2$$.
+- **Bước 2 ($$d_2 \leq d_1$$):** Bình phương hai vế ta thấy $$\sum_{i=1}^n (x_i - y_i)^2 \leq \left(\sum_{i=1}^n \vert x_i - y_i\vert\right)^2$$, nên $$d_2 \leq d_1$$.
+- **Bước 3 ($$d_1 \leq n \cdot d_\infty$$):** Mỗi số hạng thỏa mãn $$\vert x_i - y_i\vert \leq d_\infty(x,y)$$, cộng $$n$$ số hạng cho $$d_1 \leq n \cdot d_\infty$$.
 
 Từ $$d_\infty \leq d_2 \leq d_1 \leq n \cdot d_\infty$$, ta suy ra ba metric tương đương (hơn nữa là tương đương mạnh; hằng số $$n$$ phụ thuộc vào số chiều nhưng cố định với $$n$$ cho trước).
 
@@ -224,8 +224,8 @@ Tập đơn điểm $$\{x\}$$ mở trong $$(\mathbb{R}, d_{\text{disc}})$$ (vì 
 **Ví dụ 2: Hai metric khác nhau trên không gian hàm $$C([0,1])$$**
 
 Trên $$C([0,1])$$, xét:
-1. **Metric đều:** $$d_\infty(f,g) = \sup_{x \in [0,1]} |f(x) - g(x)|$$
-2. **Metric $$L^1$$:** $$d_1(f,g) = \int_0^1 |f(x) - g(x)|\,dx$$
+1. **Metric đều:** $$d_\infty(f,g) = \sup_{x \in [0,1]} \vert f(x) - g(x)\vert$$
+2. **Metric $$L^1$$:** $$d_1(f,g) = \int_0^1 \vert f(x) - g(x)\vert\,dx$$
 
 Ta có $$d_\infty \nsim d_1$$.
 
@@ -262,7 +262,7 @@ Nếu $$d_1 \approx d_2$$ thì $$d_1 \sim d_2$$.
 **Chứng minh:** Từ bất đẳng thức trên, với mọi $$x$$ và $$r > 0$$, ta có $$B_{d_2}(x, c_1 r) \subseteq B_{d_1}(x, r)$$ và $$B_{d_1}(x, r/c_2) \subseteq B_{d_2}(x, r)$$.
 </div>
 
-**Chiều ngược lại không đúng.** Chẳng hạn, trên $$\mathbb{R}$$, hai metric $$d(x,y) = |x - y|$$ và $$d'(x,y) = \min(|x - y|, 1)$$ tương đương tô-pô nhưng không tương đương mạnh (vì $$d$$ không bị chặn còn $$d'$$ bị chặn bởi $1$).
+**Chiều ngược lại không đúng.** Chẳng hạn, trên $$\mathbb{R}$$, hai metric $$d(x,y) = \vert x - y\vert$$ và $$d'(x,y) = \min(\vert x - y\vert, 1)$$ tương đương tô-pô nhưng không tương đương mạnh (vì $$d$$ không bị chặn còn $$d'$$ bị chặn bởi $1$).
 
 ---
 
@@ -275,7 +275,7 @@ Nếu $$d_1 \approx d_2$$, thì hai metric có cùng các dãy Cauchy và cùng 
 **Chứng minh:** Các bất đẳng thức với hằng số dương $$c_1, c_2$$ bảo toàn trực tiếp điều kiện Cauchy.
 </div>
 
-**Lưu ý:** Hai metric chỉ tương đương tô-pô có thể **khác nhau về tính đầy đủ**. Chẳng hạn trên $$\mathbb{R}$$, metric Euclid $$d(x,y) = |x-y|$$ là đầy đủ, trong khi metric tương đương tô-pô $$d''(x,y) = |\arctan x - \arctan y|$$ không đầy đủ (dãy $$x_n = n$$ là dãy Cauchy theo $$d''$$ nhưng không hội tụ trong $$\mathbb{R}$$). Trong khi đó, metric cắt cụt $$d' = \min(d, 1)$$ vẫn giữ nguyên tính đầy đủ của $$d$$ vì với mọi $$\varepsilon \in (0,1)$$, $$d(x,y) < \varepsilon \iff d'(x,y) < \varepsilon$$.
+**Lưu ý:** Hai metric chỉ tương đương tô-pô có thể **khác nhau về tính đầy đủ**. Chẳng hạn trên $$\mathbb{R}$$, metric Euclid $$d(x,y) = \vert x-y\vert$$ là đầy đủ, trong khi metric tương đương tô-pô $$d''(x,y) = \vert\arctan x - \arctan y\vert$$ không đầy đủ (dãy $$x_n = n$$ là dãy Cauchy theo $$d''$$ nhưng không hội tụ trong $$\mathbb{R}$$). Trong khi đó, metric cắt cụt $$d' = \min(d, 1)$$ vẫn giữ nguyên tính đầy đủ của $$d$$ vì với mọi $$\varepsilon \in (0,1)$$, $$d(x,y) < \varepsilon \iff d'(x,y) < \varepsilon$$.
 
 ---
 
@@ -360,7 +360,9 @@ Cho $$\varepsilon > 0$$. Với mỗi $$x \in K$$, do $$f$$ liên tục tại $$x
 Với mọi $$x, x' \in K$$ thỏa $$d_K(x, x') < \delta$$, tồn tại $$i$$ sao cho $$x \in B(x_i, \delta_{x_i}/2)$$. Theo bất đẳng thức tam giác, $$d_K(x', x_i) \le d_K(x', x) + d_K(x, x_i) < \delta + \delta_{x_i}/2 \le \delta_{x_i}$$, nên $$x' \in B(x_i, \delta_{x_i})$$. Do đó cả $$f(x)$$ và $$f(x')$$ đều thuộc $$B(f(x_i), \varepsilon/2)$$, suy ra $$d_Y(f(x), f(x')) < \varepsilon$$.
 </div>
 
+<div class="textbook-theorem" markdown="1">
 **Hệ quả:** Mọi hàm liên tục trên đoạn đóng bị chặn $$[a,b]$$ đều liên tục đều.
+</div>
 
 ---
 
@@ -411,9 +413,9 @@ Nếu $$L = 0$$ thì $$f$$ là hàm hằng nên hiển nhiên liên tục đều
 
 ### 2. Các ví dụ
 
-- **Ví dụ 1:** $$f(x) = 3x + 5$$ trên $$\mathbb{R}$$ thỏa $$|f(x) - f(y)| = 3|x - y|$$, là hàm Lipschitz với $$L = 3$$.
-- **Ví dụ 2:** $$f(x) = \sin(x)$$ trên $$\mathbb{R}$$ thỏa $$|\sin(x) - \sin(y)| \leq |x - y|$$ (theo định lý giá trị trung bình), là hàm Lipschitz với $$L = 1$$.
-- **Ví dụ 3:** $$f(x) = x^2$$ trên $$[0, M]$$ thỏa $$|f(x) - f(y)| = |x - y|\cdot |x + y| \leq 2M|x - y|$$, là hàm Lipschitz với $$L = 2M$$ (nhưng không Lipschitz trên toàn bộ $$\mathbb{R}$$).
+- **Ví dụ 1:** $$f(x) = 3x + 5$$ trên $$\mathbb{R}$$ thỏa $$\vert f(x) - f(y)\vert = 3\vert x - y\vert$$, là hàm Lipschitz với $$L = 3$$.
+- **Ví dụ 2:** $$f(x) = \sin(x)$$ trên $$\mathbb{R}$$ thỏa $$\vert\sin(x) - \sin(y)\vert \leq \vert x - y\vert$$ (theo định lý giá trị trung bình), là hàm Lipschitz với $$L = 1$$.
+- **Ví dụ 3:** $$f(x) = x^2$$ trên $$[0, M]$$ thỏa $$\vert f(x) - f(y)\vert = \vert x - y\vert\cdot \vert x + y\vert \leq 2M\vert x - y\vert$$, là hàm Lipschitz với $$L = 2M$$ (nhưng không Lipschitz trên toàn bộ $$\mathbb{R}$$).
 
 ---
 
@@ -479,7 +481,7 @@ Sai số giảm theo cấp số nhân theo số bước lặp $$n$$.
 
 Để giải phương trình $$g(x) = 0$$, ta có thể viết lại dưới dạng bài toán tìm điểm bất động $$x = f(x)$$ (chẳng hạn $$f(x) = x - g(x)$$). Nếu $$f$$ là ánh xạ co trên một không gian metric đầy đủ, phương trình có nghiệm duy nhất.
 
-**Ví dụ:** Giải phương trình $$x = \cos(x)$$ trên $$[0,1]$$. Xét $$f(x) = \cos(x)$$ ánh xạ $$[0,1]$$ vào $$[0,1]$$. Ta có $$|f'(x)| = |\sin(x)| \leq \sin(1) < 1$$ trên $$[0,1]$$, nên $$f$$ là ánh xạ co trên đoạn đóng $$[0,1]$$ và có duy nhất một điểm bất động $$x^* \approx 0.739$$.
+**Ví dụ:** Giải phương trình $$x = \cos(x)$$ trên $$[0,1]$$. Xét $$f(x) = \cos(x)$$ ánh xạ $$[0,1]$$ vào $$[0,1]$$. Ta có $$\vert f'(x)\vert = \vert\sin(x)\vert \leq \sin(1) < 1$$ trên $$[0,1]$$, nên $$f$$ là ánh xạ co trên đoạn đóng $$[0,1]$$ và có duy nhất một điểm bất động $$x^* \approx 0.739$$.
 
 ---
 

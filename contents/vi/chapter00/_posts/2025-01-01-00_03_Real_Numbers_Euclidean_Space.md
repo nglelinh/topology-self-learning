@@ -121,7 +121,7 @@ $$
 
 **Trực giác:** Các số hạng của dãy ngày càng tiến sát lại gần nhau khi $$n \to \infty$$. Tuy nhiên, một dãy Cauchy trong $$\mathbb{Q}$$ có thể không hội tụ đến một số hữu tỉ. Chẳng hạn, dãy $$x_n = 1 + \frac{1}{1!} + \frac{1}{2!} + \frac{1}{3!} + \dots + \frac{1}{n!}$$ là dãy Cauchy trong $$\mathbb{Q}$$, nhưng hội tụ về $$e \approx 2{,}718\dots \notin \mathbb{Q}$$.
 
-**Cách xây dựng:** Ta định nghĩa $$\mathbb{R}$$ là tập các lớp tương đương của các dãy Cauchy trong $$\mathbb{Q}$$, trong đó hai dãy $$(x_n)$$ và $$(y_n)$$ tương đương nếu $$|x_n - y_n| \to 0$$ khi $$n \to \infty$$.
+**Cách xây dựng:** Ta định nghĩa $$\mathbb{R}$$ là tập các lớp tương đương của các dãy Cauchy trong $$\mathbb{Q}$$, trong đó hai dãy $$(x_n)$$ và $$(y_n)$$ tương đương nếu $$\vert x_n - y_n\vert \to 0$$ khi $$n \to \infty$$.
 
 ---
 
@@ -339,7 +339,9 @@ Không gian mê-tric $$(X, d)$$ được gọi là **đầy đủ** (*complete*)
 - **$$(0, 1)$$** không đầy đủ (dãy $$1/n$$ là dãy Cauchy trong $$(0, 1)$$ nhưng hội tụ về $$0 \notin (0, 1)$$).
 - **$$[0, 1]$$** đầy đủ.
 
+<div class="textbook-theorem" markdown="1">
 **Định lý quan trọng:** Với mọi $$n \ge 1$$, không gian Euclid **$$\mathbb{R}^n$$** là một không gian mê-tric đầy đủ.
+</div>
 
 ---
 
@@ -429,8 +431,8 @@ Dạng này không xác định dương nên không phải là mê-tric theo đ�
 5. **So sánh các mê-tric:**  
    Trên $$\mathbb{R}^2$$, vẽ hình cầu đơn vị $$B(0, 1)$$ ứng với ba mê-tric:
    - a) Euclid: $$d_2(x, y) = \sqrt{\sum (x_i - y_i)^2}$$
-   - b) Manhattan: $$d_1(x, y) = \sum |x_i - y_i|$$
-   - c) Cực đại: $$d_\infty(x, y) = \max |x_i - y_i|$$
+   - b) Manhattan: $$d_1(x, y) = \sum \vert x_i - y_i\vert$$
+   - c) Cực đại: $$d_\infty(x, y) = \max \vert x_i - y_i\vert$$
    
    Hình dạng của ba hình cầu đơn vị này khác nhau như thế nào?
 

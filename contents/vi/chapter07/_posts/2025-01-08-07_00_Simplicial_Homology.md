@@ -170,7 +170,7 @@ Một **phức đơn hình** (simplicial complex) $$K$$ là một họ các đơ
 2. **Giao đúng cách:** Nếu $$\sigma, \tau \in K$$ thì giao $$\sigma \cap \tau$$ là tập rỗng hoặc là một mặt chung của cả $$\sigma$$ và $$\tau$$.
 </div>
 
-Hợp của tất cả các đơn hình trong $$K$$, ký hiệu $$|K|$$, được gọi là **thể hiện hình học** (geometric realization) của $$K$$. Đây là một không gian tô-pô tạo thành bằng cách ghép các đơn hình theo các mặt chung của chúng.
+Hợp của tất cả các đơn hình trong $$K$$, ký hiệu $$\vert K\vert$$, được gọi là **thể hiện hình học** (geometric realization) của $$K$$. Đây là một không gian tô-pô tạo thành bằng cách ghép các đơn hình theo các mặt chung của chúng.
 
 **Các ví dụ:**
 
@@ -178,7 +178,7 @@ Hợp của tất cả các đơn hình trong $$K$$, ký hiệu $$|K|$$, đượ
 
 **Ví dụ 2: Tam giác đặc.** Gồm 3 đỉnh, 3 cạnh và 1 tam giác đặc $$[v_0,v_1,v_2]$$. Đây là phức $2$-chiều đồng phôi với đĩa đóng $$D^2$$.
 
-**Ví dụ 3: Phép chia tam giác hình xuyến.** Ta chia một hình vuông thành các tam giác rồi đồng nhất các cạnh đối diện một cách thích hợp để thu được phức đơn hình $$K$$ với $$|K| \cong T^2$$.
+**Ví dụ 3: Phép chia tam giác hình xuyến.** Ta chia một hình vuông thành các tam giác rồi đồng nhất các cạnh đối diện một cách thích hợp để thu được phức đơn hình $$K$$ với $$\vert K\vert \cong T^2$$.
 
 ---
 

@@ -174,7 +174,9 @@ Nếu $$f: X \to Y$$ liên tục và $$X$$ liên thông, thì ảnh $$f(X)$$ li�
 Giả sử phản chứng $$f(X)$$ có phép phân ly $$\{U, V\}$$ (mở trong $$f(X)$$). Khi đó $$f^{-1}(U)$$ và $$f^{-1}(V)$$ là hai tập mở trong $$X$$, rời nhau, khác rỗng (do $$U, V \subseteq f(X)$$ khác rỗng) và có hợp bằng $$X$$, tạo thành phép phân ly của $$X$$ — mâu thuẫn. ∎
 </div>
 
+<div class="textbook-theorem" markdown="1">
 **Hệ quả:** Tính liên thông là một **tính chất tô-pô** (bất biến qua phép đồng phôi).
+</div>
 
 ---
 

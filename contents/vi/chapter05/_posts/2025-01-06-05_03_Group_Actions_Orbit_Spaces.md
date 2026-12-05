@@ -212,7 +212,7 @@ G/G_x \leftrightarrow G \cdot x
 $$
 </div>
 
-Nếu $$G$$ hữu hạn, ta có công thức $$|G \cdot x| = |G| / |G_x|$$.
+Nếu $$G$$ hữu hạn, ta có công thức $$\vert G \cdot x\vert = \vert G\vert / \vert G_x\vert$$.
 
 <div class="textbook-proof" markdown="1">
 **Chứng minh:** Ánh xạ $$gG_x \mapsto g \cdot x$$ xác định tốt và là một song ánh.
@@ -289,7 +289,9 @@ Nếu $$G$$ tác động thực sự (proper) lên không gian Hausdorff compact
 **Chứng minh:** Tính thực sự của tác động đảm bảo đồ thị quan hệ tương đương đóng trong $$X \times X$$, kết hợp với việc $$\pi$$ là ánh xạ mở suy ra $$X/G$$ Hausdorff.
 </div>
 
+<div class="textbook-theorem" markdown="1">
 **Hệ quả:** $$\mathbb{R}/\mathbb{Z} \cong S^1$$ và $$S^n/(\mathbb{Z}/2\mathbb{Z}) \cong \mathbb{R}P^n$$ đều là không gian Hausdorff.
+</div>
 
 ---
 

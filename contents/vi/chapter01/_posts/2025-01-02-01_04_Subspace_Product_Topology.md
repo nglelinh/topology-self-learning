@@ -243,7 +243,9 @@ Các ánh xạ chiếu $$\pi_X$$ và $$\pi_Y$$ luôn liên tục đối với t�
 Với mọi $$U \in \tau_X$$, ta có $$\pi_X^{-1}(U) = U \times Y \in \mathcal{B} \subseteq \tau_{X \times Y}$$. Tương tự cho $$\pi_Y$$.
 </div>
 
+<div class="textbook-statement" markdown="1">
 **Tính chất phổ dụng:** Tô-pô tích là **tô-pô thô nhất** trên $$X \times Y$$ làm cho cả $$\pi_X$$ và $$\pi_Y$$ liên tục.
+</div>
 
 <div class="textbook-theorem" markdown="1">
 **Định lý (Tiêu chuẩn liên tục vào không gian tích):**  
@@ -303,9 +305,11 @@ Tô-pô tích là tô-pô thô nhất trên $$\prod_{i \in I} X_i$$ sao cho mọ
 
 ### 8. Định lý Tychonoff
 
+<div class="textbook-theorem" markdown="1">
 **Định lý Tychonoff:**
 
 > **Tích tùy ý của các không gian compact là một không gian compact** (đối với tô-pô tích).
+</div>
 
 $$
 \forall i \in I: X_i \text{ compact} \implies \prod_{i \in I} X_i \text{ compact}
@@ -452,7 +456,7 @@ Kiểu tích $$A \times B$$ trong các ngôn ngữ lập trình đi kèm hai ph�
 
 10. **Không gian Cantor:**  
     Xét $$\mathcal{C} = \{0, 1\}^{\mathbb{N}}$$ với tô-pô tích.
-    - a) Tính lực lượng $$|\mathcal{C}|$$.
+    - a) Tính lực lượng $$\vert\mathcal{C}\vert$$.
     - b) $$\mathcal{C}$$ có compact không?
     - c) $$\mathcal{C}$$ có liên thông không?
 

@@ -156,7 +156,7 @@ Mọi tập con của $$X$$ đều là tập mở, nên (T1), (T2), (T3) tự đ
 $$\tau = \{U \subseteq \mathbb{R} : U \text{ là hợp của các khoảng mở}\}$$ (bao gồm hợp rỗng cho tập $$\emptyset$$).
 </div>
 
-Một số ví dụ về tập mở trong tô-pô Euclid trên $$\mathbb{R}$$ là $$(a, b)$$, $$(0, 1) \cup (2, 3)$$ và $$\mathbb{R} \setminus \{0, 1, 2, \dots\}$$. Ngược lại, $$\mathbb{Q}$$ không mở trong $$\mathbb{R}$$. Đây chính là tô-pô thông thường cảm sinh từ mê-tric Euclid $$d(x, y) = |x - y|$$.
+Một số ví dụ về tập mở trong tô-pô Euclid trên $$\mathbb{R}$$ là $$(a, b)$$, $$(0, 1) \cup (2, 3)$$ và $$\mathbb{R} \setminus \{0, 1, 2, \dots\}$$. Ngược lại, $$\mathbb{Q}$$ không mở trong $$\mathbb{R}$$. Đây chính là tô-pô thông thường cảm sinh từ mê-tric Euclid $$d(x, y) = \vert x - y\vert$$.
 
 ---
 
@@ -233,10 +233,12 @@ $$
 
 Nói cách khác, $$F$$ đóng khi và chỉ khi phần bù của $$F$$ là tập mở. Trong $$\mathbb{R}$$ với tô-pô Euclid, các đoạn $$[a, b]$$, tập đơn điểm $$\{x\}$$ và $$\mathbb{N}$$ đều đóng, còn $$\mathbb{Q}$$ không đóng vì $$\mathbb{R} \setminus \mathbb{Q}$$ không mở.
 
+<div class="textbook-statement" markdown="1">
 **Tính chất đối ngẫu của tập đóng:**
 1. $$\emptyset$$ và $$X$$ là các tập đóng.
 2. **Giao tùy ý** của các tập đóng là tập đóng.
 3. **Hợp hữu hạn** của các tập đóng là tập đóng.
+</div>
 
 <div class="textbook-proof" markdown="1">
 **Phác thảo chứng minh:** Áp dụng công thức De Morgan cùng các tiên đề (T1)–(T3) của tập mở.

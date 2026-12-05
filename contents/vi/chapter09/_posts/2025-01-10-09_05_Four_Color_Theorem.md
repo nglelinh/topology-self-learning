@@ -111,7 +111,9 @@ Năm 1852, khi đang tô màu bản đồ các hạt của nước Anh, Francis 
 
 ### Phát biểu chính xác
 
+<div class="textbook-theorem" markdown="1">
 **Định lý Bốn màu:** Mọi bản đồ vẽ trên mặt phẳng (với mỗi vùng là một miền liên thông) đều có thể được tô bằng không quá bốn màu sao cho không có hai vùng nào có chung một đoạn biên giới lại mang cùng một màu.
+</div>
 
 **Các điều kiện cần lưu ý:**
 
@@ -194,7 +196,9 @@ Với mọi đồ thị phẳng liên thông, công thức Euler $$V - E + F = 2
 
 ### Định lý Năm màu
 
+<div class="textbook-theorem" markdown="1">
 **Định lý Năm màu:** Mọi đồ thị phẳng đơn đều có thể tô đỉnh bằng tối đa năm màu.
+</div>
 
 <div class="textbook-proof" markdown="1">
 **Chứng minh (phác thảo quy nạp theo số đỉnh):**

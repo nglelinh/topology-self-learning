@@ -435,7 +435,7 @@ Trong bất kỳ hệ hình thức nhất quán nào đủ mạnh để chứa s
    Viết mệnh đề phủ định của các phát biểu sau:
    - a) $$\forall x \in \mathbb{R}: x^2 \ge 0$$
    - b) $$\exists n \in \mathbb{N}: n^2 < n$$
-   - c) $$\forall \varepsilon > 0 \, \exists \delta > 0 \, \forall x: |x - a| < \delta \Rightarrow |f(x) - f(a)| < \varepsilon$$
+   - c) $$\forall \varepsilon > 0 \, \exists \delta > 0 \, \forall x: \vert x - a\vert < \delta \Rightarrow \vert f(x) - f(a)\vert < \varepsilon$$
 
 3. **Thứ tự lượng từ:**  
    Diễn đạt bằng lời và xác định tính đúng/sai của từng mệnh đề:

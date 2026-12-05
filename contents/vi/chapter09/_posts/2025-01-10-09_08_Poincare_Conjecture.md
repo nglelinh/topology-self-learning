@@ -103,9 +103,11 @@ Năm 1904, Henri Poincaré đặt câu hỏi: nếu một không gian ba chiều
 
 ### Phát biểu chính xác
 
+<div class="textbook-theorem" markdown="1">
 **Giả thuyết Poincaré (nay là Định lý Poincaré–Perelman):**
 
 Mọi đa tạp ba chiều đóng, **đơn liên** (simply connected) đều đồng phôi với mặt cầu ba chiều $$S^3$$.
+</div>
 
 **Giải thích từng thuật ngữ:**
 1. **Đa tạp ba chiều (3-manifold):** Không gian mà lân cận của mỗi điểm giống với không gian Euclid $$\mathbb{R}^3$$ (tại mỗi điểm có ba hướng di chuyển độc lập).
