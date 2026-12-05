@@ -353,8 +353,8 @@ Hình cầu đơn vị đóng trong không gian đối ngẫu của một không
 
 ## Video tham khảo
 
-- **xem trước** [The Concept So Much of Modern Math is Built On | Compactness](https://www.youtube.com/watch?v=td7Nz9ATyWY) — Morphocular, tiếng Anh. Vì sao phủ mở và phủ con hữu hạn là cách đúng để nói một tập không bị loãng ra vô hạn.
-- [Basic Topology 4 | Compact Sets](https://www.youtube.com/watch?v=pYli4-0hzSs) — The Bright Side of Mathematics, tiếng Anh. Định nghĩa compact và các tính chất đầu tiên, trong chuỗi Basic Topology.
+- **xem trước** [The Concept So Much of Modern Math is Built On &#124; Compactness](https://www.youtube.com/watch?v=td7Nz9ATyWY) — Morphocular, tiếng Anh. Vì sao phủ mở và phủ con hữu hạn là cách đúng để nói một tập không bị loãng ra vô hạn.
+- [Basic Topology 4 &#124; Compact Sets](https://www.youtube.com/watch?v=pYli4-0hzSs) — The Bright Side of Mathematics, tiếng Anh. Định nghĩa compact và các tính chất đầu tiên, trong chuỗi Basic Topology.
 - [Không gian tô-pô compact](https://www.youtube.com/watch?v=_o4E8YTaDk4) — Cuong Nguyen, tiếng Việt. Không gian compact nói bằng tiếng Việt, để nghe lại định nghĩa trong ngôn ngữ của bài.
 
 ## 🧩 Bài tập

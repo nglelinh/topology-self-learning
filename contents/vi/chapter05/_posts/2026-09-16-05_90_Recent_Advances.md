@@ -147,7 +147,7 @@ Trong phân tích dữ liệu đơn bào (single-cell), Mapper đôi khi giữ �
 
 ## Video tham khảo
 
-- **xem trước** [The Mapper Algorithm | Overview & Python Example Code](https://www.youtube.com/watch?v=NlMrvCYlOOQ) — Shaw Talebi, tiếng Anh. Trình bày thuật toán Mapper (phủ, thương và đồ thị dữ liệu), bám sát nội dung bài.
+- **xem trước** [The Mapper Algorithm &#124; Overview & Python Example Code](https://www.youtube.com/watch?v=NlMrvCYlOOQ) — Shaw Talebi, tiếng Anh. Trình bày thuật toán Mapper (phủ, thương và đồ thị dữ liệu), bám sát nội dung bài.
 - [UMAP Dimension Reduction, Main Ideas!!!](https://www.youtube.com/watch?v=eN0wFzBA4Sc) — StatQuest with Josh Starmer, tiếng Anh. Giải thích ý tưởng chính của UMAP để đối chiếu với Mapper.
 
 ## 🧩 Bài tập

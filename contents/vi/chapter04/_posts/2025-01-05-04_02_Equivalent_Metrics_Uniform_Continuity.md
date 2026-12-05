@@ -531,7 +531,7 @@ Sai số giảm theo cấp số nhân theo số bước lặp $$n$$.
 ## Video tham khảo
 
 - **xem trước** [Topology #11 Metric Equivalences](https://www.youtube.com/watch?v=odCnlzlpKZ0) — Daniel Firth, tiếng Anh. Hai metric tương đương khi chúng sinh ra cùng họ tập mở, bám sát nửa đầu bài học.
-- [Uniform Continuity Explained | Real Analysis](https://www.youtube.com/watch?v=MmxtJwr3Kws) — Wrath of Math, tiếng Anh. Giải thích tính liên tục đều (hằng số $$\delta$$ không phụ thuộc vào điểm), ứng với nửa sau bài học.
+- [Uniform Continuity Explained &#124; Real Analysis](https://www.youtube.com/watch?v=MmxtJwr3Kws) — Wrath of Math, tiếng Anh. Giải thích tính liên tục đều (hằng số $$\delta$$ không phụ thuộc vào điểm), ứng với nửa sau bài học.
 - [Math 441 - 4.4 Uniform Continuity](https://www.youtube.com/watch?v=dQktXveD5bc) — Marc Renault, tiếng Anh. Một tiết giảng về tính liên tục đều kèm các chứng minh $$\varepsilon$$–$$\delta$$.
 
 ## 🧩 Bài tập

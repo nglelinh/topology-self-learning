@@ -237,7 +237,7 @@ Các đột biến ở gen mã hóa topoisomerase hoặc sai lỗi trong cơ ch�
 ## Video tham khảo
 
 - **xem trước** [What are...knots and DNA?](https://www.youtube.com/watch?v=WFBWtpXTE5Q) — VisualMath, tiếng Anh. Nút thắt gặp DNA, đúng cầu nối của bài.
-- [DNA Topology || Linking number || Twist || Writhe](https://www.youtube.com/watch?v=DxREU4puGyc) — Rethink Biology, tiếng Anh. Linking number, twist và writhe, ba số mà bài dùng để nói topo của DNA.
+- [DNA Topology &#124;&#124; Linking number &#124;&#124; Twist &#124;&#124; Writhe](https://www.youtube.com/watch?v=DxREU4puGyc) — Rethink Biology, tiếng Anh. Linking number, twist và writhe, ba số mà bài dùng để nói topo của DNA.
 
 ## 🧩 Bài tập và suy ngẫm
 

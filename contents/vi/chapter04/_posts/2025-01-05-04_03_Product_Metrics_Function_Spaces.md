@@ -614,7 +614,7 @@ Không gian Hilbert nhân tái tạo (RKHS) là nền tảng của các phương
 
 - **xem trước** [Product metrics (revised)](https://www.youtube.com/watch?v=jBe5jkrzsV4) — Andrew McCrady, tiếng Anh. Trình bày cách dựng metric tích, ứng với nửa đầu bài học.
 - [MAST30026 Lecture 13: Metrics on function spaces (Part 2)](https://www.youtube.com/watch?v=t6B7UCHvz18) — metauni, tiếng Anh. Metric trên không gian hàm trong giáo trình MAST30026, ứng với nửa sau bài học.
-- [Metric Spaces | Lecture 15 | Example of Norm on set of Continuous Functions](https://www.youtube.com/watch?v=10geqkzytCA) — Ranjan Khatu, tiếng Anh. Ví dụ cụ thể về chuẩn supremum trên không gian hàm liên tục.
+- [Metric Spaces &#124; Lecture 15 &#124; Example of Norm on set of Continuous Functions](https://www.youtube.com/watch?v=10geqkzytCA) — Ranjan Khatu, tiếng Anh. Ví dụ cụ thể về chuẩn supremum trên không gian hàm liên tục.
 
 ## 🧩 Bài tập
 

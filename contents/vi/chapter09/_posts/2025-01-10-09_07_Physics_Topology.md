@@ -50,7 +50,7 @@ Trong bài học này, chúng ta sẽ tìm hiểu pha tô-pô của vật chất
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0907-physics-ssh-winding.mp4"></video>
 
-Video dài khoảng 12 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): dịch chuyển vòng tròn Hamiltonian qua gốc O khi |w| vượt |v| để thấy sự chuyển pha từ cách điện thường (W=0) sang cách điện tô-pô (W=1).
+Video dài khoảng 12 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): dịch chuyển vòng tròn Hamiltonian qua gốc O khi &#124;w&#124; vượt &#124;v&#124; để thấy sự chuyển pha từ cách điện thường (W=0) sang cách điện tô-pô (W=1).
 
 Mô hình **Su–Schrieffer–Heeger (SSH)** là mô hình đơn giản nhất thế giới minh họa **chất cách điện tô-pô**: một chuỗi nguyên tử 1D có hai hằng số nhảy electron xen kẽ $$v > 0$$ (trong ô đơn vị) và $$w > 0$$ (giữa hai ô kề nhau).
 
@@ -187,7 +187,7 @@ Vì nhiễu cục bộ không thể làm thay đổi cấu trúc bện tô-pô, 
 ## Video tham khảo
 
 - **xem trước** [Topological Phases of Matter - Nobel Prize in Physics 2016](https://www.youtube.com/watch?v=aGNGl-sQzNA) — simpleshow foundation, tiếng Anh. Pha tô-pô của vật chất và giải Nobel 2016, cửa vào của bài.
-- [Topological insulators and how they might change the world | Professor Michael Fuhrer](https://www.youtube.com/watch?v=jQ_ihxXcqpg) — Monash Education, tiếng Anh. Michael Fuhrer nói chất cách điện tô-pô có thể đổi gì trong vật liệu.
+- [Topological insulators and how they might change the world &#124; Professor Michael Fuhrer](https://www.youtube.com/watch?v=jQ_ihxXcqpg) — Monash Education, tiếng Anh. Michael Fuhrer nói chất cách điện tô-pô có thể đổi gì trong vật liệu.
 - [What is a topological insulator?  ▸  Jennifer Cano (Stony Brook)](https://www.youtube.com/watch?v=YwaF5IC8eBY) — Kavli Institute for Theoretical Physics, tiếng Anh. Jennifer Cano định nghĩa chất cách điện tô-pô chặt hơn, sau video đại chúng.
 
 ## 🧩 Bài tập và suy ngẫm

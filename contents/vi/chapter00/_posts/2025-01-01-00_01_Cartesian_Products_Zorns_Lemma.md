@@ -362,7 +362,7 @@ Mọi xích trong một poset đều có thể mở rộng thành một xích c�
 ### Bài tập nâng cao
 
 6. **Tích đếm được của các tập có ít nhất hai phần tử:**  
-   - Chứng minh: nếu mỗi $$A_i$$ có ít nhất $2$ phần tử, thì $$\prod_{i=1}^{\infty} A_i$$ là tập không đếm được.
+   - Chứng minh: nếu mỗi $$A_i$$ có ít nhất $$2$$ phần tử, thì $$\prod_{i=1}^{\infty} A_i$$ là tập không đếm được.
    - Suy ra kết luận gì về $$\{0, 1\}^{\mathbb{N}}$$?
 
 7. **Gợi mở về tô-pô tích:**  

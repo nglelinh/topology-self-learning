@@ -145,7 +145,7 @@ Việc so sánh hai cấu trúc protein không nằm trong cùng một hệ quy 
 ## Video tham khảo
 
 - **xem trước** [An introduction to the Gromov-Hausdorff distance](https://www.youtube.com/watch?v=tvbkSt_QxnE) — Applied Algebraic Topology Network, tiếng Anh. Giới thiệu khoảng cách Gromov–Hausdorff giữa các hình dạng, đúng chủ đề chính của bài.
-- [What is the distance between two sets of points? | Hausdorff Distance](https://www.youtube.com/watch?v=zGKfU91-hU0) — CHALK, tiếng Anh. Giải thích khoảng cách Hausdorff giữa hai tập điểm, bước nền tảng của khoảng cách Gromov–Hausdorff.
+- [What is the distance between two sets of points? &#124; Hausdorff Distance](https://www.youtube.com/watch?v=zGKfU91-hU0) — CHALK, tiếng Anh. Giải thích khoảng cách Hausdorff giữa hai tập điểm, bước nền tảng của khoảng cách Gromov–Hausdorff.
 - [Week 6 Lecture 6C Interleaving Distance](https://www.youtube.com/watch?v=rXrLVH04FnA) — Vidit Nanda, tiếng Anh. Giới thiệu khoảng cách xen kẽ trên module bền vững.
 
 ## 🧩 Bài tập

@@ -316,7 +316,7 @@ Trong trường hợp không gian mê-tric hóa được, ba tính chất toàn 
 
 - **xem trước** [Second Countable Spaces, and the relation to First Countable Spaces](https://www.youtube.com/watch?v=Y6AILGjDoVA) — Andrew McCrady, tiếng Anh. Đếm được thứ nhất và thứ hai, và quan hệ giữa chúng.
 - [1st/2nd countable and Lindelöf spaces --Topology Video 21](https://www.youtube.com/watch?v=7ZIrSxNan8o) — MathMajor, tiếng Anh. Thêm Lindelöf vào cùng bức tranh, đúng cụm tiên đề đếm được của bài.
-- [Countability axioms | Part 2 | Topology](https://www.youtube.com/watch?v=oL06FkGQttM) — Problemathic, tiếng Anh. Một lối thứ hai, chậm hơn, nếu hai video trên còn đặc.
+- [Countability axioms &#124; Part 2 &#124; Topology](https://www.youtube.com/watch?v=oL06FkGQttM) — Problemathic, tiếng Anh. Một lối thứ hai, chậm hơn, nếu hai video trên còn đặc.
 
 ## 🧩 Bài tập
 

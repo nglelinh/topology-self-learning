@@ -117,7 +117,7 @@ In single-cell data, Mapper sometimes reveals a differentiation branch that UMAP
 
 ## Video tham khảo
 
-- **xem trước** [The Mapper Algorithm | Overview & Python Example Code](https://www.youtube.com/watch?v=NlMrvCYlOOQ) — Shaw Talebi, English. The Mapper algorithm: a cover, a quotient, and a graph of the data, the construction in this note.
+- **xem trước** [The Mapper Algorithm &#124; Overview & Python Example Code](https://www.youtube.com/watch?v=NlMrvCYlOOQ) — Shaw Talebi, English. The Mapper algorithm: a cover, a quotient, and a graph of the data, the construction in this note.
 - [UMAP Dimension Reduction, Main Ideas!!!](https://www.youtube.com/watch?v=eN0wFzBA4Sc) — StatQuest with Josh Starmer, English. UMAP, a different picture of data that this note says is not Mapper.
 
 ## 🧩 Exercises

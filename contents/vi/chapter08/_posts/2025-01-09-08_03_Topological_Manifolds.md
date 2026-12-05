@@ -366,7 +366,7 @@ Dữ liệu nhiều chiều trong thực tế thường tập trung gần một 
 
 ## Video tham khảo
 
-- **xem trước** [Manifolds 1 | Introduction and Topology](https://www.youtube.com/watch?v=62WNNkoRCLE) — The Bright Side of Mathematics, tiếng Anh. Đa tạp tô-pô: Hausdorff, đếm được thứ hai và bản đồ đồng phôi với $$\mathbb{R}^n$$.
+- **xem trước** [Manifolds 1 &#124; Introduction and Topology](https://www.youtube.com/watch?v=62WNNkoRCLE) — The Bright Side of Mathematics, tiếng Anh. Đa tạp tô-pô: Hausdorff, đếm được thứ hai và bản đồ đồng phôi với $$\mathbb{R}^n$$.
 - [What is a manifold?](https://www.youtube.com/watch?v=zIjBArHTPZ4) — GeometryForPhysicists, tiếng Anh. Cùng định nghĩa, trình bày ngắn gọn trước khi đi vào chuỗi ví dụ.
 
 ## 🧩 Bài tập

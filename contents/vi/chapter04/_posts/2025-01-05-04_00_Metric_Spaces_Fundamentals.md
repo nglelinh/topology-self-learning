@@ -498,7 +498,7 @@ Nếu $$A$$ là tập compact trong một không gian metric thì $$A$$ bị ch�
 
 ## Video tham khảo
 
-- **xem trước** [Basic Topology 1 | Introduction and Open Sets in Metric Spaces](https://www.youtube.com/watch?v=D7ioHVbqWLA) — The Bright Side of Mathematics, tiếng Anh. Giới thiệu metric, quả cầu mở và tập mở sinh bởi chúng, bám sát phần mở đầu của bài.
+- **xem trước** [Basic Topology 1 &#124; Introduction and Open Sets in Metric Spaces](https://www.youtube.com/watch?v=D7ioHVbqWLA) — The Bright Side of Mathematics, tiếng Anh. Giới thiệu metric, quả cầu mở và tập mở sinh bởi chúng, bám sát phần mở đầu của bài.
 - [[Không gian metric] I - Khái niệm, sự hội tụ, tập mở & tập đóng](https://www.youtube.com/watch?v=VTRHEyFDpA0) — Hatsune's Maticious, tiếng Việt. Trình bày các khái niệm cơ bản về hội tụ, tập mở và tập đóng bằng tiếng Việt.
 - [Metric Spaces 1: Definition and Examples](https://www.youtube.com/watch?v=6LFIav3C_lY) — Math at Andrews University, tiếng Anh. Trình bày định nghĩa và một số ví dụ chuẩn để ôn lại từng tiên đề của metric.
 
