@@ -35,10 +35,6 @@ t:
     required: "Bắt buộc"
     optional: "Tùy chọn"
     show_lessons: "Hiện bài học"
-# About/contact
-author:
-  name:              Nguyen Le Linh
-  email:             nglelinh@gmail.com
 
 # Gems
 plugins:
@@ -75,6 +71,7 @@ exclude:
   - tests
   - MEZON_LOGIN.md
   - "2026"
+  - README.md
 
 include:
   - _routes.json
