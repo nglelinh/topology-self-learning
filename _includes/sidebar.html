@@ -55,11 +55,6 @@
                 <div class="sidebar-chapter-head sidebar-nav-item{% if page.url == node.url %} active{% endif %}">
                   <a class="sidebar-chapter-link" href="{{ node.url | absolute_url }}">
                     {{ node.chapter }}. {{ node.title }}
-                    {% if node.lesson_type == 'required' %}
-                      <span class="lesson-badge required">{% t required %}</span>
-                    {% elsif node.lesson_type == 'optional' %}
-                      <span class="lesson-badge optional">{% t optional %}</span>
-                    {% endif %}
                   </a>
                   <label class="sidebar-sub-toggle" for="sidebar-ch-{{ current_lang }}-{{ node.chapter }}">
                     <span class="sidebar-chevron" aria-hidden="true"></span>
@@ -70,11 +65,6 @@
                   {% for lesson in chapter_posts %}
                     <a class="sidebar-lesson{% if page.url == lesson.url %} active{% endif %}" href="{{ lesson.url | absolute_url }}">
                       {{ lesson.title }}
-                      {% if lesson.lesson_type == 'required' %}
-                        <span class="lesson-badge required">{% t required %}</span>
-                      {% elsif lesson.lesson_type == 'optional' %}
-                        <span class="lesson-badge optional">{% t optional %}</span>
-                      {% endif %}
                     </a>
                   {% endfor %}
                 </div>
@@ -82,11 +72,6 @@
             {% else %}
               <a class="sidebar-nav-item{% if page.url == node.url %} active{% endif %}" href="{{ node.url | absolute_url }}">
                 {{ node.chapter }}. {{ node.title }}
-                {% if node.lesson_type == 'required' %}
-                  <span class="lesson-badge required">{% t required %}</span>
-                {% elsif node.lesson_type == 'optional' %}
-                  <span class="lesson-badge optional">{% t optional %}</span>
-                {% endif %}
               </a>
             {% endif %}
           {% endunless %}
