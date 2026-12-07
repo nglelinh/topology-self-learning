@@ -4,6 +4,8 @@ title: Home
 lang: vi
 ---
 
+{% include mezon-community.html %}
+
 {% assign page_list = site.categories.home | sort: "order" %}
 {% for page in page_list %}
     {% if page.order %}
