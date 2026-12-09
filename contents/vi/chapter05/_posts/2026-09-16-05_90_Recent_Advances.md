@@ -50,7 +50,7 @@ Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc n�
 - **UMAP:** Các nghiên cứu lý thuyết năm 2026 chỉ ra UMAP về bản chất gần với **phân cụm phổ trên đồ thị láng giềng mờ** và ép nhúng vào $$\mathbb{R}^2$$ — có thể làm bẹp nhánh hoặc đánh mất cấu trúc sợi toàn cục.
 
 ### 3. Độ nhạy tham số phủ & Các cải tiến 2026
-- **Thách thức:** Chọn khoảng phủ quá thô sẽ gộp mất vòng lặp; chọn quá mịn sẽ vỡ vụn thành bụi. Các thuật toán 2026 (MAPLE, GK-Mapper) tự động hóa việc chọn phủ theo dữ liệu và đánh giá độ ổn định trên nhiều thang tỉ lệ.
+- **Thách thức:** Chọn khoảng phủ quá thô sẽ gộp mất vòng lặp; chọn quá mịn sẽ vỡ vụn thành bụi. Các thuật toán 2026 (MAPLE, GK-Mapper) tự động hóa việc chọn phủ theo dữ liệu và đánh giá độ ổn định trên nhiều thang tỷ lệ.
 
 ---
 

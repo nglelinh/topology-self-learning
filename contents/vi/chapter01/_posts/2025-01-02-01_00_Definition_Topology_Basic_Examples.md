@@ -16,7 +16,7 @@ description: "Định nghĩa chính thức của topology, các axioms, và các
 
 ## 📖 Tổng quan
 
-Năm 1914, trong cuốn sách kinh điển *Grundzüge der Mengenlehre*, Felix Hausdorff đặt ra một câu hỏi táo bạo: nếu ta vứt bỏ hoàn toàn thước đo khoảng cách $$d(x, y)$$, vứt bỏ tọa độ và phép cộng vectơ, **thứ tối giản nhất còn sót lại để định nghĩa "lân cận" và "hàm liên tục" là gì?** Câu trả lời gói gọn trong đúng **ba tiên đề** về một họ các tập con được gọi tên là **tập mở** — và từ ba tiên đề tưởng chừng giản dị ấy, cả tòa lâu đài Tô-pô học hiện đại mọc lên.
+Năm 1914, trong cuốn sách kinh điển *Grundzüge der Mengenlehre*, Felix Hausdorff đặt ra một câu hỏi táo bạo: nếu ta vứt bỏ hoàn toàn thước đo khoảng cách $$d(x, y)$$, vứt bỏ tọa độ và phép cộng vector, **thứ tối giản nhất còn sót lại để định nghĩa "lân cận" và "hàm liên tục" là gì?** Câu trả lời gói gọn trong đúng **ba tiên đề** về một họ các tập con được gọi tên là **tập mở** — và từ ba tiên đề tưởng chừng giản dị ấy, cả tòa lâu đài Tô-pô học hiện đại mọc lên.
 
 Bài giảng này là bước ngoặt chính thức mở đầu Chương 01: ta sẽ xây dựng định nghĩa hình thức của **không gian tô-pô**, khám phá phổ các ví dụ nền tảng (từ tô-pô tầm thường nghèo nàn nhất đến tô-pô rời rạc giàu có nhất, cùng tô-pô Euclid, đồng hữu hạn, đồng đếm được), học cách so sánh tô-pô "thô hơn" và "mịn hơn", và nhìn thấy cách các khái niệm tập đóng, phần trong, bao đóng, biên đều nảy sinh thuần túy từ tập mở.
 
@@ -332,13 +332,13 @@ Trong xử lý ảnh số, lưới điểm ảnh (*pixel*) được nghiên cứ
 Trong thuyết tương đối rộng, không-thời gian được mô hình hóa bằng một đa tạp $4$ chiều — cục bộ giống $$\mathbb{R}^4$$ nhưng có thể mang cấu trúc tô-pô toàn cục phức tạp.
 
 ### Khoa học dữ liệu — Phân tích dữ liệu tô-pô (TDA)
-Homology bền vững phân tích cấu trúc hình dạng của dữ liệu chiều cao nhằm phát hiện các cụm và "lỗ" dựa trên cấu trúc tô-pô qua nhiều tỉ lệ.
+Homology bền vững phân tích cấu trúc hình dạng của dữ liệu chiều cao nhằm phát hiện các cụm và "lỗ" dựa trên cấu trúc tô-pô qua nhiều tỷ lệ.
 
 ### Toán học — Tính liên tục tổng quát
 Định nghĩa liên tục $$\varepsilon$$-$$\delta$$ trong giải tích chỉ là trường hợp riêng của định nghĩa tô-pô (nghịch ảnh của mọi tập mở là tập mở), vốn áp dụng được cho mọi không gian tô-pô.
 
 ### Ví dụ thực tế
-Khi phóng to hay thu nhỏ bản đồ GPS, tỉ lệ khoảng cách thay đổi nhưng cấu trúc kết nối và ranh giới giữa các tuyến đường, khu vực vẫn giữ nguyên — đó là góc nhìn tô-pô.
+Khi phóng to hay thu nhỏ bản đồ GPS, tỷ lệ khoảng cách thay đổi nhưng cấu trúc kết nối và ranh giới giữa các tuyến đường, khu vực vẫn giữ nguyên — đó là góc nhìn tô-pô.
 
 ---
 

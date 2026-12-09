@@ -32,7 +32,7 @@ description: "Bài tùy chọn: π_n, bundle, Morse, manifold gặp TDL và Mors
 
 ## 🎯 Trực giác
 
-Một mạng nơ-ron đồ thị (GNN) chỉ trao đổi thông tin dọc theo các cạnh ($1$-đơn hình). Ngược lại, một mạng đơn hình (simplicial neural network) có thể trao đổi thông tin trên các tam giác ($2$-mặt), cho phép mô hình nắm bắt trực tiếp quan hệ bậc cao giữa ba nút cùng thuộc một $2$-đơn hình — đây là cách chuyển cấu trúc phức CW và Morse của bài 08.02–08.03 thành tầng mạng học sâu. Tương tự, cấu trúc bó thớ xuất hiện khi các vectơ đặc trưng nằm trên từng thớ biến đổi theo phép chuẩn (gauge) khi di chuyển trên không gian cơ sở, tương tự ngôn ngữ vật lý nhưng được cài đặt dưới dạng tầng học được.
+Một mạng nơ-ron đồ thị (GNN) chỉ trao đổi thông tin dọc theo các cạnh ($1$-đơn hình). Ngược lại, một mạng đơn hình (simplicial neural network) có thể trao đổi thông tin trên các tam giác ($2$-mặt), cho phép mô hình nắm bắt trực tiếp quan hệ bậc cao giữa ba nút cùng thuộc một $2$-đơn hình — đây là cách chuyển cấu trúc phức CW và Morse của bài 08.02–08.03 thành tầng mạng học sâu. Tương tự, cấu trúc bó thớ xuất hiện khi các vector đặc trưng nằm trên từng thớ biến đổi theo phép chuẩn (gauge) khi di chuyển trên không gian cơ sở, tương tự ngôn ngữ vật lý nhưng được cài đặt dưới dạng tầng học được.
 
 ---
 
@@ -49,7 +49,7 @@ Một mạng nơ-ron đồ thị (GNN) chỉ trao đổi thông tin dọc theo c
   trong đó $$B_k$$ là ma trận toán tử biên $$\partial_k$$. Kỳ diệu thay, định lý Hodge rời rạc khẳng định **$$\ker(L_k) \cong H_k(X; \mathbb{R})$$** — không gian hạch của $$L_k$$ chính là các dòng chảy điều hòa đại diện cho các lỗ bậc $$k$$!
 
 ### 3. Lý thuyết Morse rời rạc (Discrete Morse Theory)
-- **Bản chất:** Phiên bản tổ hợp của lý thuyết Morse (bài 08.02) do Robin Forman phát triển: ghép cặp các đơn hình kề chiều ($$\sigma^{(k)} \to \tau^{(k+1)}$$) thành trường vectơ gradient rời rạc để "xẹp" hàng triệu đơn hình thừa mà vẫn giữ nguyên 100% nhóm đồng điều bền vững!
+- **Bản chất:** Phiên bản tổ hợp của lý thuyết Morse (bài 08.02) do Robin Forman phát triển: ghép cặp các đơn hình kề chiều ($$\sigma^{(k)} \to \tau^{(k+1)}$$) thành trường vector gradient rời rạc để "xẹp" hàng triệu đơn hình thừa mà vẫn giữ nguyên 100% nhóm đồng điều bền vững!
 
 ---
 

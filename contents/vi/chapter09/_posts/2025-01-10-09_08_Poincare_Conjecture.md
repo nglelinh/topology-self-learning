@@ -55,7 +55,7 @@ Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc n�
 Hãy tự tay giải phương trình Dòng Ricci $$\frac{\partial g}{\partial t} = -2\operatorname{Ric}(g)$$ trên hai không gian mẫu quan trọng nhất của chứng minh Perelman!
 
 ### 1. Mặt cầu 3 chiều bán kính $$r(t)$$ ($$S^3(r)$$)
-Trên mặt cầu tròn 3 chiều bán kính $$r$$, metric là $$g(t) = r(t)^2 g_{\text{đơn vị}}$$, và tensor độ cong Ricci tỉ lệ thuận với chính metric: $$\operatorname{Ric}(g) = 2 g_{\text{đơn vị}}$$ (không phụ thuộc vào $$r$$!). Thay trực tiếp vào phương trình Dòng Ricci:
+Trên mặt cầu tròn 3 chiều bán kính $$r$$, metric là $$g(t) = r(t)^2 g_{\text{đơn vị}}$$, và tensor độ cong Ricci tỷ lệ thuận với chính metric: $$\operatorname{Ric}(g) = 2 g_{\text{đơn vị}}$$ (không phụ thuộc vào $$r$$!). Thay trực tiếp vào phương trình Dòng Ricci:
 $$
 \frac{d(r^2)}{dt}\, g_{\text{đơn vị}} = -2\,(2 g_{\text{đơn vị}})
 \quad\Longrightarrow\quad

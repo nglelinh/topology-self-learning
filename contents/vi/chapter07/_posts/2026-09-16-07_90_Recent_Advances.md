@@ -20,7 +20,7 @@ description: "Bài tùy chọn: homology gặp persistent homology, Ripser, giot
 
 > **Câu chuyện mở đầu:** Trong toán học thuần túy, một đường tròn hay một hình xuyến được cho sẵn dưới dạng phương trình trơn tru. Nhưng trong thế giới thực — một đám mây tọa độ nguyên tử protein, một lát cắt não 3D, hay dữ liệu cảm biến rung động — bạn **chỉ có một tập hữu hạn các điểm rời rạc đầy nhiễu**! Nếu nối các điểm quá gần nhau, mọi thứ vỡ vụn thành bụi; nếu nối quá xa, tất cả dính bết thành một khối đặc không còn lỗ nào. **Đồng điều bền vững (Persistent Homology)** giải quyết bài toán chọn ngưỡng đó bằng một ý tưởng thiên tài: *đừng chọn một ngưỡng duy nhất — hãy quét qua MỌI ngưỡng $$\varepsilon$$ và ghi lại lỗ nào sống dai nhất!*
 
-Đồng điều đếm các lỗ của một không gian cố định, còn **đồng điều bền vững** (persistent homology — PH) theo dõi sự xuất hiện và biến mất của các lỗ dọc theo **một họ không gian lồng nhau**. Về bản chất, đó vẫn là công thức $$H_n=\ker\partial_n/\operatorname{im}\partial_{n+1}$$ được tính lặp lại trên từng mức $$X_{\varepsilon}$$. Ba trụ cột thực hành giai đoạn 2021–2026 gồm: thuật toán Ripser (cùng các biến thể cho phức hình hộp và tính toán phân tán), thư viện giotto-tda, và các phương pháp vectơ hóa (vectorization) ổn định để đưa biểu đồ vạch (barcode) vào mô hình học máy. Các bài khảo sát năm 2025 cũng đặt PH vào bối cảnh rộng hơn: phân tích dữ liệu tô-pô (TDA) hiện nay không còn chỉ đồng nhất với việc tính $$H_n$$.
+Đồng điều đếm các lỗ của một không gian cố định, còn **đồng điều bền vững** (persistent homology — PH) theo dõi sự xuất hiện và biến mất của các lỗ dọc theo **một họ không gian lồng nhau**. Về bản chất, đó vẫn là công thức $$H_n=\ker\partial_n/\operatorname{im}\partial_{n+1}$$ được tính lặp lại trên từng mức $$X_{\varepsilon}$$. Ba trụ cột thực hành giai đoạn 2021–2026 gồm: thuật toán Ripser (cùng các biến thể cho phức hình hộp và tính toán phân tán), thư viện giotto-tda, và các phương pháp vector hóa (vectorization) ổn định để đưa biểu đồ vạch (barcode) vào mô hình học máy. Các bài khảo sát năm 2025 cũng đặt PH vào bối cảnh rộng hơn: phân tích dữ liệu tô-pô (TDA) hiện nay không còn chỉ đồng nhất với việc tính $$H_n$$.
 
 ![Phức simplicial](https://upload.wikimedia.org/wikipedia/commons/5/50/Simplicial_complex_example.svg)
 *Phức đơn hình: đối tượng tính $$H_n$$, đồng thời là $$X_{\varepsilon}$$ trong một phép lọc Vietoris–Rips. Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Simplicial_complex_example.svg)*
@@ -32,7 +32,7 @@ description: "Bài tùy chọn: homology gặp persistent homology, Ripser, giot
 
 ## 🎯 Trực giác
 
-Khi tham số $$\varepsilon$$ nhỏ, phức chỉ là tập các điểm rời nhau nên $$H_0$$ có hạng lớn và $$H_1 = 0$$. Khi $$\varepsilon$$ tăng đến ngưỡng thích hợp, các vòng thật của dữ liệu hình thành. Khi $$\varepsilon$$ đủ lớn, toàn bộ các lỗ bị lấp kín. **Barcode** ghi lại khoảng tồn tại $$[\varepsilon_{\mathrm{birth}}, \varepsilon_{\mathrm{death}})$$ của từng lớp đồng điều: các khoảng ngắn thường phản ánh nhiễu, còn các khoảng dài tương ứng với cấu trúc lỗ thực sự. Đây chính là đồng điều của Chương 07 mở rộng thêm một tham số tỉ lệ.
+Khi tham số $$\varepsilon$$ nhỏ, phức chỉ là tập các điểm rời nhau nên $$H_0$$ có hạng lớn và $$H_1 = 0$$. Khi $$\varepsilon$$ tăng đến ngưỡng thích hợp, các vòng thật của dữ liệu hình thành. Khi $$\varepsilon$$ đủ lớn, toàn bộ các lỗ bị lấp kín. **Barcode** ghi lại khoảng tồn tại $$[\varepsilon_{\mathrm{birth}}, \varepsilon_{\mathrm{death}})$$ của từng lớp đồng điều: các khoảng ngắn thường phản ánh nhiễu, còn các khoảng dài tương ứng với cấu trúc lỗ thực sự. Đây chính là đồng điều của Chương 07 mở rộng thêm một tham số tỷ lệ.
 
 ---
 
@@ -52,8 +52,8 @@ Video dài khoảng 10 giây (phong cách không gian 3D phát sáng + nhạc n�
 - **Bản chất:** Mỗi lỗ (thành phần liên thông $$H_0$$, vòng khép kín $$H_1$$, khoang rỗng $$H_2$$) ra đời tại một ngưỡng $$\varepsilon_{\text{birth}}$$ và bị lấp kín tại ngưỡng $$\varepsilon_{\text{death}}$$. Tập các khoảng $$[\varepsilon_{\text{birth}}, \varepsilon_{\text{death}})$$ tạo thành **barcode**.
 - **Định lý Ổn định (Stability Theorem):** Nếu dữ liệu bị nhiễu nhẹ một lượng $$\eta$$, các điểm trên biểu đồ bền vững dịch chuyển không quá $$\eta$$ theo khoảng cách bottleneck — bảo chứng toán học khiến TDA chống nhiễu cực tốt!
 
-### 3. Thuật toán tăng tốc & Vectơ hóa cho Học máy (2021–2026)
-- **Bản chất:** Số lượng đơn hình trong phức Vietoris–Rips bùng nổ theo tổ hợp $$\binom{N}{k+1}$$. Các công cụ hiện đại như **Ripser** (dùng đối đồng điều ẩn), **Discrete Morse Sandwich** (rút gọn phức bằng lý thuyết Morse rời rạc) và các phương pháp **vectơ hóa** biến barcode thành đặc trưng khả vi đưa thẳng vào mạng nơ-ron.
+### 3. Thuật toán tăng tốc & Vector hóa cho Học máy (2021–2026)
+- **Bản chất:** Số lượng đơn hình trong phức Vietoris–Rips bùng nổ theo tổ hợp $$\binom{N}{k+1}$$. Các công cụ hiện đại như **Ripser** (dùng đối đồng điều ẩn), **Discrete Morse Sandwich** (rút gọn phức bằng lý thuyết Morse rời rạc) và các phương pháp **vector hóa** biến barcode thành đặc trưng khả vi đưa thẳng vào mạng nơ-ron.
 
 ---
 
@@ -88,13 +88,13 @@ Khoảng cách giữa các cặp điểm chỉ có hai giá trị: **4 cạnh d�
 Thay vì hỏi "hình này có bao nhiêu lỗ?", ta hỏi "khi phóng to dần bán kính nối điểm $$\varepsilon$$, những lỗ nào xuất hiện và tồn tại đủ lâu?". Lỗ có khoảng $$\varepsilon_{\text{death}} - \varepsilon_{\text{birth}}$$ lớn là cấu trúc hình học thật; khoảng ngắn sát đường chéo là nhiễu.
 
 #### Bước 2: Dùng tính hàm tử để ghép cặp sinh–tử
-Nhờ tính hàm tử của đồng điều, mỗi phép bao hàm $$X_{\varepsilon_1} \hookrightarrow X_{\varepsilon_2}$$ tạo ra ánh xạ tuyến tính giữa các không gian vectơ $$H_n(X_{\varepsilon_1}; \mathbb{F}_2) \to H_n(X_{\varepsilon_2}; \mathbb{F}_2)$$. Định lý phân tích mô-đun bền vững bảo đảm chuỗi không gian vectơ đó luôn phân tích duy nhất thành tổng các thanh barcode $$[b_i, d_i)$$.
+Nhờ tính hàm tử của đồng điều, mỗi phép bao hàm $$X_{\varepsilon_1} \hookrightarrow X_{\varepsilon_2}$$ tạo ra ánh xạ tuyến tính giữa các không gian vector $$H_n(X_{\varepsilon_1}; \mathbb{F}_2) \to H_n(X_{\varepsilon_2}; \mathbb{F}_2)$$. Định lý phân tích mô-đun bền vững bảo đảm chuỗi không gian vector đó luôn phân tích duy nhất thành tổng các thanh barcode $$[b_i, d_i)$$.
 
 #### Bước 3: Tối ưu tính toán bằng đối đồng điều ẩn (Ripser) và Morse rời rạc
 Tính khử Gauss trên ma trận biên $$\partial$$ trực tiếp rất tốn bộ nhớ. **Ripser** phát hiện rằng chuyển sang ma trận **đối biên $$\delta$$** (bài 07.04!) kết hợp thủ thuật "xóa cột" (clearing optimization) và sinh ma trận theo kiểu lười giúp giảm bộ nhớ và thời gian tính hàng trăm lần!
 
-#### Bước 4: Vectơ hóa barcode để kết nối với Học máy
-Vì tập hợp các thanh barcode không cộng trừ như vectơ thông thường, các phương pháp hiện đại (Persistence Images, Landscapes, Signed Barcodes, GRIL) ánh xạ barcode thành vectơ trong không gian Hilbert mà vẫn bảo toàn tính ổn định — sẵn sàng đưa vào `scikit-learn` hay mạng nơ-ron sâu.
+#### Bước 4: Vector hóa barcode để kết nối với Học máy
+Vì tập hợp các thanh barcode không cộng trừ như vector thông thường, các phương pháp hiện đại (Persistence Images, Landscapes, Signed Barcodes, GRIL) ánh xạ barcode thành vector trong không gian Hilbert mà vẫn bảo toàn tính ổn định — sẵn sàng đưa vào `scikit-learn` hay mạng nơ-ron sâu.
 
 $$
 \text{Đám mây điểm }X
@@ -124,13 +124,13 @@ $$
 
 ### 2. giotto-tda: đưa đồng điều vào pipeline scikit-learn
 
-Tauzin, Lupo, Tunstall, Hess và cộng sự (*JMLR* 2021; giao diện lập trình vẫn được dùng rộng rãi giai đoạn 2022–2026) tích hợp Ripser và GUDHI vào quy trình chuẩn của scikit-learn theo chuỗi: đám mây điểm $$\to$$ phức $$\to$$ barcode $$\to$$ vectơ đặc trưng. Công cụ này giúp áp dụng trực tiếp lý thuyết của Chương 07 trong mã nguồn mà không cần tự cài đặt toán tử biên $$\partial$$.
+Tauzin, Lupo, Tunstall, Hess và cộng sự (*JMLR* 2021; giao diện lập trình vẫn được dùng rộng rãi giai đoạn 2022–2026) tích hợp Ripser và GUDHI vào quy trình chuẩn của scikit-learn theo chuỗi: đám mây điểm $$\to$$ phức $$\to$$ barcode $$\to$$ vector đặc trưng. Công cụ này giúp áp dụng trực tiếp lý thuyết của Chương 07 trong mã nguồn mà không cần tự cài đặt toán tử biên $$\partial$$.
 
 - Guillaume Tauzin et al., *giotto-tda: A Topological Data Analysis Toolkit for Machine Learning and Data Exploration*, *JMLR* 22(39) (2021), arXiv:2004.02551.
 
-### 3. Vectơ hóa ổn định — bao gồm đa tham số
+### 3. Vector hóa ổn định — bao gồm đa tham số
 
-Biểu đồ bền vững tự thân không phải là một vectơ trong không gian Euclid. Loiseaux–Scoccola–Carrière–Botnan (2023) vectơ hóa đồng điều bền vững đa tham số bằng khái niệm barcode có dấu dưới dạng độ đo (signed barcode-as-measure); Xin–Mukherjee–Samaga–Dey (2023) đề xuất GRIL; Luchinsky–Islambekov (2024) đóng gói thư viện TDAvec. Bước chuyển đổi này là điều kiện cần để đưa thông tin từ $$H_n$$ vào các thuật toán tối ưu hóa bằng đạo hàm như gradient descent.
+Biểu đồ bền vững tự thân không phải là một vector trong không gian Euclid. Loiseaux–Scoccola–Carrière–Botnan (2023) vector hóa đồng điều bền vững đa tham số bằng khái niệm barcode có dấu dưới dạng độ đo (signed barcode-as-measure); Xin–Mukherjee–Samaga–Dey (2023) đề xuất GRIL; Luchinsky–Islambekov (2024) đóng gói thư viện TDAvec. Bước chuyển đổi này là điều kiện cần để đưa thông tin từ $$H_n$$ vào các thuật toán tối ưu hóa bằng đạo hàm như gradient descent.
 
 - David Loiseaux et al., *Stable Vectorization of Multiparameter Persistent Homology using Signed Barcodes as Measures*, arXiv:2306.03801 (2023).
 - Cheng Xin, Soham Mukherjee, Shreyas N. Samaga, Tamal K. Dey, *GRIL: A 2-parameter Persistence Based Vectorization for Machine Learning*, arXiv:2304.04970 (2023).

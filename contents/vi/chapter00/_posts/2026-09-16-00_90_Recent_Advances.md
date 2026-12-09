@@ -119,11 +119,11 @@ Wee và Jiang (2025) tổng kết cách các tập hữu hạn nguyên tử — 
 
 ## 🔗 Ứng dụng
 
-Trong hóa tin học, một phân tử được biểu diễn như một tập hữu hạn các nguyên tử kèm quan hệ liên kết. Homology bền vững đo các cấu trúc "lỗ" và khoang rỗng của tập đó qua nhiều tỉ lệ — sử dụng đúng ngôn ngữ tập hợp và ánh xạ đã học ở các bài 00.00–00.03.
+Trong hóa tin học, một phân tử được biểu diễn như một tập hữu hạn các nguyên tử kèm quan hệ liên kết. Homology bền vững đo các cấu trúc "lỗ" và khoang rỗng của tập đó qua nhiều tỷ lệ — sử dụng đúng ngôn ngữ tập hợp và ánh xạ đã học ở các bài 00.00–00.03.
 
 ## Video tham khảo
 
-- **xem trước** [An introduction to persistent homology](https://www.youtube.com/watch?v=UxEH7WySO60) — Applied Algebraic Topology Network, tiếng Anh. Homology bền vững trên một mẫu hữu hạn: hình của đám mây điểm thay đổi theo tỉ lệ.
+- **xem trước** [An introduction to persistent homology](https://www.youtube.com/watch?v=UxEH7WySO60) — Applied Algebraic Topology Network, tiếng Anh. Homology bền vững trên một mẫu hữu hạn: hình của đám mây điểm thay đổi theo tỷ lệ.
 - [Finite Topology [Shelley Kandola]](https://www.youtube.com/watch?v=zTiHx3z59N8) — Applied Algebraic Topology Network, tiếng Anh. Không gian tô-pô hữu hạn như mô hình tính toán của dữ liệu rời rạc trong bài.
 - [Henry Adams: An Introduction to Applied Topology](https://www.youtube.com/watch?v=Xv4IoKVdGKA) — Kaleidoscope Circles, tiếng Anh. Bản đồ ứng dụng rộng hơn, để bốn mục của bài có chỗ đứng trong TDA.
 

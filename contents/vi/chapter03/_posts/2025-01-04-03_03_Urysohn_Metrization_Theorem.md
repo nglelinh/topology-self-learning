@@ -16,7 +16,7 @@ description: "Urysohn Metrization Theorem và characterization của metrizable 
 
 ## 📖 Tổng quan
 
-Từ Chương 01, ta đã mạnh dạn bỏ đi thước đo khoảng cách để bước vào thế giới tự do của không gian tô-pô trừu tượng. Nhưng sau khi khám phá đủ loại tiên đề tách và tiên đề đếm được, một câu hỏi quay ngược lại đầy mê hoặc: **nếu ai đó chỉ đưa cho bạn một họ tập mở $$(X, \tau)$$, làm sao biết được đằng sau nó có tồn tại một chiếc thước đo khoảng cách (mê-tric) $$d$$ nào sinh ra đúng tô-pô $$\tau$$ đó hay không?**
+Từ Chương 01, ta đã mạnh dạn bỏ đi thước đo khoảng cách để bước vào thế giới tự do của không gian tô-pô trừu tượng. Nhưng sau khi khám phá đủ loại tiên đề tách và tiên đề đếm được, một câu hỏi đảo ngược rất tự nhiên: **nếu ai đó chỉ đưa cho bạn một họ tập mở $$(X, \tau)$$, làm sao biết được đằng sau nó có tồn tại một chiếc thước đo khoảng cách (mê-tric) $$d$$ nào sinh ra đúng tô-pô $$\tau$$ đó hay không?**
 
 Đó là **bài toán mê-tric hóa** — một trong những đỉnh cao lớn nhất của tô-pô đại cương thế kỷ XX. Câu trả lời kinh điển đầu tiên, vừa đẹp vừa bất ngờ, thuộc về Pavel Urysohn (1925):
 

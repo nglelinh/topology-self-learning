@@ -51,7 +51,7 @@ Video dài khoảng 12 giây (phong cách không gian 3D phát sáng + nhạc n�
 - **Bản chất:** Khi $$X$$ và $$Y$$ không nằm chung không gian (hai đám mây điểm, hai đa tạp trừu tượng), ta thử **mọi** phép nhúng đẳng cự $$\varphi: X \hookrightarrow Z,\; \psi: Y \hookrightarrow Z$$ vào một không gian metric chung $$Z$$ rồi lấy cận dưới của $$d_H(\varphi(X), \psi(Y))$$! Kết quả là $$d_{GH}(X, Y) = 0$$ khi và chỉ khi $$X$$ và $$Y$$ **đẳng cự** với nhau!
 
 ### 3. Khoảng cách Xen kẽ (Interleaving Distance $$d_I$$) trên Module Bền vững
-- **Bản chất:** Phiên bản đại số của khoảng cách metric cho hai bộ barcode / module bền vững $$M, N$$: đo độ dịch chuyển tỉ lệ $$\varepsilon$$ nhỏ nhất sao cho $$M$$ và $$N$$ có thể "xen kẽ" (nhúng qua lại) dọc theo trục tham số $$t$$.
+- **Bản chất:** Phiên bản đại số của khoảng cách metric cho hai bộ barcode / module bền vững $$M, N$$: đo độ dịch chuyển tỷ lệ $$\varepsilon$$ nhỏ nhất sao cho $$M$$ và $$N$$ có thể "xen kẽ" (nhúng qua lại) dọc theo trục tham số $$t$$.
 
 ---
 
@@ -115,7 +115,7 @@ Wee, Gong, Tuschmann và Xia (2024) sử dụng một metric kiểu Gromov–Hau
 
 ### 3. Khoảng cách xen kẽ (Interleaving): metric trên module thay vì chỉ trên biểu đồ
 
-Khoảng cách xen kẽ so sánh hai module bền vững bằng cách dịch chuyển chúng dọc theo trục tỉ lệ. Các công trình năm 2026 vừa cải tiến thuật toán tính toán (Aoki; Farahbakhsh Touli–Hotz–Masood; Althaf–Chattopadhyay–Saeki), vừa xây dựng vùng tin cậy cho đồ thị Reeb (Pegoraro–Conforti–Carrière). Về mặt hình thức:
+Khoảng cách xen kẽ so sánh hai module bền vững bằng cách dịch chuyển chúng dọc theo trục tỷ lệ. Các công trình năm 2026 vừa cải tiến thuật toán tính toán (Aoki; Farahbakhsh Touli–Hotz–Masood; Althaf–Chattopadhyay–Saeki), vừa xây dựng vùng tin cậy cho đồ thị Reeb (Pegoraro–Conforti–Carrière). Về mặt hình thức:
 $$
 d_I(M,N)=\inf\{\varepsilon\ge 0: M,N\text{ là }\varepsilon\text{-interleaved}\}.
 $$

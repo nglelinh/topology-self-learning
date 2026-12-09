@@ -32,7 +32,7 @@ Một tập số có thể trù mật (giữa hai số hữu tỉ bất kỳ lu�
 
 ### 2. Không gian mê-tric: trừu tượng hóa khái niệm khoảng cách
 
-Maurice Fréchet (1906) nhận ra nhiều định lý giải tích không cần tọa độ hay phép cộng vectơ, mà chỉ cần một hàm khoảng cách $$d(x, y)$$ thỏa 3 tiên đề: không âm & xác định dương, đối xứng, và **bất đẳng thức tam giác** $$d(x, z) \le d(x, y) + d(y, z)$$. Từ đó ta có thể đo khoảng cách giữa hai hàm liên tục, hai chuỗi DNA, hay hai bức ảnh!
+Maurice Fréchet (1906) nhận ra nhiều định lý giải tích không cần tọa độ hay phép cộng vector, mà chỉ cần một hàm khoảng cách $$d(x, y)$$ thỏa 3 tiên đề: không âm & xác định dương, đối xứng, và **bất đẳng thức tam giác** $$d(x, z) \le d(x, y) + d(y, z)$$. Từ đó ta có thể đo khoảng cách giữa hai hàm liên tục, hai chuỗi DNA, hay hai bức ảnh!
 
 ### 3. Tô-pô mê-tric: khi "khoảng cách cụ thể" nhường chỗ cho "họ tập mở"
 

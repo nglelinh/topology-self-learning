@@ -230,7 +230,7 @@ Một **đa tạp trơn** (smooth manifold) là một đa tạp tô-pô được
 
 ### 2. Bó tiếp tuyến
 
-Tại mỗi điểm $$p$$ của đa tạp trơn $$M$$, không gian tiếp tuyến $$T_pM$$ là không gian vectơ $$n$$-chiều gồm các vectơ vận tốc tại $$p$$. Hợp rời của tất cả các không gian tiếp tuyến lập thành **bó tiếp tuyến** $$TM = \bigcup_{p \in M} T_pM$$, là một bó vectơ hạng $$n$$ trên $$M$$ mà các lát cắt của nó là các trường vectơ trơn.
+Tại mỗi điểm $$p$$ của đa tạp trơn $$M$$, không gian tiếp tuyến $$T_pM$$ là không gian vector $$n$$-chiều gồm các vector vận tốc tại $$p$$. Hợp rời của tất cả các không gian tiếp tuyến lập thành **bó tiếp tuyến** $$TM = \bigcup_{p \in M} T_pM$$, là một bó vector hạng $$n$$ trên $$M$$ mà các lát cắt của nó là các trường vector trơn.
 
 ---
 
@@ -354,7 +354,7 @@ Theo Chương 8 của [*Algebraic Topology* (L. Maxim)](https://people.math.wisc
 Không-thời gian được mô hình hóa như một đa tạp 4 chiều (3 chiều không gian và 1 chiều thời gian), trong đó vật chất và năng lượng xác định độ cong hình học, làm cơ sở nghiên cứu lỗ đen và vũ trụ học.
 
 ### Hình học Symplectic
-Không gian pha trong cơ học cổ điển là một đa tạp symplectic (đa tạp trơn mang $2$-dạng đóng không suy biến), nơi động lực học Hamilton được mô tả bởi các trường vectơ symplectic.
+Không gian pha trong cơ học cổ điển là một đa tạp symplectic (đa tạp trơn mang $2$-dạng đóng không suy biến), nơi động lực học Hamilton được mô tả bởi các trường vector symplectic.
 
 ### Hình học đại số
 Các đa tạp đại số phức trơn (không kỳ dị) là các đa tạp phức với ánh xạ chuyển tiếp chỉnh hình, nối hình học đại số với hình học vi phân; lược đồ (schemes) tiếp tục tổng quát hóa khái niệm này.
@@ -509,7 +509,7 @@ Dữ liệu nhiều chiều trong thực tế thường tập trung gần một 
 
 **Chương 08: Các chủ đề nâng cao (4 bài)**
 ✅ Nhóm đồng luân bậc cao $$\pi_n$$  
-✅ Bó thớ và bó vectơ  
+✅ Bó thớ và bó vector  
 ✅ Lý thuyết Morse  
 ✅ Đa tạp tô-pô  
 

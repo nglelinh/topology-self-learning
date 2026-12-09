@@ -45,7 +45,7 @@ Toàn bộ các bảng thuật ngữ bên dưới được tổ chức theo đú
 - **Vai trò:** Biến bài toán khó "hai không gian có đồng phôi không?" thành bài toán đại số kiểm tra được "hai nhóm/vành có đẳng cấu không?".
 
 ### 3. Tầng 3 — Tô-pô Hình học & Vi phân (Chương 08–09): Đa tạp, Bó thớ, Morse và Nút
-- **Khái niệm cốt lõi:** Đa tạp tô-pô/trơn, tập bản đồ (atlas), bó thớ, bó vectơ, lớp đặc trưng, hàm Morse, lý thuyết nút và đặc trưng Euler $$\chi$$.
+- **Khái niệm cốt lõi:** Đa tạp tô-pô/trơn, tập bản đồ (atlas), bó thớ, bó vector, lớp đặc trưng, hàm Morse, lý thuyết nút và đặc trưng Euler $$\chi$$.
 - **Vai trò:** Kết nối trực tiếp tô-pô với hình học vi phân, vật lý lý thuyết, sinh học DNA và khoa học dữ liệu (TDA/TDL).
 
 ---
@@ -450,7 +450,7 @@ Cột ngoài cùng bên phải của mỗi bảng chỉ chính xác số bài h�
 | **Định lý treo Freudenthal** (Freudenthal Suspension Theorem) | - | Liên hệ giữa $$\pi_n(X)$$ và $$\pi_{n+1}(\Sigma X)$$ ở vùng ổn định | 08.00 |
 | **Nhóm đồng luân ổn định** (Stable Homotopy Groups) | $$\pi_k^s$$ | Giới hạn ổn định của $$\pi_{n+k}(S^n)$$ khi $$n$$ đủ lớn | 08.00 |
 
-### Phân thớ và bó vectơ
+### Phân thớ và bó vector
 
 | Thuật Ngữ | Ký Hiệu | Định Nghĩa | Chương |
 |-----------|---------|------------|--------|
@@ -460,9 +460,9 @@ Cột ngoài cùng bên phải của mỗi bảng chỉ chính xác số bài h�
 | **Thớ / Sợi** (Fiber) | $$F$$ | Nghịch ảnh đồng phôi tại mỗi điểm trên đáy | 08.01 |
 | **Tầm thường địa phương** (Locally Trivial) | - | Trên từng lân cận đủ nhỏ của đáy, phân thớ đồng phôi với tích $$U \times F$$ | 08.01 |
 | **Hàm chuyển tiếp** (Transition Function) | - | Ánh xạ chuyển đổi tọa độ giữa hai tầm thường hóa địa phương chồng lấn | 08.01 |
-| **Bó vectơ** (Vector Bundle) | - | Phân thớ mà mỗi thớ là một không gian vectơ | 08.01 |
-| **Bó tiếp tuyến** (Tangent Bundle) | $$TM$$ | Bó vectơ gồm các không gian tiếp tuyến tại mọi điểm của đa tạp $$M$$ | 08.01 |
-| **Bó pháp tuyến** (Normal Bundle) | $$\nu(M)$$ | Bó vectơ của các vectơ pháp tuyến với đa tạp con $$M$$ | 08.01 |
+| **Bó vector** (Vector Bundle) | - | Phân thớ mà mỗi thớ là một không gian vector | 08.01 |
+| **Bó tiếp tuyến** (Tangent Bundle) | $$TM$$ | Bó vector gồm các không gian tiếp tuyến tại mọi điểm của đa tạp $$M$$ | 08.01 |
+| **Bó pháp tuyến** (Normal Bundle) | $$\nu(M)$$ | Bó vector của các vector pháp tuyến với đa tạp con $$M$$ | 08.01 |
 | **Bó chính** (Principal Bundle) | - | Phân thớ với thớ là một nhóm Lie tác động tự do và bắc cầu | 08.01 |
 
 ### Lý thuyết Morse
@@ -524,7 +524,7 @@ Cột ngoài cùng bên phải của mỗi bảng chỉ chính xác số bài h�
 | **Đặc trưng Euler** (Euler Characteristic) | $$\chi = V - E + F$$ | Bất biến tô-pô của đa diện và bề mặt | 09.04 |
 | **Định lý bốn màu** (Four Color Theorem) | - | Mọi bản đồ phẳng đều tô được bằng tối đa 4 màu | 09.05 |
 | **Phân tích dữ liệu tô-pô** (TDA) | - | Phương pháp phân tích hình dạng tập dữ liệu bằng công cụ tô-pô | 09.90 |
-| **Đồng điều bền vững** (Persistent Homology) | - | Theo dõi sự xuất hiện và biến mất của các đặc trưng đồng điều qua nhiều tỉ lệ | 09.90 |
+| **Đồng điều bền vững** (Persistent Homology) | - | Theo dõi sự xuất hiện và biến mất của các đặc trưng đồng điều qua nhiều tỷ lệ | 09.90 |
 | **Giả thuyết Poincaré** (Poincaré Conjecture) | - | Mọi đa tạp 3 chiều đóng, đơn liên đều đồng phôi với $$S^3$$ | 09.08 |
 
 ---

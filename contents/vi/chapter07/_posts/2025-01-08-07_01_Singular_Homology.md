@@ -119,7 +119,7 @@ $$
 $$
 </div>
 
-Các **đỉnh** của $$\Delta^n$$ là các vectơ cơ sở chuẩn:
+Các **đỉnh** của $$\Delta^n$$ là các vector cơ sở chuẩn:
 - $$e_0 = (1, 0, \ldots, 0)$$,
 - $$e_1 = (0, 1, 0, \ldots, 0)$$,
 - $$\ldots$$
@@ -131,7 +131,7 @@ Bộ số $$(t_0, \ldots, t_n)$$ được gọi là **tọa độ trọng tâm**
 - **$$\Delta^0$$:** Một điểm duy nhất $$\{(1)\} \subset \mathbb{R}^1$$.
 - **$$\Delta^1$$:** Đoạn thẳng $$\{(t, 1-t) : t \in [0,1]\} \subset \mathbb{R}^2$$ nối $$e_0 = (1,0)$$ và $$e_1 = (0,1)$$, đồng phôi với $$[0,1]$$.
 - **$$\Delta^2$$:** Tam giác $$\{(t_0,t_1,t_2) : t_i \geq 0, \sum t_i = 1\} \subset \mathbb{R}^3$$ với các đỉnh $$(1,0,0), (0,1,0), (0,0,1)$$.
-- **$$\Delta^3$$:** Tứ diện trong $$\mathbb{R}^4$$ với 4 đỉnh là các vectơ đơn vị.
+- **$$\Delta^3$$:** Tứ diện trong $$\mathbb{R}^4$$ với 4 đỉnh là các vector đơn vị.
 
 ---
 

@@ -31,9 +31,9 @@ Hai tính chất trọng tâm của Chương 02 — **tính liên thông** (khô
 
 ## Kiến thức cần nhớ: Tính Liên thông và Compact xuất hiện ở đâu trong Học máy 2022–2026?
 
-### 1. Homology bền vững $$H_0$$ — lý thuyết thành phần liên thông đa tỉ lệ
+### 1. Homology bền vững $$H_0$$ — lý thuyết thành phần liên thông đa tỷ lệ
 
-Thay vì hỏi dữ liệu có liên thông tại một ngưỡng cố định hay không, $$H_0$$ theo dõi cách các thành phần liên thông hợp nhất dọc theo toàn bộ thang tỉ lệ, liên kết chặt chẽ với cây phân cấp (dendrogram) và phân cụm mật độ.
+Thay vì hỏi dữ liệu có liên thông tại một ngưỡng cố định hay không, $$H_0$$ theo dõi cách các thành phần liên thông hợp nhất dọc theo toàn bộ thang tỷ lệ, liên kết chặt chẽ với cây phân cấp (dendrogram) và phân cụm mật độ.
 
 ### 2. Mode Connectivity & Linear Mode Connectivity (LMC)
 
@@ -47,7 +47,7 @@ Trong không gian tham số $$\mathbb{R}^P$$ của mạng nơ-ron, tập siêu m
 
 ### 3. Tính compact đảm bảo định lý tồn tại và ổn định trong TDA
 
-Khi dữ liệu nằm trong một miền compact của $$\mathbb{R}^d$$, các phủ mở và tập mức của hàm khoảng cách đều kiểm soát được bằng hữu hạn bước — nhờ đó ta chứng minh được các định lý ổn định (nhiễu nhỏ trong dữ liệu kéo theo dịch chuyển nhỏ trong mã vạch).
+Khi dữ liệu nằm trong một miền compact của $$\mathbb{R}^d$$, các phủ mở và tập đồng mức của hàm khoảng cách đều kiểm soát được bằng hữu hạn bước — nhờ đó ta chứng minh được các định lý ổn định (nhiễu nhỏ trong dữ liệu kéo theo dịch chuyển nhỏ trong mã vạch).
 
 ---
 
@@ -79,19 +79,19 @@ Tập các cực tiểu toàn cục ($$L = 0$$) chính là đường tròn đơn
 
 ## 🎯 Trực giác
 
-Một không gian liên thông không thể viết thành $$X = U \cup V$$ với $$U, V$$ mở, khác rỗng và rời nhau. Trong phân cụm, đó là mô tả tự nhiên của "một cụm" ở một tỉ lệ cố định. Homology bền vững bậc $0$ ($$H_0$$) tinh chỉnh ý tưởng này theo nhiều tỉ lệ: hai điểm thuộc cùng một thành phần ở bán kính $$\varepsilon$$ khi có một chuỗi điểm trung gian nối giữa chúng với mỗi bước dài không vượt quá $$\varepsilon$$. Về phía tính compact, câu hỏi về tính ổn định của biểu đồ bền vững (*persistence diagram*) gắn liền với tính đầy đủ và tính compact địa phương của không gian các biểu đồ hữu hạn dưới mê-tric nút cổ chai (*bottleneck metric*).
+Một không gian liên thông không thể viết thành $$X = U \cup V$$ với $$U, V$$ mở, khác rỗng và rời nhau. Trong phân cụm, đó là mô tả tự nhiên của "một cụm" ở một tỷ lệ cố định. Homology bền vững bậc $0$ ($$H_0$$) tinh chỉnh ý tưởng này theo nhiều tỷ lệ: hai điểm thuộc cùng một thành phần ở bán kính $$\varepsilon$$ khi có một chuỗi điểm trung gian nối giữa chúng với mỗi bước dài không vượt quá $$\varepsilon$$. Về phía tính compact, câu hỏi về tính ổn định của biểu đồ bền vững (*persistence diagram*) gắn liền với tính đầy đủ và tính compact địa phương của không gian các biểu đồ hữu hạn dưới mê-tric nút cổ chai (*bottleneck metric*).
 
 ---
 
 ## 📐 Bốn tiến bộ cụ thể
 
-### 1. Homology bền vững $$H_0$$ như lý thuyết thành phần đa tỉ lệ
+### 1. Homology bền vững $$H_0$$ như lý thuyết thành phần đa tỷ lệ
 
-Bot, McInnes và Aerts (2025) cùng dòng thuật toán ToMATo 2025–2026 (xem Bài 01.90) mở rộng khái niệm thành phần liên thông thành một **đối tượng đa tỉ lệ**. Nếu
+Bot, McInnes và Aerts (2025) cùng dòng thuật toán ToMATo 2025–2026 (xem Bài 01.90) mở rộng khái niệm thành phần liên thông thành một **đối tượng đa tỷ lệ**. Nếu
 $$
 X_{\varepsilon}=\bigsqcup_{\alpha} C_{\alpha}(\varepsilon)
 $$
-là phân hoạch thành các thành phần liên thông đường của phức ở tỉ lệ $$\varepsilon$$, thì mỗi thời điểm kết thúc ("cái chết") của một thanh trong barcode $$H_0$$ tương ứng với lúc hai thành phần $$C_\alpha$$ hợp nhất với nhau.
+là phân hoạch thành các thành phần liên thông đường của phức ở tỷ lệ $$\varepsilon$$, thì mỗi thời điểm kết thúc ("cái chết") của một thanh trong barcode $$H_0$$ tương ứng với lúc hai thành phần $$C_\alpha$$ hợp nhất với nhau.
 
 - Daniël Bot, Leland McInnes, Jan Aerts, *Persistent Multiscale Density-based Clustering*, arXiv:2512.16558 (2025).
 

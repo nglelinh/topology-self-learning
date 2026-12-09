@@ -20,12 +20,12 @@ description: "Bài tùy chọn: point-set topology gặp clustering và TDA (202
 
 Khi một nhà khoa học dữ liệu chạy thuật toán phân cụm trên tập khách hàng hay tế bào sinh học, câu hỏi đầu tiên luôn làm họ đau đầu là: *"dữ liệu này thực sự có 2 cụm, 3 cụm hay 5 cụm — và làm sao biết đó không phải do ta chọn sai ngưỡng khoảng cách?"* Hóa ra, câu hỏi thực tế ấy chính là phiên bản rời rạc của một câu hỏi kinh điển trong Chương 01: **làm thế nào định nghĩa cấu trúc "lân cận" và "tách cụm" trên một tập $$X$$ mà không bị lệ thuộc vào một thước đo cố định?**
 
-Một tô-pô trên $$X$$ mô tả cấu trúc lân cận mà không cần cố định mê-tric; tương tự, giai đoạn 2022–2026 chứng kiến sự trưởng thành mạnh mẽ của **phân cụm tô-pô đa tỉ lệ** (như ToMATo và phân cụm dựa trên homology bền vững $$H_0$$), nơi các thuật toán đi kèm định lý ổn định toán học chặt chẽ.
+Một tô-pô trên $$X$$ mô tả cấu trúc lân cận mà không cần cố định mê-tric; tương tự, giai đoạn 2022–2026 chứng kiến sự trưởng thành mạnh mẽ của **phân cụm tô-pô đa tỷ lệ** (như ToMATo và phân cụm dựa trên homology bền vững $$H_0$$), nơi các thuật toán đi kèm định lý ổn định toán học chặt chẽ.
 
 ![Phân cụm](https://upload.wikimedia.org/wikipedia/commons/c/c8/Cluster-2.svg)
 *Hai cụm trong mặt phẳng: phiên bản rời rạc của tính không liên thông. Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cluster-2.svg)*
 
-**Mạch bài học:** Kiến thức cần nhớ (phân cụm liên kết đơn & $$H_0$$ persistence, lọc theo mật độ ToMATo & giảm chiều bảo toàn lân cận) → Giải thích: cầm tay chạy phân cụm đa tỉ lệ trên 4 điểm trên trục số và đọc số cụm thật → Trực giác & 4 tiến bộ 2022–2026 → Bài tập.
+**Mạch bài học:** Kiến thức cần nhớ (phân cụm liên kết đơn & $$H_0$$ persistence, lọc theo mật độ ToMATo & giảm chiều bảo toàn lân cận) → Giải thích: cầm tay chạy phân cụm đa tỷ lệ trên 4 điểm trên trục số và đọc số cụm thật → Trực giác & 4 tiến bộ 2022–2026 → Bài tập.
 
 ---
 
@@ -51,7 +51,7 @@ Các phương pháp trực quan hóa dữ liệu nhiều chiều xuống 2D th�
 
 ---
 
-### Giải thích: Cầm tay chạy phân cụm đa tỉ lệ $$H_0$$ trên 4 điểm trục số
+### Giải thích: Cầm tay chạy phân cụm đa tỷ lệ $$H_0$$ trên 4 điểm trục số
 
 Xét 4 điểm dữ liệu nằm trên đường thẳng thực:
 $$
@@ -77,7 +77,7 @@ Theo định nghĩa tập mở, nếu $$x \in U$$ thì cả một vùng lân c�
 
 ## 📐 Bốn tiến bộ cụ thể
 
-### 1. Phân cụm mật độ đa tỉ lệ bền vững
+### 1. Phân cụm mật độ đa tỷ lệ bền vững
 
 Bot, McInnes và Aerts (2025) đề xuất *Persistent Multiscale Density-based Clustering*: thay vì chọn cố định một ngưỡng mật độ duy nhất, thuật toán theo dõi các thành phần liên thông của các tập siêu mức mật độ theo một phép lọc. Cách tiếp cận này chuyển trực tiếp khái niệm Chương 01 thành thuật toán: họ tập mở $$\{x : \rho(x) > \lambda\}$$ biến thiên theo $$\lambda$$ với sự thay đổi cấu trúc tô-pô được kiểm soát.
 
@@ -120,7 +120,7 @@ Phân nhóm dữ liệu tế bào đơn (*single-cell*) thường kết hợp gi
 
 - **xem trước** [UMAP Dimension Reduction, Main Ideas!!!](https://www.youtube.com/watch?v=eN0wFzBA4Sc) — StatQuest with Josh Starmer, tiếng Anh. UMAP được giới thiệu như một phép giảm chiều. Bài này sẽ nói vì sao đó chưa phải là đồng phôi.
 - [Henry Adams (5/3/22): Topology in Machine Learning](https://www.youtube.com/watch?v=kwYiQNa_pTc) — Applied Algebraic Topology Network, tiếng Anh. Tô-pô dùng như đặc trưng của dữ liệu và của phân cụm, sát các mục TDA của bài.
-- [An introduction to persistent homology](https://www.youtube.com/watch?v=UxEH7WySO60) — Applied Algebraic Topology Network, tiếng Anh. Thành phần liên thông và lỗ xuất hiện theo tỉ lệ, thứ mà thuật toán phân cụm đang cố thấy.
+- [An introduction to persistent homology](https://www.youtube.com/watch?v=UxEH7WySO60) — Applied Algebraic Topology Network, tiếng Anh. Thành phần liên thông và lỗ xuất hiện theo tỷ lệ, thứ mà thuật toán phân cụm đang cố thấy.
 
 ## 🧩 Bài tập
 

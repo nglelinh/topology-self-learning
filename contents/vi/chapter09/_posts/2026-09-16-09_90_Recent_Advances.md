@@ -23,7 +23,7 @@ description: "Bài tùy chọn: topology đại chúng gặp ứng dụng TDA 20
 Trong khi các bài trước của Chương 09 dùng hình ảnh trực quan (lỗ, nút, đồ thị, bề mặt) để giải thích tô-pô, nhiều nhóm nghiên cứu giai đoạn 2022–2026 đi theo chiều ngược lại: dùng chính những đặc trưng tô-pô đó để đo đạc và phân tích vật liệu xốp, mạng nơ-ron sinh học, đồ thị xã hội và dữ liệu ngôn ngữ. Bài viết này đóng vai trò bản đồ dẫn đọc các công trình tiêu biểu, không nhằm thay thế giáo trình vật lý hay sinh học chuyên sâu.
 
 ![Mạng não](https://upload.wikimedia.org/wikipedia/commons/0/0e/Brain_network.png)
-*Một mạng não: cấu trúc đồ thị mà phân tích dữ liệu tô-pô (TDA) khai thác để đo lỗ và cấu trúc đa tỉ lệ. Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Brain_network.png)*
+*Một mạng não: cấu trúc đồ thị mà phân tích dữ liệu tô-pô (TDA) khai thác để đo lỗ và cấu trúc đa tỷ lệ. Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Brain_network.png)*
 
 ![Đồ thị](https://upload.wikimedia.org/wikipedia/commons/3/3d/Undirected_graph.svg)
 *Đồ thị vô hướng: mô hình kế thừa trực tiếp từ bài toán bảy cây cầu ở Königsberg. Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Undirected_graph.svg)*
@@ -32,7 +32,7 @@ Trong khi các bài trước của Chương 09 dùng hình ảnh trực quan (l�
 
 ## 🎯 Trực giác kết nối
 
-Công thức Euler $$V-E+F$$ giúp đo cấu trúc "lỗ" của một khối đa diện hay bề mặt cố định. **Đồng điều bền vững** (persistent homology) mở rộng ý tưởng đó sang dữ liệu thực: nó theo dõi các lỗ của một đồ thị hoặc đám mây nguyên tử *xuyên suốt nhiều thang tỉ lệ* thông qua một dãy lọc (filtration). Chính ở đây, trực giác của Chương 09 gặp công cụ đồng điều của Chương 07 trong thực tế phòng thí nghiệm.
+Công thức Euler $$V-E+F$$ giúp đo cấu trúc "lỗ" của một khối đa diện hay bề mặt cố định. **Đồng điều bền vững** (persistent homology) mở rộng ý tưởng đó sang dữ liệu thực: nó theo dõi các lỗ của một đồ thị hoặc đám mây nguyên tử *xuyên suốt nhiều thang tỷ lệ* thông qua một dãy lọc (filtration). Chính ở đây, trực giác của Chương 09 gặp công cụ đồng điều của Chương 07 trong thực tế phòng thí nghiệm.
 
 ---
 
@@ -77,9 +77,9 @@ Lấy một câu 6 từ khác nhau đôi một $$w_1 - w_2 - w_3 - w_4 - w_5 - w
 ### Giải thích: Quy trình 4 bước đưa Tô-pô vào phòng thí nghiệm hiện đại
 
 #### Bước 1: Mã hóa dữ liệu thực thành không gian tô-pô có lọc
-Ảnh CT vật liệu thành phức hình hộp (cubical complex); mạng não thành phức cờ có trọng số; văn bản NLP thành đám mây vectơ nhúng (embedding cloud).
+Ảnh CT vật liệu thành phức hình hộp (cubical complex); mạng não thành phức cờ có trọng số; văn bản NLP thành đám mây vector nhúng (embedding cloud).
 
-#### Bước 2: Trích xuất chữ ký tô-pô đa tỉ lệ
+#### Bước 2: Trích xuất chữ ký tô-pô đa tỷ lệ
 Tính Đường cong Đặc trưng Euler (ECC), Barcode đồng điều bền vững ($$H_0, H_1, H_2$$), hoặc đồ thị Mapper — giữ lại những đặc trưng hình dáng bền vững trước nhiễu đo đạc.
 
 #### Bước 3: Kiểm chứng ý nghĩa vật lý / sinh học / ngữ nghĩa
@@ -107,9 +107,9 @@ Wee và Jiang (2025) tổng quan các ứng dụng của phân tích dữ liệu
 - JunJie Wee, Jian Jiang, *A review of topological data analysis and topological deep learning in molecular sciences*, arXiv:2509.16877 (2025).
 - Rafał Topolnicki et al., *Direction-aware topological descriptors for elastic stiffness tensor prediction in porous materials*, arXiv:2604.08105 (2026).
 
-### 2. Khoa học thần kinh: mạng lưới, tính bất biến tỉ lệ và tín hiệu
+### 2. Khoa học thần kinh: mạng lưới, tính bất biến tỷ lệ và tín hiệu
 
-Gisolf, Santos và Wierstra (2023) áp dụng đồng điều bền vững để phân tách tín hiệu, nhiễu và tính bất biến tỉ lệ trong mạng thần kinh sinh học cũng như mạng tài chính — nơi đồ thị kết nối (connectome) là phiên bản quy mô lớn của bài toán đồ thị Königsberg. Ở hướng song song, Ballester, Casacuberta và Escalera (2023) khảo sát cách TDA phân tích *mạng nơ-ron nhân tạo*, tạo cầu nối so sánh giữa mạng sinh học và mô hình máy học.
+Gisolf, Santos và Wierstra (2023) áp dụng đồng điều bền vững để phân tách tín hiệu, nhiễu và tính bất biến tỷ lệ trong mạng thần kinh sinh học cũng như mạng tài chính — nơi đồ thị kết nối (connectome) là phiên bản quy mô lớn của bài toán đồ thị Königsberg. Ở hướng song song, Ballester, Casacuberta và Escalera (2023) khảo sát cách TDA phân tích *mạng nơ-ron nhân tạo*, tạo cầu nối so sánh giữa mạng sinh học và mô hình máy học.
 
 - Roel Gisolf, Fernando A. N. Santos, Felix Wierstra, *Beyond Signal and Noise: Unraveling Scale Invariance in Neuroscience and Financial Networks with TDA*, arXiv:2311.17912 (2023).
 - Rubén Ballester, Carles Casacuberta, Sergio Escalera, *TDA for Neural Network Analysis*, arXiv:2312.05840 (2023).

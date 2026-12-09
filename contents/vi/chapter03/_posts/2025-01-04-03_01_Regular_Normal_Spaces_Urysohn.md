@@ -18,7 +18,7 @@ description: "T₃ (Regular) và T₄ (Normal) spaces, Urysohn's Lemma, Tietze E
 
 Tiên đề Hausdorff ($$T_2$$) giúp ta tách rời hai *điểm* phân biệt bằng hai tập mở. Nhưng trong giải tích và hình học, ta thường cần làm nhiều hơn thế: làm sao tách một điểm khỏi một *tập đóng* lớn, hay tách hẳn *hai tập đóng rời nhau* $$A$$ và $$B$$ — thậm chí dựng được một **hàm liên tục thực** bằng đúng $$0$$ trên toàn bộ $$A$$ và bằng đúng $$1$$ trên toàn bộ $$B$$?
 
-Đó chính là bước nhảy vọt kỳ diệu của bài giảng này: từ các điều kiện thuần túy tập hợp (**chính quy $$T_3$$**, **chuẩn tắc $$T_4$$**) bỗng nhiên **sinh ra được hàm số liên tục**! Hai đỉnh cao của chương — **Bổ đề Urysohn** và **Định lý mở rộng Tietze** — chính là chiếc cầu nối biến tô-pô trừu tượng thành giải tích thực sự.
+Đó là kết quả trọng tâm của bài giảng này: từ các điều kiện thuần túy tập hợp (**chính quy $$T_3$$**, **chuẩn tắc $$T_4$$**) bỗng nhiên **sinh ra được hàm số liên tục**! Hai đỉnh cao của chương — **Bổ đề Urysohn** và **Định lý mở rộng Tietze** — chính là chiếc cầu nối biến tô-pô trừu tượng thành giải tích thực sự.
 
 $$
 T_4 \subset T_{3.5} \subset T_3 \subset T_2
@@ -39,13 +39,13 @@ $$
 - **$$T_{3.5}$$ (Hoàn toàn chính quy / Tychonoff):** Tách $$x$$ và $$F \not\ni x$$ bằng một **hàm liên tục** $$f: X \to [0, 1]$$ sao cho $$f(x) = 0$$ và $$f(F) \subseteq \{1\}$$ (lớp không gian chính xác có compact hóa Stone–Čech!).
 - **$$T_4$$ (Chuẩn tắc + $$T_1$$):** Tách *hai tập đóng rời nhau bất kỳ* $$A, B$$ bằng hai tập mở rời nhau $$U \supseteq A,\; V \supseteq B$$. Mọi không gian mê-tric và mọi không gian compact Hausdorff đều là $$T_4$$!
 
-### 2. Bổ đề Urysohn: "điều kỳ diệu tạo hàm liên tục từ hư không"
+### 2. Bổ đề Urysohn: dựng hàm liên tục tách hai tập đóng
 
 #### Video ngắn: Bổ Đề Urysohn — Tạo Hàm Liên Tục Từ Hai Tập Đóng
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0301-urysohn-lemma.mp4"></video>
 
-Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): trực quan hóa các vỏ mở lồng nhau theo tỉ lệ nhị phân tạo thành hàm liên tục chuyển tiếp từ 0 trên A lên 1 trên B.
+Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): trực quan hóa các vỏ mở lồng nhau theo tỷ lệ nhị phân tạo thành hàm liên tục chuyển tiếp từ 0 trên A lên 1 trên B.
 
 Trong một không gian $$T_4$$ bất kỳ, ta chưa hề có thước đo khoảng cách hay tọa độ — vậy mà Pavel Urysohn (1925) chứng minh được bằng phép xây dựng lồng tập mở theo các phân số nhị phân $$p/2^n$$ rằng: **$$X$$ chuẩn tắc $$\iff$$ mọi cặp tập đóng rời nhau $$A, B$$ đều tách được bởi một hàm liên tục $$f: X \to [0, 1]$$** ($$f\vert_A = 0, f\vert_B = 1$$)!
 

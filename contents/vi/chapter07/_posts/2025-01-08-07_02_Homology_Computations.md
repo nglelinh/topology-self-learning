@@ -49,7 +49,7 @@ Nắm vững các ví dụ chuẩn và thuật toán đồng điều tế bào g
 ### 3. Bốn Hệ quả Kinh điển ở MỌI số chiều $$n$$
 - **Điểm bất động Brouwer tổng quát:** Mọi $$f: D^n \to D^n$$ liên tục đều có điểm bất động (dùng $$H_{n-1}(S^{n-1}) \cong \mathbb{Z}$$!).
 - **Bất biến Số chiều (Invariance of Dimension):** $$\mathbb{R}^m \cong \mathbb{R}^n \iff m = n$$ (xóa 1 điểm rồi so sánh $$H_k(\mathbb{R}^m\setminus\{0\}) \cong H_k(S^{m-1})$$!).
-- **Định lý Quả bóng có lông:** $$S^n$$ có trường vectơ tiếp tuyến khác không ở mọi điểm $$\iff n$$ **lẻ**!
+- **Định lý Quả bóng có lông:** $$S^n$$ có trường vector tiếp tuyến khác không ở mọi điểm $$\iff n$$ **lẻ**!
 
 ---
 
@@ -73,15 +73,15 @@ $$
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0702-hairy-ball-degree.mp4"></video>
 
-Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): chải mượt trường vectơ trên S¹ (χ = 0) đối chiếu với điểm xoáy bắt buộc trên S² (χ = 2).
-Giả sử tồn tại một trường vectơ tiếp tuyến liên tục $$v(x) \neq 0$$ tại mọi $$x \in S^n$$ (vuông góc với $$x$$). Chuẩn hóa $$u(x) = v(x)/\|v(x)\|$$ (nên $$\|u(x)\|=1$$ và $$x \cdot u(x) = 0$$). Xét đường đi cung tròn đẩy mỗi điểm $$x$$ dọc theo $$u(x)$$ tới đúng điểm đối tâm $$-x$$:
+Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): chải mượt trường vector trên S¹ (χ = 0) đối chiếu với điểm xoáy bắt buộc trên S² (χ = 2).
+Giả sử tồn tại một trường vector tiếp tuyến liên tục $$v(x) \neq 0$$ tại mọi $$x \in S^n$$ (vuông góc với $$x$$). Chuẩn hóa $$u(x) = v(x)/\|v(x)\|$$ (nên $$\|u(x)\|=1$$ và $$x \cdot u(x) = 0$$). Xét đường đi cung tròn đẩy mỗi điểm $$x$$ dọc theo $$u(x)$$ tới đúng điểm đối tâm $$-x$$:
 $$
 H(x, t) = \cos(\pi t)\,x + \sin(\pi t)\,u(x), \qquad t \in [0, 1].
 $$
 1. **Kiểm tra nằm trên $$S^n$$:** $$\|H(x,t)\|^2 = \cos^2(\pi t)\|x\|^2 + \sin^2(\pi t)\|u(x)\|^2 = 1$$! ✓
 2. **Hai đầu mút:** $$H(x, 0) = x = \operatorname{id}(x)$$ và $$H(x, 1) = -x = a(x) \implies \operatorname{id}_{S^n} \simeq a$$!
 3. **So sánh bậc hai vế:** $$+1 = \deg(\operatorname{id}_{S^n}) = \deg(a) = (-1)^{n+1} \implies n + 1$$ phải **chẵn**, tức **$$n$$ bắt buộc LẺ**!
-Vậy trên $$S^2, S^4, S^6, \dots$$ **không bao giờ tồn tại** trường vectơ tiếp tuyến không triệt tiêu! (Còn trên $$S^{2m-1}$$, trường $$v(x_1, y_1, \dots, x_m, y_m) = (-y_1, x_1, \dots, -y_m, x_m)$$ thỏa $$v\cdot x = 0$$ và $$\|v\|=1$$ everywhere — chải mượt hoàn hảo!)
+Vậy trên $$S^2, S^4, S^6, \dots$$ **không bao giờ tồn tại** trường vector tiếp tuyến không triệt tiêu! (Còn trên $$S^{2m-1}$$, trường $$v(x_1, y_1, \dots, x_m, y_m) = (-y_1, x_1, \dots, -y_m, x_m)$$ thỏa $$v\cdot x = 0$$ và $$\|v\|=1$$ everywhere — chải mượt hoàn hảo!)
 
 ### Giải thích: Chiến lược 4 bước chinh phục các bài toán tính Đồng điều
 
@@ -91,8 +91,8 @@ Thay $$\mathbb{R}^n\setminus\{0\}$$ bằng $$S^{n-1}$$; thay dải Möbius hay h
 #### Bước 2: Dùng công thức tách tổng rời và bó không gian (Wedge sum)
 Đồng điều của hợp rời bằng tổng trực tiếp: $$H_n(\bigsqcup X_\alpha) \cong \bigoplus H_n(X_\alpha)$$. Với bó tại một điểm đẹp (như $$S^1 \vee S^1 \vee S^2$$): $$\tilde{H}_n(\bigvee X_\alpha) \cong \bigoplus \tilde{H}_n(X_\alpha)$$!
 
-#### Bước 3: Dùng tính chất bậc $$\deg(f)$$ để giải các bài toán tồn tại nghiệm và trường vectơ
-Bất kỳ bài toán nào hỏi "liệu có tồn tại ánh xạ không có điểm bất động / không có điểm đối tâm / trường vectơ khác không?" đều hãy thử dựng một đồng luân giữa $$\operatorname{id}_{S^n}$$ và ánh xạ đối tâm $$a$$ rồi đối chiếu bậc!
+#### Bước 3: Dùng tính chất bậc $$\deg(f)$$ để giải các bài toán tồn tại nghiệm và trường vector
+Bất kỳ bài toán nào hỏi "liệu có tồn tại ánh xạ không có điểm bất động / không có điểm đối tâm / trường vector khác không?" đều hãy thử dựng một đồng luân giữa $$\operatorname{id}_{S^n}$$ và ánh xạ đối tâm $$a$$ rồi đối chiếu bậc!
 
 #### Bước 4: Đọc ngay các nhóm đồng điều của mặt đóng & không gian xạ ảnh
 Nắm vững bảng chuẩn: $$H_*(S^k)$$, $$H_*(T^2) = (\mathbb{Z}, \mathbb{Z}^2, \mathbb{Z})$$, $$H_*(\mathbb{R}P^2) = (\mathbb{Z}, \mathbb{Z}/2\mathbb{Z}, 0)$$ và $$H_*(\mathbb{C}P^n)$$ ($$\mathbb{Z}$$ ở các bậc chẵn $$0, 2, \dots, 2n$$).

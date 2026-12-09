@@ -39,7 +39,7 @@ Trong bài học này, ta sẽ lần lượt tìm hiểu phức đối xích và
 
 ## 🗺️ Kiến thức cần nhớ: Đối đồng điều là gì và nghiên cứu những gì?
 
-Nếu bạn tốt nghiệp đại học ngành toán, lý hoặc kỹ thuật, bạn đã từng quen với **không gian đối ngẫu** $$V^* = \operatorname{Hom}(V, \mathbb{R})$$ trong đại số tuyến tính và toán tử vi phân ngoài $$d$$ trong giải tích vectơ. Đối đồng điều chính là cầu nối tự nhiên đưa hai ý tưởng đó vào tô-pô học.
+Nếu bạn tốt nghiệp đại học ngành toán, lý hoặc kỹ thuật, bạn đã từng quen với **không gian đối ngẫu** $$V^* = \operatorname{Hom}(V, \mathbb{R})$$ trong đại số tuyến tính và toán tử vi phân ngoài $$d$$ trong giải tích vector. Đối đồng điều chính là cầu nối tự nhiên đưa hai ý tưởng đó vào tô-pô học.
 
 ### 1. Từ Xích sang Đối xích: Nghệ thuật đo đạc bằng hàm tuyến tính
 - **Bản chất:** Đồng điều $$H_n(X)$$ nghiên cứu trực tiếp các mảnh hình học ($$n$$-xích: điểm, cạnh, tam giác). Đối đồng điều $$H^n(X; G)$$ chuyển sang nghiên cứu các **hàm tuyến tính** ($$n$$-đối xích) gắn một con số hoặc phần tử nhóm $$G$$ lên mỗi mảnh hình học đó — hệt như cách trường lực hay dạng vi phân đo đạc dọc theo đường cong và mặt cong.
@@ -57,7 +57,7 @@ Video dài khoảng 9 giây (phong cách không gian 3D phát sáng + nhạc n�
 
 ### 3. Đối ngẫu Poincaré & Lớp đặc trưng
 - **Bản chất:** Trên một đa tạp đóng định hướng được $$n$$ chiều $$M$$, Đối ngẫu Poincaré khẳng định $$H^k(M) \cong H_{n-k}(M)$$ — một đối xứng gương sâu sắc giữa các lỗ chiều $$k$$ và chiều $$n-k$$.
-- **Ứng dụng:** Đối đồng điều là ngôn ngữ chuẩn của đối đồng điều de Rham (trường điện từ, định lý Stokes), lý thuyết chướng ngại, bó vectơ (lớp Chern, Stiefel–Whitney) và hình học đại số hiện đại.
+- **Ứng dụng:** Đối đồng điều là ngôn ngữ chuẩn của đối đồng điều de Rham (trường điện từ, định lý Stokes), lý thuyết chướng ngại, bó vector (lớp Chern, Stiefel–Whitney) và hình học đại số hiện đại.
 
 ---
 
@@ -481,7 +481,7 @@ Theo Chương 7 của [*Algebraic Topology* (L. Maxim)](https://people.math.wisc
 ## 🔗 Ứng dụng và Liên kết
 
 ### Các lớp đặc trưng (Characteristic Classes)
-Các lớp Chern, Stiefel–Whitney và Pontryagin là các phần tử trong đối đồng điều của không gian cơ sở, dùng để phân loại bó vectơ và phát hiện các chướng ngại tô-pô.
+Các lớp Chern, Stiefel–Whitney và Pontryagin là các phần tử trong đối đồng điều của không gian cơ sở, dùng để phân loại bó vector và phát hiện các chướng ngại tô-pô.
 
 ### Lý thuyết chướng ngại (Obstruction Theory)
 Đối đồng điều và tích cup phát hiện các chướng ngại khi mở rộng ánh xạ liên tục hoặc tìm lát cắt của bó.

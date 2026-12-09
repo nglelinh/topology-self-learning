@@ -16,7 +16,7 @@ description: "Higher homotopy groups π_n(X): definition, properties, examples, 
 
 ## 📖 Tổng quan
 
-> **Câu chuyện mở đầu:** Năm 1931, Heinz Hopf khiến cả giới toán học sững sờ khi phát hiện ra một ánh xạ liên tục từ **mặt cầu 3 chiều $$S^3$$ xuống mặt cầu 2 chiều $$S^2$$** mà **không thể co rút về một điểm**! Trực giác thông thường mách bảo rằng một mặt cầu chiều cao hơn bọc lên mặt cầu chiều thấp hơn ắt phải tầm thường — giống như nhóm đồng điều luôn cho $$H_3(S^2) = 0$$. Thế nhưng **phân thớ Hopf** chứng minh **$$\pi_3(S^2) \cong \mathbb{Z}$$**! Đó là cánh cửa mở ra thế giới đầy mê hoặc nhưng cũng đầy thử thách của các **nhóm đồng luân bậc cao $$\pi_n(X)$$**.
+> **Câu chuyện mở đầu:** Năm 1931, Heinz Hopf khiến cả giới toán học sững sờ khi phát hiện ra một ánh xạ liên tục từ **mặt cầu 3 chiều $$S^3$$ xuống mặt cầu 2 chiều $$S^2$$** mà **không thể co rút về một điểm**! Trực giác thông thường mách bảo rằng một mặt cầu chiều cao hơn bọc lên mặt cầu chiều thấp hơn ắt phải tầm thường — giống như nhóm đồng điều luôn cho $$H_3(S^2) = 0$$. Thế nhưng **phân thớ Hopf** chứng minh **$$\pi_3(S^2) \cong \mathbb{Z}$$**! Đó là cánh cửa mở ra lý thuyết phong phú nhưng đầy thách thức của các **nhóm đồng luân bậc cao $$\pi_n(X)$$**.
 
 Nhóm cơ bản $$\pi_1(X, x_0)$$ phát hiện các lỗ một chiều thông qua lớp đồng luân của các vòng khép kín (ánh xạ từ $$S^1$$ vào $$X$$). Một câu hỏi tự nhiên đặt ra là điều gì xảy ra khi thay $$S^1$$ bằng mặt cầu $$n$$-chiều $$S^n$$ ($$n \geq 2$$). Câu trả lời dẫn đến các **nhóm đồng luân bậc cao** (higher homotopy groups) $$\pi_n(X, x_0)$$, được định nghĩa là tập các lớp đồng luân của các ánh xạ liên tục từ $$S^n$$ vào $$X$$ bảo toàn điểm cơ sở.
 
@@ -24,7 +24,7 @@ Các nhóm đồng luân bậc cao có hai đặc điểm nổi bật:
 - **Tính đầy đủ đối với phức CW (Định lý Whitehead):** Một ánh xạ liên tục $$f: X \to Y$$ giữa hai phức CW là tương đương đồng luân nếu và chỉ nếu nó cảm sinh đẳng cấu $$f_*: \pi_n(X) \xrightarrow{\cong} \pi_n(Y)$$ với mọi $$n$$ (và mọi điểm cơ sở). Trong khi đó, hai không gian có thể có cùng nhóm đồng điều nhưng không tương đương đồng luân.
 - **Tính giao hoán khi $$n \geq 2$$:** Khác với $$\pi_1$$ có thể không giao hoán, $$\pi_n(X, x_0)$$ luôn là nhóm Abel với mọi $$n \geq 2$$. Về mặt hình học, trong không gian từ hai chiều trở lên có đủ "chỗ" để trượt hai vùng ánh xạ qua nhau một cách liên tục.
 
-Bên cạnh vai trò nền tảng trong tô-pô đại số, các nhóm đồng luân bậc cao còn xuất hiện trong lý thuyết chướng ngại (kiểm soát khả năng mở rộng ánh xạ qua các khung của phức CW), lý thuyết bó vectơ (phân loại bó qua các không gian Grassmann), và lý thuyết đồng luân ổn định (liên hệ với lý thuyết cobordism và $$K$$-theory).
+Bên cạnh vai trò nền tảng trong tô-pô đại số, các nhóm đồng luân bậc cao còn xuất hiện trong lý thuyết chướng ngại (kiểm soát khả năng mở rộng ánh xạ qua các khung của phức CW), lý thuyết bó vector (phân loại bó qua các không gian Grassmann), và lý thuyết đồng luân ổn định (liên hệ với lý thuyết cobordism và $$K$$-theory).
 
 ![Higher homotopy groups]({{ site.baseurl }}/public/images/diagrams/hopf_fibration.png)  
 *Phân thớ Hopf — ví dụ kinh điển cho thấy $$\pi_3(S^2) = \mathbb{Z}$$, minh họa rằng mặt cầu chiều cao hơn có thể ánh xạ không tầm thường vào mặt cầu chiều thấp hơn - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hopf_Fibration.png)*
@@ -378,8 +378,8 @@ Theo Chương 9 của [*Algebraic Topology* (L. Maxim)](https://people.math.wisc
 ### Lý thuyết chướng ngại (Obstruction Theory)
 Nhóm $$\pi_n(Y)$$ kiểm soát các chướng ngại khi mở rộng ánh xạ $$f: X^{(n)} \to Y$$ lên khung $$X^{(n+1)}$$; nếu $$\pi_n(Y) = 0$$ thì không có chướng ngại ở bước đó.
 
-### Bó vectơ (Vector Bundles)
-Các nhóm đồng luân của các không gian Grassmann (và các nhóm Lie) dùng để phân loại bó vectơ trên mặt cầu và các phức CW.
+### Bó vector (Vector Bundles)
+Các nhóm đồng luân của các không gian Grassmann (và các nhóm Lie) dùng để phân loại bó vector trên mặt cầu và các phức CW.
 
 ### Lý thuyết Cobordism
 Thông qua không gian Thom, các nhóm đồng luân ổn định cho phép tính các vành cobordism của đa tạp trơn.

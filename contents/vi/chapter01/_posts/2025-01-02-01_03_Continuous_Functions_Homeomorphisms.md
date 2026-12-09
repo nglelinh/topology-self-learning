@@ -93,7 +93,7 @@ Tô-pô học thường được ví là "hình học tấm cao su" (*rubber she
 Một số ví dụ kinh điển:
 - Chiếc cốc có quai và hình xuyến (bánh donut) đồng phôi nhau vì đều có một lỗ xuyên qua.
 - Mặt cầu $$S^2$$ không đồng phôi với hình xuyến $$T^2$$ vì không thể biến đổi qua lại mà không cắt hoặc dán.
-- Hai đoạn đóng $$[0, 1]$$ và $$[2, 5]$$ đồng phôi nhau (chỉ khác tỉ lệ và vị trí).
+- Hai đoạn đóng $$[0, 1]$$ và $$[2, 5]$$ đồng phôi nhau (chỉ khác tỷ lệ và vị trí).
 - Đoạn đóng $$[0, 1]$$ không đồng phôi với khoảng mở $$(0, 1)$$.
 
 Công cụ hình thức hóa trực giác này chính là **phép đồng phôi** — một song ánh liên tục có ánh xạ ngược cũng liên tục.

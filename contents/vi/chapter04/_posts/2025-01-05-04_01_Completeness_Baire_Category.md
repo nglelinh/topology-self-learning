@@ -44,7 +44,7 @@ Trong bài học này, chúng ta sẽ tìm hiểu định nghĩa và các ví d�
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0401-banach-fixed-point.mp4"></video>
 
 Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): biểu đồ mạng nhện cho thấy quỹ đạo lặp xₙ₊₁ = T(xₙ) xoắn ốc hội tụ chắc chắn về điểm bất động duy nhất x*.
-- **Bản chất:** Nếu $$T: X \to X$$ co mọi khoảng cách lại theo tỉ lệ $$k < 1$$ ($$d(Tx, Ty) \le k\,d(x, y)$$) trên một không gian **đầy đủ**, thì lặp lại $$x_{n+1} = T(x_n)$$ tạo ra một dãy Cauchy — và tính đầy đủ bảo đảm tồn tại **duy nhất một điểm bất động $$x^* = T(x^*)$$**! Đây là động cơ đứng sau định lý tồn tại nghiệm phương trình vi phân Picard–Lindelöf và thuật toán giải hệ phương trình số.
+- **Bản chất:** Nếu $$T: X \to X$$ co mọi khoảng cách lại theo tỷ lệ $$k < 1$$ ($$d(Tx, Ty) \le k\,d(x, y)$$) trên một không gian **đầy đủ**, thì lặp lại $$x_{n+1} = T(x_n)$$ tạo ra một dãy Cauchy — và tính đầy đủ bảo đảm tồn tại **duy nhất một điểm bất động $$x^* = T(x^*)$$**! Đây là động cơ đứng sau định lý tồn tại nghiệm phương trình vi phân Picard–Lindelöf và thuật toán giải hệ phương trình số.
 
 ### 3. Định lý Phạm trù Baire (Baire Category Theorem)
 - **Bản chất:** Một không gian metric đầy đủ **không bao giờ** là hợp đếm được của các tập "mỏng manh" (tập đóng có phần trong rỗng — *nowhere dense*). Nói cách khác, giao đếm được của các tập mở trù mật vẫn **trù mật**! Định lý này sinh ra vô số chứng minh tồn tại kỳ diệu (như chứng minh hầu hết các hàm liên tục trên $$[0,1]$$ đều **không khả vi tại bất kỳ điểm nào**!).

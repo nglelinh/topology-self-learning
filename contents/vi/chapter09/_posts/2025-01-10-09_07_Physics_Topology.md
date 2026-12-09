@@ -69,10 +69,10 @@ Năng lượng của electron là $$E(k) = \pm\sqrt{d_x(k)^2 + d_y(k)^2}$$ (kho�
 ### Giải thích: Vì sao "bất biến số nguyên" lại bảo vệ trạng thái lượng tử?
 
 #### Bước 1: Không gian động lượng của tinh thể là một không gian đóng ($$S^1$$ hoặc $$T^2$$)
-Nhờ tính tuần hoàn của mạng tinh thể, vectơ sóng $$k$$ lặp lại theo chu kỳ $$2\pi/a$$ nên không gian động lượng (vùng Brillouin) đóng kín thành đường tròn $$S^1$$ (1D) hoặc hình xuyến $$T^2$$ (2D).
+Nhờ tính tuần hoàn của mạng tinh thể, vector sóng $$k$$ lặp lại theo chu kỳ $$2\pi/a$$ nên không gian động lượng (vùng Brillouin) đóng kín thành đường tròn $$S^1$$ (1D) hoặc hình xuyến $$T^2$$ (2D).
 
-#### Bước 2: Trạng thái cơ bản tạo thành một bó vectơ trên vùng Brillouin
-Tại mỗi điểm $$k$$, trạng thái sóng Bloch của electron xác định một không gian con phức — tập hợp lại thành một bó vectơ trên $$T^2$$ có độ cong Berry $$\mathcal{F}(k)$$.
+#### Bước 2: Trạng thái cơ bản tạo thành một bó vector trên vùng Brillouin
+Tại mỗi điểm $$k$$, trạng thái sóng Bloch của electron xác định một không gian con phức — tập hợp lại thành một bó vector trên $$T^2$$ có độ cong Berry $$\mathcal{F}(k)$$.
 
 #### Bước 3: Tích phân toàn cục cho ra một số nguyên bất biến (số Chern / số quấn)
 Giống như Định lý Gauss–Bonnet ép tích phân độ cong Gauss trên mặt đóng bằng $$2\pi\chi$$, tích phân độ cong Berry trên $$T^2$$ luôn là bội nguyên $$2\pi C$$ ($$C \in \mathbb{Z}$$). Trong hiệu ứng Hall lượng tử, độ dẫn Hall chính xác bằng $$\sigma_{xy} = C \cdot \frac{e^2}{h}$$!
@@ -157,7 +157,7 @@ Một trở ngại lớn của máy tính lượng tử là trạng thái lượ
 - Sử dụng các giả hạt hai chiều gọi là **anyon** (đặc biệt là anyon không giao hoán — non-Abelian anyons).
 - Mã hóa thông tin lượng tử vào trạng thái tô-pô toàn cục (cách các quỹ đạo anyon tết bện vào nhau trong không-thời gian) thay vì trạng thái cục bộ của từng hạt đơn lẻ.
 
-Vì nhiễu cục bộ không thể làm thay đổi cấu trúc bện tô-pô, thông tin lượng tử được bảo vệ tốt hơn, giúp giảm tỉ lệ lỗi và nâng cao độ ổn định của phép tính.
+Vì nhiễu cục bộ không thể làm thay đổi cấu trúc bện tô-pô, thông tin lượng tử được bảo vệ tốt hơn, giúp giảm tỷ lệ lỗi và nâng cao độ ổn định của phép tính.
 
 ---
 
