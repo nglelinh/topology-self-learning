@@ -408,7 +408,7 @@ Một họ các toán tử tuyến tính liên tục $$\{T_\alpha\}$$ từ khôn
 ## 🔗 Ứng dụng và liên kết
 
 ### Giải tích hàm
-**Không gian Banach:** Không gian vector định chuẩn đầy đủ. Định lý Baire dẫn đến ba kết quả phần chính: Định lý ánh xạ mở, Định lý đồ thị đóng và Nguyên lý bị chặn đều.
+**Không gian Banach:** Không gian vector định chuẩn đầy đủ. Định lý Baire dẫn đến ba kết quả chính: Định lý ánh xạ mở, Định lý đồ thị đóng và Nguyên lý bị chặn đều.
 
 ### Giải tích thực
 **Chứng minh tồn tại:** Định lý Baire cho phép chứng minh sự tồn tại của các đối tượng có tính chất điển hình (như hàm liên tục không đâu khả vi) mà không cần xây dựng tường minh từng công thức.
