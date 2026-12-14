@@ -80,7 +80,7 @@ Nhắc lại rằng trong $$\mathbb{R}$$ với mê-tric Euclid, một tập $$U$
 Điểm chính là ba tính chất này chỉ liên quan đến cấu trúc tập hợp của họ các tập mở, không cần nhắc tới công thức khoảng cách. Năm 1914, Felix Hausdorff đã phát triển ý tưởng chọn trực tiếp một họ tập con thỏa mãn các tiên đề thích hợp để định nghĩa không gian tô-pô mà không cần xuất phát từ mê-tric.
 
 ![Felix Hausdorff]({{ site.baseurl }}/public/images/diagrams/hausdorff_1913.jpg)  
-*Felix Hausdorff (1868–1942) - Một trong những người làm cơ sở cho tô-pô đại cương - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hausdorff_1913.jpg)*
+*Felix Hausdorff (1868–1942) - Một trong những người mở đường cho tô-pô đại cương - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hausdorff_1913.jpg)*
 
 ---
 

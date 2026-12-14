@@ -102,7 +102,7 @@ $$
 
 ### 1. Khảo sát tổng hợp về Mapper (2007–2025)
 
-Madukpe, Ugoala và Zulkepli (2025) thực hiện tổng quan có hệ thống về thuật toán Mapper và các ứng dụng liên ngành. Dưới cách nhìn của bài 05.00, mỗi biến thể của Mapper tương ứng với một cách chọn phủ mở và một cách gom cụm thành phần khác nhau, từ đó tạo ra một không gian thương khác nhau.
+Madukpe, Ugoala và Zulkepli (2025) thực hiện tổng quan có hệ thống về thuật toán Mapper và các ứng dụng liên ngành. Theo cách nhìn của bài 05.00, mỗi biến thể của Mapper tương ứng với một cách chọn phủ mở và một cách gom cụm thành phần khác nhau, từ đó tạo ra một không gian thương khác nhau.
 
 - Vine Nwabuisi Madukpe, Bright Chukwuma Ugoala, Nur Fariha Syaqina Zulkepli, *A Comprehensive Review of the Mapper Algorithm … (2007–2025)*, arXiv:2504.09042 (2025).
 
