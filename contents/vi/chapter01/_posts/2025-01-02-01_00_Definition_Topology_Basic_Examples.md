@@ -77,10 +77,10 @@ Nhắc lại rằng trong $$\mathbb{R}$$ với mê-tric Euclid, một tập $$U$
 2. **Hợp tùy ý** của các tập mở là tập mở (ví dụ $$(0, 1) \cup (2, 3) \cup (4, 5) \cup \dots$$ là tập mở).
 3. **Giao hữu hạn** của các tập mở là tập mở (ví dụ $$(0, 2) \cap (1, 3) = (1, 2)$$ là tập mở).
 
-Điểm mấu chốt là ba tính chất này chỉ liên quan đến cấu trúc tập hợp của họ các tập mở, không cần nhắc tới công thức khoảng cách. Năm 1914, Felix Hausdorff đã phát triển ý tưởng chọn trực tiếp một họ tập con thỏa mãn các tiên đề thích hợp để định nghĩa không gian tô-pô mà không cần xuất phát từ mê-tric.
+Điểm chính là ba tính chất này chỉ liên quan đến cấu trúc tập hợp của họ các tập mở, không cần nhắc tới công thức khoảng cách. Năm 1914, Felix Hausdorff đã phát triển ý tưởng chọn trực tiếp một họ tập con thỏa mãn các tiên đề thích hợp để định nghĩa không gian tô-pô mà không cần xuất phát từ mê-tric.
 
 ![Felix Hausdorff]({{ site.baseurl }}/public/images/diagrams/hausdorff_1913.jpg)  
-*Felix Hausdorff (1868–1942) - Một trong những người đặt nền móng cho tô-pô đại cương - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hausdorff_1913.jpg)*
+*Felix Hausdorff (1868–1942) - Một trong những người làm cơ sở cho tô-pô đại cương - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hausdorff_1913.jpg)*
 
 ---
 
@@ -302,7 +302,7 @@ Trong $$\mathbb{R}$$: $$\partial((0, 1)) = \{0, 1\}$$, $$\partial([0, 1]) = \{0,
    *Định nghĩa tô-pô thông qua toán tử bao đóng.*
 
 3. **Henri Poincaré** - *"Analysis Situs"* (1895)  
-   *Đặt nền móng trực giác cho tô-pô học trước giai đoạn tiên đề hóa.*
+   *Xây dựng cơ sở trực giác cho tô-pô học trước giai đoạn tiên đề hóa.*
 
 4. **Pavel Alexandroff** - *"Über stetige Abbildungen kompakter Räume"* (1927)  
    *Đóng góp quan trọng cho lý thuyết tô-pô đại cương.*
@@ -338,7 +338,7 @@ Homology bền vững phân tích cấu trúc hình dạng của dữ liệu chi
 Định nghĩa liên tục $$\varepsilon$$-$$\delta$$ trong giải tích chỉ là trường hợp riêng của định nghĩa tô-pô (nghịch ảnh của mọi tập mở là tập mở), vốn áp dụng được cho mọi không gian tô-pô.
 
 ### Ví dụ thực tế
-Khi phóng to hay thu nhỏ bản đồ GPS, tỷ lệ khoảng cách thay đổi nhưng cấu trúc kết nối và ranh giới giữa các tuyến đường, khu vực vẫn giữ nguyên — đó là góc nhìn tô-pô.
+Khi phóng to hay thu nhỏ bản đồ GPS, tỷ lệ khoảng cách thay đổi nhưng cấu trúc kết nối và ranh giới giữa các tuyến đường, khu vực vẫn giữ nguyên — đó là cách nhìn tô-pô.
 
 ---
 
@@ -444,7 +444,7 @@ Khi phóng to hay thu nhỏ bản đồ GPS, tỷ lệ khoảng cách thay đổ
 
 ## 🎓 Tóm tắt
 
-Trong bài giảng này, ta đã xây dựng định nghĩa cốt lõi của môn học:
+Trong bài giảng này, ta đã xây dựng định nghĩa phần chính của môn học:
 
 ✅ **Không gian tô-pô:** Cặp $$(X, \tau)$$ với $$\tau$$ thỏa mãn ba tiên đề (T1), (T2), (T3).  
 ✅ **Ba tiên đề tập mở:** Chứa $$\emptyset, X$$; đóng với hợp tùy ý; đóng với giao hữu hạn.  

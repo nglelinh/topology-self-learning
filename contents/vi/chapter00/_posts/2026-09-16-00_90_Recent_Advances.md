@@ -12,7 +12,7 @@ tags: [optional, recent-advances, tda, finite-spaces, point-clouds]
 description: "Bài tùy chọn: các tiến bộ 2022–2026 nối nền tảng tập hợp/Euclid với TDA trên dữ liệu hữu hạn. Không thay thế lý thuyết."
 ---
 
-**Bài tùy chọn.** Phần lý thuyết cốt lõi của Chương 00 không thay đổi; bài này chỉ giới thiệu nơi các khái niệm tập hợp, ánh xạ và không gian Euclid được vận dụng trực tiếp trong khoa học dữ liệu gần đây.
+**Bài tùy chọn.** Phần lý thuyết phần chính của Chương 00 không thay đổi; bài này chỉ giới thiệu nơi các khái niệm tập hợp, ánh xạ và không gian Euclid được vận dụng trực tiếp trong khoa học dữ liệu gần đây.
 
 ---
 
@@ -20,7 +20,7 @@ description: "Bài tùy chọn: các tiến bộ 2022–2026 nối nền tảng 
 
 Hãy tưởng tượng bạn đứng trước một bảng dữ liệu gồm 10.000 tọa độ 3 chiều lấy mẫu từ bề mặt một chiếc bánh donut (hình xuyến) có pha thêm nhiễu đo. Dưới mắt thường hay bảng tính Excel, đó chỉ là một đám bụi điểm rời rạc. Vậy làm thế nào một thuật toán có thể tự động nhận ra rằng *"đám bụi này thực chất đang quấn quanh một cái lỗ hình vòng tròn và một khoang rỗng bên trong"* mà không cần ai vẽ trước mô hình?
 
-Chương 00 cho thấy mọi không gian tô-pô đều bắt đầu từ một **tập hợp** $$X$$ cùng một họ tập con. Trong khoa học dữ liệu hiện đại, $$X$$ hầu như luôn là tập hữu hạn: một đám mây điểm $$\{x_1,\ldots,x_N\}\subset\mathbb{R}^d$$, một đồ thị hay tọa độ nguyên tử của một phân tử protein. Cầu nối biến nền tảng tập hợp và không gian Euclid của Chương 00 thành công cụ khai phá hình dạng dữ liệu thực tế chính là **Phân tích dữ liệu tô-pô (Topological Data Analysis — TDA)**.
+Chương 00 cho thấy mọi không gian tô-pô đều bắt đầu từ một **tập hợp** $$X$$ cùng một họ tập con. Trong khoa học dữ liệu hiện đại, $$X$$ hầu như luôn là tập hữu hạn: một đám mây điểm $$\{x_1,\ldots,x_N\}\subset\mathbb{R}^d$$, một đồ thị hay tọa độ nguyên tử của một phân tử protein. Liên kết biến nền tảng tập hợp và không gian Euclid của Chương 00 thành công cụ khai phá hình dạng dữ liệu thực tế chính là **Phân tích dữ liệu tô-pô (Topological Data Analysis — TDA)**.
 
 ![Đám mây điểm trên torus](https://upload.wikimedia.org/wikipedia/commons/4/4c/Point_cloud_torus.gif)
 *Một hình xuyến được lấy mẫu hữu hạn — đúng loại đối tượng mà TDA tìm cách nhận diện hình dạng. Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Point_cloud_torus.gif)*

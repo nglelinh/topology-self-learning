@@ -445,7 +445,7 @@ Khái niệm thành phần liên thông được dùng để mô tả tính kế
 ✅ **Liên thông đường:** Điều kiện mạnh hơn tính liên thông (chiều đảo không đúng, phản ví dụ là đường cong sin của nhà tô-pô).  
 ✅ **Thành phần liên thông:** Các không gian con liên thông cực đại phân hoạch $$X$$ và luôn đóng.
 
-**Tiếp theo:** Bài 02.01 sẽ nghiên cứu **Không gian Compact** — tính chất bất biến tô-pô cốt lõi thứ hai của Chương 02.
+**Tiếp theo:** Bài 02.01 sẽ nghiên cứu **Không gian Compact** — tính chất bất biến tô-pô chính thứ hai của Chương 02.
 
 ---
 

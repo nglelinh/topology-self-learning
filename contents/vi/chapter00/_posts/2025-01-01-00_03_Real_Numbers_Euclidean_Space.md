@@ -359,7 +359,7 @@ Không gian mê-tric $$(X, d)$$ được gọi là **đầy đủ** (*complete*)
    *Giới thiệu khái niệm không gian mê-tric.*
 
 4. **Felix Hausdorff** - *Grundzüge der Mengenlehre* (1914)  
-   *Đặt nền móng cho tô-pô đại cương và không gian mê-tric hiện đại.*
+   *Làm cơ sở cho tô-pô đại cương và không gian mê-tric hiện đại.*
 
 ### Giáo trình
 

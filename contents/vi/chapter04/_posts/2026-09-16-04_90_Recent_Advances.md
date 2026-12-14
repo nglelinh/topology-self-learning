@@ -77,7 +77,7 @@ Cho $$X = \{a, b\}$$ với $$d_X(a, b) = 1$$ và $$P = \{p\}$$ (không gian 1 đ
 #### Bước 1: Thoát khỏi sự phụ thuộc vào hệ tọa độ
 Hai đám mây điểm protein xoay khác góc có khoảng cách Euclid rất lớn dù thực chất là cùng một phân tử. $$d_{GH}$$ chỉ nhìn vào ma trận khoảng cách nội tại nên **bất biến hoàn toàn dưới phép xoay và tịnh tiến**.
 
-#### Bước 2: Định lý Ổn định — Cầu nối Lipschitz từ Hình dạng sang Barcode
+#### Bước 2: Định lý Ổn định — Liên kết Lipschitz từ Hình dạng sang Barcode
 Một trong những định lý đẹp nhất của TDA khẳng định: khoảng cách bottleneck giữa hai biểu đồ bền vững bị chặn trên trực tiếp bởi $$2\,d_{GH}(X, Y)$$! Nghĩa là hai hình dạng gần nhau theo $$d_{GH}$$ chắc chắn có chữ ký tô-pô gần nhau!
 
 #### Bước 3: Mở rộng sang dữ liệu có nhãn màu và không gian tiềm ẩn AI

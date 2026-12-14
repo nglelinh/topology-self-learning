@@ -44,8 +44,8 @@ Trong bài học này, ta sẽ tìm hiểu định nghĩa và cấu trúc nhóm 
 ### 2. Lý luận Eckmann–Hilton & Cấu trúc Đại số
 - **Bản chất:** Trong 1 chiều, hai hạt cườm trên một sợi dây không thể vượt qua nhau nên $$\pi_1$$ có thể không giao hoán. Từ 2 chiều trở lên, hai hình vuông con trong $$I^n$$ có thừa chỗ để trượt vòng qua nhau — buộc $$\pi_n(X)$$ luôn là **nhóm Abel** với mọi $$n \ge 2$$.
 
-### 3. Dãy khớp dài phân thớ & Cầu nối Hurewicz–Whitehead
-- **Bản chất:** Khác với đồng điều $$H_n$$ tính dễ dàng nhờ cắt dán (Mayer–Vietoris), nhóm đồng luân $$\pi_n$$ không có tính cắt bỏ đơn giản. Công cụ tính toán mạnh nhất là **dãy khớp dài của phân thớ** $$F \to E \to B$$, cùng hai định lý cầu nối: **Hurewicz** (liên hệ nhóm $$\pi_n$$ đầu tiên khác không với $$H_n$$) và **Whitehead** (chứng minh hệ $$\{\pi_n\}$$ nắm giữ toàn bộ kiểu đồng luân của phức CW).
+### 3. Dãy khớp dài phân thớ & Liên kết Hurewicz–Whitehead
+- **Bản chất:** Khác với đồng điều $$H_n$$ tính dễ dàng nhờ cắt dán (Mayer–Vietoris), nhóm đồng luân $$\pi_n$$ không có tính cắt bỏ đơn giản. Công cụ tính toán mạnh nhất là **dãy khớp dài của phân thớ** $$F \to E \to B$$, cùng hai định lý liên kết: **Hurewicz** (liên hệ nhóm $$\pi_n$$ đầu tiên khác không với $$H_n$$) và **Whitehead** (chứng minh hệ $$\{\pi_n\}$$ nắm giữ toàn bộ kiểu đồng luân của phức CW).
 
 ---
 
@@ -198,7 +198,7 @@ Các nhóm đồng luân là bất biến đồng luân: nếu $$X \simeq Y$$ th
 
 ### Ví dụ 4: $$\pi_k(S^n) = 0$$ khi $$k < n$$
 
-Nếu $$k < n$$ thì **$$\pi_k(S^n) = 0$$**. Lý do cốt lõi là mọi ánh xạ liên tục $$f: S^k \to S^n$$ đều đồng luân với một ánh xạ trơn (hoặc ánh xạ tế bào) không toàn ánh, tức là ảnh của nó bỏ sót ít nhất một điểm $$p \in S^n$$. Vì $$S^n \setminus \{p\} \cong \mathbb{R}^n$$ co rút được, ánh xạ này đồng luân với ánh xạ hằng. Về trực giác, một mặt cầu chiều thấp hơn không thể "bọc" không tầm thường quanh một mặt cầu chiều cao hơn.
+Nếu $$k < n$$ thì **$$\pi_k(S^n) = 0$$**. Lý do chính là mọi ánh xạ liên tục $$f: S^k \to S^n$$ đều đồng luân với một ánh xạ trơn (hoặc ánh xạ tế bào) không toàn ánh, tức là ảnh của nó bỏ sót ít nhất một điểm $$p \in S^n$$. Vì $$S^n \setminus \{p\} \cong \mathbb{R}^n$$ co rút được, ánh xạ này đồng luân với ánh xạ hằng. Về trực giác, một mặt cầu chiều thấp hơn không thể "bọc" không tầm thường quanh một mặt cầu chiều cao hơn.
 
 ---
 
@@ -336,7 +336,7 @@ Một vài giá trị đầu tiên:
 
 ## 🌉 Định lý Hurewicz, Định lý Whitehead và Phê chuẩn Đồng luân
 
-Theo Chương 9 của [*Algebraic Topology* (L. Maxim)](https://people.math.wisc.edu/~lmaxim/topbookf.pdf), hai định lý trụ cột nối liền thế giới đồng luân $$\pi_n$$ và thế giới đồng điều $$H_n$$ là:
+Theo Chương 9 của [*Algebraic Topology* (L. Maxim)](https://people.math.wisc.edu/~lmaxim/topbookf.pdf), hai định lý phần chính nối liền thế giới đồng luân $$\pi_n$$ và thế giới đồng điều $$H_n$$ là:
 
 1. **Định lý Hurewicz:** Nếu $$X$$ là không gian $$(n-1)$$-liên thông ($$\pi_k(X) = 0$$ với mọi $$k < n$$, $$n \ge 2$$), thì đồng cấu Hurewicz $$h: \pi_n(X) \xrightarrow{\sim} H_n(X; \mathbb{Z})$$ là một **đẳng cấu** (và khi $$n=1$$, $$H_1(X) \cong \pi_1(X)_{\mathrm{ab}}$$ là Abel hoá của $$\pi_1$$).
    - Hệ quả tức thì: với $$S^n$$ ($$n \ge 2$$), $$\pi_n(S^n) \cong H_n(S^n) \cong \mathbb{Z}$$, nhưng $$\pi_{n+1}(S^n)$$ không thể tính bằng đồng điều mà cần đến **phân thớ Hopf** và **dãy phổ Serre**!

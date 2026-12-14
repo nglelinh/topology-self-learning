@@ -18,7 +18,7 @@ description: "Logic toán học, các kỹ thuật chứng minh: trực tiếp, 
 
 Trong giải tích năm nhất, đôi khi chỉ cần đảo vị trí hai chữ ký hiệu $$\forall$$ và $$\exists$$ là cả một định lý đổi nghĩa hoàn toàn: *"với mọi $$\varepsilon > 0$$, tại mỗi $$x$$ tồn tại $$\delta$$"* chỉ là liên tục từng điểm, còn *"với mọi $$\varepsilon > 0$$, tồn tại một $$\delta$$ dùng chung cho mọi $$x$$"* lại là liên tục đều mạnh hơn hẳn! Khi bước vào Tô-pô học — nơi ta không còn công thức đạo hàm hay tích phân để bấm máy tính, mà phải chứng minh những khẳng định trừu tượng như *"mọi không gian compact và Hausdorff đều chuẩn tắc"* — kỹ năng đọc, phủ định và thao tác trên cấu trúc logic chính là la bàn duy nhất giúp bạn không lạc đường.
 
-Bài giảng này hệ thống hóa bốn trụ cột của tư duy chứng minh toán học: **logic mệnh đề**, **lượng từ ($$\forall, \exists$$)**, **các chiến lược chứng minh** (trực tiếp, phản đảo, phản chứng, quy nạp) và **bản đồ các lỗi logic kinh điển** mà người mới học tô-pô hay vấp phải.
+Bài giảng này hệ thống hóa bốn phần chính của tư duy chứng minh toán học: **logic mệnh đề**, **lượng từ ($$\forall, \exists$$)**, **các chiến lược chứng minh** (trực tiếp, phản đảo, phản chứng, quy nạp) và **bản đồ các lỗi logic kinh điển** mà người mới học tô-pô hay vấp phải.
 
 **Mạch bài học:** Kiến thức cần nhớ (logic mệnh đề–phản đảo, thứ tự lượng từ & các kỹ thuật chứng minh trong tô-pô) → Giải thích: cầm tay đảo lượng từ và viết phủ định để chứng minh hàm bước nhảy gián đoạn → Trực giác & Định nghĩa hình thức → Lỗi logic phổ biến → Bài tập & Tóm tắt.
 
@@ -411,7 +411,7 @@ Các **trợ lý chứng minh** (*proof assistants*) như Coq, Lean và Isabelle
 ### Toán học — Các định lý bất toàn của Gödel
 Trong bất kỳ hệ hình thức nhất quán nào đủ mạnh để chứa số học cơ bản, luôn tồn tại những mệnh đề đúng nhưng không thể chứng minh hay bác bỏ bên trong hệ đó. Kết quả này cho thấy giới hạn nội tại của khái niệm "chứng minh hình thức".
 
-### Triết học và nền móng toán học
+### Triết học và cơ sở toán học
 **Logic trực giác (Intuitionistic Logic):** Một trường phái toán học không chấp nhận Luật bài trung ($$P \lor \neg P$$ luôn đúng) và do đó hạn chế phép chứng minh phản chứng. Trong toán học kiến thiết (*constructive mathematics*), để chứng minh $$\exists x: P(x)$$, ta cần chỉ ra thuật toán hoặc cách xây dựng tường minh đối tượng $$x$$.
 
 ### Ví dụ thực tế
@@ -532,7 +532,7 @@ Trong bài giảng này, ta đã hệ thống lại các công cụ suy luận c
 - Thứ tự lượng từ quyết định hoàn toàn ý nghĩa của định nghĩa.
 
 **Liên hệ với tô-pô:**
-- Nhiều định nghĩa cốt lõi trong tô-pô chứa các lượng từ lồng nhau.
+- Nhiều định nghĩa chính trong tô-pô chứa các lượng từ lồng nhau.
 - Chứng minh phản chứng xuất hiện thường xuyên khi nghiên cứu tính compact và tính liên thông.
 - Quy nạp được dùng trong các phép xây dựng từng bước (chẳng hạn phức CW).
 

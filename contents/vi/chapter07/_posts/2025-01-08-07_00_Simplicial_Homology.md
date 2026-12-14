@@ -46,7 +46,7 @@ Trong bài học này, ta sẽ xây dựng đồng điều đơn hình theo trì
 
 ### 2. Toán tử Biên $$\partial_n$$ & Quy luật Vàng $$\partial_{n-1} \circ \partial_n = 0$$
 - **Bản chất:** Toán tử biên lấy mặt ngoài có dấu của mỗi đơn hình: $$\partial [v_0, \dots, v_n] = \sum_{i=0}^n (-1)^i [v_0, \dots, \hat{v}_i, \dots, v_n]$$.
-- **Định luật cốt lõi ("Biên của một biên luôn bằng 0"):** $$\partial^2 = 0$$ bảo đảm mọi **biên** ($$B_n = \operatorname{im}\partial_{n+1}$$) đều tự động là một **chu trình** ($$Z_n = \ker\partial_n$$), tức $$B_n \subseteq Z_n$$!
+- **Định luật chính ("Biên của một biên luôn bằng 0"):** $$\partial^2 = 0$$ bảo đảm mọi **biên** ($$B_n = \operatorname{im}\partial_{n+1}$$) đều tự động là một **chu trình** ($$Z_n = \ker\partial_n$$), tức $$B_n \subseteq Z_n$$!
 
 ### 3. Nhóm Đồng điều $$H_n(K) = Z_n / B_n$$ & Số Betti $$\beta_n$$
 
@@ -268,7 +268,7 @@ Biên của tứ diện gồm bốn mặt tam giác với dấu đan xen theo đ
 
 ---
 
-### 2. Tính chất cốt lõi: $$\partial^2 = 0$$
+### 2. Tính chất chính: $$\partial^2 = 0$$
 
 <div class="textbook-theorem" markdown="1">
 **Định lý (Tính chất cơ bản):**  
@@ -417,7 +417,7 @@ Trong khi nhóm cơ bản $$\pi_1(S^2) = 0$$ không phát hiện được khoả
 ### Công trình kinh điển
 
 1. **Henri Poincaré** - *"Analysis Situs"* (1895-1904)  
-   *Đặt nền móng cho khái niệm đồng điều*
+   *Làm cơ sở cho khái niệm đồng điều*
 
 2. **Emmy Noether** - *Group theory approach* (1920s)  
    *Xây dựng nền tảng đại số bằng lý thuyết nhóm*
@@ -529,7 +529,7 @@ Trong bài học này, ta đã xây dựng **đồng điều đơn hình** — n
 ✅ **Nhóm đồng điều (Homology):** $$H_n = \ker(\partial_n) / \text{im}(\partial_{n+1})$$.  
 ✅ **Các ví dụ cơ bản:** $$H_*(\text{point})$$, $$H_*(S^1)$$, $$H_*(S^2)$$.
 
-Các điểm cần ghi nhớ: đồng điều phát hiện lỗ ở mọi chiều thông qua thương của chu trình theo biên, dựa trên tính chất cốt lõi $$\partial^2 = 0$$; các nhóm đồng điều luôn là nhóm Abel và có thể tính bằng phép khử ma trận.
+Các điểm cần ghi nhớ: đồng điều phát hiện lỗ ở mọi chiều thông qua thương của chu trình theo biên, dựa trên tính chất chính $$\partial^2 = 0$$; các nhóm đồng điều luôn là nhóm Abel và có thể tính bằng phép khử ma trận.
 
 **Tiếp theo:** Lecture 07.01 về **Đồng điều kỳ dị (Singular Homology)** — định nghĩa đồng điều cho mọi không gian tô-pô.
 

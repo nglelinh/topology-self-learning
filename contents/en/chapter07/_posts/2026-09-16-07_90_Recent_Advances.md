@@ -20,7 +20,7 @@ When Henri Poincaré invented homology in 1895, computing the holes of a 3D shap
 
 ## Key ideas: Boundary Matrices, Persistence, and Differentiable Vectorization
 
-To understand what Ripser and `giotto-tda` are actually computing under the hood, connect three Chapter 07 pillars:
+To understand what Ripser and `giotto-tda` are actually computing under the hood, connect three Chapter 07 main parts:
 
 1. **Chain Complexes & Boundary Matrices ($$\partial_n \circ \partial_{n+1} = 0$$):** Over the two-element field $$\mathbb{F}_2 = \{0, 1\}$$ (where $$1 + 1 = 0$$, eliminating orientation signs!), every simplicial complex becomes a sequence of binary matrices $$\partial_1, \partial_2, \dots$$. Cycles live in $$\ker \partial_n$$ (chains with no boundary), boundaries live in $$\operatorname{im} \partial_{n+1}$$ (cycles that bound a higher-dimensional face), and the $$n$$-th Betti number counts independent $$n$$-holes: $$\beta_n = \dim(\ker\partial_n) - \dim(\operatorname{im}\partial_{n+1})$$.
 2. **Persistent Homology via Column Reduction:** When simplices arrive in sorted scale order $$\sigma_1, \sigma_2, \dots, \sigma_M$$, Gaussian-style column reduction over $$\mathbb{F}_2$$ pairs each *birth* simplex with the exact *death* simplex that fills its hole—producing the barcode $$\{[\varepsilon_{\text{birth}}, \varepsilon_{\text{death}})\}$$ in one pass!
@@ -30,7 +30,7 @@ To understand what Ripser and `giotto-tda` are actually computing under the hood
 
 ## 📖 Overview
 
-Homology counts holes. Persistent homology tracks holes **through a nested family of spaces**. It is the same $$H_n=\ker\partial_n/\operatorname{im}\partial_{n+1}$$, repeated for each $$X_{\varepsilon}$$. The three practical pillars of 2021–2026 are: Ripser (and cubical / distributed heirs), the giotto-tda library, and stable vectorizations that feed barcodes to machine learning. Surveys in 2025 place PH in a larger picture — TDA is no longer identical with $$H_n$$.
+Homology counts holes. Persistent homology tracks holes **through a nested family of spaces**. It is the same $$H_n=\ker\partial_n/\operatorname{im}\partial_{n+1}$$, repeated for each $$X_{\varepsilon}$$. The three practical main parts of 2021–2026 are: Ripser (and cubical / distributed heirs), the giotto-tda library, and stable vectorizations that feed barcodes to machine learning. Surveys in 2025 place PH in a larger picture — TDA is no longer identical with $$H_n$$.
 
 ![Simplicial complex](https://upload.wikimedia.org/wikipedia/commons/5/50/Simplicial_complex_example.svg)
 *A simplicial complex: the object whose $$H_n$$ we compute, and also $$X_{\varepsilon}$$ in a Vietoris–Rips filtration. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Simplicial_complex_example.svg)*

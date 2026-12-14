@@ -344,7 +344,7 @@ $$
 Định lý Giá trị Cực trị bảo đảm sự tồn tại cực đại và cực tiểu toàn cục của hàm liên tục trên miền compact.
 
 ### Giải tích hàm — Định lý Banach–Alaoglu
-Hình cầu đơn vị đóng trong không gian đối ngẫu của một không gian định chuẩn là compact theo tô-pô yếu* (suy từ định lý Tychonoff), là công cụ cốt lõi trong lý thuyết phương trình đạo hàm riêng.
+Hình cầu đơn vị đóng trong không gian đối ngẫu của một không gian định chuẩn là compact theo tô-pô yếu* (suy từ định lý Tychonoff), là công cụ chính trong lý thuyết phương trình đạo hàm riêng.
 
 ### Phương trình vi phân và lý thuyết trò chơi
 Định lý tồn tại nghiệm Peano cho phương trình vi phân thường và định lý tồn tại cân bằng Nash cho trò chơi hữu hạn đều dựa vào tính compact để trích dãy con hội tụ hoặc áp dụng định lý điểm bất động.

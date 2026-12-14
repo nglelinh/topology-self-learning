@@ -21,7 +21,7 @@ description: "Tôpô Tổ hợp ứng dụng trong Tính toán Phân tán: Phứ
 
 ![Bổ đề Sperner và Chia nhỏ sắc tố chuẩn]({{ site.imgurl }}/chapter_img/chapter07/07_05_sperner_chromatic.png)
 
-## 🗺️ Kiến thức cần nhớ: Ba trụ cột của Tôpô Tổ hợp Phân tán
+## 🗺️ Kiến thức cần nhớ: Ba phần chính của Tôpô Tổ hợp Phân tán
 
 1. **Mô hình hoá Hệ phân tán bằng Phức Đơn hình Sắc tố $$(K, \chi)$$:**
    Mỗi đỉnh $$v = (p_i, \mathrm{state}_i)$$ biểu diễn trạng thái cục bộ của tiến trình $$p_i$$ (màu sắc $$\chi(v) = i$$); mỗi $$k$$-đơn hình biểu diễn một lần thực thi khả dĩ mà $$k+1$$ tiến trình cùng nhìn thấy trạng thái của nhau.

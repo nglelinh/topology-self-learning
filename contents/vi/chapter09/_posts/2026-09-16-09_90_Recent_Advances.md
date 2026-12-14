@@ -51,7 +51,7 @@ Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc n�
 - **Bản chất:** Biến mạng kết nối nơ-ron (connectome) hoặc đồ thị đồng xuất hiện từ ngữ thành phức đơn hình có trọng số (phức cờ — flag complex). Các lớp $$H_0$$ đo các cụm rời rạc, còn $$H_1$$ đo các **vòng phản hồi (feedback loops)** và cấu trúc ngữ nghĩa lặp — điều mà đếm bậc đỉnh kiểu Königsberg đơn thuần không thể thấy!
 
 ### 3. Thuật toán Mapper & Trực quan hóa Dữ liệu Cao chiều
-- **Bản chất:** Thuật toán **Mapper** chiếu đám mây dữ liệu cao chiều qua một hàm lọc (lens), chia thành các dải chồng lấn, gom cụm từng dải rồi nối cạnh giữa các cụm giao nhau — biến hàng trăm chiều dữ liệu (bệnh án, hồ sơ gen, kho game Steam) thành một **đồ thị tô-pô trực quan** giữ nguyên nhánh và vòng lặp cốt lõi!
+- **Bản chất:** Thuật toán **Mapper** chiếu đám mây dữ liệu cao chiều qua một hàm lọc (lens), chia thành các dải chồng lấn, gom cụm từng dải rồi nối cạnh giữa các cụm giao nhau — biến hàng trăm chiều dữ liệu (bệnh án, hồ sơ gen, kho game Steam) thành một **đồ thị tô-pô trực quan** giữ nguyên nhánh và vòng lặp chính!
 
 ---
 
@@ -109,7 +109,7 @@ Wee và Jiang (2025) tổng quan các ứng dụng của phân tích dữ liệu
 
 ### 2. Khoa học thần kinh: mạng lưới, tính bất biến tỷ lệ và tín hiệu
 
-Gisolf, Santos và Wierstra (2023) áp dụng đồng điều bền vững để phân tách tín hiệu, nhiễu và tính bất biến tỷ lệ trong mạng thần kinh sinh học cũng như mạng tài chính — nơi đồ thị kết nối (connectome) là phiên bản quy mô lớn của bài toán đồ thị Königsberg. Ở hướng song song, Ballester, Casacuberta và Escalera (2023) khảo sát cách TDA phân tích *mạng nơ-ron nhân tạo*, tạo cầu nối so sánh giữa mạng sinh học và mô hình máy học.
+Gisolf, Santos và Wierstra (2023) áp dụng đồng điều bền vững để phân tách tín hiệu, nhiễu và tính bất biến tỷ lệ trong mạng thần kinh sinh học cũng như mạng tài chính — nơi đồ thị kết nối (connectome) là phiên bản quy mô lớn của bài toán đồ thị Königsberg. Ở hướng song song, Ballester, Casacuberta và Escalera (2023) khảo sát cách TDA phân tích *mạng nơ-ron nhân tạo*, tạo liên kết so sánh giữa mạng sinh học và mô hình máy học.
 
 - Roel Gisolf, Fernando A. N. Santos, Felix Wierstra, *Beyond Signal and Noise: Unraveling Scale Invariance in Neuroscience and Financial Networks with TDA*, arXiv:2311.17912 (2023).
 - Rubén Ballester, Carles Casacuberta, Sergio Escalera, *TDA for Neural Network Analysis*, arXiv:2312.05840 (2023).
@@ -123,7 +123,7 @@ Uchendu và Le (2024) khảo sát ứng dụng TDA trong xử lý ngôn ngữ t�
 
 ### 4. Học sâu tô-pô (TDL): từ trực giác đến kiến trúc mạng
 
-Papamarkou và cộng sự (2024) cùng Su và cộng sự (2025) hệ thống hóa các hướng ứng dụng trên thành một chương trình nghiên cứu thống nhất: học biểu diễn trên các cấu trúc bậc cao (phức đơn hình, phức tế bào) thay vì chỉ dừng ở đồ thị cạnh đôi. Với người đọc Chương 09, thông điệp cốt lõi khá rõ ràng: cấu trúc tô-pô giờ đây đóng vai trò *thiên kiến quy nạp* (inductive bias) ngay bên trong các tầng tính toán của mô hình học máy.
+Papamarkou và cộng sự (2024) cùng Su và cộng sự (2025) hệ thống hóa các hướng ứng dụng trên thành một chương trình nghiên cứu thống nhất: học biểu diễn trên các cấu trúc bậc cao (phức đơn hình, phức tế bào) thay vì chỉ dừng ở đồ thị cạnh đôi. Với người đọc Chương 09, thông điệp chính khá rõ ràng: cấu trúc tô-pô giờ đây đóng vai trò *thiên kiến quy nạp* (inductive bias) ngay bên trong các tầng tính toán của mô hình học máy.
 
 - Theodore Papamarkou et al., *Position: Topological Deep Learning is the New Frontier for Relational Learning*, ICML 2024, arXiv:2402.08871.
 - Zhe Su et al., *TDA and TDL Beyond Persistent Homology — A Review*, arXiv:2507.19504 (2025).

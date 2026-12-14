@@ -531,7 +531,7 @@ Giống $$g$$ và đặc trưng Euler $$\chi$$ là các thông số cơ bản đ
 - **Hatcher, Algebraic Topology:** §2.2 (Phân loại mặt)
 - **Massey, Basic Course:** Chapter 1 (Chứng minh chi tiết)
 - **Armstrong, Basic Topology:** Chapter 6 (Phác thảo chứng minh)
-- **Stillwell:** *Classical Topology and Combinatorial Group Theory* (Góc nhìn lịch sử)
+- **Stillwell:** *Classical Topology and Combinatorial Group Theory* (Cách nhìn lịch sử)
 
 ---
 

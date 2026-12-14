@@ -16,7 +16,7 @@ description: "Group actions trên topological spaces, orbit spaces, và applicat
 
 ## 📖 Tổng quan
 
-> **Câu chuyện mở đầu:** Hầu hết những không gian đẹp nhất của toán học và vật lý đều được sinh ra từ một công thức duy nhất: **lấy một không gian đơn giản, cho một nhóm đối xứng $$G$$ tác động lên nó, rồi gộp mọi điểm cùng quỹ đạo thành một điểm!** Lấy đường thẳng $$\mathbb{R}$$ chia cho nhóm tịnh tiến $$\mathbb{Z}$$ ra đường tròn $$S^1$$; lấy mặt cầu $$S^2$$ chia cho phép đối tâm $$\mathbb{Z}/2\mathbb{Z}$$ ra mặt phẳng xạ ảnh $$\mathbb{R}P^2$$; lấy nửa mặt phẳng hyperbolic $$\mathbb{H}$$ chia cho nhóm ma trận $$\mathrm{SL}_2(\mathbb{Z})$$ ra không gian moduli các đường cong elliptic! Bài học này đặt nền móng cho **tác động nhóm** và **không gian quỹ đạo $$X/G$$**.
+> **Câu chuyện mở đầu:** Hầu hết những không gian đẹp nhất của toán học và vật lý đều được sinh ra từ một công thức duy nhất: **lấy một không gian đơn giản, cho một nhóm đối xứng $$G$$ tác động lên nó, rồi gộp mọi điểm cùng quỹ đạo thành một điểm!** Lấy đường thẳng $$\mathbb{R}$$ chia cho nhóm tịnh tiến $$\mathbb{Z}$$ ra đường tròn $$S^1$$; lấy mặt cầu $$S^2$$ chia cho phép đối tâm $$\mathbb{Z}/2\mathbb{Z}$$ ra mặt phẳng xạ ảnh $$\mathbb{R}P^2$$; lấy nửa mặt phẳng hyperbolic $$\mathbb{H}$$ chia cho nhóm ma trận $$\mathrm{SL}_2(\mathbb{Z})$$ ra không gian moduli các đường cong elliptic! Bài học này làm cơ sở cho **tác động nhóm** và **không gian quỹ đạo $$X/G$$**.
 
 Đối xứng là một cấu trúc phổ biến trong toán học và vật lý, và **tác động nhóm** (group action) là ngôn ngữ chính thức để mô tả đối xứng của các không gian tô-pô.
 

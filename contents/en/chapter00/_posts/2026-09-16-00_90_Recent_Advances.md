@@ -20,7 +20,7 @@ Imagine walking into a dark room where someone has scattered a few hundred glowi
 
 ## Key ideas: From Sets and Preorders to Topological Data Analysis
 
-A university graduate opening a topology textbook starts with abstract sets $$X$$, relations, and $$\mathbb{R}^d$$, often wondering when any of this meets real data. Modern TDA bridges that gap across three pillars:
+A university graduate opening a topology textbook starts with abstract sets $$X$$, relations, and $$\mathbb{R}^d$$, often wondering when any of this meets real data. Modern TDA bridges that gap across three main parts:
 
 1. **Finite Sets & Preorders as Alexandroff Topologies:** On a finite set $$X$$, every topology corresponds one-to-one with a *preorder* (a reflexive, transitive relation $$\le$$), where the minimal open neighborhood of $$x$$ is $$U_x = \{y \in X : y \le x\}$$. Thus finite relational tables and face posets of complexes *are* genuine topological spaces without ever needing a continuum!
 2. **Point Clouds to Simplicial Complexes (Vietoris–Rips):** Given a finite sample $$X = \{x_1, \dots, x_N\} \subset \mathbb{R}^d$$ and a scale radius $$r \ge 0$$, we connect every pair with $$d(x_i, x_j) \le r$$ by an edge, every mutually close triple by a filled triangle, and so on—building a nested **filtration** $$X_0 \subseteq X_1 \subseteq \dots \subseteq X_m$$ as $$r$$ grows.

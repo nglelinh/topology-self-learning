@@ -84,7 +84,7 @@ Metric bị chặn $$d'(x,y) = \frac{\lvert x-y\rvert}{1 + \lvert x-y\rvert}$$ h
 #### Bước 2: Dùng hằng số Lipschitz để kiểm tra nhanh tương đương mạnh
 Chỉ cần kẹp được $$c\,d_1 \le d_2 \le C\,d_1$$ (như Ví dụ 1) là bạn yên tâm 100%: không những tập mở mà cả tính đầy đủ và tính liên tục đều cũng bất biến.
 
-#### Bước 3: Nhìn tính liên tục đều qua lăng kính "bảo toàn dãy Cauchy"
+#### Bước 3: Nhìn tính liên tục đều theo cách nhìn "bảo toàn dãy Cauchy"
 Hàm $$f(x) = 1/x$$ liên tục trên $$(0, 1)$$ nhưng đưa dãy Cauchy $$x_n = 1/n$$ thành dãy phân kỳ $$f(x_n) = n$$ — nên nó **không** liên tục đều. Ngược lại, mọi hàm liên tục đều luôn đưa dãy Cauchy thành dãy Cauchy!
 
 #### Bước 4: Đóng gói bằng Heine–Cantor
@@ -302,7 +302,7 @@ $$
 $$
 </div>
 
-Điểm khác biệt cốt lõi là $$\delta$$ chỉ phụ thuộc vào $$\varepsilon$$, dùng chung cho mọi cặp điểm $$x, x' \in X$$.
+Điểm khác biệt chính là $$\delta$$ chỉ phụ thuộc vào $$\varepsilon$$, dùng chung cho mọi cặp điểm $$x, x' \in X$$.
 
 ---
 

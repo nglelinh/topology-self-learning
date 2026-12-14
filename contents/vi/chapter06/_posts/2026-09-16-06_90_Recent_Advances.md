@@ -50,7 +50,7 @@ Video dài khoảng 14 giây (phong cách không gian 3D phát sáng + nhạc n�
 ### 2. Liên thông Mode Tuyến tính (LMC) & Trộn Mô hình (Model Merging)
 - **Bản chất:** Nếu không chỉ tồn tại đường cong bất kỳ mà **đúng đoạn thẳng** $$\gamma(t) = (1-t)w_0 + t\,w_1$$ nằm trọn trong $$S_c$$, ta có **Linear Mode Connectivity (LMC)** — cơ sở toán học của kỹ thuật trộn trọng số (*model soup*, *Git Re-Basin*) trên các mô hình LLM/Transformer hàng tỷ tham số!
 
-### 3. Đối xứng Hoán vị Nơ-ron & Không gian Thương (Cầu nối với Phủ Chương 06)
+### 3. Đối xứng Hoán vị Nơ-ron & Không gian Thương (Liên kết với Phủ Chương 06)
 - **Bản chất:** Trong một tầng ẩn gồm $$m$$ nơ-ron, đổi chỗ thứ tự 2 nơ-ron không làm thay đổi hàm đầu ra của mạng! Do đó nhóm đối xứng $$S_m$$ tác động lên không gian trọng số $$\mathbb{R}^P$$ tạo ra tới $$m!$$ bản sao y hệt của cùng một cực tiểu — hệt như các lá của một không gian phủ chiếu xuống không gian hàm!
 
 ---
@@ -74,7 +74,7 @@ Hãy giải bất phương trình $$(w^2 - 1)^2 \le c$$ bằng tay theo từng g
    Ở ngưỡng $$c < 1$$, hai cực tiểu bị ngăn cách bởi ngọn đồi tại $$w = 0$$ (cao $$L(0) = 1$$) — **chưa có mode connectivity**!
 4. **Khi $$c \ge 1$$:** Vì $$1 - \sqrt{c} \le 0$$ nên $$w^2 \le 1 + \sqrt{c}$$, tức $$S_c = [-\sqrt{1+\sqrt{c}},\; \sqrt{1+\sqrt{c}}]$$ — **1 đoạn liên thông duy nhất** $$\implies \lvert \pi_0(S_c)\rvert = 1$$!
 
-*(Góc nhìn chiều cao: Trong 1 chiều, muốn đi từ $$-1$$ sang $$+1$$ bạn bắt buộc phải trèo qua đỉnh đồi $$w=0$$. Trong không gian triệu chiều của mạng sâu, thay vì trèo qua đồi, các đường đi dễ dàng **đi vòng qua thung lũng** ở các chiều phụ — đó là lý do mạng càng rộng, $$\pi_0(S_c)$$ càng dễ sụp về 1!)*
+*(Cách nhìn chiều cao: Trong 1 chiều, muốn đi từ $$-1$$ sang $$+1$$ bạn bắt buộc phải trèo qua đỉnh đồi $$w=0$$. Trong không gian triệu chiều của mạng sâu, thay vì trèo qua đồi, các đường đi dễ dàng **đi vòng qua thung lũng** ở các chiều phụ — đó là lý do mạng càng rộng, $$\pi_0(S_c)$$ càng dễ sụp về 1!)*
 
 ### Giải thích: 4 bước đọc nghiên cứu Tô-pô Mạng Nơ-ron (2022–2026)
 

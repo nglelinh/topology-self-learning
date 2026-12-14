@@ -16,7 +16,7 @@ description: "Tích Cartesian, Tiên đề Lựa chọn, Bổ đề Zorn và ứ
 
 ## 📖 Tổng quan
 
-Triết gia kiêm nhà toán học Bertrand Russell từng kể một câu chuyện nổi tiếng để giải thích tiên đề kỳ lạ nhất của toán học hiện đại: giả sử bạn có **vô hạn đôi giày** và muốn chọn ra mỗi đôi một chiếc — chẳng cần phép màu nào cả, chỉ cần ra quy tắc *"luôn chọn chiếc bên trái"*. Nhưng nếu thay bằng **vô hạn đôi tất giống hệt nhau** (không có trái–phải để phân biệt), làm sao bạn viết ra một quy tắc chọn đúng một chiếc từ mỗi đôi? Câu hỏi tưởng như đùa cợt ấy lại dẫn thẳng tới **Tiên đề Lựa chọn (Axiom of Choice — AC)** và người anh em quyền năng của nó: **Bổ đề Zorn**.
+Triết gia kiêm nhà toán học Bertrand Russell từng kể một câu chuyện nổi tiếng để giải thích tiên đề kỳ lạ nhất của toán học hiện đại: giả sử bạn có **vô hạn đôi giày** và muốn chọn ra mỗi đôi một chiếc — chẳng cần phép màu nào cả, chỉ cần ra quy tắc *"luôn chọn chiếc bên trái"*. Nhưng nếu thay bằng **vô hạn đôi tất giống hệt nhau** (không có trái–phải để phân biệt), làm sao bạn viết ra một quy tắc chọn một chiếc từ mỗi đôi? Câu hỏi tưởng như đùa cợt ấy lại dẫn thẳng tới **Tiên đề Lựa chọn (Axiom of Choice — AC)** và người anh em quyền năng của nó: **Bổ đề Zorn**.
 
 Trong bài này, ta đi từ phép xây dựng quen thuộc nhất — **tích Đề-các** (nơi đường thẳng $$\mathbb{R}$$ nhân với chính nó tạo ra mặt phẳng $$\mathbb{R}^2$$, hay hai đường tròn $$S^1 \times S^1$$ dệt nên hình xuyến $$T^2$$) — sang thế giới của **tích vô hạn**, nơi chỉ riêng câu hỏi *"tích vô hạn của các tập khác rỗng có khác rỗng không?"* cũng đã tương đương hoàn toàn với Tiên đề Lựa chọn.
 
@@ -32,7 +32,7 @@ Với hai tập $$A, B$$, phần tử của $$A \times B$$ là cặp $$(a, b)$$.
 
 ### 2. Tiên đề Lựa chọn (AC) và ranh giới giữa xây dựng được và tồn tại thuần túy
 
-Tiên đề Lựa chọn khẳng định tích Đề-các của mọi họ tập khác rỗng đều khác rỗng. AC không cho ta công thức cụ thể để chọn, mà chỉ bảo đảm sự **tồn tại**. Dù từng gây tranh cãi (vì nó kéo theo nghịch lý Banach–Tarski), ngày nay AC là trụ cột không thể thiếu trong giải tích hàm (Định lý Hahn–Banach) và tô-pô đại cương (Định lý Tychonoff).
+Tiên đề Lựa chọn khẳng định tích Đề-các của mọi họ tập khác rỗng đều khác rỗng. AC không cho ta công thức cụ thể để chọn, mà chỉ bảo đảm sự **tồn tại**. Dù từng gây tranh cãi (vì nó kéo theo nghịch lý Banach–Tarski), ngày nay AC là phần chính không thể thiếu trong giải tích hàm (Định lý Hahn–Banach) và tô-pô đại cương (Định lý Tychonoff).
 
 ### 3. Bổ đề Zorn và nghệ thuật tìm "đối tượng cực đại"
 
@@ -167,7 +167,7 @@ $$
 $$
 </div>
 
-**Vai trò của Tiên đề Lựa chọn trong tô-pô:** Nhiều kết quả cốt lõi của tô-pô phụ thuộc trực tiếp vào AC. **Định lý Tychonoff** khẳng định tích tùy ý các không gian compact là compact — kết quả này thậm chí tương đương với AC trong hệ ZF. Trong đại số tuyến tính, định lý khẳng định mọi không gian vector đều có cơ sở (cơ sở Hamel) cũng cần AC trong trường hợp vô hạn chiều. Trong tô-pô, sự tồn tại của **compact hóa Stone–Čech** cho mọi không gian hoàn toàn chính quy (Tychonoff) cũng dựa trên AC.
+**Vai trò của Tiên đề Lựa chọn trong tô-pô:** Nhiều kết quả phần chính của tô-pô phụ thuộc trực tiếp vào AC. **Định lý Tychonoff** khẳng định tích tùy ý các không gian compact là compact — kết quả này thậm chí tương đương với AC trong hệ ZF. Trong đại số tuyến tính, định lý khẳng định mọi không gian vector đều có cơ sở (cơ sở Hamel) cũng cần AC trong trường hợp vô hạn chiều. Trong tô-pô, sự tồn tại của **compact hóa Stone–Čech** cho mọi không gian hoàn toàn chính quy (Tychonoff) cũng dựa trên AC.
 
 ---
 

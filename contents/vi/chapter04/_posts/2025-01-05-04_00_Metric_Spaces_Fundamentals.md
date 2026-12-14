@@ -16,7 +16,7 @@ description: "Không gian metric: định nghĩa, ví dụ, isometries, và tín
 
 ## 📖 Tổng quan
 
-> **Câu chuyện mở đầu:** Nếu bạn đang đứng ở ngã tư trung tâm quận 1 (TP.HCM) hay khu bàn cờ Manhattan (New York) và muốn đi bộ sang một tòa nhà cách đó 3 dãy nhà về phía Đông và 4 dãy nhà về phía Bắc, chim bay mất **5** đơn vị (đường chim bay Euclid), nhưng bạn không thể đi xuyên tường — bạn phải đi đúng **$$3 + 4 = 7$$** đơn vị! Còn nếu bạn là một quân Vua trên bàn cờ vua, bạn chỉ cần đúng **$$\max(3, 4) = 4$$** nước đi! Cả ba cách đo đó đều hợp lệ tuyệt đối và dẫn đến khái niệm **không gian metric** — cầu nối hoàn hảo giữa giải tích đo đạc và tô-pô học trừu tượng!
+> **Câu chuyện mở đầu:** Nếu bạn đang đứng ở ngã tư trung tâm quận 1 (TP.HCM) hay khu bàn cờ Manhattan (New York) và muốn đi bộ sang một tòa nhà cách đó 3 dãy nhà về phía Đông và 4 dãy nhà về phía Bắc, chim bay mất **5** đơn vị (đường chim bay Euclid), nhưng bạn không thể đi xuyên tường — bạn phải đi đúng **$$3 + 4 = 7$$** đơn vị! Còn nếu bạn là một quân Vua trên bàn cờ vua, bạn chỉ cần đúng **$$\max(3, 4) = 4$$** nước đi! Cả ba cách đo đó đều hợp lệ tuyệt đối và dẫn đến khái niệm **không gian metric** — liên kết hoàn hảo giữa giải tích đo đạc và tô-pô học trừu tượng!
 
 Sau khi nghiên cứu không gian tô-pô ở mức độ tổng quát, chúng ta chuyển sang một lớp không gian đặc biệt quan trọng: **không gian metric** — những không gian được trang bị khái niệm khoảng cách (distance).
 
@@ -36,7 +36,7 @@ Không gian metric là nền tảng trực tiếp của giải tích thực (gi�
 ## 🗺️ Kiến thức cần nhớ: Không gian Metric là gì và nghiên cứu những gì?
 
 ### 1. Tiên đề hóa Khoảng cách: Từ Euclid đến Mọi Thế giới
-- **Bản chất:** Một **metric** $$d: X \times X \to [0, \infty)$$ chắt lọc đúng 3 tính chất cốt lõi của khoảng cách: xác định dương ($$d(x,y)=0 \iff x=y$$), đối xứng ($$d(x,y)=d(y,x)$$), và **bất đẳng thức tam giác** ($$d(x,z) \le d(x,y) + d(y,z)$$ — đi vòng không bao giờ ngắn hơn đi thẳng!).
+- **Bản chất:** Một **metric** $$d: X \times X \to [0, \infty)$$ chắt lọc đúng 3 tính chất phần chính của khoảng cách: xác định dương ($$d(x,y)=0 \iff x=y$$), đối xứng ($$d(x,y)=d(y,x)$$), và **bất đẳng thức tam giác** ($$d(x,z) \le d(x,y) + d(y,z)$$ — đi vòng không bao giờ ngắn hơn đi thẳng!).
 - **Lĩnh vực nghiên cứu:** Không chỉ đo điểm trong $$\mathbb{R}^n$$, metric còn đo khoảng cách giữa hai **chuỗi DNA** (khoảng cách Hamming/Levenshtein), hai **hàm số** ($$L^2, L^\infty$$), hai **xác suất** (Wasserstein) hay hai **hình dạng** (Gromov–Hausdorff).
 
 ### 2. Quả cầu mở & Tô-pô sinh bởi Metric

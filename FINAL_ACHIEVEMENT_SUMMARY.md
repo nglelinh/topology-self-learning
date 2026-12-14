@@ -11,7 +11,7 @@
 
 ### ✅ **16 COMPLETE LECTURES** (~80,000+ words)
 
-Chúng ta đã tạo thành công một nền tảng vững chắc cho khóa học Topology toàn diện bằng tiếng Việt!
+Chúng ta đã tạo thành công một cơ sở cho khóa học Topology toàn diện bằng tiếng Việt!
 
 ---
 

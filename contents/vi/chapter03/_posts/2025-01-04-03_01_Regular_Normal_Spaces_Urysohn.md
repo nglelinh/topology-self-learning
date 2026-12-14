@@ -18,7 +18,7 @@ description: "T₃ (Regular) và T₄ (Normal) spaces, Urysohn's Lemma, Tietze E
 
 Tiên đề Hausdorff ($$T_2$$) giúp ta tách rời hai *điểm* phân biệt bằng hai tập mở. Nhưng trong giải tích và hình học, ta thường cần làm nhiều hơn thế: làm sao tách một điểm khỏi một *tập đóng* lớn, hay tách hẳn *hai tập đóng rời nhau* $$A$$ và $$B$$ — thậm chí dựng được một **hàm liên tục thực** bằng đúng $$0$$ trên toàn bộ $$A$$ và bằng đúng $$1$$ trên toàn bộ $$B$$?
 
-Đó là kết quả trọng tâm của bài giảng này: từ các điều kiện thuần túy tập hợp (**chính quy $$T_3$$**, **chuẩn tắc $$T_4$$**) bỗng nhiên **sinh ra được hàm số liên tục**! Hai đỉnh cao của chương — **Bổ đề Urysohn** và **Định lý mở rộng Tietze** — chính là chiếc cầu nối biến tô-pô trừu tượng thành giải tích thực sự.
+Đó là kết quả trọng tâm của bài giảng này: từ các điều kiện thuần túy tập hợp (**chính quy $$T_3$$**, **chuẩn tắc $$T_4$$**) bỗng nhiên **sinh ra được hàm số liên tục**! Hai đỉnh cao của chương — **Bổ đề Urysohn** và **Định lý mở rộng Tietze** — chính là chiếc liên kết biến tô-pô trừu tượng thành giải tích thực sự.
 
 $$
 T_4 \subset T_{3.5} \subset T_3 \subset T_2
@@ -184,7 +184,7 @@ Cho $$A, B$$ là hai tập đóng rời nhau khác rỗng. Đặt $$d_A(x) = \in
 ![Urysohn Lemma visualization]({{ site.baseurl }}/public/images/diagrams/urysohn_function.png)  
 *Hàm Urysohn tách hai tập đóng rời nhau - Nguồn minh họa khái niệm*
 
-Bổ đề Urysohn chuyển một tính chất thuần túy tập hợp (tách hai tập đóng bằng tập mở) thành sự tồn tại của hàm số liên tục, đóng vai trò then chốt trong định lý mở rộng Tietze và định lý mê-tric hóa Urysohn.
+Bổ đề Urysohn chuyển một tính chất thuần túy tập hợp (tách hai tập đóng bằng tập mở) thành sự tồn tại của hàm số liên tục, đóng vai trò quan trọng trong định lý mở rộng Tietze và định lý mê-tric hóa Urysohn.
 
 <div class="textbook-proof" markdown="1">
 **Phác thảo chứng minh (Xây dựng dãy tập mở lồng nhau):**
@@ -400,7 +400,7 @@ $$X$$ là không gian Tychonoff $$\iff X$$ đồng phôi với một không gian
 
 *"Urysohn's Lemma: In normal spaces, closed sets can be separated not just by open sets, but by continuous functions."* — Topological wisdom
 
-🎯 **Hãy nắm vững Bổ đề Urysohn và Định lý Tietze vì chúng là hai công cụ cốt lõi trong phần còn lại của tô-pô học.** 🎯
+🎯 **Hãy nắm vững Bổ đề Urysohn và Định lý Tietze vì chúng là hai công cụ chính trong phần còn lại của tô-pô học.** 🎯
 
 ---
 

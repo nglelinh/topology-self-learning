@@ -86,7 +86,7 @@ Trong không gian đầy đủ (như $$\mathbb{R}^n$$, $$C[a,b]$$ với chuẩn 
 Trên không gian đầy đủ, bất kỳ dãy tập đóng khác rỗng lồng nhau $$F_1 \supseteq F_2 \supseteq \cdots$$ có đường kính $$\operatorname{diam}(F_n) \to 0$$ đều có giao khác rỗng (Định lý Cantor). Dùng đúng bổ đề này để né lần lượt từng tập đóng không đâu trù mật $$E_1, E_2, \dots$$ ta chứng minh được Định lý Baire!
 
 #### Bước 4: Khám phá thế giới "điển hình" của giải tích hàm
-Định lý Baire là nền móng của bộ ba trụ cột Giải tích Hàm: Nguyên lý bị chặn đều (Banach–Steinhaus), Định lý ánh xạ mở và Định lý đồ thị đóng — những công cụ cốt lõi của bậc cao học toán và vật lý lý thuyết.
+Định lý Baire là cơ sở của bộ ba phần chính Giải tích Hàm: Nguyên lý bị chặn đều (Banach–Steinhaus), Định lý ánh xạ mở và Định lý đồ thị đóng — những công cụ phần chính của bậc cao học toán và vật lý lý thuyết.
 
 $$
 \text{Dãy Cauchy}
@@ -408,7 +408,7 @@ Một họ các toán tử tuyến tính liên tục $$\{T_\alpha\}$$ từ khôn
 ## 🔗 Ứng dụng và liên kết
 
 ### Giải tích hàm
-**Không gian Banach:** Không gian vector định chuẩn đầy đủ. Định lý Baire dẫn đến ba kết quả trụ cột: Định lý ánh xạ mở, Định lý đồ thị đóng và Nguyên lý bị chặn đều.
+**Không gian Banach:** Không gian vector định chuẩn đầy đủ. Định lý Baire dẫn đến ba kết quả phần chính: Định lý ánh xạ mở, Định lý đồ thị đóng và Nguyên lý bị chặn đều.
 
 ### Giải tích thực
 **Chứng minh tồn tại:** Định lý Baire cho phép chứng minh sự tồn tại của các đối tượng có tính chất điển hình (như hàm liên tục không đâu khả vi) mà không cần xây dựng tường minh từng công thức.

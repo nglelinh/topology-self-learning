@@ -9,11 +9,11 @@ chapter: home
 
 Nếu bạn cất đi chiếc thước thẳng đo độ dài và chiếc thước đo góc của hình học Euclid, không gian hình học còn sót lại điều gì? Tưởng như mọi cấu trúc đều tan biến, nhưng thực chất thứ còn lại chính là tầng bản chất sâu thẳm nhất của hình dạng: **sự gần gũi, tính liên tục, tính liền mạch, tính compact và cấu trúc các lỗ hổng**.
 
-**Tô-pô học (Topology)** nghiên cứu những tính chất của không gian vẫn giữ nguyên bất biến khi ta kéo giãn, nén ép, uốn cong hay vặn xoắn một cách liên tục — miễn là *không xé rách* và *không dán chập hai điểm rời nhau lại*. Dưới lăng kính tô-pô, chiếc cốc cà phê có quai và chiếc bánh vòng (donut) hoàn toàn tương đương nhau (cùng có đúng một lỗ xuyên qua), dải băng giấy Möbius xoắn nửa vòng chỉ có một mặt duy nhất, và Định lý Quả bóng lông khẳng định chắc chắn rằng tại mọi thời điểm, trên bầu khí quyển Trái Đất luôn tồn tại ít nhất một điểm lặng gió hoàn toàn.
+**Tô-pô học (Topology)** nghiên cứu những tính chất của không gian vẫn giữ nguyên bất biến khi ta kéo giãn, nén ép, uốn cong hay vặn xoắn một cách liên tục — miễn là *không xé rách* và *không dán chập hai điểm rời nhau lại*. Theo cách nhìn tô-pô, chiếc cốc cà phê có quai và chiếc bánh vòng (donut) hoàn toàn tương đương nhau (cùng có đúng một lỗ xuyên qua), dải băng giấy Möbius xoắn nửa vòng chỉ có một mặt duy nhất, và Định lý Quả bóng lông khẳng định chắc chắn rằng tại mọi thời điểm, trên bầu khí quyển Trái Đất luôn tồn tại ít nhất một điểm lặng gió hoàn toàn.
 
 <div class="content-box insight-box textbook-block" markdown="1">
 
-**Tư tưởng hạt nhân xuyên suốt 10 chương.** Khởi đầu từ định nghĩa tinh gọn của *tập mở* (khái quát hóa hoàn toàn khoảng $$\varepsilon\text{--}\delta$$ của Giải tích mà không cần công thức khoảng cách), môn học tiến tới bước đột phá của **Tô-pô Đại số**: gắn cho mỗi không gian hình học phức tạp một "dấu vân tay đại số" bất biến qua mọi phép đồng phôi:
+**Tư tưởng hạt nhân xuyên suốt 10 chương.** Khởi đầu từ định nghĩa tinh gọn của *tập mở* (khái quát hóa hoàn toàn khoảng $$\varepsilon\text{--}\delta$$ của Giải tích mà không cần công thức khoảng cách), môn học tiến tới bước tiến lớn của **Tô-pô Đại số**: gắn cho mỗi không gian hình học phức tạp một "dấu vân tay đại số" bất biến qua mọi phép đồng phôi:
 
 $$X \cong Y \quad \Longrightarrow \quad \pi_1(X) \cong \pi_1(Y) \quad \text{và} \quad H_k(X) \cong H_k(Y) \;\; (\forall k \ge 0)$$
 
@@ -41,7 +41,7 @@ Khóa học gồm **10 chương (64 bài giảng tiếng Việt và 14 bài ti�
 
 **Kiến thức cần biết trước:** Quen thuộc với Giải tích 1 (giới hạn dãy/hàm trên $$\mathbb{R}$$, tính liên tục) và các phép toán tập hợp – chứng minh cơ bản (được hệ thống đầy đủ tại [Chương 00]({{ site.baseurl }}/contents/vi/chapter00/)). Từ Chương 06 trở đi có sử dụng khái niệm nhóm giao hoán/nhóm tự do ở mức nhập môn và đều được giải thích kèm ví dụ minh họa.
 
-| Đối tượng người học | Lộ trình đề xuất | Trọng tâm cốt lõi cần nắm vững |
+| Đối tượng người học | Lộ trình đề xuất | Trọng tâm chính cần nắm vững |
 |---|---|---|
 | **Người mới muốn cảm nhận vẻ đẹp Tô-pô ngay** | Đọc trước **[Chương 09: Tô-pô Đại chúng]({{ site.baseurl }}/contents/vi/chapter09/)** $$\rightarrow$$ quay lại Chương 01–02, 05 | [Ly cà phê & bánh Donut]({{ site.baseurl }}/contents/vi/chapter09/09_01_Coffee_Donut/), cầu Königsberg, dải Möbius, chai Klein, điểm bất động Brouwer và đặc trưng Euler |
 | **Sinh viên Toán, Sư phạm Toán & Vật lý Lý thuyết** | Học tuần tự **Chương 00 $$\rightarrow$$ Chương 08** | Tập mở, compact, tiên đề tách, Bổ đề Urysohn, không gian thương, nhóm cơ bản $$\pi_1$$, không gian phủ, [Đồng điều kỳ dị]({{ site.baseurl }}/contents/vi/chapter07/07_01_Singular_Homology/) và [Lý thuyết Morse]({{ site.baseurl }}/contents/vi/chapter08/08_02_Morse_Theory/) |
@@ -58,14 +58,14 @@ Khóa học gồm **10 chương (64 bài giảng tiếng Việt và 14 bài ti�
 
 ### Mở rộng sang các ngành Toán học hiện đại
 - **Đại số đồng điều và Lý thuyết phạm trù (*Homological Algebra & Category Theory*):** Chính bài toán chuyển đổi nhất quán không gian tô-pô cùng ánh xạ liên tục sang nhóm đồng điều cùng đồng cấu nhóm ở Chương 06–07 đã thúc đẩy Samuel Eilenberg và Saunders Mac Lane khai sinh ra **Lý thuyết phạm trù** (*phạm trù, hàm tử, biến đổi tự nhiên*) vào năm 1945 — ngôn ngữ thống nhất của toàn bộ toán học cấu trúc hiện đại.
-- **Giải tích hàm (*Functional Analysis*):** Trên không gian hàm vô hạn chiều, hình cầu đơn vị đóng không còn compact theo chuẩn thông thường; các khái niệm *tô-pô yếu, tô-pô yếu-$*$* (Định lý Banach–Alaoglu), Định lý Tychonoff và Định lý phạm trù Baire ở Chương 02–04 trở thành trụ cột sống còn để chứng minh sự tồn tại nghiệm của phương trình đạo hàm riêng và bài toán tối ưu vô hạn chiều.
+- **Giải tích hàm (*Functional Analysis*):** Trên không gian hàm vô hạn chiều, hình cầu đơn vị đóng không còn compact theo chuẩn thông thường; các khái niệm *tô-pô yếu, tô-pô yếu-$*$* (Định lý Banach–Alaoglu), Định lý Tychonoff và Định lý phạm trù Baire ở Chương 02–04 trở thành phần chính sống còn để chứng minh sự tồn tại nghiệm của phương trình đạo hàm riêng và bài toán tối ưu vô hạn chiều.
 - **Lý thuyết trò chơi và Kinh tế học toán (*Game Theory & General Equilibrium*):** **Định lý điểm bất động Brouwer** (và mở rộng Kakutani cho ánh xạ đa trị) chính là viên đá tảng giúp John Nash chứng minh sự tồn tại của *Cân bằng Nash* trong mọi trò chơi hữu hạn, và giúp Arrow – Debreu chứng minh sự tồn tại của mức giá cân bằng cung – cầu trên toàn bộ nền kinh tế thị trường.
 - **Lý thuyết nút, Vật lý lượng tử tô-pô và Logic toán học:** Mở rộng từ bất biến nút (đa thức Jones nối với lý thuyết trường lượng tử tô-pô và vật chất pha tô-pô đoạt giải Nobel Vật lý 2016) cho tới *Đối ngẫu Stone* nối đại số Boole trong logic mệnh đề với không gian tô-pô compact hoàn toàn rời rạc.
 
 ### Liên thông trực tiếp trong hệ sinh thái khóa học
 - **[Giải tích 1 và 2](https://nglelinh.github.io/calculus-self-learning/):** Mọi định lý lớn của Giải tích như Định lý giá trị trung gian và Định lý cực trị Weierstrass trên đoạn $$[a, b]$$ đều được nhìn thấu bản chất chỉ trong hai dòng tại Chương 02: ảnh liên tục của tập *liên thông* là liên thông, ảnh liên tục của tập *compact* là compact!
 - **[Hình học vi phân](https://nglelinh.github.io/differential-geometry-self-learning/):** Đa tạp khả vi trước hết là một không gian tô-pô Hausdorff có cơ sở đếm được và đồng phôi địa phương với $$\mathbb{R}^n$$; Định lý Gauss–Bonnet và Lý thuyết Morse nối trực tiếp độ cong và điểm dừng vi phân với đặc trưng Euler tô-pô.
-- **[Giải tích phức](https://nglelinh.github.io/complex-analysis-self-learning/):** Tính đơn liên tô-pô là điều kiện cốt lõi của Định lý tích phân Cauchy và Định lý ánh xạ Riemann, còn lý thuyết không gian phủ ở Chương 06 giải thích trọn vẹn cấu trúc mặt Riemann của các hàm phức đa trị.
+- **[Giải tích phức](https://nglelinh.github.io/complex-analysis-self-learning/):** Tính đơn liên tô-pô là điều kiện phần chính của Định lý tích phân Cauchy và Định lý ánh xạ Riemann, còn lý thuyết không gian phủ ở Chương 06 giải thích trọn vẹn cấu trúc mặt Riemann của các hàm phức đa trị.
 - **[Toán rời rạc](https://nglelinh.github.io/discrete-mathematics-self-learning/) & [Math Enthusiast](https://nglelinh.github.io/math-enthusiast/):** Kết nối từ đồ thị phẳng và công thức đa diện Euler $$V - E + F = 2$$ tới hành trình thế kỷ chứng minh Giả thuyết Poincaré.
 
 ---

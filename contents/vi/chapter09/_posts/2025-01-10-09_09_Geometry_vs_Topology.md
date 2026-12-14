@@ -11,7 +11,7 @@ tags: [geometry, topology, so-sánh, khái-niệm-cơ-bản]
 description: "Hình học đo độ dài và góc; tô-pô giữ những gì còn sau kéo–uốn. Không nhầm mặt đóng với có biên; vuông đặc ≠ đường tròn."
 ---
 
-> **Câu chuyện mở đầu:** Cầm bản đồ tuyến tàu điện ngầm London (Tube Map) trên tay: các ga nằm thẳng tắp trên những đường ngang, dọc, chéo $$45^\circ$$ cách đều nhau — **sai hoàn toàn về khoảng cách và góc địa lý thực tế**, nhưng lại là tấm bản đồ hữu ích nhất thế giới cho hành khách! Bản đồ địa lý là **Hình học** (đo từng mét đường, từng góc cua); bản đồ tàu điện ngầm là **Tô-pô** (chỉ giữ lại thứ tự kết nối và trạm giao nhau). Hiểu rành mạch ranh giới giữa hai lăng kính này giúp bạn chọn đúng công cụ cho mọi bài toán toán học!
+> **Câu chuyện mở đầu:** Cầm bản đồ tuyến tàu điện ngầm London (Tube Map) trên tay: các ga nằm thẳng tắp trên những đường ngang, dọc, chéo $$45^\circ$$ cách đều nhau — **sai hoàn toàn về khoảng cách và góc địa lý thực tế**, nhưng lại là tấm bản đồ hữu ích nhất thế giới cho hành khách! Bản đồ địa lý là **Hình học** (đo từng mét đường, từng góc cua); bản đồ tàu điện ngầm là **Tô-pô** (chỉ giữ lại thứ tự kết nối và trạm giao nhau). Hiểu rành mạch ranh giới giữa hai lăng kính này giúp bạn chọn công cụ cho mọi bài toán toán học!
 
 **Hình học** đo các đại lượng như độ dài, góc, diện tích và độ cong. **Tô-pô** nghiên cứu những tính chất vẫn được bảo toàn khi ta kéo giãn, nén hay uốn cong liên tục mà không cắt rời hay dán dính. Chẳng hạn, một chiếc ly có quai và một mặt xuyến (torus) khác nhau về mặt hình học nhưng lại đồng phôi về mặt tô-pô (xem [Bài 09.01]({{ site.baseurl }}/contents/vi/chapter09/09_01_Coffee_Donut/) và định nghĩa đồng phôi tại [Bài 01.03]({{ site.baseurl }}/contents/vi/chapter01/01_03_Continuous_Functions_Homeomorphisms/)).
 
@@ -47,16 +47,16 @@ Chiều ngược lại nói chung **sai**!
 
 Xét mặt cầu đơn vị $$S^2(1)$$ và mặt cầu bán kính $$3$$ là $$S^2(3)$$, nối với nhau bằng ánh xạ phóng đại $$f(x, y, z) = (3x, 3y, 3z)$$:
 
-1. **Dưới lăng kính Hình học — KHÁC NHAU hoàn toàn:**
+1. **Theo cách nhìn Hình học — KHÁC NHAU hoàn toàn:**
    - Khoảng cách giữa hai điểm nhân lên **3 lần**: $$d(f(p), f(q)) = 3\,d(p, q)$$.
    - Diện tích mặt cầu nhân lên **9 lần**: $$A_1 = 4\pi(1)^2 = 4\pi$$ vs. $$A_2 = 4\pi(3)^2 = 36\pi$$.
    - Độ cong Gauss giảm đi **9 lần**: $$K_1 = \frac{1}{1^2} = 1$$ vs. $$K_2 = \frac{1}{3^2} = \frac{1}{9}$$.
    $$\implies$$ **Không đẳng cự!**
 
-2. **Dưới lăng kính Tô-pô — GIỐNG HỆT NHAU:**
+2. **Theo cách nhìn Tô-pô — GIỐNG HỆT NHAU:**
    - $$f$$ là song ánh liên tục và $$f^{-1}(u, v, w) = \left(\tfrac{u}{3}, \tfrac{v}{3}, \tfrac{w}{3}\right)$$ cũng liên tục $$\implies S^2(1) \cong S^2(3)$$ (**đồng phôi**!).
    - Đặc trưng Euler đều bằng $$\chi = 2$$, nhóm cơ bản đều bằng $$\pi_1 = 0$$.
-   - **Kiểm tra cầu nối Gauss–Bonnet:**
+   - **Kiểm tra liên kết Gauss–Bonnet:**
      $$
      \iint_{S^2(1)} K_1\,dA = 1 \cdot 4\pi = 4\pi,
      \qquad
@@ -80,7 +80,7 @@ Các bài toán lớn nhất (Gauss–Bonnet, Atiyah–Singer, Perelman, TDA) đ
 
 ---
 
-## Cùng một vật thể, hai góc nhìn khác nhau
+## Cùng một vật thể, hai cách nhìn khác nhau
 
 ### Video ngắn: Hình Học vs Tô-pô Trên Hai Mặt Cầu R₁ = 1 Và R₂ = 3
 

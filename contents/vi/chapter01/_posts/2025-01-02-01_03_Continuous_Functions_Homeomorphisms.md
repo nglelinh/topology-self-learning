@@ -302,7 +302,7 @@ Ví dụ: ánh xạ $$[0, 1] \to S^1$$, $$t \mapsto (\cos 2\pi t, \sin 2\pi t)$$
    *Trực giác hình học rõ nét.*
 
 7. **Allen Hatcher** - *Algebraic Topology*, **§0**  
-   *Góc nhìn đồng luân và tô-pô đại số.*
+   *Cách nhìn đồng luân và tô-pô đại số.*
 
 ---
 
@@ -444,7 +444,7 @@ Trong bài giảng này, ta đã học về các ánh xạ bảo toàn cấu tr�
 ✅ **Phép đồng phôi:** Song ánh liên tục có ánh xạ ngược liên tục.  
 ✅ **Tính chất tô-pô:** Bất biến qua phép đồng phôi, dùng để phân biệt các không gian không đồng phôi.
 
-**Tiếp theo:** Trong Bài 01.04, ta sẽ tìm hiểu **Tô-pô con và Tô-pô tích** — hai phương pháp cốt lõi để xây dựng không gian tô-pô mới từ các không gian đã biết.
+**Tiếp theo:** Trong Bài 01.04, ta sẽ tìm hiểu **Tô-pô con và Tô-pô tích** — hai phương pháp chính để xây dựng không gian tô-pô mới từ các không gian đã biết.
 
 ---
 

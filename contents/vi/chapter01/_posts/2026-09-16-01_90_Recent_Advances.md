@@ -43,9 +43,9 @@ Nếu ta nối cạnh giữa hai điểm dữ liệu bất kỳ cách nhau $$\le
 
 ### 2. Phân cụm theo mật độ (ToMATo) và tính ổn định trước nhiễu
 
-Liên kết đơn dễ bị "hiệu ứng cầu nối" (chỉ vài điểm nhiễu nằm giữa hai cụm cũng nối chúng thành một). Các thuật toán tô-pô hiện đại như **ToMATo** khắc phục bằng cách lọc theo **hàm ước lượng mật độ $$\hat{f}(x)$$** (siêu mức $$\{x : \hat{f}(x) \ge \lambda\}$$) rồi chỉ giữ lại những "đỉnh mật độ" có độ bền (prominence) vượt ngưỡng — vừa giữ cấu trúc tô-pô vừa miễn nhiễm với nhiễu thưa.
+Liên kết đơn dễ bị "hiệu ứng liên kết" (chỉ vài điểm nhiễu nằm giữa hai cụm cũng nối chúng thành một). Các thuật toán tô-pô hiện đại như **ToMATo** khắc phục bằng cách lọc theo **hàm ước lượng mật độ $$\hat{f}(x)$$** (siêu mức $$\{x : \hat{f}(x) \ge \lambda\}$$) rồi chỉ giữ lại những "đỉnh mật độ" có độ bền (prominence) vượt ngưỡng — vừa giữ cấu trúc tô-pô vừa miễn nhiễm với nhiễu thưa.
 
-### 3. Giảm chiều (UMAP / t-SNE) dưới lăng kính ánh xạ liên tục và phép đồng phôi
+### 3. Giảm chiều (UMAP / t-SNE) theo cách nhìn ánh xạ liên tục và phép đồng phôi
 
 Các phương pháp trực quan hóa dữ liệu nhiều chiều xuống 2D thực chất đang cố tìm một ánh xạ $$f: X \subset \mathbb{R}^D \to \mathbb{R}^2$$ bảo toàn lân cận cục bộ tốt nhất có thể — tức mô phỏng một phép nhúng tô-pô. Hiểu rõ ánh xạ liên tục và phép đồng phôi ở Chương 01 giúp ta nhận biết khi nào hình vẽ 2D đã **xé rách** hoặc **dán nhầm** các cụm trong dữ liệu gốc.
 
@@ -63,7 +63,7 @@ Khoảng cách giữa các cặp điểm kề nhau lần lượt là $$d(x_1, x_
 2. **Tại $$r = 1$$:** Cạnh $$(x_1, x_2)$$ xuất hiện → $$\{x_1, x_2\}$$ gộp thành 1 cụm. Số cụm giảm còn **3** (1 thanh $$H_0$$ chết tại $$r = 1$$).
 3. **Tại $$r = 1.5$$:** Cạnh $$(x_3, x_4)$$ xuất hiện → $$\{x_3, x_4\}$$ gộp thành 1 cụm. Số cụm giảm còn **2**: $$\{x_1, x_2\}$$ và $$\{x_3, x_4\}$$ (1 thanh $$H_0$$ chết tại $$r = 1.5$$).
 4. **Trong cả dải dài $$1.5 \le r < 4$$:** Cấu trúc **2 cụm đứng yên bất biến** suốt độ dài $$\Delta r = 4 - 1.5 = 2.5$$!
-5. **Tại $$r = 4$$:** Cạnh cầu nối $$(x_2, x_3)$$ xuất hiện → mọi điểm hợp thành **1 cụm duy nhất** (thanh sống dài thứ hai chết tại $$r = 4$$; thanh cuối cùng sống tới $$\infty$$).
+5. **Tại $$r = 4$$:** Cạnh liên kết $$(x_2, x_3)$$ xuất hiện → mọi điểm hợp thành **1 cụm duy nhất** (thanh sống dài thứ hai chết tại $$r = 4$$; thanh cuối cùng sống tới $$\infty$$).
 
 **Kết luận đọc từ mã vạch:** Bốn khoảng đời của $$H_0$$ là $$[0, 1),\; [0, 1.5),\; [0, 4),\; [0, \infty)$$. Khoảng nhảy lớn giữa $$1.5$$ và $$4$$ là dấu hiệu toán học định lượng khẳng định dữ liệu này tự nhiên chia thành **2 cụm**!
 

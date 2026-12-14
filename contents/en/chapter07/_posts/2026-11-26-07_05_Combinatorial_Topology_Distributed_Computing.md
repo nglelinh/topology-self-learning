@@ -21,7 +21,7 @@ description: "Combinatorial Topology in Distributed Computing: protocol complexe
 
 ![Sperner's Lemma and Standard Chromatic Subdivision]({{ site.imgurl }}/chapter_img/chapter07/07_05_sperner_chromatic.png)
 
-## 🗺️ Knowledge Map: Three Pillars
+## 🗺️ Knowledge Map: Three Main parts
 
 1. **Chromatic Simplicial Complexes $$(K, \chi)$$:** Vertices encode local process views $$(p_i, \mathrm{state}_i)$$ colored by process ID $$\chi(v)=i$$; $$k$$-simplices represent consistent global states of $$k+1$$ processes.
 2. **Standard Chromatic Subdivision $$\operatorname{Ch}(K)$$:** Unlike barycentric subdivision (which breaks vertex coloring), $$\operatorname{Ch}(K)$$ preserves all $$n+1$$ process colors and models one round of immediate-snapshot communication.

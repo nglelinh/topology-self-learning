@@ -20,7 +20,7 @@ Every topology student remembers the first magic trick of quotient spaces: take 
 
 ## Key ideas: Quotients, Cover Nerves, and Why UMAP Is Not Mapper
 
-Chapter 05 builds complex spaces by gluing simpler pieces together. Three pillars carry that machinery directly into modern data visualization:
+Chapter 05 builds complex spaces by gluing simpler pieces together. Three main parts carry that machinery directly into modern data visualization:
 
 1. **Quotient Topology & Gluing Maps:** Collapsing equivalence classes of points in $$X$$ yields a quotient space $$X/\!\sim$$ whose open sets are precisely those with open preimages in $$X$$. In data analysis, collapsing each local cluster inside a filter slice to a single vertex is a discrete quotient.
 2. **Open Covers & the Nerve Theorem (Mapper):** Given a continuous filter $$f: X \to \mathbb{R}^k$$ and an open cover $$\mathcal{U} = \{U_i\}$$ of its range, we pull back each $$U_i$$, split $$f^{-1}(U_i)$$ into connected components (clusters), and form the **nerve**—placing a vertex for each cluster and an edge whenever two clusters share points. By the Nerve Theorem, when the cover is fine enough, this graph recovers the homotopy type of $$X$$ (a discrete Reeb graph!).

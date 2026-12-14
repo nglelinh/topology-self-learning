@@ -124,7 +124,7 @@ Pha Berry phụ thuộc vào hình học của đường đi trong không gian t
 
 ### Lý thuyết trường lượng tử tô-pô (TQFT)
 
-**Lý thuyết trường lượng tử tô-pô** (Topological Quantum Field Theory — TQFT) là khuôn khổ lý thuyết trong đó các đại lượng quan sát được chỉ phụ thuộc vào cấu trúc tô-pô của không-thời gian mà không phụ thuộc vào metric (khoảng cách hay độ cong chi tiết). TQFT đóng vai trò cầu nối giữa toán học (lý thuyết nút, bất biến đa tạp 3 chiều và 4 chiều) với vật lý vật chất ngưng tụ và lý thuyết dây.
+**Lý thuyết trường lượng tử tô-pô** (Topological Quantum Field Theory — TQFT) là khuôn khổ lý thuyết trong đó các đại lượng quan sát được chỉ phụ thuộc vào cấu trúc tô-pô của không-thời gian mà không phụ thuộc vào metric (khoảng cách hay độ cong chi tiết). TQFT nối giữa toán học (lý thuyết nút, bất biến đa tạp 3 chiều và 4 chiều) với vật lý vật chất ngưng tụ và lý thuyết dây.
 
 ---
 

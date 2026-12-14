@@ -16,7 +16,7 @@ description: "Singular homology: definition cho arbitrary spaces, functoriality,
 
 ## 📖 Tổng quan
 
-> **Câu chuyện mở đầu:** Đồng điều đơn hình ở bài 07.00 cực kỳ dễ tính, nhưng lại vướng hai câu hỏi hóc búa: (1) *Nếu không gian $$X$$ không thể chia thành tam giác phẳng thì sao?* và (2) *Nếu hai người chia cùng một mặt cầu theo hai cách tam giác hóa khác hẳn nhau, ai bảo đảm hai cách tính cho ra cùng một nhóm $$H_n$$?* **Đồng điều Kỳ dị (Singular Homology)** giải quyết dứt điểm cả hai vấn đề bằng một cú xoay góc nhìn ngoạn mục: *thay vì cắt không gian $$X$$ thành tam giác, hãy giữ nguyên $$X$$ và xét **TẤT CẢ mọi ánh xạ liên tục** từ tam giác chuẩn $$\Delta^n$$ vào trong $$X$$!*
+> **Câu chuyện mở đầu:** Đồng điều đơn hình ở bài 07.00 cực kỳ dễ tính, nhưng lại vướng hai câu hỏi hóc búa: (1) *Nếu không gian $$X$$ không thể chia thành tam giác phẳng thì sao?* và (2) *Nếu hai người chia cùng một mặt cầu theo hai cách tam giác hóa khác hẳn nhau, ai bảo đảm hai cách tính cho ra cùng một nhóm $$H_n$$?* **Đồng điều Kỳ dị (Singular Homology)** giải quyết dứt điểm cả hai vấn đề bằng một cú xoay cách nhìn ngoạn mục: *thay vì cắt không gian $$X$$ thành tam giác, hãy giữ nguyên $$X$$ và xét **TẤT CẢ mọi ánh xạ liên tục** từ tam giác chuẩn $$\Delta^n$$ vào trong $$X$$!*
 
 Đồng điều đơn hình trực quan và dễ tính toán nhưng có một hạn chế lớn:
 
@@ -59,7 +59,7 @@ Video dài khoảng 10 giây (phong cách không gian 3D phát sáng + nhạc n�
 - **Bản chất:** Hai ánh xạ đồng luân $$f \simeq g$$ cảm sinh **cùng một** đồng cấu $$f_* = g_*$$ trên đồng điều kỳ dị (nhờ xây dựng toán tử lăng trụ $$P: C_n(X) \to C_{n+1}(Y)$$ thỏa mãn $$\partial P + P\partial = g_\# - f_\#$$!).
 - **Bậc 0:** $$H_0(X) \cong \bigoplus_{\alpha} \mathbb{Z}$$ (số bản sao $$\mathbb{Z}$$ đúng bằng số thành phần liên thông đường của $$X$$!).
 
-### 3. Cầu nối Hurewicz & Đẳng cấu với Đồng điều Đơn hình
+### 3. Liên kết Hurewicz & Đẳng cấu với Đồng điều Đơn hình
 - **Bản chất:** Dù nhóm xích kỳ dị $$C_n(X)$$ khổng lồ vô hạn chiều, trên mọi phức đơn hình/CW, đồng điều kỳ dị **đẳng cấu hoàn toàn** với đồng điều đơn hình — vừa có tính bất biến tô-pô tuyệt đối của kỳ dị, vừa có tốc độ tính toán gọn nhẹ của đơn hình! Và ở bậc 1, $$H_1(X)$$ chính là **Abel hóa của $$\pi_1(X)$$**!
 
 ---
@@ -256,7 +256,7 @@ Biên của một $1$-đơn hình kỳ dị (một đường đi) chính là hi�
 
 ---
 
-### 3. Tính chất cốt lõi: $$\partial^2 = 0$$
+### 3. Tính chất chính: $$\partial^2 = 0$$
 
 <div class="textbook-theorem" markdown="1">
 **Định lý:** $$\partial_{n-1} \circ \partial_n = 0$$.
@@ -480,7 +480,7 @@ $$H_0(S^1) = \mathbb{Z}$$ (liên thông), $$H_1(S^1) = \mathbb{Z}$$ (sinh bởi 
 ## 📚 Đọc thêm
 
 - **Hatcher, §2:** Trình bày toàn diện về đồng điều kỳ dị.
-- **Bredon, Chapter IV:** Góc nhìn nâng cao.
+- **Bredon, Chapter IV:** Cách nhìn nâng cao.
 - **Spanier:** Tài liệu tra cứu hệ thống.
 
 ---

@@ -20,7 +20,7 @@ Suppose two structural biologists hand you 3D atomic coordinates for two protein
 
 ## Key ideas: Lifting Metric Geometry from Points to Entire Spaces
 
-Chapter 04 teaches that a metric $$d(x,y)$$ frees geometry from Cartesian coordinates. Modern shape analysis applies that exact idea at the *space* level across three pillars:
+Chapter 04 teaches that a metric $$d(x,y)$$ frees geometry from Cartesian coordinates. Modern shape analysis applies that exact idea at the *space* level across three main parts:
 
 1. **Hausdorff Distance $$d_H$$ (Same Ambient Space):** Given two subsets $$A, B$$ inside one metric space $$Z$$, $$d_H(A,B)$$ is the smallest radius $$r$$ such that every point of $$A$$ lies within $$r$$ of $$B$$ *and* every point of $$B$$ lies within $$r$$ of $$A$$. It is coordinate-dependent on how $$A$$ and $$B$$ sit inside $$Z$$.
 2. **Gromov–Hausdorff Distance $$d_{GH}$$ (Intrinsic Shape Comparison):** What if $$X$$ and $$Y$$ do not share an ambient space (or have different rotations/embeddings)? Gromov–Hausdorff takes the infimum of $$d_H(\varphi(X), \psi(Y))$$ over *all* isometric embeddings into any common metric space $$Z$$—equivalently, half the minimum **distortion** of any correspondence $$R \subseteq X \times Y$$! Thus $$d_{GH}(X, Y) = 0$$ iff compact spaces $$X$$ and $$Y$$ are **isometric**.

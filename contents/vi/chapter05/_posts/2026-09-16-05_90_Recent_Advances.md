@@ -18,7 +18,7 @@ description: "Bài tùy chọn: quotient/surfaces gặp Mapper, phê bình UMAP,
 
 ## 📖 Tổng quan
 
-> **Câu chuyện mở đầu:** Khi bạn ném một bảng dữ liệu y sinh gồm 20.000 chiều (biểu hiện gen của 10.000 tế bào) vào các công cụ vẽ biểu đồ 2D như **UMAP** hay **t-SNE**, màn hình hiện ra những cụm màu rất bắt mắt — nhưng liệu một cái vòng hay một nhánh phân tách trên hình có thật sự tồn tại trong dữ liệu, hay chỉ là ảo giác do phép chiếu ép phẳng gây ra? Đó là lý do **thuật toán Mapper** ra đời dựa trực tiếp trên **tô-pô thương của Chương 05**: thay vì cố ép dữ liệu vào tờ giấy 2D, Mapper xây dựng **thần kinh (nerve) của một phủ mở** để bảo toàn trung thực các nhánh và vòng lặp cốt lõi của dữ liệu!
+> **Câu chuyện mở đầu:** Khi bạn ném một bảng dữ liệu y sinh gồm 20.000 chiều (biểu hiện gen của 10.000 tế bào) vào các công cụ vẽ biểu đồ 2D như **UMAP** hay **t-SNE**, màn hình hiện ra những cụm màu rất bắt mắt — nhưng liệu một cái vòng hay một nhánh phân tách trên hình có thật sự tồn tại trong dữ liệu, hay chỉ là ảo giác do phép chiếu ép phẳng gây ra? Đó là lý do **thuật toán Mapper** ra đời dựa trực tiếp trên **tô-pô thương của Chương 05**: thay vì cố ép dữ liệu vào tờ giấy 2D, Mapper xây dựng **thần kinh (nerve) của một phủ mở** để bảo toàn trung thực các nhánh và vòng lặp phần chính của dữ liệu!
 
 Thuật toán Mapper (ra đời năm 2007) mang bản chất của một phép lấy thương: chọn một hàm lọc (filter) $$f:X\to\mathbb{R}^k$$, phủ miền giá trị bằng các tập mở có chồng lấn, lấy các thành phần liên thông (hoặc cụm) trong từng nghịch ảnh, rồi dán chúng thành một đồ thị (hay phức đơn hình). Đây chính là ý tưởng "dán theo sợi" của Chapter 05 áp dụng cho dữ liệu hữu hạn. Giai đoạn 2022–2026 ghi nhận các khảo sát tổng hợp về Mapper, các khung đánh giá độ ổn định, cùng nhiều phân tích chỉ rõ rằng các phương pháp giảm chiều phổ biến như UMAP *không* phải là ánh xạ thương tô-pô.
 
@@ -45,7 +45,7 @@ Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc n�
 - **Bản chất:** Phủ một không gian $$X$$ bằng các tập mở tốt $$\mathcal{U} = \{U_i\}$$. **Thần kinh $$N(\mathcal{U})$$** là phức đơn hình gán 1 đỉnh cho mỗi tập $$U_i$$, 1 cạnh cho mỗi cặp $$U_i \cap U_j \neq \emptyset$$, 1 tam giác cho giao 3 tập... Bổ đề Thần kinh bảo đảm $$N(\mathcal{U}) \simeq X$$!
 - **Thuật toán Mapper:** Chọn hàm lọc $$f: X \to \mathbb{R}^k$$, phủ miền giá trị bằng các khoảng chồng lấn $$\{I_j\}$$, gom cụm trên từng lát cắt $$f^{-1}(I_j)$$, rồi lấy thần kinh của hệ cụm đó — chính là phiên bản rời rạc hóa của không gian thương Reeb!
 
-### 2. Sự khác biệt cốt lõi giữa Mapper và UMAP (2025–2026)
+### 2. Sự khác biệt chính giữa Mapper và UMAP (2025–2026)
 - **Mapper:** Xây một **đồ thị / phức CW thương** giữ nguyên cấu trúc kết nối và phân nhánh theo hàm lọc $$f$$.
 - **UMAP:** Các nghiên cứu lý thuyết năm 2026 chỉ ra UMAP về bản chất gần với **phân cụm phổ trên đồ thị láng giềng mờ** và ép nhúng vào $$\mathbb{R}^2$$ — có thể làm bẹp nhánh hoặc đánh mất cấu trúc sợi toàn cục.
 
@@ -102,7 +102,7 @@ $$
 
 ### 1. Khảo sát tổng hợp về Mapper (2007–2025)
 
-Madukpe, Ugoala và Zulkepli (2025) thực hiện tổng quan có hệ thống về thuật toán Mapper và các ứng dụng liên ngành. Dưới góc nhìn của bài 05.00, mỗi biến thể của Mapper tương ứng với một cách chọn phủ mở và một cách gom cụm thành phần khác nhau, từ đó tạo ra một không gian thương khác nhau.
+Madukpe, Ugoala và Zulkepli (2025) thực hiện tổng quan có hệ thống về thuật toán Mapper và các ứng dụng liên ngành. Dưới cách nhìn của bài 05.00, mỗi biến thể của Mapper tương ứng với một cách chọn phủ mở và một cách gom cụm thành phần khác nhau, từ đó tạo ra một không gian thương khác nhau.
 
 - Vine Nwabuisi Madukpe, Bright Chukwuma Ugoala, Nur Fariha Syaqina Zulkepli, *A Comprehensive Review of the Mapper Algorithm … (2007–2025)*, arXiv:2504.09042 (2025).
 

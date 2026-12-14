@@ -570,7 +570,7 @@ $$
 ### Các công trình kinh điển
 
 1. **Stefan Banach** – *"Théorie des opérations linéaires"* (1932)  
-   *Đặt nền móng cho lý thuyết không gian Banach.*
+   *Làm cơ sở cho lý thuyết không gian Banach.*
 
 2. **David Hilbert** – *"Grundzüge einer allgemeinen Theorie der linearen Integralgleichungen"* (1912)  
    *Khởi nguồn lý thuyết không gian Hilbert.*
@@ -697,7 +697,7 @@ Không gian Hilbert nhân tái tạo (RKHS) là nền tảng của các phương
 ## 📚 Đọc thêm
 
 - **Rudin, Functional Analysis**
-- **Reed & Simon, Vol. 1** (Góc nhìn vật lý toán)
+- **Reed & Simon, Vol. 1** (Cách nhìn vật lý toán)
 - **Brezis, Functional Analysis** (Tiếp cận hiện đại)
 - **Munkres, Topology:** §20–21 (Không gian metric)
 
@@ -709,7 +709,7 @@ Trong bài học này, chúng ta đã mở rộng lý thuyết metric sang khôn
 
 Trên $$C([0,1])$$, metric đều $$d_\infty$$ là đầy đủ và gắn với sự hội tụ đều (bảo toàn tính liên tục), trong khi metric $$L^1$$ không đầy đủ (và đầy đủ hóa của nó là $$L^1([0,1])$$). Các không gian dãy $$\ell^p$$ và không gian hàm $$L^p$$ ($$1 \le p \le \infty$$) đều là không gian Banach, còn $$\ell^2$$ và $$L^2$$ là các không gian Hilbert nhờ có tích vô hướng.
 
-**Hoàn thành Chapter 04.** Chúng ta đã đi qua các trụ cột của không gian metric: định nghĩa, tính đầy đủ, Định lý phạm trù Baire, metric tương đương, không gian hàm, không gian Banach và không gian Hilbert.
+**Hoàn thành Chapter 04.** Chúng ta đã đi qua các phần chính của không gian metric: định nghĩa, tính đầy đủ, Định lý phạm trù Baire, metric tương đương, không gian hàm, không gian Banach và không gian Hilbert.
 
 **Tiếp theo:** Chapter 05 về **Không gian thương và Mặt** — cấu trúc tô-pô của phép dán và đa tạp.
 

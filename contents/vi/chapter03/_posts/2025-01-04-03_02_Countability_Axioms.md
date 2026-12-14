@@ -307,7 +307,7 @@ Trong trường hợp không gian mê-tric hóa được, ba tính chất toàn 
 
 - **Lý thuyết xấp xỉ:** Không gian hàm liên tục $$C([0, 1])$$ khả ly nhờ định lý xấp xỉ Weierstrass (đa thức với hệ số hữu tỉ trù mật).
 - **Giải tích hàm:** Các không gian Hilbert khả ly ($$\ell^2, L^2$$) đều có cơ sở trực chuẩn đếm được.
-- **Lý thuyết mê-tric hóa:** Tiên đề đếm được thứ hai là điều kiện then chốt trong Định lý mê-tric hóa Urysohn (Bài 03.03).
+- **Lý thuyết mê-tric hóa:** Tiên đề đếm được thứ hai là điều kiện quan trọng trong Định lý mê-tric hóa Urysohn (Bài 03.03).
 - **Compact hóa Stone–Čech:** $$\beta\mathbb{N}$$ không đếm được thứ nhất tại mọi điểm thuộc phần dư $$\beta\mathbb{N} \setminus \mathbb{N}$$.
 
 ---

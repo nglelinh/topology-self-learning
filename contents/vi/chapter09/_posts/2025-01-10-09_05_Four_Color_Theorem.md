@@ -192,7 +192,7 @@ Khi đó, **Định lý Bốn màu** được phát biểu lại thành: *Mọi 
 
 Một đồ thị gọi là **đồ thị phẳng** (planar graph) nếu có thể vẽ nó trên mặt phẳng sao cho không có hai cạnh nào cắt nhau ngoài các đỉnh chung.
 
-Với mọi đồ thị phẳng liên thông, công thức Euler $$V - E + F = 2$$ vẫn đúng. Từ công thức Euler, ta chứng minh được một tính chất cốt lõi: **mọi đồ thị phẳng đơn đều có ít nhất một đỉnh có bậc nhỏ hơn hoặc bằng 5**. Tính chất này là nền tảng cho phép chứng minh quy nạp của Định lý Năm màu (và là điểm xuất phát cho kỹ thuật xả/rút gọn trong Định lý Bốn màu).
+Với mọi đồ thị phẳng liên thông, công thức Euler $$V - E + F = 2$$ vẫn đúng. Từ công thức Euler, ta chứng minh được một tính chất chính: **mọi đồ thị phẳng đơn đều có ít nhất một đỉnh có bậc nhỏ hơn hoặc bằng 5**. Tính chất này là nền tảng cho phép chứng minh quy nạp của Định lý Năm màu (và là điểm xuất phát cho kỹ thuật xả/rút gọn trong Định lý Bốn màu).
 
 ### Định lý Năm màu
 

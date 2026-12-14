@@ -82,7 +82,7 @@ Kết luận: $$\mathbb{R}^n \setminus \{0\} \simeq S^{n-1}$$ (dù khác số ch
 ### Giải thích: Tại sao Tô-pô Đại số lại làm việc với "Đồng luân" thay vì chỉ "Đồng phôi"?
 
 #### Bước 1: Đồng phôi đôi khi quá khắt khe
-Mặt phẳng thủng 1 lỗ $$\mathbb{R}^2\setminus\{0\}$$, hình trụ $$S^1 \times \mathbb{R}$$, và đường tròn $$S^1$$ đều mang cùng một "lỗ 1 chiều" cốt lõi, nhưng chúng khác số chiều hoặc tính compact nên không đồng phôi. Đồng luân gom cả ba về chung một lớp!
+Mặt phẳng thủng 1 lỗ $$\mathbb{R}^2\setminus\{0\}$$, hình trụ $$S^1 \times \mathbb{R}$$, và đường tròn $$S^1$$ đều mang cùng một "lỗ 1 chiều" chính, nhưng chúng khác số chiều hoặc tính compact nên không đồng phôi. Đồng luân gom cả ba về chung một lớp!
 
 #### Bước 2: Mọi bất biến đại số chuẩn ($$\pi_n, H_n, H^n$$) đều là bất biến đồng luân
 Nếu $$X \simeq Y$$ thì lập tức $$\pi_n(X) \cong \pi_n(Y)$$ và $$H_n(X) \cong H_n(Y)$$. Do đó muốn tính $$\pi_1(\mathbb{R}^2\setminus\{0\})$$, ta chỉ cần co rút nó về $$S^1$$ rồi tính $$\pi_1(S^1) \cong \mathbb{Z}$$!
@@ -318,7 +318,7 @@ Chiều ngược lại không đúng trong trường hợp tổng quát (ví d�
 ### Các công trình kinh điển
 
 1. **Henri Poincaré** – *"Analysis Situs"* (1895)  
-   *Đặt nền móng cho tô-pô đại số và khái niệm biến dạng liên tục.*
+   *Làm cơ sở cho tô-pô đại số và khái niệm biến dạng liên tục.*
 
 2. **L.E.J. Brouwer** – *"Über Abbildung von Mannigfaltigkeiten"* (1911)  
    *Chứng minh định lý điểm bất động Brouwer bằng phương pháp tô-pô.*

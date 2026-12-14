@@ -49,7 +49,7 @@ Khóa học này được thiết kế để:
 ### **Chapter 01: Topological Spaces and Continuous Functions**
 *Không gian Tô-pô và Hàm Liên tục*
 
-**Mục tiêu**: Hiểu khái niệm cốt lõi của không gian tô-pô và ánh xạ liên tục
+**Mục tiêu**: Hiểu khái niệm phần chính của không gian tô-pô và ánh xạ liên tục
 
 - **Lecture 01.00**: Definition of Topology and Basic Examples  
   - Topology axioms, intuitive understanding
@@ -241,7 +241,7 @@ Khóa học này được thiết kế để:
 ### **Chapter 07: Homology Theory**
 *Lý thuyết Homology*
 
-**Mục tiêu**: Giới thiệu công cụ mạnh mẽ nhất trong tô-pô đại số
+**Mục tiêu**: Giới thiệu công cụ hữu ích nhất trong tô-pô đại số
 
 - **Lecture 07.00**: Simplicial Complexes  
   - Simplices: geometric building blocks

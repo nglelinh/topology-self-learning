@@ -459,7 +459,7 @@ Trong bài giảng này, ta đã học các công cụ giúp làm việc với t
 - Khi định nghĩa tô-pô mới, so sánh hai tô-pô hoặc kiểm tra tính liên tục, làm việc trực tiếp trên cơ sở thường đơn giản hơn nhiều.
 - $$\mathbb{R}^n$$ có cơ sở đếm được nên thỏa mãn tiên đề đếm được thứ hai.
 
-**Tiếp theo:** Trong Bài 01.02, ta sẽ nghiên cứu **Tập đóng, Bao đóng và Phần trong** — các khái niệm đối ngẫu của tập mở và những toán tử cốt lõi trong tô-pô.
+**Tiếp theo:** Trong Bài 01.02, ta sẽ nghiên cứu **Tập đóng, Bao đóng và Phần trong** — các khái niệm đối ngẫu của tập mở và những toán tử chính trong tô-pô.
 
 ---
 

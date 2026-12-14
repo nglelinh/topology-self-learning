@@ -39,7 +39,7 @@ Trong bài học này, ta sẽ lần lượt tìm hiểu phức đối xích và
 
 ## 🗺️ Kiến thức cần nhớ: Đối đồng điều là gì và nghiên cứu những gì?
 
-Nếu bạn tốt nghiệp đại học ngành toán, lý hoặc kỹ thuật, bạn đã từng quen với **không gian đối ngẫu** $$V^* = \operatorname{Hom}(V, \mathbb{R})$$ trong đại số tuyến tính và toán tử vi phân ngoài $$d$$ trong giải tích vector. Đối đồng điều chính là cầu nối tự nhiên đưa hai ý tưởng đó vào tô-pô học.
+Nếu bạn tốt nghiệp đại học ngành toán, lý hoặc kỹ thuật, bạn đã từng quen với **không gian đối ngẫu** $$V^* = \operatorname{Hom}(V, \mathbb{R})$$ trong đại số tuyến tính và toán tử vi phân ngoài $$d$$ trong giải tích vector. Đối đồng điều chính là liên kết tự nhiên đưa hai ý tưởng đó vào tô-pô học.
 
 ### 1. Từ Xích sang Đối xích: Nghệ thuật đo đạc bằng hàm tuyến tính
 - **Bản chất:** Đồng điều $$H_n(X)$$ nghiên cứu trực tiếp các mảnh hình học ($$n$$-xích: điểm, cạnh, tam giác). Đối đồng điều $$H^n(X; G)$$ chuyển sang nghiên cứu các **hàm tuyến tính** ($$n$$-đối xích) gắn một con số hoặc phần tử nhóm $$G$$ lên mỗi mảnh hình học đó — hệt như cách trường lực hay dạng vi phân đo đạc dọc theo đường cong và mặt cong.
@@ -156,7 +156,7 @@ C_{n+1} --∂--> C_n
 
 ---
 
-### 3. Tính chất cốt lõi: $$\delta^2 = 0$$
+### 3. Tính chất chính: $$\delta^2 = 0$$
 
 <div class="textbook-theorem" markdown="1">
 **Định lý:** $$\delta^{n+1} \circ \delta^n = 0$$.
@@ -568,7 +568,7 @@ Trên đa tạp trơn $$M$$, định lý de Rham cho đẳng cấu $$H^n_{\text{
 ## 📚 Đọc thêm
 
 - **Hatcher, §3:** Trình bày đầy đủ về lý thuyết đối đồng điều.
-- **Bott & Tu:** Góc nhìn qua dạng vi phân.
+- **Bott & Tu:** Cách nhìn qua dạng vi phân.
 - **Bredon, Chapter V:** Các chủ đề nâng cao.
 - **Milnor & Stasheff:** *Characteristic Classes*.
 

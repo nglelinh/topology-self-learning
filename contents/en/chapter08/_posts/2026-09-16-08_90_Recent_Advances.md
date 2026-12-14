@@ -20,7 +20,7 @@ Graph Neural Networks (GNNs) conquered social networks and basic chemistry by pa
 
 ## Key ideas: Higher-Order Complexes, Hodge Laplacians, and Discrete Morse Theory
 
-Three advanced topological pillars from Chapter 08 now sit directly inside modern geometric AI and computational topology:
+Three advanced topological main parts from Chapter 08 now sit directly inside modern geometric AI and computational topology:
 
 1. **Beyond Graphs — Simplicial & Cell Complexes:** A graph only stores 0-cells (vertices) and 1-cells (edges). A **simplicial complex** adds 2-cells (filled triangles), 3-cells (tetrahedra), and higher faces; a **cell complex** allows arbitrary rings (like 6-carbon benzene hexagons) as single 2-cells—giving molecular and relational AI native higher-order inductive bias.
 2. **Hodge Laplacians & Higher-Order Message Passing (TDL):** On a graph, messages diffuse via the graph Laplacian $$L_0 = B_1 B_1^\top$$. On a simplicial complex, signals living on **edges** (such as traffic flows or chemical bond currents) diffuse via the **1-Hodge Laplacian** $$L_1 = B_1^\top B_1 + B_2 B_2^\top$$, combining lower adjacency (through shared vertices) and upper adjacency (through shared triangles)!
@@ -46,7 +46,7 @@ A GNN talks only along edges ($1$-simplices). A simplicial network talks along t
 
 ### Worked Example (Step by Step): How the Hodge Laplacian $$L_1$$ Sees a Filled Triangle and How Discrete Morse Collapses a Path
 
-Test both pillars by hand on 3-vertex complexes:
+Test both main parts by hand on 3-vertex complexes:
 
 **Part A — Why a GNN is blind to a 2-face, while the Hodge Laplacian $$L_1$$ sees it instantly.** Consider 3 vertices $$\{0,1,2\}$$ with 3 oriented edges $$e_{01}, e_{12}, e_{02}$$ and a circulating edge flow $$x = (1,\ 1,\ -1)^\top$$ (unit flow going around the cycle $$0 \to 1 \to 2 \to 0$$).
 - The signed vertex-edge incidence matrix is $$B_1 = \begin{pmatrix} -1 & 0 & -1 \\ 1 & -1 & 0 \\ 0 & 1 & 1 \end{pmatrix}$$. Check $$B_1 x = (0, 0, 0)^\top$$ (zero net divergence at every vertex!), so the lower Laplacian gives $$L_1^{\text{down}} x = B_1^\top B_1 x = \mathbf{0}$$.

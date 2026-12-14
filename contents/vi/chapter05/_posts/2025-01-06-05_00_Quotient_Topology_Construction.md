@@ -25,7 +25,7 @@ Không gian thương cho phép tạo ra nhiều đối tượng hình học quan
 ![Quotient space visualization]({{ site.baseurl }}/public/images/diagrams/quotient_group_diagram.png)  
 *Minh họa khái niệm phép lấy thương – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Quotient_group_diagram.svg)*
 
-Ý tưởng cốt lõi rất trực quan: xuất phát từ một không gian tô-pô $$X$$ và một quan hệ tương đương $$\sim$$ chỉ rõ những điểm nào cần đồng nhất với nhau, ta lập tập hợp các lớp tương đương $$X/{\sim}$$ và trang bị cho nó tô-pô mịn nhất sao cho ánh xạ chiếu $$\pi: X \to X/{\sim}$$ liên tục.
+Ý chính rất trực quan: xuất phát từ một không gian tô-pô $$X$$ và một quan hệ tương đương $$\sim$$ chỉ rõ những điểm nào cần đồng nhất với nhau, ta lập tập hợp các lớp tương đương $$X/{\sim}$$ và trang bị cho nó tô-pô mịn nhất sao cho ánh xạ chiếu $$\pi: X \to X/{\sim}$$ liên tục.
 
 Trong bài học này, chúng ta sẽ ôn lại quan hệ tương đương, định nghĩa tô-pô thương và tính chất phổ dụng (universal property) của nó, khảo sát ánh xạ thương (quotient map), phân tích các ví dụ tiêu chuẩn ($$S^1$$, $$T^2$$, hình trụ, dải Möbius, $$\mathbb{R}P^n$$, hình nón và phép treo), cũng như các điều kiện để không gian thương có tính chất Hausdorff.
 
@@ -435,7 +435,7 @@ Cho $$f: X \to Y$$ là một **ánh xạ thương**. Định nghĩa quan hệ t�
 ### Các công trình kinh điển
 
 1. **Henri Poincaré** – *Analysis Situs* (1895)  
-   *Công trình đặt nền móng cho tô-pô học và lý thuyết mặt.*
+   *Công trình làm cơ sở cho tô-pô học và lý thuyết mặt.*
 
 2. **Felix Hausdorff** – *Grundzüge der Mengenlehre* (1914)  
    *Trình bày có hệ thống về tô-pô đại cương.*
@@ -448,7 +448,7 @@ Cho $$f: X \to Y$$ là một **ánh xạ thương**. Định nghĩa quan hệ t�
    *Không gian thương và các mặt.*
 
 5. **Allen Hatcher** – *Algebraic Topology*, **§0.2: Surfaces**  
-   *Góc nhìn hình học.*
+   *Cách nhìn hình học.*
 
 6. **Sidney A. Morris** – *Topology without Tears*, **Chapter 7**
 

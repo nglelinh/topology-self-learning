@@ -81,7 +81,7 @@ Nếu $$R \in R$$ (tức $$R$$ chứa chính nó), thì theo định nghĩa củ
 ![Russell's Paradox illustration]({{ site.baseurl }}/public/images/diagrams/russell_s_paradox.png)  
 *Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Russell%27s_paradox.svg)*
 
-Nghịch lý này không phải trò chơi chữ, mà là một vấn đề nghiêm trọng đối với nền móng toán học. Nó cho thấy ta không thể định nghĩa tập hợp một cách ngây thơ là "bất kỳ bộ sưu tập nào mô tả được bằng một tính chất". Lý thuyết tập hợp ngây thơ của Cantor và Frege tuy trực quan nhưng tiềm ẩn mâu thuẫn nội tại. Để khắc phục, toán học hiện đại phải xây dựng lại lý thuyết tập hợp dựa trên một hệ **tiên đề** (*axioms*) chặt chẽ nhằm bảo đảm tính nhất quán, cho thấy ngay cả những khái niệm tưởng chừng hiển nhiên nhất cũng cần được hình thức hóa cẩn thận.
+Nghịch lý này không phải trò chơi chữ, mà là một vấn đề nghiêm trọng đối với cơ sở toán học. Nó cho thấy ta không thể định nghĩa tập hợp một cách ngây thơ là "bất kỳ bộ sưu tập nào mô tả được bằng một tính chất". Lý thuyết tập hợp ngây thơ của Cantor và Frege tuy trực quan nhưng tiềm ẩn mâu thuẫn nội tại. Để khắc phục, toán học hiện đại phải xây dựng lại lý thuyết tập hợp dựa trên một hệ **tiên đề** (*axioms*) chặt chẽ nhằm bảo đảm tính nhất quán, cho thấy ngay cả những khái niệm tưởng chừng hiển nhiên nhất cũng cần được hình thức hóa cẩn thận.
 
 ---
 
@@ -280,7 +280,7 @@ Như vậy, tồn tại nhiều mức độ vô hạn khác nhau.
    *Bài báo chứng minh $$\mathbb{R}$$ không đếm được — dấu mốc mở đầu lý thuyết tập hợp hiện đại.*
 
 2. **Bertrand Russell** - *"Letter to Frege"* (1902)  
-   *Trình bày nghịch lý Russell, dẫn đến cuộc khủng hoảng nền móng toán học đầu thế kỷ 20.*
+   *Trình bày nghịch lý Russell, dẫn đến cuộc khủng hoảng cơ sở toán học đầu thế kỷ 20.*
 
 3. **Ernst Zermelo** - *"Untersuchungen über die Grundlagen der Mengenlehre I"* (1908)  
    *Tiên đề hóa lý thuyết tập hợp nhằm tránh các nghịch lý.*
@@ -347,13 +347,13 @@ Như vậy, tồn tại nhiều mức độ vô hạn khác nhau.
 
 ### Câu hỏi suy ngẫm
 
-6. **Về nền móng:**  
+6. **Về cơ sở:**  
    Nghịch lý Russell cho thấy điều gì về cách định nghĩa các khái niệm toán học? Vì sao ta cần hệ tiên đề?
 
 7. **Bối cảnh lịch sử:**  
-   Tìm hiểu về "cuộc khủng hoảng nền móng" (*foundational crisis*) trong toán học đầu thế kỷ 20. Hệ tiên đề ZF đã giải quyết vấn đề này như thế nào?
+   Tìm hiểu về "cuộc khủng hoảng cơ sở" (*foundational crisis*) trong toán học đầu thế kỷ 20. Hệ tiên đề ZF đã giải quyết vấn đề này như thế nào?
 
-8. **Bức tranh tổng thể:**  
+8. **Tổng quan:**  
    Vì sao tô-pô cần lý thuyết tập hợp? Theo bạn, những khái niệm nào trong bài này sẽ xuất hiện thường xuyên nhất ở các bài giảng sau?
 
 ---

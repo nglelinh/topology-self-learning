@@ -22,7 +22,7 @@ description: "Tổng hợp tất cả các thuật ngữ toán học đã đư�
 
 > **Câu chuyện mở đầu:** Nếu ví toàn bộ khóa học tô-pô từ Chương 00 đến Chương 09 như một chuyến thám hiểm qua nhiều vùng đất — từ tập mở, compact, nhóm cơ bản đến đồng điều, bó thớ và đa tạp — thì bài **09.10** chính là **cuốn la bàn và từ điển song ngữ** giúp bạn không bao giờ lạc đường giữa hàng trăm thuật ngữ Anh–Việt. Thay vì học thuộc lòng rời rạc từng dòng, hãy xem **Bản đồ 3 tầng ngôn ngữ** và **Ví dụ kiểm tra toàn khóa trên hình xuyến $$T^2$$** dưới đây để thấy mọi thuật ngữ trong bảng thực ra ăn khớp với nhau chặt chẽ như một cỗ máy đồng hồ!
 
-Bài học này tổng hợp các thuật ngữ và ký hiệu toán học cốt lõi đã xuất hiện trong toàn bộ khóa học tô-pô, được phân nhóm theo từng chương và chủ đề để thuận tiện tra cứu nhanh, ôn tập và đối chiếu song ngữ Anh – Việt.
+Bài học này tổng hợp các thuật ngữ và ký hiệu toán học chính đã xuất hiện trong toàn bộ khóa học tô-pô, được phân nhóm theo từng chương và chủ đề để thuận tiện tra cứu nhanh, ôn tập và đối chiếu song ngữ Anh – Việt.
 
 Mỗi bảng gồm bốn cột:
 - **Thuật ngữ** (tiếng Việt và tiếng Anh tương ứng).
@@ -37,15 +37,15 @@ Mỗi bảng gồm bốn cột:
 Toàn bộ các bảng thuật ngữ bên dưới được tổ chức theo đúng 3 tầng xây dựng của tô-pô học hiện đại:
 
 ### 1. Tầng 1 — Tô-pô Tập hợp (Chương 00–04): Ngôn ngữ của Lân cận và Hội tụ
-- **Khái niệm cốt lõi:** Tập mở $$\tau$$, tập đóng, phần trong, bao đóng, hàm liên tục, phép đồng phôi, tô-pô tích, tô-pô thương, các tiên đề tách ($$T_0 \dots T_4$$, Hausdorff), tính liên thông và tính compact.
-- **Vai trò:** Thiết lập nền móng chặt chẽ để nói về "gần nhau" và "biến dạng liên tục" mà không cần đến khoảng cách Euclid.
+- **Khái niệm chính:** Tập mở $$\tau$$, tập đóng, phần trong, bao đóng, hàm liên tục, phép đồng phôi, tô-pô tích, tô-pô thương, các tiên đề tách ($$T_0 \dots T_4$$, Hausdorff), tính liên thông và tính compact.
+- **Vai trò:** Thiết lập cơ sở chặt chẽ để nói về "gần nhau" và "biến dạng liên tục" mà không cần đến khoảng cách Euclid.
 
 ### 2. Tầng 2 — Tô-pô Đại số (Chương 05–08): Dịch Hình học sang Đại số
-- **Khái niệm cốt lõi:** Đồng luân, nhóm cơ bản $$\pi_1(X)$$, không gian phủ, phức CW, nhóm đồng điều $$H_n(X)$$, đối đồng điều $$H^n(X)$$ với tích cup $$\cup$$, và nhóm đồng luân bậc cao $$\pi_n(X)$$.
+- **Khái niệm chính:** Đồng luân, nhóm cơ bản $$\pi_1(X)$$, không gian phủ, phức CW, nhóm đồng điều $$H_n(X)$$, đối đồng điều $$H^n(X)$$ với tích cup $$\cup$$, và nhóm đồng luân bậc cao $$\pi_n(X)$$.
 - **Vai trò:** Biến bài toán khó "hai không gian có đồng phôi không?" thành bài toán đại số kiểm tra được "hai nhóm/vành có đẳng cấu không?".
 
 ### 3. Tầng 3 — Tô-pô Hình học & Vi phân (Chương 08–09): Đa tạp, Bó thớ, Morse và Nút
-- **Khái niệm cốt lõi:** Đa tạp tô-pô/trơn, tập bản đồ (atlas), bó thớ, bó vector, lớp đặc trưng, hàm Morse, lý thuyết nút và đặc trưng Euler $$\chi$$.
+- **Khái niệm chính:** Đa tạp tô-pô/trơn, tập bản đồ (atlas), bó thớ, bó vector, lớp đặc trưng, hàm Morse, lý thuyết nút và đặc trưng Euler $$\chi$$.
 - **Vai trò:** Kết nối trực tiếp tô-pô với hình học vi phân, vật lý lý thuyết, sinh học DNA và khoa học dữ liệu (TDA/TDL).
 
 ---

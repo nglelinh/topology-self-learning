@@ -33,7 +33,7 @@ Trong bài học này, chúng ta sẽ tìm hiểu định nghĩa công thức $$
 ![Euler's polyhedron formula]({{ site.baseurl }}/public/images/diagrams/euler_s_formula.png)  
 *Công thức Euler cho polyhedra - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Euler%27s_formula.svg)*
 
-**Vì sao kiến thức này quan trọng?** Đặc trưng Euler là cây cầu nối giữa hình học tổ hợp (đếm đỉnh, cạnh, mặt) với tô-pô đại số, cho phép phân loại trực tiếp các bề mặt đóng, định hướng được.
+**Vì sao kiến thức này quan trọng?** Đặc trưng Euler là mối liên hệ giữa giữa hình học tổ hợp (đếm đỉnh, cạnh, mặt) với tô-pô đại số, cho phép phân loại trực tiếp các bề mặt đóng, định hướng được.
 
 ---
 

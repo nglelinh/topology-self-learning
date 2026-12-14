@@ -31,7 +31,7 @@ Trong bài học này, chúng ta sẽ tìm hiểu phát biểu chính xác của
 
 ---
 
-## 🗺️ Kiến thức cần nhớ: Ba trụ cột đứng sau Giả thuyết Poincaré
+## 🗺️ Kiến thức cần nhớ: Ba phần chính đứng sau Giả thuyết Poincaré
 
 ### 1. Tô-pô Đa tạp 3 chiều & Nhóm cơ bản $$\pi_1(M)$$
 - **Bản chất:** Điều kiện "mọi vòng lặp đều co rút được về một điểm" có tên toán học chính xác là **đơn liên** ($$\pi_1(M) = \{1\}$$). Trên mặt 2 chiều đóng, chỉ có đúng mặt cầu $$S^2$$ là đơn liên; Poincaré đặt câu hỏi liệu điều đó có còn đúng trên đa tạp 3 chiều đóng hay không.

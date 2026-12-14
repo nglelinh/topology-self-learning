@@ -20,7 +20,7 @@ description: "Bài tùy chọn: tiên đề phân ly và metrization gặp ổn 
 
 Khi mở một biểu đồ UMAP hay t-SNE 2 chiều của hàng chục nghìn bức ảnh hay tế bào đơn lẻ, người dùng thường có cảm giác yên tâm rằng: *"hai chấm tách xa nhau trên hình thì chắc chắn chúng khác nhau trong dữ liệu gốc, còn hai chấm dính sát nhau thì là hàng xóm."* Nhưng trong khoa học dữ liệu giai đoạn 2022–2026, nhiều công trình phê bình sâu sắc đã chỉ ra rằng các phép giảm chiều phổ biến **không thực sự là phép nhúng tô-pô** — chúng có thể bóp méo khoảng cách toàn cục, thậm chí làm mất tính tách biệt của dữ liệu gốc.
 
-Ngược lại, tính chất **Hausdorff** và **mê-tric hóa** của Chương 03 lại đóng vai trò nền móng cho **không gian các biểu đồ bền vững** trong TDA, nơi ta đo khoảng cách giữa hai "hình dạng dữ liệu" một cách chặt chẽ và có định lý ổn định Lipschitz bảo chứng.
+Ngược lại, tính chất **Hausdorff** và **mê-tric hóa** của Chương 03 lại đóng vai trò cơ sở cho **không gian các biểu đồ bền vững** trong TDA, nơi ta đo khoảng cách giữa hai "hình dạng dữ liệu" một cách chặt chẽ và có định lý ổn định Lipschitz bảo chứng.
 
 ![Khoảng cách Hausdorff](https://upload.wikimedia.org/wikipedia/commons/2/21/Hausdorff_distance_sample.svg)
 *Khoảng cách Hausdorff giữa hai tập hợp: phiên bản định lượng gắn với tư duy tách điểm. Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hausdorff_distance_sample.svg)*
@@ -125,7 +125,7 @@ Trong học máy, một ánh xạ chỉ liên tục trên không gian biểu đ�
 
 ## 🔗 Ứng dụng
 
-Khi một biểu đồ trực quan hóa UMAP tách hai nhóm bệnh nhân thành hai cụm riêng biệt, góc nhìn của Chương 03 nhắc ta kiểm tra xem đó là sự tách biệt thực sự trong dữ liệu gốc hay chỉ là hệ quả giả tạo của phân cụm phổ.
+Khi một biểu đồ trực quan hóa UMAP tách hai nhóm bệnh nhân thành hai cụm riêng biệt, cách nhìn của Chương 03 nhắc ta kiểm tra xem đó là sự tách biệt thực sự trong dữ liệu gốc hay chỉ là hệ quả giả tạo của phân cụm phổ.
 
 ## Video tham khảo
 

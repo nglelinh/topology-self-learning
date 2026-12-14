@@ -491,7 +491,7 @@ Kiểu tích $$A \times B$$ trong các ngôn ngữ lập trình đi kèm hai ph�
 17. **Không gian con và không gian tích:**  
     Nếu không gian con là phép "thu hẹp" và không gian tích là phép "nhân", hãy tìm hiểu phép xây dựng đối ngẫu với chúng là không gian thương (*quotient space*).
 
-18. **Góc nhìn lý thuyết phạm trù:**  
+18. **Cách nhìn lý thuyết phạm trù:**  
     Tìm hiểu cách tính chất phổ dụng định nghĩa tích trong lý thuyết phạm trù và đối chiếu với tô-pô tích.
 
 ---

@@ -101,7 +101,7 @@ Với một mạng nơ-ron có tham số $$w \in \mathbb{R}^N$$ và hàm mất m
 $$
 S_c=\{w:L(w)\le c\}.
 $$
-Bài toán **mode connectivity** đặt câu hỏi liệu $$S_c$$ có liên thông đường khi $$c$$ đủ gần mức tối ưu hay không. Các công trình giai đoạn 2025–2026 mở rộng câu hỏi này vượt ra ngoài mô hình phân loại cổ điển: Yao, Zhang và Tian (2026) khảo sát đường nối cực tiểu ở các mô hình sinh và học tương phản; Cheng và Amiri (2026) phân tích bài toán *machine unlearning* qua góc nhìn liên thông đường.
+Bài toán **mode connectivity** đặt câu hỏi liệu $$S_c$$ có liên thông đường khi $$c$$ đủ gần mức tối ưu hay không. Các công trình giai đoạn 2025–2026 mở rộng câu hỏi này vượt ra ngoài mô hình phân loại cổ điển: Yao, Zhang và Tian (2026) khảo sát đường nối cực tiểu ở các mô hình sinh và học tương phản; Cheng và Amiri (2026) phân tích bài toán *machine unlearning* qua cách nhìn liên thông đường.
 
 - Chengzheyi Yao, Yongzhao Zhang, Yongding Tian, *Mode Connectivity Beyond Classifiers: Evidence from Generative and Contrastive Models*, arXiv:2608.30366 (2026).
 - Jiali Cheng, Hadi Amiri, *Understanding Machine Unlearning Through the Lens of Mode Connectivity*, arXiv:2607.23970 (2026).

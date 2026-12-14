@@ -78,7 +78,7 @@ Video dài khoảng 28 giây (phong cách không gian 3D phát sáng + nhạc n�
 Nếu $$X$$ liên thông đường, mọi đường đi $$\gamma$$ nối $$x_0$$ tới $$x_1$$ cho phép dịch chuyển vòng tại $$x_1$$ về $$x_0$$ bằng cách "đi theo $$\gamma$$, chạy vòng, rồi quay về theo $$\bar{\gamma}$$" — sinh ra đẳng cấu $$\pi_1(X, x_0) \cong \pi_1(X, x_1)$$.
 
 #### Bước 2: Dùng phép đồng cấu cảm sinh $$f_*$$ để chứng minh KHÔNG tồn tại ánh xạ co rút
-Nếu $$A \subseteq X$$ có phép co rút $$r: X \to A$$ ($$r \circ i = \operatorname{id}_A$$), thì $$r_* \circ i_* = \operatorname{id}_{\pi_1(A)}$$ ép $$i_*$$ phải đơn ánh và $$r_*$$ phải toàn ánh! Nếu $$\pi_1(X) = 0$$ còn $$\pi_1(A) \neq 0$$, điều đó là **bất khả thi** (chìa khóa của Định lý điểm bất động Brouwer!).
+Nếu $$A \subseteq X$$ có phép co rút $$r: X \to A$$ ($$r \circ i = \operatorname{id}_A$$), thì $$r_* \circ i_* = \operatorname{id}_{\pi_1(A)}$$ ép $$i_*$$ phải đơn ánh và $$r_*$$ phải toàn ánh! Nếu $$\pi_1(X) = 0$$ còn $$\pi_1(A) \neq 0$$, điều đó là **bất khả thi** (cách của Định lý điểm bất động Brouwer!).
 
 #### Bước 3: Khai thác Định lý Tích
 Không gian tích biến thành nhóm tích trực tiếp: $$\pi_1(X \times Y) \cong \pi_1(X) \times \pi_1(Y)$$ — cho ngay $$\pi_1(T^n) \cong \mathbb{Z}^n$$ và $$\pi_1(S^1 \times S^2) \cong \mathbb{Z} \times 0 \cong \mathbb{Z}$$!
@@ -510,7 +510,7 @@ $$\pi_1$$ của không gian cấu hình mô tả các lớp đường đi không
 - **Munkres, Topology:** §52
 - **Massey, Basic Course:** Chapters 2–3
 - **Armstrong, Basic Topology:** Chapter 5
-- **Stillwell, Classical Topology:** Góc nhìn lịch sử
+- **Stillwell, Classical Topology:** Cách nhìn lịch sử
 
 ---
 

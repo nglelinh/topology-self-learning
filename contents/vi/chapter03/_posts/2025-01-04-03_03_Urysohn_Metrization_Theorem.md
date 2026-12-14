@@ -274,7 +274,7 @@ Một cơ sở là **$$\sigma$$-rời rạc** nếu nó là hợp đếm đượ
    *Trình bày đầy đủ về bài toán mê-tric hóa.*
 
 7. **Ryszard Engelking** - *General Topology*, **Chapter 4**  
-   *Góc nhìn chuyên sâu.*
+   *Cách nhìn chuyên sâu.*
 
 ---
 
@@ -357,7 +357,7 @@ Một cơ sở là **$$\sigma$$-rời rạc** nếu nó là hợp đếm đượ
 
 *"Metrization: when topology becomes geometry."* — Topological wisdom
 
-🎯 **Hãy ghi nhớ cấu trúc cốt lõi: $$T_3$$ + đếm được thứ hai $$\Rightarrow$$ $$T_4$$ $$\Rightarrow$$ nhúng vào $$[0, 1]^{\mathbb{N}}$$ $$\Rightarrow$$ mê-tric hóa được.** 🎯
+🎯 **Hãy ghi nhớ cấu trúc chính: $$T_3$$ + đếm được thứ hai $$\Rightarrow$$ $$T_4$$ $$\Rightarrow$$ nhúng vào $$[0, 1]^{\mathbb{N}}$$ $$\Rightarrow$$ mê-tric hóa được.** 🎯
 
 ---
 

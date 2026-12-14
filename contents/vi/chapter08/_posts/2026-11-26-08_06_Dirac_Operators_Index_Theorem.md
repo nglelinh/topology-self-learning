@@ -8,7 +8,7 @@ lecture: 6
 order: 6
 categories: [chapter08]
 tags: [clifford-algebra, spin-geometry, dirac-operator, atiyah-singer, index-theorem]
-description: "Cầu nối Tôpô – Hình học Vi phân – Giải tích: Đại số Clifford, nhóm Spin(n), Toán tử Dirac trên đa tạp và Định lý Chỉ số Atiyah–Singer"
+description: "Liên kết Tôpô – Hình học Vi phân – Giải tích: Đại số Clifford, nhóm Spin(n), Toán tử Dirac trên đa tạp và Định lý Chỉ số Atiyah–Singer"
 ---
 
 **Nơi số nghiệm của một phương trình vi phân bằng đúng một bất biến tôpô toàn cục**
@@ -19,9 +19,9 @@ description: "Cầu nối Tôpô – Hình học Vi phân – Giải tích: Đ�
 
 > **Câu chuyện mở đầu:** Nếu bạn có một phương trình vi phân elliptic trên một mặt cong kín, số nghiệm độc lập tuyến tính của nó có thay đổi khi bạn bóp méo mêtric của mặt cong đó không? Từng chiều $$\dim\ker D^+$$ có thể nhảy, nhưng **hiệu số** $$\operatorname{ind}(D^+) = \dim\ker D^+ - \dim\ker D^-$$ lại hoàn toàn bất biến — và kỳ diệu hơn nữa, nó bằng đúng một tích phân đặc trưng tôpô trên đa tạp! Đó là **Định lý Chỉ số Atiyah–Singer (1963)**, được trình bày mạch lạc từ nền tảng hình học đến hạt nhân nhiệt trong giáo trình [*Geometry of Dirac Operators*](https://people.math.harvard.edu/~dafr/DiracNotes.pdf) của Daniel S. Freed.
 
-![Cầu nối từ Cấu trúc Spin và Toán tử Dirac đến Định lý Chỉ số Atiyah-Singer]({{ site.imgurl }}/chapter_img/chapter08/08_06_dirac_atiyah_singer.png)
+![Chuyển từ Cấu trúc Spin và Toán tử Dirac đến Định lý Chỉ số Atiyah-Singer]({{ site.imgurl }}/chapter_img/chapter08/08_06_dirac_atiyah_singer.png)
 
-## 🗺️ Kiến thức cần nhớ: Ba trụ cột của Hình học Spin và Chỉ số
+## 🗺️ Kiến thức cần nhớ: Ba phần chính của Hình học Spin và Chỉ số
 
 1. **Đại số Clifford $$\operatorname{Cliff}(V)$$ và Phủ kép $$\operatorname{Spin}(n) \to SO(n)$$:**
    Trong đại số Clifford sinh bởi không gian Euclid $$(V, \langle\cdot,\cdot\rangle)$$ với quan hệ $$v \cdot w + w \cdot v = -2\langle v, w\rangle$$, nhóm $$\operatorname{Spin}(n)$$ nằm tự nhiên như một **phủ kép liên thông đơn** ($$n \ge 3$$) của nhóm quay $$SO(n)$$:
@@ -46,7 +46,7 @@ Theo Mục 2.1 của [`DiracNotes.pdf`](https://people.math.harvard.edu/~dafr/Di
    - Khi $$\theta$$ đi từ $0$ đến $$\pi$$, $$g(0) = 1$$ và $$g(\pi) = -1$$ (hai điểm phân biệt trong $$\operatorname{Spin}(2)$$!).
    - Tác động liên hợp $$v \mapsto g(\theta)\, v\, g(\theta)^{-1}$$ lên $$e_1$$ cho phép quay góc **$$2\theta$$** trong mặt phẳng $$\mathbb{R}^2$$! Do đó $$g(\pi) = -1$$ ứng với phép quay $$2\pi$$ (đồng nhất trong $$SO(2)$$), chứng minh $$\operatorname{Spin}(2) \cong S^1 \xrightarrow{z \mapsto z^2} SO(2) \cong S^1$$ là phủ bậc $2$.
 
-## 🏆 Định lý Chỉ số Atiyah–Singer (Góc nhìn Tôpô & Giải tích)
+## 🏆 Định lý Chỉ số Atiyah–Singer (Cách nhìn Tôpô & Giải tích)
 
 Theo Chương 1 & Chương 5 của [`DiracNotes.pdf`](https://people.math.harvard.edu/~dafr/DiracNotes.pdf):
 

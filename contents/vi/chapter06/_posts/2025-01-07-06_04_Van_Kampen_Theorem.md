@@ -128,7 +128,7 @@ $$
 
 trong đó phép hợp nhất thực hiện theo hai đồng cấu cảm sinh bởi các phép nhúng $$i_A: A \cap B \hookrightarrow A$$ và $$i_B: A \cap B \hookrightarrow B$$.
 
-**Góc nhìn lý thuyết phạm trù:**  
+**Cách nhìn lý thuyết phạm trù:**  
 Định lý Seifert–van Kampen khẳng định biểu đồ sau là một **pushout** trong phạm trù các nhóm:
 
 ```
@@ -382,7 +382,7 @@ Tích tự do có hợp nhất và mở rộng HNN là đối tác đại số t
 
 Trong bài học này, chúng ta đã tìm hiểu **Định lý Seifert–van Kampen**: nếu $$X = A \cup B$$ với $$A, B$$ mở và $$A, B, A \cap B$$ liên thông đường, thì $$\pi_1(X) \cong \pi_1(A) *_{\pi_1(A \cap B)} \pi_1(B)$$. Khi $$A \cap B$$ đơn liên, kết quả rút gọn thành tích tự do $$\pi_1(A) * \pi_1(B)$$ (đặc biệt cho tổng chụm $$A \vee B$$). Định lý này cho phép tính hệ thống nhóm cơ bản của hình số $8$, các mặt đóng $$\Sigma_g$$, $$\mathbb{R}P^2$$, chai Klein và các phức CW.
 
-**Hoàn thành Chapter 06.** Chúng ta đã đi qua bốn trụ cột mở đầu của tô-pô đại số: đồng luân, nhóm cơ bản $$\pi_1$$, không gian phủ và định lý Seifert–van Kampen.
+**Hoàn thành Chapter 06.** Chúng ta đã đi qua bốn phần chính mở đầu của tô-pô đại số: đồng luân, nhóm cơ bản $$\pi_1$$, không gian phủ và định lý Seifert–van Kampen.
 
 **Tiếp theo:** Chapter 07 về **Lý thuyết đồng điều (Homology Theory)** — bất biến đại số có khả năng tính toán hệ thống hơn và phát hiện cấu trúc ở mọi chiều.
 

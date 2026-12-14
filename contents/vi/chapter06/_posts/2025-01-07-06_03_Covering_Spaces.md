@@ -214,7 +214,7 @@ Cho ánh xạ phủ $$p: \tilde{X} \to X$$, một phép đồng luân $$F: [0,1]
 Nếu $$\gamma \simeq_p \delta$$ là hai đường đi đồng luân đường từ $$x_0$$ đến $$x_1$$, thì các đường nâng $$\tilde{\gamma}, \tilde{\delta}$$ xuất phát từ cùng một điểm $$\tilde{x}_0 \in p^{-1}(x_0)$$ có **cùng điểm cuối** và đồng luân đường với nhau trong $$\tilde{X}$$.
 </div>
 
-Đây là tính chất then chốt giúp dùng không gian phủ để tính $$\pi_1(S^1) \cong \mathbb{Z}$$.
+Đây là tính chất quan trọng giúp dùng không gian phủ để tính $$\pi_1(S^1) \cong \mathbb{Z}$$.
 
 ---
 

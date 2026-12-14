@@ -20,7 +20,7 @@ Open almost any genomics or AI paper today and you will see a colorful 2D scatte
 
 ## Key ideas: Separation Axioms, Topological Embeddings, and Stable Barcodes
 
-Why do mathematicians bother distinguishing $$T_0$$, $$T_1$$, $$T_2$$ (Hausdorff), and $$T_4$$ (normal) spaces? Three pillars show how this hierarchy bites in modern TDA and representation learning:
+Why do mathematicians bother distinguishing $$T_0$$, $$T_1$$, $$T_2$$ (Hausdorff), and $$T_4$$ (normal) spaces? Three main parts show how this hierarchy bites in modern TDA and representation learning:
 
 1. **The Separation Hierarchy ($$T_0 \subset T_1 \subset T_2 \subset T_4$$):** In a **$$T_0$$** space, distinct points merely have *some* open set containing one without the other (true of finite Alexandroff spaces used inside TDA pipelines). In a **Hausdorff ($$T_2$$)** space, distinct points enjoy *disjoint* open neighborhoods—guaranteeing unique limits and making distance-based reasoning coherent. Every metric space is automatically $$T_2$$ (even $$T_4$$).
 2. **Topological Embeddings vs. Visual Projections:** A map $$f: X \to \mathbb{R}^2$$ is a true **topological embedding** only if it is a homeomorphism onto its image $$f(X)$$. Projecting a 2-sphere $$S^2$$ or a high-dimensional manifold into $$\mathbb{R}^2$$ *cannot* be an embedding without cutting or collapsing points—so 2D UMAP plots routinely distort global distances and invent false separations.
