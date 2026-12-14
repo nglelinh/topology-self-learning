@@ -129,7 +129,7 @@ Thay vì liệt kê từng lộ trình cụ thể, Euler nhận ra ba điểm ch
 
 1. **Hình dạng và kích thước không quan trọng:** Chiều dài cây cầu hay diện tích từng vùng đất không ảnh hưởng đến đáp án; chỉ có quan hệ kết nối giữa các vùng đất mới quyết định.
 2. **Điểm xuất phát của một chu trình khép kín không quan trọng:** Nếu tồn tại một vòng đi khép kín qua tất cả các cầu, ta có thể bắt đầu từ bất kỳ vùng nào trên vòng đó.
-3. **Số mối liên hệ giữa với mỗi vùng đất là yếu tố quan trọng.**
+3. **Số cây cầu nối với mỗi vùng đất là yếu tố quan trọng.**
 
 ### Phân tích theo số lần vào – ra
 
@@ -137,13 +137,13 @@ Giả sử có một lộ trình đi qua mọi cây cầu đúng một lần và
 
 - Mỗi khi đi vào một vùng đất qua một cây cầu, bạn phải rời khỏi vùng đó qua một cây cầu khác chưa từng đi qua.
 - Ngay cả tại vùng xuất phát, lần rời đi đầu tiên cũng ghép cặp với lần quay trở về cuối cùng.
-- Do đó, các mối liên hệ giữa với mỗi vùng đất phải được ghép thành từng cặp (một cầu đi vào, một cầu đi ra), nghĩa là **số mối liên hệ giữa với mỗi vùng đất phải là số chẵn**.
+- Do đó, các cây cầu nối với mỗi vùng đất phải được ghép thành từng cặp (một cầu đi vào, một cầu đi ra), nghĩa là **số cây cầu nối với mỗi vùng đất phải là số chẵn**.
 
-Nếu một vùng đất có số lẻ mối liên hệ giữa tới, đến một lúc nào đó bạn sẽ đi vào vùng đó mà không còn cây cầu chưa đi nào để thoát ra.
+Nếu một vùng đất có số lẻ cây cầu nối tới, đến một lúc nào đó bạn sẽ đi vào vùng đó mà không còn cây cầu chưa đi nào để thoát ra.
 
 **Kiểm tra trực tiếp trên bản đồ Königsberg:**
 
-Đếm số mối liên hệ giữa với từng vùng đất:
+Đếm số cây cầu nối với từng vùng đất:
 - **Vùng A:** 5 cây cầu (cầu 1, 2, 3, 4, 5) → **Số lẻ** ❌
 - **Vùng B:** 3 cây cầu (cầu 1, 2, 6) → **Số lẻ** ❌
 - **Vùng C:** 3 cây cầu (cầu 3, 4, 7) → **Số lẻ** ❌
@@ -175,7 +175,7 @@ Từ bài toán này, khái niệm **đồ thị** (graph) ra đời để mô h
 
 Với bài toán Königsberg:
 - **Đỉnh:** Bốn vùng đất A, B, C, D.
-- **Cạnh:** Bảy mối liên hệ giữa giữa chúng.
+- **Cạnh:** Bảy cây cầu nối giữa chúng.
 
 ![Graph representation of Königsberg bridges]({{ site.baseurl }}/public/images/diagrams/konigsberg_bridges.png)  
 *Biểu diễn đồ thị của bài toán bảy cây cầu - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Konigsberg_bridges.png)*

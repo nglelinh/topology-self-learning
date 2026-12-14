@@ -43,7 +43,7 @@ Nếu ta nối cạnh giữa hai điểm dữ liệu bất kỳ cách nhau $$\le
 
 ### 2. Phân cụm theo mật độ (ToMATo) và tính ổn định trước nhiễu
 
-Liên kết đơn dễ bị "hiệu ứng liên kết" (chỉ vài điểm nhiễu nằm giữa hai cụm cũng nối chúng thành một). Các thuật toán tô-pô hiện đại như **ToMATo** khắc phục bằng cách lọc theo **hàm ước lượng mật độ $$\hat{f}(x)$$** (siêu mức $$\{x : \hat{f}(x) \ge \lambda\}$$) rồi chỉ giữ lại những "đỉnh mật độ" có độ bền (prominence) vượt ngưỡng — vừa giữ cấu trúc tô-pô vừa miễn nhiễm với nhiễu thưa.
+Liên kết đơn dễ bị "hiệu ứng cầu nối" (chỉ vài điểm nhiễu nằm giữa hai cụm cũng nối chúng thành một). Các thuật toán tô-pô hiện đại như **ToMATo** khắc phục bằng cách lọc theo **hàm ước lượng mật độ $$\hat{f}(x)$$** (siêu mức $$\{x : \hat{f}(x) \ge \lambda\}$$) rồi chỉ giữ lại những "đỉnh mật độ" có độ bền (prominence) vượt ngưỡng — vừa giữ cấu trúc tô-pô vừa miễn nhiễm với nhiễu thưa.
 
 ### 3. Giảm chiều (UMAP / t-SNE) theo cách nhìn ánh xạ liên tục và phép đồng phôi
 
