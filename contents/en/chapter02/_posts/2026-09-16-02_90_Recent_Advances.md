@@ -20,7 +20,7 @@ Train the exact same neural network twice from two different random seeds, and y
 
 ## Key ideas: Connectedness, Compactness, and Modern Loss Landscapes
 
-Two basis properties from Chapter 02—**connectedness** and **compactness**—govern how modern AI practitioners cluster data, merge models, and stabilize topological features:
+Two central properties from Chapter 02—**connectedness** and **compactness**—govern how modern AI practitioners cluster data, merge models, and stabilize topological features:
 
 1. **Connectedness & Path-Connectedness:** A space is *connected* if it cannot be split into two disjoint nonempty open sets, and *path-connected* if any two points can be joined by a continuous curve $$\gamma: [0,1] \to X$$. In TDA, $$H_0$$ persistence tracks path-components of data across scales; in deep learning, **mode connectivity** asks whether the low-loss sublevel set $$S_c = \{w \in \mathbb{R}^N : L(w) \le c\}$$ is path-connected.
 2. **Linear Mode Connectivity & Model Merging:** Stronger than arbitrary path-connectedness is *convexity along the chord*: does the straight segment $$\gamma(t) = (1-t)w_0 + tw_1$$ stay inside $$S_c$$? When it does, averaging the weights of two separately fine-tuned LLMs (model merging) preserves accuracy without paying for an ensemble!
