@@ -435,7 +435,7 @@ Cho $$f: X \to Y$$ là một **ánh xạ thương**. Định nghĩa quan hệ t�
 ### Các công trình kinh điển
 
 1. **Henri Poincaré** – *Analysis Situs* (1895)  
-   *Công trình làm cơ sở cho tô-pô học và lý thuyết mặt.*
+   *Công trình mở đường cho tô-pô học và lý thuyết mặt.*
 
 2. **Felix Hausdorff** – *Grundzüge der Mengenlehre* (1914)  
    *Trình bày có hệ thống về tô-pô đại cương.*

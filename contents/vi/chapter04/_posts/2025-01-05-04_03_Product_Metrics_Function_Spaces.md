@@ -570,7 +570,7 @@ $$
 ### Các công trình kinh điển
 
 1. **Stefan Banach** – *"Théorie des opérations linéaires"* (1932)  
-   *Làm cơ sở cho lý thuyết không gian Banach.*
+   *Mở đường cho lý thuyết không gian Banach.*
 
 2. **David Hilbert** – *"Grundzüge einer allgemeinen Theorie der linearen Integralgleichungen"* (1912)  
    *Khởi nguồn lý thuyết không gian Hilbert.*

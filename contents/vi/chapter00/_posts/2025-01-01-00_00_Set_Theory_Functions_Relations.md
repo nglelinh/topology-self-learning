@@ -280,7 +280,7 @@ Như vậy, tồn tại nhiều mức độ vô hạn khác nhau.
    *Bài báo chứng minh $$\mathbb{R}$$ không đếm được — dấu mốc mở đầu lý thuyết tập hợp hiện đại.*
 
 2. **Bertrand Russell** - *"Letter to Frege"* (1902)  
-   *Trình bày nghịch lý Russell, dẫn đến cuộc khủng hoảng cơ sở toán học đầu thế kỷ 20.*
+   *Trình bày nghịch lý Russell, dẫn đến cuộc khủng hoảng nền tảng toán học đầu thế kỷ 20.*
 
 3. **Ernst Zermelo** - *"Untersuchungen über die Grundlagen der Mengenlehre I"* (1908)  
    *Tiên đề hóa lý thuyết tập hợp nhằm tránh các nghịch lý.*
@@ -351,7 +351,7 @@ Như vậy, tồn tại nhiều mức độ vô hạn khác nhau.
    Nghịch lý Russell cho thấy điều gì về cách định nghĩa các khái niệm toán học? Vì sao ta cần hệ tiên đề?
 
 7. **Bối cảnh lịch sử:**  
-   Tìm hiểu về "cuộc khủng hoảng cơ sở" (*foundational crisis*) trong toán học đầu thế kỷ 20. Hệ tiên đề ZF đã giải quyết vấn đề này như thế nào?
+   Tìm hiểu về "cuộc khủng hoảng nền tảng" (*foundational crisis*) trong toán học đầu thế kỷ 20. Hệ tiên đề ZF đã giải quyết vấn đề này như thế nào?
 
 8. **Tổng quan:**  
    Vì sao tô-pô cần lý thuyết tập hợp? Theo bạn, những khái niệm nào trong bài này sẽ xuất hiện thường xuyên nhất ở các bài giảng sau?

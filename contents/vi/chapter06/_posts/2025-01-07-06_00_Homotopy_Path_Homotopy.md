@@ -318,7 +318,7 @@ Chiều ngược lại không đúng trong trường hợp tổng quát (ví d�
 ### Các công trình kinh điển
 
 1. **Henri Poincaré** – *"Analysis Situs"* (1895)  
-   *Làm cơ sở cho tô-pô đại số và khái niệm biến dạng liên tục.*
+   *Mở đường cho tô-pô đại số và khái niệm biến dạng liên tục.*
 
 2. **L.E.J. Brouwer** – *"Über Abbildung von Mannigfaltigkeiten"* (1911)  
    *Chứng minh định lý điểm bất động Brouwer bằng phương pháp tô-pô.*

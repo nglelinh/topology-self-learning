@@ -302,7 +302,7 @@ Trong $$\mathbb{R}$$: $$\partial((0, 1)) = \{0, 1\}$$, $$\partial([0, 1]) = \{0,
    *Định nghĩa tô-pô thông qua toán tử bao đóng.*
 
 3. **Henri Poincaré** - *"Analysis Situs"* (1895)  
-   *Xây dựng cơ sở trực giác cho tô-pô học trước giai đoạn tiên đề hóa.*
+   *Tạo trực giác cho tô-pô học trước giai đoạn tiên đề hóa.*
 
 4. **Pavel Alexandroff** - *"Über stetige Abbildungen kompakter Räume"* (1927)  
    *Đóng góp quan trọng cho lý thuyết tô-pô đại cương.*

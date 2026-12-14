@@ -11,7 +11,7 @@ tags: [geometry, topology, so-sánh, khái-niệm-cơ-bản]
 description: "Hình học đo độ dài và góc; tô-pô giữ những gì còn sau kéo–uốn. Không nhầm mặt đóng với có biên; vuông đặc ≠ đường tròn."
 ---
 
-> **Câu chuyện mở đầu:** Cầm bản đồ tuyến tàu điện ngầm London (Tube Map) trên tay: các ga nằm thẳng tắp trên những đường ngang, dọc, chéo $$45^\circ$$ cách đều nhau — **sai hoàn toàn về khoảng cách và góc địa lý thực tế**, nhưng lại là tấm bản đồ hữu ích nhất thế giới cho hành khách! Bản đồ địa lý là **Hình học** (đo từng mét đường, từng góc cua); bản đồ tàu điện ngầm là **Tô-pô** (chỉ giữ lại thứ tự kết nối và trạm giao nhau). Hiểu rành mạch ranh giới giữa hai lăng kính này giúp bạn chọn công cụ cho mọi bài toán toán học!
+> **Câu chuyện mở đầu:** Cầm bản đồ tuyến tàu điện ngầm London (Tube Map) trên tay: các ga nằm thẳng tắp trên những đường ngang, dọc, chéo $$45^\circ$$ cách đều nhau — **sai hoàn toàn về khoảng cách và góc địa lý thực tế**, nhưng lại là tấm bản đồ hữu ích nhất thế giới cho hành khách! Bản đồ địa lý là **Hình học** (đo từng mét đường, từng góc cua); bản đồ tàu điện ngầm là **Tô-pô** (chỉ giữ lại thứ tự kết nối và trạm giao nhau). Hiểu rành mạch ranh giới giữa hai cách nhìn này giúp bạn chọn công cụ cho mọi bài toán toán học!
 
 **Hình học** đo các đại lượng như độ dài, góc, diện tích và độ cong. **Tô-pô** nghiên cứu những tính chất vẫn được bảo toàn khi ta kéo giãn, nén hay uốn cong liên tục mà không cắt rời hay dán dính. Chẳng hạn, một chiếc ly có quai và một mặt xuyến (torus) khác nhau về mặt hình học nhưng lại đồng phôi về mặt tô-pô (xem [Bài 09.01]({{ site.baseurl }}/contents/vi/chapter09/09_01_Coffee_Donut/) và định nghĩa đồng phôi tại [Bài 01.03]({{ site.baseurl }}/contents/vi/chapter01/01_03_Continuous_Functions_Homeomorphisms/)).
 
@@ -75,7 +75,7 @@ Phân biệt rạch ròi **mặt đóng** (compact + không biên, như $$S^2$$)
 #### Bước 3: Phân biệt Đồng phôi với Tương đương đồng luân
 Hình trụ $$S^1 \times [0,1]$$ và đường tròn $$S^1$$ **không đồng phôi** (khác số chiều: 2D vs. 1D), nhưng **tương đương đồng luân** vì ta có thể co rút bề rộng hình trụ về đúng đường tròn giữa $$S^1$$!
 
-#### Bước 4: Phối hợp cả hai lăng kính trong nghiên cứu hiện đại
+#### Bước 4: Phối hợp cả hai cách nhìn trong nghiên cứu hiện đại
 Các bài toán lớn nhất (Gauss–Bonnet, Atiyah–Singer, Perelman, TDA) đều mạnh nhất khi ta đặt một cấu trúc hình học lên không gian tô-pô, dùng giải tích/độ cong để tính toán, rồi rút ra những bất biến tô-pô bất diệt!
 
 ---

@@ -417,7 +417,7 @@ Trong khi nhóm cơ bản $$\pi_1(S^2) = 0$$ không phát hiện được khoả
 ### Công trình kinh điển
 
 1. **Henri Poincaré** - *"Analysis Situs"* (1895-1904)  
-   *Làm cơ sở cho khái niệm đồng điều*
+   *Mở đường cho khái niệm đồng điều*
 
 2. **Emmy Noether** - *Group theory approach* (1920s)  
    *Xây dựng nền tảng đại số bằng lý thuyết nhóm*

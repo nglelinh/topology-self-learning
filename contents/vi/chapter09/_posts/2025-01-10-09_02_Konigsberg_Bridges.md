@@ -20,7 +20,7 @@ description: "Khám phá bài toán cổ điển về bảy cây cầu ở Köni
 
 Vào thế kỷ 18, tại thành phố Königsberg (nay là Kaliningrad, Nga), sông Pregel chia thành phố thành bốn vùng đất nối với nhau bằng bảy cây cầu. Người dân thành phố thường đặt ra một câu đố: **Có thể đi dạo qua tất cả bảy cây cầu, mỗi cây cầu đúng một lần, rồi quay về điểm xuất phát hay không?**
 
-Nhiều người đã thử tìm lộ trình bằng cách mò mẫm nhưng đều thất bại. Năm 1736, nhà toán học **Leonhard Euler** (1707–1783) chứng minh rằng lộ trình như vậy **không tồn tại**. Quan trọng hơn, cách tiếp cận trừu tượng của Euler đã làm cơ sở cho **lý thuyết đồ thị** (graph theory) và được xem là một trong những khởi điểm sớm nhất của tô-pô hiện đại.
+Nhiều người đã thử tìm lộ trình bằng cách mò mẫm nhưng đều thất bại. Năm 1736, nhà toán học **Leonhard Euler** (1707–1783) chứng minh rằng lộ trình như vậy **không tồn tại**. Quan trọng hơn, cách tiếp cận trừu tượng của Euler đã mở đường cho **lý thuyết đồ thị** (graph theory) và được xem là một trong những khởi điểm sớm nhất của tô-pô hiện đại.
 
 Trong bài học này, chúng ta sẽ phân tích bài toán bảy cây cầu ở Königsberg, tìm hiểu chứng minh của Euler, phân biệt **đường đi Euler** với **chu trình Euler**, và thấy cách bài toán này gắn với tính liên thông trong tô-pô.
 
