@@ -36,7 +36,7 @@ Không gian metric là nền tảng trực tiếp của giải tích thực (gi�
 ## 🗺️ Kiến thức cần nhớ: Không gian Metric là gì và nghiên cứu những gì?
 
 ### 1. Tiên đề hóa Khoảng cách: Từ Euclid đến Mọi Thế giới
-- **Bản chất:** Một **metric** $$d: X \times X \to [0, \infty)$$ chắt lọc đúng 3 tính chất phần chính của khoảng cách: xác định dương ($$d(x,y)=0 \iff x=y$$), đối xứng ($$d(x,y)=d(y,x)$$), và **bất đẳng thức tam giác** ($$d(x,z) \le d(x,y) + d(y,z)$$ — đi vòng không bao giờ ngắn hơn đi thẳng!).
+- **Bản chất:** Một **metric** $$d: X \times X \to [0, \infty)$$ chắt lọc đúng 3 tính chất chính của khoảng cách: xác định dương ($$d(x,y)=0 \iff x=y$$), đối xứng ($$d(x,y)=d(y,x)$$), và **bất đẳng thức tam giác** ($$d(x,z) \le d(x,y) + d(y,z)$$ — đi vòng không bao giờ ngắn hơn đi thẳng!).
 - **Lĩnh vực nghiên cứu:** Không chỉ đo điểm trong $$\mathbb{R}^n$$, metric còn đo khoảng cách giữa hai **chuỗi DNA** (khoảng cách Hamming/Levenshtein), hai **hàm số** ($$L^2, L^\infty$$), hai **xác suất** (Wasserstein) hay hai **hình dạng** (Gromov–Hausdorff).
 
 ### 2. Quả cầu mở & Tô-pô sinh bởi Metric

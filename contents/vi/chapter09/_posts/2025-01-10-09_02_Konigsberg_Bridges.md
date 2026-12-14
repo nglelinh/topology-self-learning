@@ -27,7 +27,7 @@ Trong bài học này, chúng ta sẽ phân tích bài toán bảy cây cầu �
 ![Seven Bridges of Königsberg]({{ site.baseurl }}/public/images/diagrams/7_bridges.png)  
 *Bảy cây cầu ở Königsberg - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:7_bridges.svg)*
 
-**Vì sao bài toán này quan trọng?** Nó minh họa sức mạnh của việc gạt bỏ các chi tiết hình học không cần thiết (độ dài cầu, diện tích bờ sông) để giữ lại duy nhất cấu trúc kết nối — tinh thần phần chính của lý thuyết đồ thị và tô-pô.
+**Vì sao bài toán này quan trọng?** Nó minh họa sức mạnh của việc gạt bỏ các chi tiết hình học không cần thiết (độ dài cầu, diện tích bờ sông) để giữ lại duy nhất cấu trúc kết nối — tinh thần chính của lý thuyết đồ thị và tô-pô.
 
 ---
 

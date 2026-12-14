@@ -12,7 +12,7 @@ tags: [optional, recent-advances, tda, finite-spaces, point-clouds]
 description: "Bài tùy chọn: các tiến bộ 2022–2026 nối nền tảng tập hợp/Euclid với TDA trên dữ liệu hữu hạn. Không thay thế lý thuyết."
 ---
 
-**Bài tùy chọn.** Phần lý thuyết phần chính của Chương 00 không thay đổi; bài này chỉ giới thiệu nơi các khái niệm tập hợp, ánh xạ và không gian Euclid được vận dụng trực tiếp trong khoa học dữ liệu gần đây.
+**Bài tùy chọn.** Phần lý thuyết chính của Chương 00 không thay đổi; bài này chỉ giới thiệu nơi các khái niệm tập hợp, ánh xạ và không gian Euclid được vận dụng trực tiếp trong khoa học dữ liệu gần đây.
 
 ---
 

@@ -167,7 +167,7 @@ $$
 $$
 </div>
 
-**Vai trò của Tiên đề Lựa chọn trong tô-pô:** Nhiều kết quả phần chính của tô-pô phụ thuộc trực tiếp vào AC. **Định lý Tychonoff** khẳng định tích tùy ý các không gian compact là compact — kết quả này thậm chí tương đương với AC trong hệ ZF. Trong đại số tuyến tính, định lý khẳng định mọi không gian vector đều có cơ sở (cơ sở Hamel) cũng cần AC trong trường hợp vô hạn chiều. Trong tô-pô, sự tồn tại của **compact hóa Stone–Čech** cho mọi không gian hoàn toàn chính quy (Tychonoff) cũng dựa trên AC.
+**Vai trò của Tiên đề Lựa chọn trong tô-pô:** Nhiều kết quả chính của tô-pô phụ thuộc trực tiếp vào AC. **Định lý Tychonoff** khẳng định tích tùy ý các không gian compact là compact — kết quả này thậm chí tương đương với AC trong hệ ZF. Trong đại số tuyến tính, định lý khẳng định mọi không gian vector đều có cơ sở (cơ sở Hamel) cũng cần AC trong trường hợp vô hạn chiều. Trong tô-pô, sự tồn tại của **compact hóa Stone–Čech** cho mọi không gian hoàn toàn chính quy (Tychonoff) cũng dựa trên AC.
 
 ---
 

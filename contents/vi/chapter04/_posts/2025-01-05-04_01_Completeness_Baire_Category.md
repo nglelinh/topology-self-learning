@@ -86,7 +86,7 @@ Trong không gian đầy đủ (như $$\mathbb{R}^n$$, $$C[a,b]$$ với chuẩn 
 Trên không gian đầy đủ, bất kỳ dãy tập đóng khác rỗng lồng nhau $$F_1 \supseteq F_2 \supseteq \cdots$$ có đường kính $$\operatorname{diam}(F_n) \to 0$$ đều có giao khác rỗng (Định lý Cantor). Dùng đúng bổ đề này để né lần lượt từng tập đóng không đâu trù mật $$E_1, E_2, \dots$$ ta chứng minh được Định lý Baire!
 
 #### Bước 4: Khám phá thế giới "điển hình" của giải tích hàm
-Định lý Baire là cơ sở của bộ ba phần chính Giải tích Hàm: Nguyên lý bị chặn đều (Banach–Steinhaus), Định lý ánh xạ mở và Định lý đồ thị đóng — những công cụ phần chính của bậc cao học toán và vật lý lý thuyết.
+Định lý Baire là cơ sở của bộ ba phần chính Giải tích Hàm: Nguyên lý bị chặn đều (Banach–Steinhaus), Định lý ánh xạ mở và Định lý đồ thị đóng — những công cụ chính của bậc cao học toán và vật lý lý thuyết.
 
 $$
 \text{Dãy Cauchy}

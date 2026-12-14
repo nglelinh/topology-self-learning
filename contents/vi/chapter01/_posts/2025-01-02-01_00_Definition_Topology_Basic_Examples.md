@@ -444,7 +444,7 @@ Khi phóng to hay thu nhỏ bản đồ GPS, tỷ lệ khoảng cách thay đổ
 
 ## 🎓 Tóm tắt
 
-Trong bài giảng này, ta đã xây dựng định nghĩa phần chính của môn học:
+Trong bài giảng này, ta đã xây dựng định nghĩa chính của môn học:
 
 ✅ **Không gian tô-pô:** Cặp $$(X, \tau)$$ với $$\tau$$ thỏa mãn ba tiên đề (T1), (T2), (T3).  
 ✅ **Ba tiên đề tập mở:** Chứa $$\emptyset, X$$; đóng với hợp tùy ý; đóng với giao hữu hạn.  
