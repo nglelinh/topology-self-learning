@@ -5,7 +5,7 @@ chapter: home
 order: 2
 ---
 
-# Tổng quan 10 chương (64 bài học)
+## Tổng quan 10 chương (64 bài học)
 
 Khóa học gồm Chương 00 đến 09. Mỗi chương có thêm một bài tùy chọn về các tiến bộ gần đây (2022–2026), chủ yếu xoay quanh Phân tích Dữ liệu Tô-pô (TDA) và đồng điều bền vững.
 

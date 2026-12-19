@@ -63,10 +63,10 @@ Khóa học gồm **10 chương (64 bài giảng tiếng Việt và 14 bài ti�
 - **Lý thuyết nút, Vật lý lượng tử tô-pô và Logic toán học:** Mở rộng từ bất biến nút (đa thức Jones nối với lý thuyết trường lượng tử tô-pô và vật chất pha tô-pô đoạt giải Nobel Vật lý 2016) cho tới *Đối ngẫu Stone* nối đại số Boole trong logic mệnh đề với không gian tô-pô compact hoàn toàn rời rạc.
 
 ### Liên thông trực tiếp trong hệ sinh thái khóa học
-- **[Giải tích 1 và 2](https://nglelinh.github.io/calculus-self-learning/):** Mọi định lý lớn của Giải tích như Định lý giá trị trung gian và Định lý cực trị Weierstrass trên đoạn $$[a, b]$$ đều được nhìn thấu bản chất chỉ trong hai dòng tại Chương 02: ảnh liên tục của tập *liên thông* là liên thông, ảnh liên tục của tập *compact* là compact!
-- **[Hình học vi phân](https://nglelinh.github.io/differential-geometry-self-learning/):** Đa tạp khả vi trước hết là một không gian tô-pô Hausdorff có cơ sở đếm được và đồng phôi địa phương với $$\mathbb{R}^n$$; Định lý Gauss–Bonnet và Lý thuyết Morse nối trực tiếp độ cong và điểm dừng vi phân với đặc trưng Euler tô-pô.
-- **[Giải tích phức](https://nglelinh.github.io/complex-analysis-self-learning/):** Tính đơn liên tô-pô là điều kiện chính của Định lý tích phân Cauchy và Định lý ánh xạ Riemann, còn lý thuyết không gian phủ ở Chương 06 giải thích trọn vẹn cấu trúc mặt Riemann của các hàm phức đa trị.
-- **[Toán rời rạc](https://nglelinh.github.io/discrete-mathematics-self-learning/) & [Math Enthusiast](https://nglelinh.github.io/math-enthusiast/):** Kết nối từ đồ thị phẳng và công thức đa diện Euler $$V - E + F = 2$$ tới hành trình thế kỷ chứng minh Giả thuyết Poincaré.
+- **[Giải tích 1 và 2](https://calculus-self-learning.pages.dev/):** Mọi định lý lớn của Giải tích như Định lý giá trị trung gian và Định lý cực trị Weierstrass trên đoạn $$[a, b]$$ đều được nhìn thấu bản chất chỉ trong hai dòng tại Chương 02: ảnh liên tục của tập *liên thông* là liên thông, ảnh liên tục của tập *compact* là compact!
+- **[Hình học vi phân](https://differential-geometry-self-learning.pages.dev/):** Đa tạp khả vi trước hết là một không gian tô-pô Hausdorff có cơ sở đếm được và đồng phôi địa phương với $$\mathbb{R}^n$$; Định lý Gauss–Bonnet và Lý thuyết Morse nối trực tiếp độ cong và điểm dừng vi phân với đặc trưng Euler tô-pô.
+- **[Giải tích phức](https://complex-analysis-self-learning.pages.dev/):** Tính đơn liên tô-pô là điều kiện chính của Định lý tích phân Cauchy và Định lý ánh xạ Riemann, còn lý thuyết không gian phủ ở Chương 06 giải thích trọn vẹn cấu trúc mặt Riemann của các hàm phức đa trị.
+- **[Toán rời rạc](https://discrete-mathematics-for-computer-science-iuh.pages.dev/) & [Math Enthusiast](https://math-enthusiast.pages.dev/):** Kết nối từ đồ thị phẳng và công thức đa diện Euler $$V - E + F = 2$$ tới hành trình thế kỷ chứng minh Giả thuyết Poincaré.
 
 ---
 
