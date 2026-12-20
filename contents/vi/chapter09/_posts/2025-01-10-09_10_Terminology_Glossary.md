@@ -12,11 +12,6 @@ description: "Tổng hợp tất cả các thuật ngữ toán học đã đư�
 
 **Từ điển thuật ngữ toán học — Tổng hợp toàn khóa**
 
----
-
-**Lưu ý hiển thị công thức:** Các công thức trong bảng được viết bằng LaTeX và hiển thị qua MathJax. Nếu công thức chưa hiển thị đúng, hãy kiểm tra cấu hình tải MathJax của trình duyệt hoặc trang web.
-
----
 
 ## 📖 Tổng quan
 
