@@ -76,6 +76,11 @@ exclude:
   - MEZON_LOGIN.md
   - "2026"
   - README.md
+  - COURSE_FINAL_COMPLETE.md
+  - COURSE_STRUCTURE_COMPLETE.md
+  - FINAL_ACHIEVEMENT_SUMMARY.md
+  - PROGRESS_SUMMARY.md
+  - ULTIMATE_COMPLETION.md
 
 include:
   - _routes.json
