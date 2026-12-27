@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 04.90: Tiến bộ gần đây (2022–2026) — Metric giữa các hình dạng"
+title: "Bài 04.90: Tiến bộ gần đây (2022–2026) — Metric giữa các hình dạng"
 lang: vi
 lang-ref: lecture-04-90
 chapter: 4

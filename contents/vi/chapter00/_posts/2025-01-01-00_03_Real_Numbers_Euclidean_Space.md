@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 00.03: Real Numbers and Euclidean Space"
+title: "Bài 00.03: Số thực và Không gian Euclid"
 lang: vi
 lang-ref: lecture-00-03
 chapter: 0
@@ -8,6 +8,7 @@ lecture: 3
 categories: [chapter00]
 tags: [real-numbers, euclidean-space, metric, completeness]
 description: "Số thực, không gian Euclid, metric topology, và các tính chất nền tảng"
+order: 3
 ---
 
 **Số thực và Không gian Euclid**
@@ -187,7 +188,7 @@ $$
 
 **2. Mê-tric Euclid trên $$\mathbb{R}^n$$:**
 $$
-d(\mathbf{x}, \mathbf{y}) = \sqrt{\sum_{i=1}^n (x_i - y_i)²}
+d(\mathbf{x}, \mathbf{y}) = \sqrt{\sum_{i=1}^n (x_i - y_i)^2}
 $$
 
 **3. Mê-tric Manhattan (Taxicab) trên $$\mathbb{R}^2$$:**
@@ -261,7 +262,7 @@ Như vậy, mọi không gian mê-tric đều tự nhiên mang một cấu trúc
 **Định nghĩa:**  
 **Không gian Euclid $$n$$ chiều** là tập $$\mathbb{R}^n = \mathbb{R} \times \mathbb{R} \times \cdots \times \mathbb{R}$$ ($$n$$ lần) trang bị mê-tric Euclid:
 $$
-d(\mathbf{x}, \mathbf{y}) = \sqrt{\sum_{i=1}^n (x_i - y_i)²}
+d(\mathbf{x}, \mathbf{y}) = \sqrt{\sum_{i=1}^n (x_i - y_i)^2}
 $$
 </div>
 
@@ -382,7 +383,7 @@ Không gian mê-tric $$(X, d)$$ được gọi là **đầy đủ** (*complete*)
 ### Vật lý — Thuyết tương đối
 **Không gian Minkowski:** Trong thuyết tương đối hẹp, không-thời gian được mô hình hóa trên $$\mathbb{R}^4$$ với dạng toàn phương không Euclid:
 $$
-ds² = -c²dt² + dx² + dy² + dz²
+ds^2 = -c^2dt^2 + dx^2 + dy^2 + dz^2
 $$
 Dạng này không xác định dương nên không phải là mê-tric theo định nghĩa không gian mê-tric ở trên; cấu trúc tô-pô nền của không-thời gian Minkowski vẫn thường được xét là tô-pô Euclid trên $$\mathbb{R}^4$$.
 
@@ -540,5 +541,5 @@ Trong bài giảng này, ta đã hoàn thiện các nội dung nền tảng:
 
 ---
 
-**Previous:** [Lecture 00.02: Logic and Mathematical Proofs](/contents/vi/topology-chapter00/00_02_Logic_Mathematical_Proofs/)  
-**Next Chapter:** [Chapter 01: Topological Spaces and Continuous Functions](/contents/vi/topology-chapter01/)
+**Bài trước:** [Lecture 00.02: Logic and Mathematical Proofs](/contents/vi/topology-chapter00/00_02_Logic_Mathematical_Proofs/)  
+**Chương tiếp theo:** [Chapter 01: Topological Spaces and Continuous Functions](/contents/vi/topology-chapter01/)

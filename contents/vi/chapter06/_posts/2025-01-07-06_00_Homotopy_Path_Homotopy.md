@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 06.00: Homotopy and Path Homotopy"
+title: "Bài 06.00: Đồng luân và Đồng luân Đường đi"
 lang: vi
 lang-ref: lecture-06-00
 chapter: 6
@@ -8,6 +8,7 @@ lecture: 0
 categories: [chapter06]
 tags: [homotopy, path-homotopy, homotopy-equivalence, contractible]
 description: "Homotopy: continuous deformation, path homotopy, homotopy equivalence, và contractible spaces"
+order: 0
 ---
 
 **Đồng luân và Đồng luân đường**
@@ -482,5 +483,5 @@ Trong bài học này, chúng ta đã giới thiệu các khái niệm mở đ�
 
 ---
 
-**Previous Chapter:** [Chapter 05: Quotient Spaces](/contents/vi/topology-chapter05/)  
-**Next:** [Lecture 06.01: Fundamental Group](/contents/vi/topology-chapter06/06_01_Fundamental_Group/)
+**Chương trước:** [Chapter 05: Quotient Spaces](/contents/vi/topology-chapter05/)  
+**Bài tiếp theo:** [Lecture 06.01: Fundamental Group](/contents/vi/topology-chapter06/06_01_Fundamental_Group/)

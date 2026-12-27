@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 02.90: Tiến bộ gần đây (2022–2026) — Liên thông, compact, và thành phần của dữ liệu"
+title: "Bài 02.90: Tiến bộ gần đây (2022–2026) — Liên thông, compact, và thành phần của dữ liệu"
 lang: vi
 lang-ref: lecture-02-90
 chapter: 2
@@ -35,7 +35,7 @@ Hai tính chất trọng tâm của Chương 02 — **tính liên thông** (khô
 
 Thay vì hỏi dữ liệu có liên thông tại một ngưỡng cố định hay không, $$H_0$$ theo dõi cách các thành phần liên thông hợp nhất dọc theo toàn bộ thang tỷ lệ, liên kết chặt chẽ với cây phân cấp (dendrogram) và phân cụm mật độ.
 
-### 2. Mode Connectivity & Linear Mode Connectivity (LMC)
+### 2. Tính liên thông chế độ (Mode Connectivity & LMC)
 
 #### Video ngắn: Mode Connectivity Trong Cảnh Quan Hàm Mất Mát
 

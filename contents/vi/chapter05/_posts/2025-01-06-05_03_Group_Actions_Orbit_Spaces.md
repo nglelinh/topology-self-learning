@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 05.03: Group Actions and Orbit Spaces"
+title: "Bài 05.03: Tác động Nhóm và Không gian Quỹ đạo"
 lang: vi
 lang-ref: lecture-05-03
 chapter: 5
@@ -8,6 +8,7 @@ lecture: 3
 categories: [chapter05]
 tags: [group-actions, orbit-spaces, quotient-by-group, covering-spaces, symmetry]
 description: "Group actions trên topological spaces, orbit spaces, và applications: covering spaces, symmetry"
+order: 3
 ---
 
 **Tác động nhóm và Không gian quỹ đạo**
@@ -509,5 +510,5 @@ Trong bài học này, chúng ta đã tìm hiểu tác động nhóm và không 
 
 ---
 
-**Previous:** [Lecture 05.02: CW Complexes](/contents/vi/topology-chapter05/05_02_CW_Complexes/)  
-**Next Chapter:** [Chapter 06: Fundamental Group and Covering Spaces](/contents/vi/topology-chapter06/)
+**Bài trước:** [Lecture 05.02: CW Complexes](/contents/vi/topology-chapter05/05_02_CW_Complexes/)  
+**Chương tiếp theo:** [Chapter 06: Fundamental Group and Covering Spaces](/contents/vi/topology-chapter06/)

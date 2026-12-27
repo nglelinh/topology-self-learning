@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 08.06: Đại Số Clifford, Toán Tử Dirac và Định Lý Chỉ Số Atiyah–Singer"
+title: "Bài 08.06: Đại Số Clifford, Toán Tử Dirac và Định Lý Chỉ Số Atiyah–Singer"
 lang: vi
 lang-ref: lecture-08-06
 chapter: 8
@@ -11,13 +11,13 @@ tags: [clifford-algebra, spin-geometry, dirac-operator, atiyah-singer, index-the
 description: "Liên kết Tôpô – Hình học Vi phân – Giải tích: Đại số Clifford, nhóm Spin(n), Toán tử Dirac trên đa tạp và Định lý Chỉ số Atiyah–Singer"
 ---
 
-**Nơi số nghiệm của một phương trình vi phân bằng đúng một bất biến tôpô toàn cục**
+**Nơi số nghiệm của một phương trình vi phân bằng đúng một bất biến tô-pô toàn cục**
 
 ---
 
 ## 📖 Tổng quan
 
-> **Câu chuyện mở đầu:** Nếu bạn có một phương trình vi phân elliptic trên một mặt cong kín, số nghiệm độc lập tuyến tính của nó có thay đổi khi bạn bóp méo mêtric của mặt cong đó không? Từng chiều $$\dim\ker D^+$$ có thể nhảy, nhưng **hiệu số** $$\operatorname{ind}(D^+) = \dim\ker D^+ - \dim\ker D^-$$ lại hoàn toàn bất biến — và kỳ diệu hơn nữa, nó bằng đúng một tích phân đặc trưng tôpô trên đa tạp! Đó là **Định lý Chỉ số Atiyah–Singer (1963)**, được trình bày mạch lạc từ nền tảng hình học đến hạt nhân nhiệt trong giáo trình [*Geometry of Dirac Operators*](https://people.math.harvard.edu/~dafr/DiracNotes.pdf) của Daniel S. Freed.
+> **Câu chuyện mở đầu:** Nếu bạn có một phương trình vi phân elliptic trên một mặt cong kín, số nghiệm độc lập tuyến tính của nó có thay đổi khi bạn bóp méo mêtric của mặt cong đó không? Từng chiều $$\dim\ker D^+$$ có thể nhảy, nhưng **hiệu số** $$\operatorname{ind}(D^+) = \dim\ker D^+ - \dim\ker D^-$$ lại hoàn toàn bất biến — và kỳ diệu hơn nữa, nó bằng đúng một tích phân đặc trưng tô-pô trên đa tạp! Đó là **Định lý Chỉ số Atiyah–Singer (1963)**, được trình bày mạch lạc từ nền tảng hình học đến hạt nhân nhiệt trong giáo trình [*Geometry of Dirac Operators*](https://people.math.harvard.edu/~dafr/DiracNotes.pdf) của Daniel S. Freed.
 
 ![Chuyển từ Cấu trúc Spin và Toán tử Dirac đến Định lý Chỉ số Atiyah-Singer]({{ site.imgurl }}/chapter_img/chapter08/08_06_dirac_atiyah_singer.png)
 
@@ -46,7 +46,7 @@ Theo Mục 2.1 của [`DiracNotes.pdf`](https://people.math.harvard.edu/~dafr/Di
    - Khi $$\theta$$ đi từ $0$ đến $$\pi$$, $$g(0) = 1$$ và $$g(\pi) = -1$$ (hai điểm phân biệt trong $$\operatorname{Spin}(2)$$!).
    - Tác động liên hợp $$v \mapsto g(\theta)\, v\, g(\theta)^{-1}$$ lên $$e_1$$ cho phép quay góc **$$2\theta$$** trong mặt phẳng $$\mathbb{R}^2$$! Do đó $$g(\pi) = -1$$ ứng với phép quay $$2\pi$$ (đồng nhất trong $$SO(2)$$), chứng minh $$\operatorname{Spin}(2) \cong S^1 \xrightarrow{z \mapsto z^2} SO(2) \cong S^1$$ là phủ bậc $2$.
 
-## 🏆 Định lý Chỉ số Atiyah–Singer (Cách nhìn Tôpô & Giải tích)
+## 🏆 Định lý Chỉ số Atiyah–Singer (Cách nhìn Tô-pô & Giải tích)
 
 Theo Chương 1 & Chương 5 của [`DiracNotes.pdf`](https://people.math.harvard.edu/~dafr/DiracNotes.pdf):
 
@@ -54,7 +54,7 @@ Theo Chương 1 & Chương 5 của [`DiracNotes.pdf`](https://people.math.harvar
   $$\operatorname{ind}(D^+) = \dim\ker D^+ - \dim\ker D^- = \int_X \hat{A}(X),$$
   trong đó $$\hat{A}(X)$$ là giống $$\hat{A}$$ xây dựng từ các lớp Pontryagin của bó tiếp tuyến $$TX$$.
 - **Hệ quả hình học nổi tiếng (Định lý Lichnerowicz):** Nếu $$X$$ là đa tạp spin compact có **độ cong vô hướng dương $$R > 0$$**, công thức $$D^2 = \nabla^*\nabla + \frac{R}{4}$$ ép $$\ker D = 0$$, suy ra mọi đa tạp spin có $$\hat{A}(X) \neq 0$$ (như mặt K3) **không thể mang bất kỳ mêtric nào có $$R > 0$$**!
-- **Công thức tổng quát (K-lý thuyết):** Với mọi toán tử elliptic $$P$$ trên đa tạp đóng $$X$$, chỉ số giải tích bằng chỉ số tôpô trong K-lý thuyết:
+- **Công thức tổng quát (K-lý thuyết):** Với mọi toán tử elliptic $$P$$ trên đa tạp đóng $$X$$, chỉ số giải tích bằng chỉ số tô-pô trong K-lý thuyết:
   $$\operatorname{ind}(P) = (-1)^n \langle \operatorname{ch}(\sigma(P)) \smile \operatorname{Td}(TX \otimes \mathbb{C}),\; [TX] \rangle.$$
 
 ## 🧩 Bài tập
@@ -62,4 +62,4 @@ Theo Chương 1 & Chương 5 của [`DiracNotes.pdf`](https://people.math.harvar
 1. **Kiểm tra tác động quay của $$\operatorname{Spin}(2)$$:** Tính tường minh $$(\cos\theta + \sin\theta\,e_1e_2)\, e_1\, (\cos\theta - \sin\theta\,e_1e_2)$$ trong $$\operatorname{Cliff}(\mathbb{R}^2)$$ và chứng minh kết quả bằng $$\cos(2\theta)e_1 + \sin(2\theta)e_2$$.
 2. **Triệt tiêu siêu vết với $$t > 0$$:** Giả sử $$D^+ \psi = \lambda \psi$$ với $$\lambda \neq 0$$. Chứng minh $$D^-(D^+ \psi) = \lambda (D^+ \psi)$$ có cùng giá trị riêng $$\lambda^2$$ của $$D^2$$, nên mọi trạng thái khác $0$ triệt tiêu từng cặp trong $$\operatorname{Tr}_s(e^{-tD^2})$$.
 3. **Điều kiện tồn tại cấu trúc Spin:** Vì sao $$\mathbb{C}P^2$$ không có cấu trúc Spin ($$w_2(\mathbb{C}P^2) \neq 0$$), còn $$\mathbb{C}P^3$$ thì có?
-4. **Liên hệ Gauss–Bonnet:** Khi thay bó spinor bằng bó dạng vi phân $$\Lambda^* T^*X$$ và toán tử $$d + d^*$$, hãy kiểm tra xem $$\operatorname{ind}(d+d^* : \Lambda^{\mathrm{even}} \to \Lambda^{\mathrm{odd}})$$ cho ra bất biến tôpô quen thuộc nào!
+4. **Liên hệ Gauss–Bonnet:** Khi thay bó spinor bằng bó dạng vi phân $$\Lambda^* T^*X$$ và toán tử $$d + d^*$$, hãy kiểm tra xem $$\operatorname{ind}(d+d^* : \Lambda^{\mathrm{even}} \to \Lambda^{\mathrm{odd}})$$ cho ra bất biến tô-pô quen thuộc nào!

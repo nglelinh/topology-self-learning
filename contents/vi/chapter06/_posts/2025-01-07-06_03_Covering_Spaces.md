@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 06.03: Covering Spaces Theory"
+title: "Bài 06.03: Lý thuyết Không gian Phủ"
 lang: vi
 lang-ref: lecture-06-03
 chapter: 6
@@ -8,6 +8,7 @@ lecture: 3
 categories: [chapter06]
 tags: [covering-spaces, universal-cover, deck-transformations, lifting]
 description: "Covering spaces: định nghĩa, lifting properties, universal cover, deck transformations, và classification theorem"
+order: 3
 ---
 
 **Lý thuyết không gian phủ ($$p: \tilde{X} \to X$$)**
@@ -496,5 +497,5 @@ Trong bài học này, chúng ta đã hệ thống hóa lý thuyết **không gi
 
 ---
 
-**Previous:** [Lecture 06.02: Computing π₁](/contents/vi/topology-chapter06/06_02_Computing_Fundamental_Group/)  
-**Next:** [Lecture 06.04: Van Kampen's Theorem](/contents/vi/topology-chapter06/06_04_Van_Kampen_Theorem/)
+**Bài trước:** [Lecture 06.02: Computing π₁](/contents/vi/topology-chapter06/06_02_Computing_Fundamental_Group/)  
+**Bài tiếp theo:** [Lecture 06.04: Van Kampen's Theorem](/contents/vi/topology-chapter06/06_04_Van_Kampen_Theorem/)

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 01.00: Definition of Topology and Basic Examples"
+title: "Bài 01.00: Định nghĩa Tô-pô và các Ví dụ Cơ bản"
 lang: vi
 lang-ref: lecture-01-00
 chapter: 1
@@ -8,6 +8,7 @@ lecture: 0
 categories: [chapter01]
 tags: [topology-definition, examples, trivial-topology, discrete-topology]
 description: "Định nghĩa chính thức của topology, các axioms, và các ví dụ cơ bản"
+order: 0
 ---
 
 **Định nghĩa Tô-pô và các Ví dụ cơ bản**
@@ -345,7 +346,7 @@ Khi phóng to hay thu nhỏ bản đồ GPS, tỷ lệ khoảng cách thay đổ
 ## Video tham khảo
 
 - **xem trước** [Basic Topology 2 &#124; Topological Spaces](https://www.youtube.com/watch?v=Wxa-pMaxd7Q) — The Bright Side of Mathematics, tiếng Anh. Ba tiên đề tập mở và bước từ metric sang không gian tô-pô, đúng định nghĩa của bài.
-- [[TÔPÔ ĐẠI CƯƠNG] Không gian Tô pô: Định nghĩa và ví dụ.](https://www.youtube.com/watch?v=1LiNBmWl-S8) — Nguyễn Thị Yến Nhi THPT Giồng Riềng, tiếng Việt. Cùng định nghĩa và các ví dụ rời rạc, tầm thường, nói bằng tiếng Việt.
+- [[TÔPÔ ĐẠI CƯƠNG] Không gian Tô-pô: Định nghĩa và ví dụ.](https://www.youtube.com/watch?v=1LiNBmWl-S8) — Nguyễn Thị Yến Nhi THPT Giồng Riềng, tiếng Việt. Cùng định nghĩa và các ví dụ rời rạc, tầm thường, nói bằng tiếng Việt.
 - [This open problem taught me what topology is](https://www.youtube.com/watch?v=IQqtsm-bBRU) — 3Blue1Brown, tiếng Anh. Vì sao người ta chịu khó trừu tượng hóa như vậy, trước khi quay lại các ví dụ cực đoan.
 
 ## 🧩 Bài tập
@@ -468,5 +469,5 @@ Trong bài giảng này, ta đã xây dựng định nghĩa chính của môn h�
 
 ---
 
-**Previous Chapter:** [Chapter 00: Foundations](/contents/vi/topology-chapter00/)  
-**Next:** [Lecture 01.01: Basis and Subbasis for a Topology](/contents/vi/topology-chapter01/01_01_Basis_Subbasis/)
+**Chương trước:** [Chapter 00: Foundations](/contents/vi/topology-chapter00/)  
+**Bài tiếp theo:** [Lecture 01.01: Basis and Subbasis for a Topology](/contents/vi/topology-chapter01/01_01_Basis_Subbasis/)

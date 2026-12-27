@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 06.04: Seifert-Van Kampen Theorem"
+title: "Bài 06.04: Định lý Seifert–Van Kampen"
 lang: vi
 lang-ref: lecture-06-04
 chapter: 6
@@ -8,6 +8,7 @@ lecture: 4
 categories: [chapter06]
 tags: [van-kampen, fundamental-group, free-product, amalgamated-product]
 description: "Seifert-Van Kampen Theorem: computing π₁ từ decomposition, free products, amalgamated products"
+order: 4
 ---
 
 **Định lý Seifert–van Kampen**
@@ -35,11 +36,11 @@ Trong bài học này, chúng ta sẽ nhắc lại khái niệm tích tự do v�
 
 ### 1. Tư tưởng "Chia để trị" (Divide and Conquer) trong Tô-pô Đại số
 
-#### Video ngắn: Định Lý Seifert–van Kampen Trên Mặt Cầu S²
+#### Video ngắn: Định Lý Seifert–van Kampen Trên Mặt Cầu S^2
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0604-van-kampen.mp4"></video>
 
-Video dài khoảng 11 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): tách S² thành hai nắp mở U, V đơn liên có giao U ∩ V liên thông để suy ra π₁(S²) = 0.
+Video dài khoảng 11 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): tách S^2 thành hai nắp mở U, V đơn liên có giao U ∩ V liên thông để suy ra π₁(S^2) = 0.
 - **Bản chất:** Phủ $$X = U \cup V$$ bằng hai tập mở liên thông đường sao cho phần giao $$U \cap V$$ **khác rỗng và liên thông đường**. Khi đó mọi vòng lặp phức tạp trong $$X$$ đều có thể cắt nhỏ thành tích các vòng nằm trọn trong $$U$$ hoặc trong $$V$$!
 
 ### 2. Tích tự do ($$G * H$$) & Tích tự do Hợp nhất ($$G *_K H$$)
@@ -392,5 +393,5 @@ Trong bài học này, chúng ta đã tìm hiểu **Định lý Seifert–van Ka
 
 ---
 
-**Previous:** [Lecture 06.03: Covering Spaces](/contents/vi/topology-chapter06/06_03_Covering_Spaces/)  
-**Next Chapter:** [Chapter 07: Homology Theory](/contents/vi/topology-chapter07/)
+**Bài trước:** [Lecture 06.03: Covering Spaces](/contents/vi/topology-chapter06/06_03_Covering_Spaces/)  
+**Chương tiếp theo:** [Chapter 07: Homology Theory](/contents/vi/topology-chapter07/)

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 08.90: Tiến bộ gần đây (2022–2026) — Topological deep learning và Morse tính toán"
+title: "Bài 08.90: Tiến bộ gần đây (2022–2026) — Topological deep learning và Morse tính toán"
 lang: vi
 lang-ref: lecture-08-90
 chapter: 8

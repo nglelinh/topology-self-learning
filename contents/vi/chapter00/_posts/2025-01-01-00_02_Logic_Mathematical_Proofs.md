@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 00.02: Logic and Mathematical Proofs"
+title: "Bài 00.02: Logic và Phương pháp Chứng minh Toán học"
 lang: vi
 lang-ref: lecture-00-02
 chapter: 0
@@ -8,6 +8,7 @@ lecture: 2
 categories: [chapter00]
 tags: [logic, proof-techniques, induction, contradiction]
 description: "Logic toán học, các kỹ thuật chứng minh: trực tiếp, phản chứng, quy nạp"
+order: 2
 ---
 
 **Logic và Chứng minh Toán học**
@@ -236,7 +237,7 @@ Ta chứng minh: nếu $$n$$ lẻ, thì $$n^2$$ lẻ.
 Giả sử $$n$$ lẻ, tức $$n = 2k + 1$$ với $$k \in \mathbb{Z}$$.  
 Khi đó:
 $$
-n² = (2k + 1)² = 4k² + 4k + 1 = 2(2k² + 2k) + 1
+n^2 = (2k + 1)^2 = 4k^2 + 4k + 1 = 2(2k^2 + 2k) + 1
 $$
 
 Vì $$2k^2 + 2k \in \mathbb{Z}$$, nên $$n^2$$ lẻ. ∎
@@ -264,12 +265,12 @@ $$
 
 Bình phương hai vế:
 $$
-2 = \frac{p²}{q²} \implies p² = 2q²
+2 = \frac{p^2}{q^2} \implies p^2 = 2q^2
 $$
 
 Do đó $$p^2$$ chẵn $$\Rightarrow p$$ chẵn (theo ví dụ ở mục B), nên viết được $$p = 2k$$ với $$k \in \mathbb{Z}$$. Thay vào đẳng thức trên:
 $$
-(2k)² = 2q² \implies 4k² = 2q² \implies q² = 2k²
+(2k)^2 = 2q^2 \implies 4k^2 = 2q^2 \implies q^2 = 2k^2
 $$
 
 Do đó $$q^2$$ chẵn $$\Rightarrow q$$ chẵn.
@@ -298,10 +299,6 @@ Vậy $$\sqrt{2}$$ là số vô tỉ. ∎
 $$
 1 + 2 + 3 + \cdots + n = \frac{n(n+1)}{2}
 $$
-</div>
-
-<div class="textbook-proof" markdown="1">
-**Chứng minh:**
 </div>
 
 **Bước cơ sở ($$n = 1$$):**
@@ -457,7 +454,7 @@ Trong bất kỳ hệ hình thức nhất quán nào đủ mạnh để chứa s
 7. **Quy nạp toán học:**  
    Chứng minh rằng với mọi $$n \ge 1$$:
    $$
-   1² + 2² + 3² + \cdots + n² = \frac{n(n+1)(2n+1)}{6}
+   1^2 + 2^2 + 3^2 + \cdots + n^2 = \frac{n(n+1)(2n+1)}{6}
    $$
 
 ### Liên hệ với tô-pô
@@ -546,5 +543,5 @@ Trong bài giảng này, ta đã hệ thống lại các công cụ suy luận c
 
 ---
 
-**Previous:** [Lecture 00.01: Cartesian Products and Zorn's Lemma](/contents/vi/topology-chapter00/00_01_Cartesian_Products_Zorns_Lemma/)  
-**Next:** [Lecture 00.03: Real Numbers and Euclidean Space](/contents/vi/topology-chapter00/00_03_Real_Numbers_Euclidean_Space/)
+**Bài trước:** [Lecture 00.01: Cartesian Products and Zorn's Lemma](/contents/vi/topology-chapter00/00_01_Cartesian_Products_Zorns_Lemma/)  
+**Bài tiếp theo:** [Lecture 00.03: Real Numbers and Euclidean Space](/contents/vi/topology-chapter00/00_03_Real_Numbers_Euclidean_Space/)

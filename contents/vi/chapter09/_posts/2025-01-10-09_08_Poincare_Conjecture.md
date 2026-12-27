@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Bài 09.08: Poincaré Conjecture - Bài Toán Triệu Đô"
+title: "Bài 09.08: Giả thuyết Poincaré — Bài toán Triệu đô"
 lang: vi
 lang-ref: lecture-09-08
 chapter: 9
@@ -8,6 +8,7 @@ lecture: 8
 categories: [chapter09]
 tags: [poincare-conjecture, millennium-problem, topology-3d, toán-học]
 description: "Khám phá Poincaré Conjecture - một trong những bài toán khó nhất và nổi tiếng nhất trong toán học, và cách nó được giải quyết sau hơn 100 năm"
+order: 8
 ---
 
 **Bài toán Thiên niên kỷ và hành trình giải quyết**
@@ -171,9 +172,9 @@ Sau ba năm kiểm định độc lập của nhiều nhóm chuyên gia (như Br
 
 ---
 
-## 🧠 Fundamental Papers & References
+## 🧠 Tài liệu Kinh điển & Tham khảo
 
-### Classic Works
+### Công trình Kinh điển
 
 1. **Henri Poincaré** - *"Cinquième complément à l'Analysis Situs"* (1904)  
    *Bài báo gốc đề xuất Poincaré Conjecture*
@@ -187,7 +188,7 @@ Sau ba năm kiểm định độc lập của nhiều nhóm chuyên gia (như Br
 4. **Grigori Perelman** - *"Finite Extinction Time for the Solutions to the Ricci Flow on Certain Three-Manifolds"* (2003)  
    *Bài báo thứ ba của Perelman*
 
-### Textbooks
+### Giáo trình Tham khảo
 
 - **John Morgan & Gang Tian** - *Ricci Flow and the Poincaré Conjecture* (2007)  
   *Giải thích chi tiết về chứng minh của Perelman*

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 04.00: Metric Spaces - Fundamentals"
+title: "Bài 04.00: Không gian Metric — Nền tảng"
 lang: vi
 lang-ref: lecture-04-00
 chapter: 4
@@ -8,6 +8,7 @@ lecture: 0
 categories: [chapter04]
 tags: [metric-spaces, distance, isometry, completeness, cauchy-sequences]
 description: "Không gian metric: định nghĩa, ví dụ, isometries, và tính chất cơ bản"
+order: 0
 ---
 
 **Không gian metric – Các khái niệm cơ bản**
@@ -606,5 +607,5 @@ Về mặt cấu trúc, mọi không gian metric đều tự động là Hausdor
 
 ---
 
-**Previous Chapter:** [Chapter 03: Separation Axioms](/contents/vi/topology-chapter03/)  
-**Next:** [Lecture 04.01: Completeness and Baire Category](/contents/vi/topology-chapter04/04_01_Completeness_Baire_Category/)
+**Chương trước:** [Chapter 03: Separation Axioms](/contents/vi/topology-chapter03/)  
+**Bài tiếp theo:** [Lecture 04.01: Completeness and Baire Category](/contents/vi/topology-chapter04/04_01_Completeness_Baire_Category/)

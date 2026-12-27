@@ -8,6 +8,7 @@ lecture: 5
 categories: [chapter09]
 tags: [four-color-theorem, bản-đồ, topology, graph-theory]
 description: "Khám phá định lý bốn màu - một trong những định lý nổi tiếng nhất trong toán học, và cách nó liên quan đến topology và graph theory"
+order: 5
 ---
 
 **Định lý tô màu bản đồ và vai trò của đồ thị phẳng**
@@ -224,9 +225,9 @@ Với mọi đồ thị phẳng liên thông, công thức Euler $$V - E + F = 2
 
 ---
 
-## 🧠 Fundamental Papers & References
+## 🧠 Tài liệu Kinh điển & Tham khảo
 
-### Classic Works
+### Công trình Kinh điển
 
 1. **Francis Guthrie** - *Letter to De Morgan* (1852)  
    *Câu hỏi ban đầu về tô màu bản đồ*
@@ -243,7 +244,7 @@ Với mọi đồ thị phẳng liên thông, công thức Euler $$V - E + F = 2
 5. **Neil Robertson, Daniel Sanders, Paul Seymour, Robin Thomas** - *"The Four-Colour Theorem"* (1996)  
    *Chứng minh cải tiến với ít cấu hình hơn*
 
-### Textbooks
+### Giáo trình Tham khảo
 
 - **Reinhard Diestel** - *Graph Theory*, 4th Ed., Ch. 5  
   *Graph coloring và định lý Bốn Màu*

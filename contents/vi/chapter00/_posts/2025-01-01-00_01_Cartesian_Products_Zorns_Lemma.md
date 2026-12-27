@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 00.01: Cartesian Products and Zorn's Lemma"
+title: "Bài 00.01: Tích Đề-các và Bổ đề Zorn"
 lang: vi
 lang-ref: lecture-00-01
 chapter: 0
@@ -8,6 +8,7 @@ lecture: 1
 categories: [chapter00]
 tags: [cartesian-product, axiom-of-choice, zorns-lemma, well-ordering]
 description: "Tích Cartesian, Tiên đề Lựa chọn, Bổ đề Zorn và ứng dụng trong topology"
+order: 1
 ---
 
 **Tích Đề-các và Bổ đề Zorn**
@@ -153,10 +154,6 @@ $$
 $$
 
 **Ví dụ minh họa của Bertrand Russell:** Giả sử bạn có vô hạn đôi giày; ta có thể chọn một chiếc từ mỗi đôi mà không cần Tiên đề Lựa chọn nhờ một quy tắc tường minh: "luôn chọn chiếc bên trái". Nhưng nếu thay bằng vô hạn đôi tất hoàn toàn giống nhau (không phân biệt trái phải), ta không có quy tắc rõ ràng nào để chọn một chiếc từ mỗi đôi. Khi đó, ta cần Tiên đề Lựa chọn để khẳng định rằng một hàm lựa chọn như vậy vẫn tồn tại, dù tiên đề này không chỉ ra cách xây dựng cụ thể hàm đó.
-
-<div class="textbook-theorem" markdown="1">
-**Hệ quả tương đương:**
-</div>
 
 <div class="textbook-theorem" markdown="1">
 **Định lý:**  
@@ -343,7 +340,7 @@ Mọi xích trong một poset đều có thể mở rộng thành một xích c�
    (*Gợi ý:* Kỹ thuật đan xen chữ số của Cantor.)
 
 3. **Hàm lựa chọn:**  
-   Cho họ tập hợp {% raw %}{{1}, {1,2}, {1,2,3}, ...}{% endraw %}.  
+   Cho họ tập hợp $$\{ \{1\}, \{1,2\}, \{1,2,3\}, \dots \}$$.  
    - Viết tường minh một hàm lựa chọn cho họ này.
    - Việc chọn này có cần Tiên đề Lựa chọn không? Vì sao?
 
@@ -430,5 +427,5 @@ Trong bài giảng này, ta đã tìm hiểu các nội dung chính:
 
 ---
 
-**Previous:** [Lecture 00.00: Set Theory, Functions, and Relations](/contents/vi/topology-chapter00/00_00_Set_Theory_Functions_Relations/)  
-**Next:** [Lecture 00.02: Logic and Mathematical Proofs](/contents/vi/topology-chapter00/00_02_Logic_Mathematical_Proofs/)
+**Bài trước:** [Lecture 00.00: Set Theory, Functions, and Relations](/contents/vi/topology-chapter00/00_00_Set_Theory_Functions_Relations/)  
+**Bài tiếp theo:** [Lecture 00.02: Logic and Mathematical Proofs](/contents/vi/topology-chapter00/00_02_Logic_Mathematical_Proofs/)

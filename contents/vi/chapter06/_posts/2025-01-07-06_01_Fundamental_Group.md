@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 06.01: The Fundamental Group"
+title: "Bài 06.01: Nhóm Cơ bản π₁(X, x₀)"
 lang: vi
 lang-ref: lecture-06-01
 chapter: 6
@@ -8,6 +8,7 @@ lecture: 1
 categories: [chapter06]
 tags: [fundamental-group, π1, group-structure, basepoint, path-connected]
 description: "Fundamental group π₁(X,x₀): định nghĩa, group structure, invariance, và ý nghĩa hình học"
+order: 1
 ---
 
 **Nhóm cơ bản $$\pi_1(X, x_0)$$ – Bất biến đại số đầu tiên**
@@ -342,7 +343,7 @@ Trong [*Algebraic Topology*](https://people.math.wisc.edu/~lmaxim/topbookf.pdf) 
 
 ![Khuyên tai Hawaii và Vòng tròn Warsaw trong Wild Topology]({{ site.imgurl }}/chapter_img/chapter06/06_01_wild_topology.png)
 
-- Khác với bó vô hạn đường tròn $$\bigvee_{n=1}^{\infty} S^1$$ (có tôpô yếu của phức CW), $$\mathbb{E}$$ mang **tôpô không gian con** của $$\mathbb{R}^2$$. Mọi lân cận $$U$$ của gốc $$p$$ đều chứa trọn các đường tròn $$C_n$$ với $$n$$ đủ lớn, nên $$\mathbb{E}$$ **không nửa đơn liên địa phương (not semilocally simply connected)**.
+- Khác với bó vô hạn đường tròn $$\bigvee_{n=1}^{\infty} S^1$$ (có tô-pô yếu của phức CW), $$\mathbb{E}$$ mang **tô-pô không gian con** của $$\mathbb{R}^2$$. Mọi lân cận $$U$$ của gốc $$p$$ đều chứa trọn các đường tròn $$C_n$$ với $$n$$ đủ lớn, nên $$\mathbb{E}$$ **không nửa đơn liên địa phương (not semilocally simply connected)**.
 - Hệ quả: $$\mathbb{E}$$ **không có không gian phủ phổ dụng**, và $$\pi_1(\mathbb{E}, p)$$ là một nhóm **không đếm được**, lớn hơn thực sự nhóm tự do $$\ast_{n=1}^\infty \mathbb{Z}$$ (vì ta có thể đi qua vô hạn vòng nhỏ dần trong thời gian hữu hạn $$[0,1]$$!).
 - Tương tự, **Vòng tròn Warsaw (Warsaw Circle)** (đóng kín đồ thị $$\sin(1/x)$$ bằng một cung nối ngoài) là không gian liên thông đường với $$\pi_1 = 0$$, nhưng **không co rút được (non-contractible)** và không đồng luân tương đương với $$S^1$$.
 
@@ -526,5 +527,5 @@ Trong bài học này, chúng ta đã xây dựng **nhóm cơ bản $$\pi_1(X, x
 
 ---
 
-**Previous:** [Lecture 06.00: Homotopy](/contents/vi/topology-chapter06/06_00_Homotopy_Path_Homotopy/)  
-**Next:** [Lecture 06.02: Computing π₁](/contents/vi/topology-chapter06/06_02_Computing_Fundamental_Group/)
+**Bài trước:** [Lecture 06.00: Homotopy](/contents/vi/topology-chapter06/06_00_Homotopy_Path_Homotopy/)  
+**Bài tiếp theo:** [Lecture 06.02: Computing π₁](/contents/vi/topology-chapter06/06_02_Computing_Fundamental_Group/)

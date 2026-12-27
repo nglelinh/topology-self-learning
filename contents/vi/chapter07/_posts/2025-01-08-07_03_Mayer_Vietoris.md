@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 07.03: Mayer-Vietoris Sequence"
+title: "Bài 07.03: Dãy Khớp Mayer–Vietoris"
 lang: vi
 lang-ref: lecture-07-03
 chapter: 7
@@ -8,6 +8,7 @@ lecture: 3
 categories: [chapter07]
 tags: [mayer-vietoris, exact-sequence, homology-computations]
 description: "Mayer-Vietoris Sequence: powerful computational tool via decomposition, long exact sequences, connecting homomorphisms"
+order: 3
 ---
 
 **Phương pháp chia để trị cho đồng điều**
@@ -43,11 +44,11 @@ Trong bài học này, ta sẽ ôn lại khái niệm dãy khớp, phát biểu 
 
 ### 2. Dãy khớp dài Mayer–Vietoris (Phiên bản Đồng điều của Nguyên lý Bù–Trừ)
 
-#### Video ngắn: Dãy Khớp Dài Mayer–Vietoris Tính H₂(S²) ≅ H₁(S¹) ≅ ℤ
+#### Video ngắn: Dãy Khớp Dài Mayer–Vietoris Tính H₂(S^2) ≅ H₁(S¹) ≅ ℤ
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0703-mayer-vietoris.mp4"></video>
 
-Video dài khoảng 10 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): tách S² = U ∪ V giao nhau ở vành xích đạo S¹ để thấy đồng cấu nối ∂ biến lỗ 2D thành chu trình 1D.
+Video dài khoảng 10 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): tách S^2 = U ∪ V giao nhau ở vành xích đạo S¹ để thấy đồng cấu nối ∂ biến lỗ 2D thành chu trình 1D.
 - **Bản chất:** Khi $$X = \operatorname{int}(A) \cup \operatorname{int}(B)$$, ta muốn đếm số lỗ của $$A \cup B$$ bằng cách cộng lỗ của $$A$$ với lỗ của $$B$$ rồi trừ phần bị đếm lặp trong $$A \cap B$$ — cộng thêm hiệu ứng tinh tế: **hai đường mở hở trong $$A$$ và $$B$$ nối chung biên trong $$A \cap B$$ có thể khép lại thành một lỗ MỚI ở bậc cao hơn** (chính là ánh xạ biên nối $$\partial_*: H_n(X) \to H_{n-1}(A \cap B)$$!):
   $$
   \cdots \to H_n(A \cap B) \xrightarrow{\Phi} H_n(A) \oplus H_n(B) \xrightarrow{\Psi} H_n(X) \xrightarrow{\partial_*} H_{n-1}(A \cap B) \to \cdots
@@ -419,5 +420,5 @@ Dãy Mayer–Vietoris là công cụ chủ lực để tính đồng điều b�
 
 ---
 
-**Previous:** [Lecture 07.02: Homology Computations](/contents/vi/topology-chapter07/07_02_Homology_Computations/)  
-**Next:** [Lecture 07.04: Cohomology Introduction](/contents/vi/topology-chapter07/07_04_Cohomology_Introduction/)
+**Bài trước:** [Lecture 07.02: Homology Computations](/contents/vi/topology-chapter07/07_02_Homology_Computations/)  
+**Bài tiếp theo:** [Lecture 07.04: Cohomology Introduction](/contents/vi/topology-chapter07/07_04_Cohomology_Introduction/)

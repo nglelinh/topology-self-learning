@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 07.01: Singular Homology"
+title: "Bài 07.01: Đồng điều Kỳ dị"
 lang: vi
 lang-ref: lecture-07-01
 chapter: 7
@@ -8,6 +8,7 @@ lecture: 1
 categories: [chapter07]
 tags: [singular-homology, singular-simplices, functoriality]
 description: "Singular homology: definition cho arbitrary spaces, functoriality, homotopy invariance - universal homology theory"
+order: 1
 ---
 
 **Đồng điều cho mọi không gian — Tính hàm tử và Bất biến đồng luân**
@@ -501,5 +502,5 @@ $$H_0(S^1) = \mathbb{Z}$$ (liên thông), $$H_1(S^1) = \mathbb{Z}$$ (sinh bởi 
 
 ---
 
-**Previous:** [Lecture 07.00: Simplicial Homology](/contents/vi/topology-chapter07/07_00_Simplicial_Homology/)  
-**Next:** [Lecture 07.02: Homology Computations](/contents/vi/topology-chapter07/07_02_Homology_Computations/)
+**Bài trước:** [Lecture 07.00: Simplicial Homology](/contents/vi/topology-chapter07/07_00_Simplicial_Homology/)  
+**Bài tiếp theo:** [Lecture 07.02: Homology Computations](/contents/vi/topology-chapter07/07_02_Homology_Computations/)

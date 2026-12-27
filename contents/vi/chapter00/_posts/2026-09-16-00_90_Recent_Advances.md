@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 00.90: Tiến bộ gần đây (2022–2026) — Dữ liệu hữu hạn và hình dạng của đám mây điểm"
+title: "Bài 00.90: Tiến bộ gần đây (2022–2026) — Dữ liệu hữu hạn và hình dạng của đám mây điểm"
 lang: vi
 lang-ref: lecture-00-90
 chapter: 0

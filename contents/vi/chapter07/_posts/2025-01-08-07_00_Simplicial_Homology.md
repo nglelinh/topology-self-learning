@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 07.00: Simplicial Homology - Foundations"
+title: "Bài 07.00: Đồng điều Đơn hình — Nền tảng"
 lang: vi
 lang-ref: lecture-07-00
 chapter: 7
@@ -8,6 +8,7 @@ lecture: 0
 categories: [chapter07]
 tags: [simplicial-homology, chain-complex, boundary-operator, betti-numbers]
 description: "Simplicial homology: simplices, chain complexes, boundary operator, và homology groups - second algebraic invariant"
+order: 0
 ---
 
 **$$H_n(X)$$ — Phát hiện các lỗ ở mọi chiều**
@@ -539,5 +540,5 @@ Các điểm cần ghi nhớ: đồng điều phát hiện lỗ ở mọi chiề
 
 ---
 
-**Previous Chapter:** [Chapter 06: Fundamental Group](/contents/vi/topology-chapter06/)  
-**Next:** [Lecture 07.01: Singular Homology](/contents/vi/topology-chapter07/07_01_Singular_Homology/)
+**Chương trước:** [Chapter 06: Fundamental Group](/contents/vi/topology-chapter06/)  
+**Bài tiếp theo:** [Lecture 07.01: Singular Homology](/contents/vi/topology-chapter07/07_01_Singular_Homology/)

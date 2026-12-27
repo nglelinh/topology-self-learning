@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 06.90: Tiến bộ gần đây (2022–2026) — Homotopy của mạng nơ-ron và mode connectivity"
+title: "Bài 06.90: Tiến bộ gần đây (2022–2026) — Homotopy của mạng nơ-ron và mode connectivity"
 lang: vi
 lang-ref: lecture-06-90
 chapter: 6
@@ -44,7 +44,7 @@ Naitzat, Zhitnikov và Lim (2020) — công trình tiếp tục được trích 
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0690-loss-sublevel-pi0.mp4"></video>
 
-Video dài khoảng 14 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): nâng dần mực nước c trên hàm hai đáy L(w) = (w²-1)² để thấy π₀ chuyển từ 2 về 1.
+Video dài khoảng 14 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): nâng dần mực nước c trên hàm hai đáy L(w) = (w^2-1)^2 để thấy π₀ chuyển từ 2 về 1.
 - **Bản chất:** Mọi mạng nơ-ron có bộ tham số $$w \in \mathbb{R}^P$$ và hàm mất mát $$L(w)$$. Hai nghiệm $$w_0, w_1$$ có **liên thông mode** ở ngưỡng $$c$$ khi và chỉ khi chúng nằm trong **cùng một thành phần liên thông đường** của $$S_c$$ — tức $$[w_0] = [w_1]$$ trong $$\pi_0(S_c)$$!
 
 ### 2. Liên thông Mode Tuyến tính (LMC) & Trộn Mô hình (Model Merging)

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 05.90: Tiến bộ gần đây (2022–2026) — Mapper, UMAP, và hình thương của dữ liệu"
+title: "Bài 05.90: Tiến bộ gần đây (2022–2026) — Mapper, UMAP, và hình thương của dữ liệu"
 lang: vi
 lang-ref: lecture-05-90
 chapter: 5

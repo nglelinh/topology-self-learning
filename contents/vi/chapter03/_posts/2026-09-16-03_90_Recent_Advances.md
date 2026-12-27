@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 03.90: Tiến bộ gần đây (2022–2026) — Phân ly, nhúng, và ổn định hình dạng"
+title: "Bài 03.90: Tiến bộ gần đây (2022–2026) — Phân ly, nhúng, và ổn định hình dạng"
 lang: vi
 lang-ref: lecture-03-90
 chapter: 3
@@ -9,7 +9,7 @@ order: 90
 lesson_type: optional
 categories: [chapter03]
 tags: [optional, recent-advances, hausdorff, embedding, stability]
-description: "Bài tùy chọn: tiên đề phân ly và metrization gặp ổn định TDA và phê bình UMAP. Không viết lại lý thuyết."
+description: "Bài tùy chọn: tiên đề tách và metrization gặp ổn định TDA và phê bình UMAP. Không viết lại lý thuyết."
 ---
 
 **Bài tùy chọn.** Các tiên đề tách $$T_0$$–$$T_4$$, Bổ đề Urysohn và định lý mê-tric hóa của Chương 03 vẫn giữ nguyên. Bài này đặt câu hỏi: trong khoa học dữ liệu hiện đại, các dữ liệu và bất biến TDA "tách điểm" theo nghĩa nào?

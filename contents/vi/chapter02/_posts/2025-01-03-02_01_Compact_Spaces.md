@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 02.01: Compact Spaces"
+title: "Bài 02.01: Không gian Compact"
 lang: vi
 lang-ref: lecture-02-01
 chapter: 2
@@ -8,6 +8,7 @@ lecture: 1
 categories: [chapter02]
 tags: [compact-spaces, heine-borel, sequential-compactness, limit-point-compactness]
 description: "Không gian compact, Heine-Borel theorem, và các characterizations"
+order: 1
 ---
 
 **Không gian Compact**
@@ -197,10 +198,6 @@ Vì $$X$$ compact và $$f$$ liên tục nên $$f(X) \subseteq \mathbb{R}$$ compa
 <div class="textbook-theorem" markdown="1">
 **Định lý Heine–Borel:**  
 Trong **$$\mathbb{R}^n$$** với tô-pô Euclid, một tập con $$K \subseteq \mathbb{R}^n$$ là compact khi và chỉ khi $$K$$ **đóng và bị chặn**.
-</div>
-
-<div class="textbook-proof" markdown="1">
-**Phác thảo chứng minh trong $$\mathbb{R}$$:**
 </div>
 
 **Chiều thuận ($$\Rightarrow$$):** Nếu $$K$$ compact, thì vì $$\mathbb{R}$$ Hausdorff nên $$K$$ đóng. Hơn nữa họ $$\{(-n, n)\}_{n \in \mathbb{N}}$$ là phủ mở của $$K$$, nên tồn tại phủ con hữu hạn và do đó $$K \subseteq (-N, N)$$ (bị chặn).
@@ -469,5 +466,5 @@ Hình cầu đơn vị đóng trong không gian đối ngẫu của một không
 
 ---
 
-**Previous:** [Lecture 02.00: Connected Spaces](/contents/vi/topology-chapter02/02_00_Connected_Spaces/)  
-**Next:** [Lecture 02.02: Applications of Compactness](/contents/vi/topology-chapter02/02_02_Applications_Compactness/)
+**Bài trước:** [Lecture 02.00: Connected Spaces](/contents/vi/topology-chapter02/02_00_Connected_Spaces/)  
+**Bài tiếp theo:** [Bài 02.02: Compact Địa phương và Compact hóa](/contents/vi/topology-chapter02/02_02_Local_Compactness_Compactification/)

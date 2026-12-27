@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 04.02: Equivalent Metrics and Uniform Continuity"
+title: "Bài 04.02: Metric Tương đương và Tính Liên tục Đều"
 lang: vi
 lang-ref: lecture-04-02
 chapter: 4
@@ -8,6 +8,7 @@ lecture: 2
 categories: [chapter04]
 tags: [equivalent-metrics, uniform-continuity, lipschitz, contraction]
 description: "Equivalent metrics, uniform continuity, Lipschitz maps, và contraction mappings"
+order: 2
 ---
 
 **Các metric tương đương và Tính liên tục đều**
@@ -40,11 +41,11 @@ Trong bài học này, chúng ta sẽ khảo sát các tiêu chuẩn nhận bi�
 
 ### 2. Liên tục tại điểm vs. Liên tục Đều (Uniform Continuity)
 
-#### Video ngắn: Liên Tục Tại Điểm vs Liên Tục Đều Trên f(x) = x²
+#### Video ngắn: Liên Tục Tại Điểm vs Liên Tục Đều Trên f(x) = x^2
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0402-uniform-continuity.mp4"></video>
 
-Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): trượt hộp (δ, ε) dọc đồ thị f(x) = x² để thấy δ bị bóp nghẹt về 0 khi x lớn dần.
+Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): trượt hộp (δ, ε) dọc đồ thị f(x) = x^2 để thấy δ bị bóp nghẹt về 0 khi x lớn dần.
 - **Bản chất:** Ở tính liên tục thường, bán kính $$\delta$$ phụ thuộc vào cả $$\varepsilon$$ **lẫn vị trí điểm $$x$$** (nơi hàm dốc đứng, $$\delta$$ phải co nhỏ xíu!). Ở **liên tục đều**, chỉ cần **một $$\delta(\varepsilon)$$ duy nhất** dùng chung cho *toàn bộ* không gian $$X$$!
 
 ### 3. Định lý Heine–Cantor & Mở rộng Hàm Liên tục Đều
@@ -441,10 +442,6 @@ Cho $$(X, d)$$ là không gian metric đầy đủ khác rỗng và $$f: X \to X
 
 Hơn nữa, với mọi điểm xuất phát $$x_0 \in X$$, dãy lặp $$x_{n+1} = f(x_n)$$ hội tụ về $$x^*$$.
 
-<div class="textbook-proof" markdown="1">
-**Chứng minh:**
-</div>
-
 **Bước 1 (Xây dựng dãy lặp):** Chọn $$x_0 \in X$$ tùy ý và định nghĩa $$x_{n+1} = f(x_n)$$ với mọi $$n \ge 0$$.
 
 **Bước 2 (Chứng minh $$(x_n)$$ là dãy Cauchy):**  
@@ -635,5 +632,5 @@ Tính liên tục đều kiểm soát sự biến thiên của hàm một cách 
 
 ---
 
-**Previous:** [Lecture 04.01: Completeness and Baire Category](/contents/vi/topology-chapter04/04_01_Completeness_Baire_Category/)  
-**Next:** [Lecture 04.03: Product Metrics and Function Spaces](/contents/vi/topology-chapter04/04_03_Product_Metrics_Function_Spaces/)
+**Bài trước:** [Lecture 04.01: Completeness and Baire Category](/contents/vi/topology-chapter04/04_01_Completeness_Baire_Category/)  
+**Bài tiếp theo:** [Lecture 04.03: Product Metrics and Function Spaces](/contents/vi/topology-chapter04/04_03_Product_Metrics_Function_Spaces/)

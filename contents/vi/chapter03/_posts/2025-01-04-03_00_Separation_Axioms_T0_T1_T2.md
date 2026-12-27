@@ -1,13 +1,14 @@
 ---
 layout: post
-title: "Lecture 03.00: Separation Axioms - T₀, T₁, T₂ (Hausdorff)"
+title: "Bài 03.00: Tiên đề Tách — Không gian T₀, T₁, T₂ (Hausdorff)"
 lang: vi
 lang-ref: lecture-03-00
 chapter: 3
 lecture: 0
 categories: [chapter03]
 tags: [kolmogorov, frechet, hausdorff, separation, T0, T1, T2]
-description: "Các tiên đề phân ly T₀, T₁, T₂: Kolmogorov, Fréchet, và Hausdorff spaces"
+description: "Các tiên đề tách T₀, T₁, T₂: Kolmogorov, Fréchet, và Hausdorff spaces"
+order: 0
 ---
 
 **Các Tiên đề tách — $$T_0$$, $$T_1$$, $$T_2$$ (Hausdorff)**
@@ -126,10 +127,6 @@ $$
 </div>
 
 **Đặc trưng tương đương:** $$X$$ là không gian $$T_1 \iff$$ mọi tập đơn điểm $$\{x\}$$ đều là **tập đóng**.
-
-<div class="textbook-proof" markdown="1">
-**Chứng minh:**
-</div>
 
 - **($$\Rightarrow$$):** Nếu $$X$$ là $$T_1$$, với mỗi $$y \in X \setminus \{x\}$$ tồn tại tập mở $$U_y \ni y$$ sao cho $$x \notin U_y$$. Khi đó $$X \setminus \{x\} = \bigcup_{y \neq x} U_y$$ mở, nên $$\{x\}$$ đóng.
 - **($$\Leftarrow$$):** Nếu mọi tập đơn điểm đều đóng, thì với $$x \neq y$$, hai tập $$U = X \setminus \{y\}$$ và $$V = X \setminus \{x\}$$ là các tập mở thỏa $$x \in U, y \notin U$$ và $$y \in V, x \notin V$$.
@@ -284,7 +281,7 @@ $$X$$ là không gian Hausdorff $$\iff$$ đường chéo $$\Delta = \{(x, x) : x
 
 ## Video tham khảo
 
-- **xem trước** [[Tôpô đại cương] Bài 15. Không gian Hausdorff và Tiên đề tách T2: Định nghĩa và ví dụ](https://www.youtube.com/watch?v=Cddm3s5qzRo) — Nguyễn Thị Yến Nhi THPT Giồng Riềng, tiếng Việt. Hausdorff và tiên đề tách T2 bằng tiếng Việt, đích của thang T0–T1–T2 trong bài.
+- **xem trước** [[Tô-pô đại cương] Bài 15. Không gian Hausdorff và Tiên đề tách T2: Định nghĩa và ví dụ](https://www.youtube.com/watch?v=Cddm3s5qzRo) — Nguyễn Thị Yến Nhi THPT Giồng Riềng, tiếng Việt. Hausdorff và tiên đề tách T2 bằng tiếng Việt, đích của thang T0–T1–T2 trong bài.
 - [Basic Topology 6 &#124; Hausdorff Spaces](https://www.youtube.com/watch?v=wHIu3Js30Uk) — The Bright Side of Mathematics, tiếng Anh. Hai điểm tách được bằng hai tập mở, định nghĩa Hausdorff trong Basic Topology.
 - [Intuitive Topology 7: Hausdorff](https://www.youtube.com/watch?v=-wbRSq7ExdM) — Hausdorff, tiếng Anh. Cùng tính chất, vẽ chậm, để thấy T2 mạnh hơn T1 ở chỗ nào.
 
@@ -373,5 +370,5 @@ $$X$$ là không gian Hausdorff $$\iff$$ đường chéo $$\Delta = \{(x, x) : x
 
 ---
 
-**Previous Chapter:** [Chapter 02: Connectedness and Compactness](/contents/vi/topology-chapter02/)  
-**Next:** [Lecture 03.01: Regular and Normal Spaces](/contents/vi/topology-chapter03/03_01_Regular_Normal_Spaces/)
+**Chương trước:** [Chapter 02: Connectedness and Compactness](/contents/vi/topology-chapter02/)  
+**Bài tiếp theo:** [Lecture 03.01: Regular and Normal Spaces](/contents/vi/topology-chapter03/03_01_Regular_Normal_Spaces_Urysohn/)

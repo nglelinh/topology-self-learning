@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 01.01: Basis and Subbasis for a Topology"
+title: "Bài 01.01: Cơ sở và Tiền cơ sở của một Tô-pô"
 lang: vi
 lang-ref: lecture-01-01
 chapter: 1
@@ -8,6 +8,7 @@ lecture: 1
 categories: [chapter01]
 tags: [basis, subbasis, generated-topology, standard-basis]
 description: "Basis và subbasis cho topology, cách sinh topology từ họ tập hợp đơn giản"
+order: 1
 ---
 
 **Cơ sở và Tiền cơ sở của một Tô-pô**
@@ -132,10 +133,6 @@ Về trực giác, (B2) bảo đảm rằng quanh mỗi điểm nằm trong ph�
 
 ![Basis intersection property]({{ site.baseurl }}/public/images/diagrams/basis_for_a_topology_illustration.png)  
 *Tính chất giao của cơ sở - Nguồn minh họa khái niệm*
-
-<div class="textbook-proof" markdown="1">
-**Phác thảo chứng minh:**
-</div>
 
 **Chiều thuận ($$\Rightarrow$$):** Nếu $$\mathcal{B}$$ là cơ sở cho $$\tau$$, thì vì $$X \in \tau$$ nên $$X$$ là hợp các phần tử của $$\mathcal{B}$$ (suy ra B1); hơn nữa với mọi $$B_1, B_2 \in \mathcal{B}$$, ta có $$B_1 \cap B_2 \in \tau$$, nên $$B_1 \cap B_2$$ là hợp của các phần tử thuộc $$\mathcal{B}$$ (suy ra B2).
 
@@ -329,8 +326,8 @@ Trong cơ học cổ điển, các vùng nhỏ trong không gian vị trí–đ�
 
 ## Video tham khảo
 
-- **xem trước** [[TÔPÔ ĐẠI CƯƠNG] Bài 2. Cơ sở của một tô pô (phần 1)](https://www.youtube.com/watch?v=j4qUKcuf-uA) — Nguyễn Thị Yến Nhi THPT Giồng Riềng, tiếng Việt. Cơ sở của một tô-pô, phần 1, sát định nghĩa bài đang xây.
-- [[TÔ PÔ ĐẠI CƯƠNG] Bài 2. Cơ sở của một tô pô (phần 2)](https://www.youtube.com/watch?v=y_Eqq1QKyXM) — Nguyễn Thị Yến Nhi THPT Giồng Riềng, tiếng Việt. Phần 2 của cùng bài giảng, dùng khi cơ sở đã có và ta sinh ra tô-pô.
+- **xem trước** [[TÔPÔ ĐẠI CƯƠNG] Bài 2. Cơ sở của một tô-pô (phần 1)](https://www.youtube.com/watch?v=j4qUKcuf-uA) — Nguyễn Thị Yến Nhi THPT Giồng Riềng, tiếng Việt. Cơ sở của một tô-pô, phần 1, sát định nghĩa bài đang xây.
+- [[TÔ PÔ ĐẠI CƯƠNG] Bài 2. Cơ sở của một tô-pô (phần 2)](https://www.youtube.com/watch?v=y_Eqq1QKyXM) — Nguyễn Thị Yến Nhi THPT Giồng Riềng, tiếng Việt. Phần 2 của cùng bài giảng, dùng khi cơ sở đã có và ta sinh ra tô-pô.
 - [Topology Lecture 08: Basis for a Topology](https://www.youtube.com/watch?v=dUfNktEkwPo) — Marius Furter, tiếng Anh. Một lối tiếng Anh chậm, có ví dụ, cho hai điều kiện của cơ sở.
 
 ## 🧩 Bài tập
@@ -339,12 +336,12 @@ Trong cơ học cổ điển, các vùng nhỏ trong không gian vị trí–đ�
 
 1. **Kiểm tra tiêu chuẩn cơ sở:**  
    Cho $$X = \{a, b, c, d\}$$. Các họ sau có phải là cơ sở cho một tô-pô trên $$X$$ không?
-   - a) $$\mathcal{B} =$$ {% raw %}{{a}, {b}, {c,d}, X}{% endraw %}
-   - b) $$\mathcal{B} =$$ {% raw %}{{a,b}, {b,c}, {c,d}}{% endraw %}
-   - c) $$\mathcal{B} =$$ {% raw %}{{a}, {a,b}, {a,b,c}, X}{% endraw %}
+   - a) $$\mathcal{B} = \{ \{a\}, \{b\}, \{c,d\}, X \}$$
+   - b) $$\mathcal{B} = \{ \{a,b\}, \{b,c\}, \{c,d\} \}$$
+   - c) $$\mathcal{B} = \{ \{a\}, \{a,b\}, \{a,b,c\}, X \}$$
 
 2. **Sinh tô-pô từ cơ sở:**  
-   Với $$X = \{1, 2, 3\}$$ và $$\mathcal{B} =$$ {% raw %}{{1}, {2,3}}{% endraw %}, hãy liệt kê tất cả các tập mở trong tô-pô sinh bởi $$\mathcal{B}$$.
+   Với $$X = \{1, 2, 3\}$$ và $$\mathcal{B} = \{ \{1\}, \{2,3\} \}$$, hãy liệt kê tất cả các tập mở trong tô-pô sinh bởi $$\mathcal{B}$$.
 
 3. **Cơ sở chuẩn trên $$\mathbb{R}$$:**  
    Chứng minh họ $$\mathcal{B} = \{(a, b) : a, b \in \mathbb{R}, a < b\}$$ thỏa mãn tiêu chuẩn cơ sở (B1) và (B2).
@@ -392,7 +389,7 @@ Trong cơ học cổ điển, các vùng nhỏ trong không gian vị trí–đ�
     - c) So sánh với cơ sở chuẩn của $$\mathbb{R}$$.
 
 11. **Tiền cơ sở trên tập hữu hạn:**  
-    Cho $$X = \{a, b, c\}$$ và $$\mathcal{S} =$$ {% raw %}{{a,b}, {b,c}}{% endraw %}.
+    Cho $$X = \{a, b, c\}$$ và $$\mathcal{S} = \{ \{a,b\}, \{b,c\} \}$$.
     - a) Tìm cơ sở sinh từ $$\mathcal{S}$$.
     - b) Liệt kê tất cả các tập mở trong tô-pô sinh ra.
     - c) Nhận xét về tính chất tách của tô-pô này.
@@ -469,5 +466,5 @@ Trong bài giảng này, ta đã học các công cụ giúp làm việc với t
 
 ---
 
-**Previous:** [Lecture 01.00: Definition of Topology](/contents/vi/topology-chapter01/01_00_Definition_Topology_Basic_Examples/)  
-**Next:** [Lecture 01.02: Closed Sets, Closure, and Interior](/contents/vi/topology-chapter01/01_02_Closed_Sets_Closure_Interior/)
+**Bài trước:** [Lecture 01.00: Definition of Topology](/contents/vi/topology-chapter01/01_00_Definition_Topology_Basic_Examples/)  
+**Bài tiếp theo:** [Lecture 01.02: Closed Sets, Closure, and Interior](/contents/vi/topology-chapter01/01_02_Closed_Sets_Closure_Interior/)
