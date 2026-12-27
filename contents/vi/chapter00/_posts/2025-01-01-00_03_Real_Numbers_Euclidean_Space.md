@@ -79,7 +79,7 @@ Ta đã quen thuộc với các tập số cơ bản:
 
 Tuy nhiên, $$\mathbb{Q}$$ vẫn chưa đủ vì những số như $$\sqrt{2}$$ không thuộc $$\mathbb{Q}$$. Nói một cách chính xác hơn, trục số hữu tỉ $$\mathbb{Q}$$ tồn tại các "lỗ hổng" (*gaps*). Chẳng hạn, xét tập $$A = \{x \in \mathbb{Q} : x^2 < 2\}$$: với mọi $$x \in A$$, luôn tìm được $$y \in \mathbb{Q}$$ sao cho $$x < y$$ và $$y^2 < 2$$, do đó $$A$$ không có cận trên nhỏ nhất (*supremum*) trong $$\mathbb{Q}$$. Để lấp đầy các lỗ hổng này, ta cần một hệ số đầy đủ hơn là tập số thực **$$\mathbb{R}$$**.
 
-![Number line with gaps](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Real_number_line.svg/500px-Real_number_line.svg.png)  
+![Number line with gaps]({{ site.baseurl }}/public/images/diagrams/svg/00_03_dedekind_cut_sqrt2.svg)  
 *Trục số thực - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Real_number_line.svg)*
 
 ---
@@ -207,7 +207,7 @@ $$
 d(x, y) = \begin{cases} 0 & \text{if } x = y \\ 1 & \text{if } x \neq y \end{cases}
 $$
 
-![Different metrics on R2]({{ site.baseurl }}/public/images/diagrams/manhattan_distance.png)  
+![Different metrics on R2]({{ site.baseurl }}/public/images/diagrams/svg/00_03_unit_balls_r2.svg)  
 *So sánh khoảng cách Euclid và khoảng cách Manhattan - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Manhattan_distance.svg)*
 
 ---

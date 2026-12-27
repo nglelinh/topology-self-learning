@@ -207,7 +207,7 @@ $$
 \left(\forall \text{ chain } C \subseteq A: \exists u \in A: \forall c \in C: c \leq u\right) \implies \exists m \in A: m \text{ is maximal}
 $$
 
-![Zorn's Lemma visualization]({{ site.baseurl }}/public/images/diagrams/hasse_diagram_of_powerset_of_3.png)  
+![Zorn's Lemma visualization]({{ site.baseurl }}/public/images/diagrams/svg/00_01_zorn_poset_chain.svg)  
 *Biểu đồ Hasse minh họa phần tử cực đại - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hasse_diagram_of_powerset_of_3.svg)*
 
 **Trực giác:** Nếu dọc theo mọi con đường đi lên (xích) trong $$A$$ ta luôn tìm được một điểm chặn ở phía trên trong $$A$$, thì phải tồn tại ít nhất một "đỉnh" mà từ đó không thể đi cao hơn nữa.

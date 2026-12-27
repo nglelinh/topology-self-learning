@@ -88,7 +88,7 @@ Video dài khoảng 16 giây (phong cách không gian 3D phát sáng + sóng tha
 
 Tô-pô học thường được ví là "hình học tấm cao su" (*rubber sheet geometry*). Nếu hình dung các vật thể làm bằng cao su đàn hồi, ta được phép kéo giãn, uốn cong hoặc vặn xoắn, nhưng **không được** xé rách, cắt đứt hay dán các điểm tách rời lại với nhau. Hai hình biến đổi được cho nhau qua những phép biến dạng liên tục hai chiều như vậy được gọi là **đồng phôi** (*homeomorphic*).
 
-![Mug to Torus](https://upload.wikimedia.org/wikipedia/commons/2/26/Mug_and_Torus_morph.gif)  
+![Mug to Torus]({{ site.baseurl }}/public/images/diagrams/svg/01_03_mug_to_torus_morph.svg)  
 *Chiếc cốc có quai đồng phôi với hình xuyến (torus) - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mug_and_Torus_morph.gif)*
 
 Một số ví dụ kinh điển:
@@ -198,6 +198,8 @@ là ánh xạ liên tục. Bổ đề này cho phép ghép các ánh xạ liên 
 </div>
 
 <div class="textbook-proof" markdown="1">
+![Bổ đề Dán]({{ site.baseurl }}/public/images/diagrams/svg/01_03_pasting_lemma.svg)
+
 **Chứng minh Bổ đề dán:** Lấy bất kỳ tập đóng $$F \subseteq Y$$. Ta có $$h^{-1}(F) = (h^{-1}(F) \cap A) \cup (h^{-1}(F) \cap B) = f^{-1}(F) \cup g^{-1}(F)$$. Do $$f, g$$ liên tục nên $$f^{-1}(F)$$ đóng trong $$A$$ và $$g^{-1}(F)$$ đóng trong $$B$$. Vì $$A, B$$ đóng trong $$X$$ nên $$f^{-1}(F)$$ và $$g^{-1}(F)$$ đều đóng trong $$X$$, kéo theo hợp $$h^{-1}(F)$$ đóng trong $$X$$. Vậy $$h$$ liên tục. ∎
 </div>
 

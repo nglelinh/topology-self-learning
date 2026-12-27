@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 275" width="700" height="275" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <pattern id="dotgrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1.1" fill="#E2E8F0"/>
+    </pattern>
+    <pattern id="h-blue" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#DBEAFE" fill-opacity="0.55"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#2563EB" stroke-opacity="0.28" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="h-teal" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="8" height="8" fill="#CCFBF1" fill-opacity="0.55"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#0D9488" stroke-opacity="0.28" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="h-amber" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#FEF3C7" fill-opacity="0.6"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#D97706" stroke-opacity="0.3" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="h-rose" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="8" height="8" fill="#FFE4E6" fill-opacity="0.55"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#E11D48" stroke-opacity="0.3" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="h-violet" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#EDE9FE" fill-opacity="0.55"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#7C3AED" stroke-opacity="0.28" stroke-width="1.5"/>
+    </pattern>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#1E293B"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arr-rose" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#E11D48"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0D9488"/>
+    </marker>
+  </defs>
+  <rect width="700" height="275" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="6" y="6" width="688" height="263" rx="8" fill="url(#dotgrid)"/>
+  <text x="350.0" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1E293B">Phân tích Dữ liệu Tô-pô (TDA): Từ Đám mây điểm đến Barcode</text>
+  
+  <ellipse cx="190" cy="165" rx="115" ry="68" fill="none" stroke="#E2E8F0" stroke-width="1.5" stroke-dasharray="4,3"/>
+<ellipse cx="190" cy="165" rx="42" ry="20" fill="none" stroke="#E2E8F0" stroke-width="1.5" stroke-dasharray="4,3"/>
+<circle cx="258.2" cy="165.0" r="2.8" fill="#2563EB"/>
+<circle cx="286.8" cy="165.0" r="2.8" fill="#2563EB"/>
+<circle cx="300.0" cy="165.0" r="2.8" fill="#2563EB"/>
+<circle cx="257.2" cy="171.7" r="2.8" fill="#2563EB"/>
+<circle cx="285.3" cy="174.5" r="2.8" fill="#2563EB"/>
+<circle cx="298.3" cy="175.8" r="2.8" fill="#2563EB"/>
+<circle cx="254.1" cy="178.1" r="2.8" fill="#2563EB"/>
+<circle cx="281.0" cy="183.7" r="2.8" fill="#2563EB"/>
+<circle cx="293.4" cy="186.2" r="2.8" fill="#2563EB"/>
+<circle cx="249.1" cy="184.2" r="2.8" fill="#2563EB"/>
+<circle cx="273.8" cy="192.3" r="2.8" fill="#2563EB"/>
+<circle cx="285.3" cy="196.0" r="2.8" fill="#2563EB"/>
+<circle cx="242.2" cy="189.7" r="2.8" fill="#2563EB"/>
+<circle cx="264.2" cy="200.1" r="2.8" fill="#2563EB"/>
+<circle cx="274.3" cy="204.9" r="2.8" fill="#2563EB"/>
+<circle cx="233.8" cy="194.4" r="2.8" fill="#2563EB"/>
+<circle cx="252.2" cy="206.8" r="2.8" fill="#2563EB"/>
+<circle cx="260.7" cy="212.5" r="2.8" fill="#2563EB"/>
+<circle cx="224.1" cy="198.3" r="2.8" fill="#2563EB"/>
+<circle cx="238.4" cy="212.3" r="2.8" fill="#2563EB"/>
+<circle cx="245.0" cy="218.7" r="2.8" fill="#2563EB"/>
+<circle cx="213.3" cy="201.1" r="2.8" fill="#2563EB"/>
+<circle cx="223.1" cy="216.3" r="2.8" fill="#2563EB"/>
+<circle cx="227.6" cy="223.3" r="2.8" fill="#2563EB"/>
+<circle cx="201.8" cy="202.9" r="2.8" fill="#2563EB"/>
+<circle cx="206.8" cy="218.7" r="2.8" fill="#2563EB"/>
+<circle cx="209.1" cy="226.1" r="2.8" fill="#2563EB"/>
+<circle cx="190.0" cy="203.4" r="2.8" fill="#2563EB"/>
+<circle cx="190.0" cy="219.6" r="2.8" fill="#2563EB"/>
+<circle cx="190.0" cy="227.0" r="2.8" fill="#2563EB"/>
+<circle cx="178.2" cy="202.9" r="2.8" fill="#2563EB"/>
+<circle cx="173.2" cy="218.7" r="2.8" fill="#2563EB"/>
+<circle cx="170.9" cy="226.1" r="2.8" fill="#2563EB"/>
+<circle cx="166.7" cy="201.1" r="2.8" fill="#2563EB"/>
+<circle cx="156.9" cy="216.3" r="2.8" fill="#2563EB"/>
+<circle cx="152.4" cy="223.3" r="2.8" fill="#2563EB"/>
+<circle cx="155.9" cy="198.3" r="2.8" fill="#2563EB"/>
+<circle cx="141.6" cy="212.3" r="2.8" fill="#2563EB"/>
+<circle cx="135.0" cy="218.7" r="2.8" fill="#2563EB"/>
+<circle cx="146.2" cy="194.4" r="2.8" fill="#2563EB"/>
+<circle cx="127.8" cy="206.8" r="2.8" fill="#2563EB"/>
+<circle cx="119.3" cy="212.5" r="2.8" fill="#2563EB"/>
+<circle cx="137.8" cy="189.7" r="2.8" fill="#2563EB"/>
+<circle cx="115.8" cy="200.1" r="2.8" fill="#2563EB"/>
+<circle cx="105.7" cy="204.9" r="2.8" fill="#2563EB"/>
+<circle cx="130.9" cy="184.2" r="2.8" fill="#2563EB"/>
+<circle cx="106.2" cy="192.3" r="2.8" fill="#2563EB"/>
+<circle cx="94.7" cy="196.0" r="2.8" fill="#2563EB"/>
+<circle cx="125.9" cy="178.1" r="2.8" fill="#2563EB"/>
+<circle cx="99.0" cy="183.7" r="2.8" fill="#2563EB"/>
+<circle cx="86.6" cy="186.2" r="2.8" fill="#2563EB"/>
+<circle cx="122.8" cy="171.7" r="2.8" fill="#2563EB"/>
+<circle cx="94.7" cy="174.5" r="2.8" fill="#2563EB"/>
+<circle cx="81.7" cy="175.8" r="2.8" fill="#2563EB"/>
+<circle cx="121.8" cy="165.0" r="2.8" fill="#2563EB"/>
+<circle cx="93.2" cy="165.0" r="2.8" fill="#2563EB"/>
+<circle cx="80.0" cy="165.0" r="2.8" fill="#2563EB"/>
+<circle cx="122.8" cy="158.3" r="2.8" fill="#2563EB"/>
+<circle cx="94.7" cy="155.5" r="2.8" fill="#2563EB"/>
+<circle cx="81.7" cy="154.2" r="2.8" fill="#2563EB"/>
+<circle cx="125.9" cy="151.9" r="2.8" fill="#2563EB"/>
+<circle cx="99.0" cy="146.3" r="2.8" fill="#2563EB"/>
+<circle cx="86.6" cy="143.8" r="2.8" fill="#2563EB"/>
+<circle cx="130.9" cy="145.8" r="2.8" fill="#2563EB"/>
+<circle cx="106.2" cy="137.7" r="2.8" fill="#2563EB"/>
+<circle cx="94.7" cy="134.0" r="2.8" fill="#2563EB"/>
+<circle cx="137.8" cy="140.3" r="2.8" fill="#2563EB"/>
+<circle cx="115.8" cy="129.9" r="2.8" fill="#2563EB"/>
+<circle cx="105.7" cy="125.1" r="2.8" fill="#2563EB"/>
+<circle cx="146.2" cy="135.6" r="2.8" fill="#2563EB"/>
+<circle cx="127.8" cy="123.2" r="2.8" fill="#2563EB"/>
+<circle cx="119.3" cy="117.5" r="2.8" fill="#2563EB"/>
+<circle cx="155.9" cy="131.7" r="2.8" fill="#2563EB"/>
+<circle cx="141.6" cy="117.7" r="2.8" fill="#2563EB"/>
+<circle cx="135.0" cy="111.3" r="2.8" fill="#2563EB"/>
+<circle cx="166.7" cy="128.9" r="2.8" fill="#2563EB"/>
+<circle cx="156.9" cy="113.7" r="2.8" fill="#2563EB"/>
+<circle cx="152.4" cy="106.7" r="2.8" fill="#2563EB"/>
+<circle cx="178.2" cy="127.1" r="2.8" fill="#2563EB"/>
+<circle cx="173.2" cy="111.3" r="2.8" fill="#2563EB"/>
+<circle cx="170.9" cy="103.9" r="2.8" fill="#2563EB"/>
+<circle cx="190.0" cy="126.6" r="2.8" fill="#2563EB"/>
+<circle cx="190.0" cy="110.4" r="2.8" fill="#2563EB"/>
+<circle cx="190.0" cy="103.0" r="2.8" fill="#2563EB"/>
+<circle cx="201.8" cy="127.1" r="2.8" fill="#2563EB"/>
+<circle cx="206.8" cy="111.3" r="2.8" fill="#2563EB"/>
+<circle cx="209.1" cy="103.9" r="2.8" fill="#2563EB"/>
+<circle cx="213.3" cy="128.9" r="2.8" fill="#2563EB"/>
+<circle cx="223.1" cy="113.7" r="2.8" fill="#2563EB"/>
+<circle cx="227.6" cy="106.7" r="2.8" fill="#2563EB"/>
+<circle cx="224.1" cy="131.7" r="2.8" fill="#2563EB"/>
+<circle cx="238.4" cy="117.7" r="2.8" fill="#2563EB"/>
+<circle cx="245.0" cy="111.3" r="2.8" fill="#2563EB"/>
+<circle cx="233.8" cy="135.6" r="2.8" fill="#2563EB"/>
+<circle cx="252.2" cy="123.2" r="2.8" fill="#2563EB"/>
+<circle cx="260.7" cy="117.5" r="2.8" fill="#2563EB"/>
+<circle cx="242.2" cy="140.3" r="2.8" fill="#2563EB"/>
+<circle cx="264.2" cy="129.9" r="2.8" fill="#2563EB"/>
+<circle cx="274.3" cy="125.1" r="2.8" fill="#2563EB"/>
+<circle cx="249.1" cy="145.8" r="2.8" fill="#2563EB"/>
+<circle cx="273.8" cy="137.7" r="2.8" fill="#2563EB"/>
+<circle cx="285.3" cy="134.0" r="2.8" fill="#2563EB"/>
+<circle cx="254.1" cy="151.9" r="2.8" fill="#2563EB"/>
+<circle cx="281.0" cy="146.3" r="2.8" fill="#2563EB"/>
+<circle cx="293.4" cy="143.8" r="2.8" fill="#2563EB"/>
+<circle cx="257.2" cy="158.3" r="2.8" fill="#2563EB"/>
+<circle cx="285.3" cy="155.5" r="2.8" fill="#2563EB"/>
+<circle cx="298.3" cy="154.2" r="2.8" fill="#2563EB"/>
+<text x="190" y="255" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1E293B">Đám mây điểm lấy mẫu trên T²</text>
+<line x1="330" y1="165" x2="395" y2="165" stroke="#1E293B" stroke-width="2.2" marker-end="url(#arr)"/>
+<text x="362" y="153" text-anchor="middle" font-size="11.5" fill="#64748B">Lọc VR</text>
+<rect x="415" y="80" width="250" height="165" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<text x="540" y="102" text-anchor="middle" font-size="13" font-weight="700" fill="#1E293B">Persistence Barcode (T²)</text>
+<line x1="440" y1="125" x2="645" y2="125" stroke="#2563EB" stroke-width="5" stroke-linecap="round"/>
+<text x="440" y="119" font-size="11" fill="#2563EB">H₀ (1 thanh dài)</text>
+<line x1="470" y1="155" x2="620" y2="155" stroke="#0D9488" stroke-width="5" stroke-linecap="round"/>
+<text x="470" y="149" font-size="11" fill="#0D9488">H₁ (vòng kinh tuyến)</text>
+<line x1="475" y1="178" x2="610" y2="178" stroke="#0D9488" stroke-width="5" stroke-linecap="round"/>
+<text x="475" y="172" font-size="11" fill="#0D9488">H₁ (vòng vĩ tuyến)</text>
+<line x1="505" y1="208" x2="595" y2="208" stroke="#E11D48" stroke-width="5" stroke-linecap="round"/>
+<text x="505" y="202" font-size="11" fill="#E11D48">H₂ (khoang rỗng)</text>
+<text x="540" y="236" text-anchor="middle" font-size="11.5" fill="#64748B">β₀=1, β₁=2, β₂=1 nhận diện đúng T²</text>
+</svg>

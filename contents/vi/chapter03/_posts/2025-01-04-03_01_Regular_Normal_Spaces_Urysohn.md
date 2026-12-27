@@ -92,7 +92,7 @@ $$
 Theo quy ước phổ biến trong giáo trình (như Munkres), $$X$$ là **$$T_3$$** nếu $$X$$ vừa **chính quy** vừa **$$T_1$$**.
 </div>
 
-![Regular space illustration]({{ site.baseurl }}/public/images/diagrams/regular_space.png)  
+![Regular space illustration]({{ site.baseurl }}/public/images/diagrams/svg/03_01_regular_normal_hierarchy.svg)  
 *Không gian chính quy: tách điểm và tập đóng bằng hai tập mở rời nhau - Nguồn minh họa khái niệm*
 
 **Ví dụ 1: Không gian mê-tric**

@@ -127,7 +127,7 @@ Cấu trúc suy luận đơn giản này chính là khuôn mẫu cơ bản cho m
 
 **Ví dụ:** Mệnh đề "Nếu $$1 + 1 = 3$$ thì tôi là Napoleon" là mệnh đề ĐÚNG theo bảng chân trị vì giả thiết "$$1 + 1 = 3$$" sai.
 
-![Logic gates visualization]({{ site.baseurl }}/public/images/diagrams/venn_diagram_for_or.png)  
+![Logic gates visualization]({{ site.baseurl }}/public/images/diagrams/svg/00_02_quantifier_order.svg)  
 *Biểu đồ Venn cho phép tuyển (OR) - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Venn_diagram_for_OR.svg)*
 
 ---

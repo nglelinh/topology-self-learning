@@ -88,7 +88,7 @@ Xét hai điểm phân biệt $$x$$ và $$y$$:
 - **$$T_1$$ (Fréchet):** $$x$$ có lân cận mở không chứa $$y$$, **và** $$y$$ có lân cận mở không chứa $$x$$ (phân biệt đối xứng, nhưng hai lân cận vẫn có thể giao nhau).
 - **$$T_2$$ (Hausdorff):** $$x$$ và $$y$$ có hai lân cận mở **hoàn toàn rời nhau**.
 
-![T0 T1 T2 illustration]({{ site.baseurl }}/public/images/diagrams/t0_t2_spaces.png)  
+![T0 T1 T2 illustration]({{ site.baseurl }}/public/images/diagrams/svg/03_00_separation_t0_t1_t2.svg)  
 *Minh họa các không gian $$T_0$$, $$T_1$$, $$T_2$$ - Nguồn minh họa khái niệm*
 
 ---

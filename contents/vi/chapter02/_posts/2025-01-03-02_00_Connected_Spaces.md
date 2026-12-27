@@ -298,7 +298,7 @@ $$
 
 Đặt $$S = \{(x, \sin(1/x)) : 0 < x \le 1\}$$. Khi đó $$S$$ liên thông (là ảnh liên tục của $$(0, 1]$$), nên bao đóng $$\overline{S} = S \cup (\{0\} \times [-1, 1])$$ **liên thông** (mọi tập trung gian $$S \subseteq A \subseteq \overline{S}$$, kể cả $$S \cup \{(0,0)\}$$, cũng đều liên thông nhưng không liên thông đường). Lý do: giả sử có đường đi liên tục $$\gamma(t) = (x(t), y(t))$$ nối $$(0,0)$$ tới một điểm thuộc $$S$$; đặt $$t_0 = \sup\{t \in [0,1] : x(t) = 0\} < 1$$, khi $$t \to t_0^+$$ ta có $$x(t) \to 0^+$$ nên $$y(t) = \sin(1/x(t))$$ dao động giữa $$-1$$ và $$1$$, mâu thuẫn với tính liên tục của $$y$$ tại $$t_0$$.
 
-![Topologist's sine curve]({{ site.baseurl }}/public/images/diagrams/topologist_s_sine_curve.png)  
+![Topologist's sine curve]({{ site.baseurl }}/public/images/diagrams/svg/02_00_topologist_sine_curve.svg)  
 *Đường cong sin của nhà tô-pô - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Topologist%27s_sine_curve.svg)*
 
 ---

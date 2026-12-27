@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 270" width="700" height="270" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <pattern id="dotgrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1.1" fill="#E2E8F0"/>
+    </pattern>
+    <pattern id="h-blue" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#DBEAFE" fill-opacity="0.55"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#2563EB" stroke-opacity="0.28" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="h-teal" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="8" height="8" fill="#CCFBF1" fill-opacity="0.55"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#0D9488" stroke-opacity="0.28" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="h-amber" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#FEF3C7" fill-opacity="0.6"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#D97706" stroke-opacity="0.3" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="h-rose" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="8" height="8" fill="#FFE4E6" fill-opacity="0.55"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#E11D48" stroke-opacity="0.3" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="h-violet" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#EDE9FE" fill-opacity="0.55"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#7C3AED" stroke-opacity="0.28" stroke-width="1.5"/>
+    </pattern>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#1E293B"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arr-rose" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#E11D48"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0D9488"/>
+    </marker>
+  </defs>
+  <rect width="700" height="270" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="6" y="6" width="688" height="258" rx="8" fill="url(#dotgrid)"/>
+  <text x="350.0" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1E293B">Không gian Chính quy (T₃), Chuẩn tắc (T₄) và Hệ phân cấp Tách</text>
+  
+  <text x="175" y="74" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2563EB">T₃ (Chính quy + T₁)</text>
+<circle cx="110" cy="145" r="32" fill="url(#h-blue)" stroke="#2563EB" stroke-width="2" stroke-dasharray="5,3"/>
+<circle cx="110" cy="145" r="4.5" fill="#1E293B"/><text x="110" y="164" text-anchor="middle" font-size="12">x</text>
+<ellipse cx="230" cy="145" rx="54" ry="42" fill="url(#h-teal)" stroke="#0D9488" stroke-width="2" stroke-dasharray="5,3"/>
+<ellipse cx="230" cy="145" rx="32" ry="22" fill="#FFFFFF" stroke="#1E293B" stroke-width="2"/>
+<text x="230" y="150" text-anchor="middle" font-size="12" font-weight="700" fill="#1E293B">F đóng</text>
+<text x="520" y="74" text-anchor="middle" font-size="13.5" font-weight="700" fill="#7C3AED">T₄ (Chuẩn tắc) &amp; Hàm Urysohn</text>
+<ellipse cx="445" cy="145" rx="52" ry="42" fill="url(#h-blue)" stroke="#2563EB" stroke-width="2" stroke-dasharray="5,3"/>
+<ellipse cx="445" cy="145" rx="28" ry="20" fill="#FFFFFF" stroke="#1E293B" stroke-width="2"/>
+<text x="445" y="150" text-anchor="middle" font-size="12" font-weight="700">A (f=0)</text>
+<ellipse cx="595" cy="145" rx="52" ry="42" fill="url(#h-rose)" stroke="#E11D48" stroke-width="2" stroke-dasharray="5,3"/>
+<ellipse cx="595" cy="145" rx="28" ry="20" fill="#FFFFFF" stroke="#1E293B" stroke-width="2"/>
+<text x="595" y="150" text-anchor="middle" font-size="12" font-weight="700">B (f=1)</text>
+<rect x="50" y="218" width="60" height="30" rx="6" fill="url(#h-violet)" stroke="#7C3AED" stroke-width="1.8"/>
+<text x="80" y="238" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1E293B">Metric</text>
+<line x1="112" y1="233" x2="136" y2="233" stroke="#1E293B" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="140" y="218" width="60" height="30" rx="6" fill="url(#h-violet)" stroke="#7C3AED" stroke-width="1.8"/>
+<text x="170" y="238" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1E293B">T₄</text>
+<line x1="202" y1="233" x2="226" y2="233" stroke="#1E293B" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="230" y="218" width="60" height="30" rx="6" fill="url(#h-violet)" stroke="#7C3AED" stroke-width="1.8"/>
+<text x="260" y="238" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1E293B">T₃.₅</text>
+<line x1="292" y1="233" x2="316" y2="233" stroke="#1E293B" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="320" y="218" width="60" height="30" rx="6" fill="url(#h-violet)" stroke="#7C3AED" stroke-width="1.8"/>
+<text x="350" y="238" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1E293B">T₃</text>
+<line x1="382" y1="233" x2="406" y2="233" stroke="#1E293B" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="410" y="218" width="60" height="30" rx="6" fill="url(#h-violet)" stroke="#7C3AED" stroke-width="1.8"/>
+<text x="440" y="238" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1E293B">T₂</text>
+<line x1="472" y1="233" x2="496" y2="233" stroke="#1E293B" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="500" y="218" width="60" height="30" rx="6" fill="url(#h-violet)" stroke="#7C3AED" stroke-width="1.8"/>
+<text x="530" y="238" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1E293B">T₁</text>
+<line x1="562" y1="233" x2="586" y2="233" stroke="#1E293B" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="590" y="218" width="60" height="30" rx="6" fill="url(#h-violet)" stroke="#7C3AED" stroke-width="1.8"/>
+<text x="620" y="238" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1E293B">T₀</text>
+</svg>

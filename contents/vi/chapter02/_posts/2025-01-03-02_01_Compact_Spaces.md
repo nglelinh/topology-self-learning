@@ -23,7 +23,7 @@ Trong $$\mathbb{R}^n$$, Định lý Heine–Borel cho ta cách nhận diện nha
 
 > **Một không gian tô-pô là compact nếu mọi phủ mở của nó đều có một phủ con hữu hạn.**
 
-![Open cover illustration]({{ site.baseurl }}/public/images/diagrams/compact_space.png)  
+![Open cover illustration]({{ site.baseurl }}/public/images/diagrams/svg/02_01_compact_vs_noncompact.svg)  
 *Không gian compact: mọi phủ mở đều trích ra được phủ con hữu hạn - Nguồn minh họa khái niệm*
 
 **Mạch bài học:** Kiến thức cần nhớ (trực giác "phủ mở – phủ con hữu hạn", Heine–Borel vs. không gian vô hạn chiều & bộ ba định lý vàng của compact) → Giải thích: cầm tay dựng phủ mở cụ thể chứng minh $$(0, 1]$$ và $$\mathbb{R}$$ không compact → Trực giác & Định nghĩa hình thức → Compact dãy, số Lebesgue & Tychonoff → Bài tập & Tóm tắt.

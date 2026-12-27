@@ -22,7 +22,7 @@ Khi mở một biểu đồ UMAP hay t-SNE 2 chiều của hàng chục nghìn b
 
 Ngược lại, tính chất **Hausdorff** và **mê-tric hóa** của Chương 03 lại đóng vai trò cơ sở cho **không gian các biểu đồ bền vững** trong TDA, nơi ta đo khoảng cách giữa hai "hình dạng dữ liệu" một cách chặt chẽ và có định lý ổn định Lipschitz bảo chứng.
 
-![Khoảng cách Hausdorff](https://upload.wikimedia.org/wikipedia/commons/2/21/Hausdorff_distance_sample.svg)
+![Khoảng cách Hausdorff]({{ site.baseurl }}/public/images/diagrams/svg/03_90_hausdorff_distance.svg)
 *Khoảng cách Hausdorff giữa hai tập hợp: phiên bản định lượng gắn với tư duy tách điểm. Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hausdorff_distance_sample.svg)*
 
 **Mạch bài học:** Kiến thức cần nhớ (khoảng cách Hausdorff & nút cổ chai trên biểu đồ bền vững, phê bình phép nhúng UMAP & điều kiện Lipschitz) → Giải thích: cầm tay tính khoảng cách Hausdorff $$d_H(A, B)$$ trên hai tập điểm hữu hạn để thấy độ nhạy với điểm nhiễu → Trực giác & 4 tiến bộ 2022–2026 → Bài tập.

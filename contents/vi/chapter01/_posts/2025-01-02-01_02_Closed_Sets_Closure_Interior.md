@@ -77,7 +77,7 @@ Hãy hình dung một vùng đất $$A$$ trên bản đồ. Mọi điểm trên 
 - **Phần ngoài (Exterior):** Các điểm nằm hoàn toàn bên ngoài $$A$$.
 - **Bao đóng (Closure):** Gồm toàn bộ $$A$$ cộng thêm các điểm biên của nó.
 
-![Interior, Boundary, Exterior]({{ site.baseurl }}/public/images/diagrams/interior_boundary_exterior.png)  
+![Interior, Boundary, Exterior]({{ site.baseurl }}/public/images/diagrams/svg/01_02_interior_closure_boundary.svg)  
 *Phần trong (xanh), Biên (đỏ), Phần ngoài (trắng) - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Interior_Boundary_Exterior.svg)*
 
 **Ví dụ cụ thể trong $$\mathbb{R}$$:** Xét nửa khoảng $$A = [0, 1)$$.
@@ -342,7 +342,7 @@ $$
 
 **Ví dụ:** Trong $$\mathbb{R}$$, cả $$\mathbb{Q}$$ và tập số vô tỉ $$\mathbb{R} \setminus \mathbb{Q}$$ đều trù mật; $$(0, 1)$$ trù mật trong $$[0, 1]$$; còn $$\{0, 1\}$$ không trù mật trong $$\mathbb{R}$$ vì $$\text{cl}(\{0, 1\}) = \{0, 1\} \neq \mathbb{R}$$.
 
-![Dense set illustration]({{ site.baseurl }}/public/images/diagrams/dense_set_rationals.png)  
+![Dense set illustration]({{ site.baseurl }}/public/images/diagrams/svg/01_02_dense_set_rationals.svg)  
 *Tập số hữu tỉ $$\mathbb{Q}$$ trù mật trong $$\mathbb{R}$$ - Nguồn minh họa khái niệm*
 
 <div class="textbook-definition" markdown="1">

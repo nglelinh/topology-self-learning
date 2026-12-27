@@ -25,7 +25,7 @@ $$
 \boxed{T_3 + \text{second countable} \implies \text{metrizable}}
 $$
 
-![Metrization concept]({{ site.baseurl }}/public/images/diagrams/metric_space.png)  
+![Metrization concept]({{ site.baseurl }}/public/images/diagrams/svg/03_03_urysohn_embedding.svg)  
 *Cấu trúc không gian mê-tric - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Metric_space.svg)*
 
 **Mạch bài học:** Kiến thức cần nhớ (bài toán mê-tric hóa, chiến lược nhúng vào khối lập phương Hilbert $$[0,1]^\omega$$ & định lý Nagata–Smirnov) → Giải thích: cầm tay tính khoảng cách trong khối lập phương Hilbert $$[0, 1]^\omega$$ với trọng số $$1/2^n$$ → Điều kiện cần, chứng minh Định lý Urysohn & Bảng phản ví dụ → Bài tập & Tóm tắt.

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 275" width="700" height="275" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <pattern id="dotgrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1.1" fill="#E2E8F0"/>
+    </pattern>
+    <pattern id="h-blue" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#DBEAFE" fill-opacity="0.55"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#2563EB" stroke-opacity="0.28" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="h-teal" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="8" height="8" fill="#CCFBF1" fill-opacity="0.55"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#0D9488" stroke-opacity="0.28" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="h-amber" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#FEF3C7" fill-opacity="0.6"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#D97706" stroke-opacity="0.3" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="h-rose" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="8" height="8" fill="#FFE4E6" fill-opacity="0.55"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#E11D48" stroke-opacity="0.3" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="h-violet" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#EDE9FE" fill-opacity="0.55"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#7C3AED" stroke-opacity="0.28" stroke-width="1.5"/>
+    </pattern>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#1E293B"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arr-rose" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#E11D48"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0D9488"/>
+    </marker>
+  </defs>
+  <rect width="700" height="275" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="6" y="6" width="688" height="263" rx="8" fill="url(#dotgrid)"/>
+  <text x="350.0" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1E293B">Thứ tự Lượng từ Quan trọng thế nào?</text>
+  <text x="350.0" y="46" text-anchor="middle" font-size="12.5" fill="#64748B">Đảo vị trí ∀ và ∃ làm thay đổi hoàn toàn ý nghĩa toán học</text>
+  <rect x="45" y="75" width="290" height="175" rx="10" fill="url(#h-blue)" stroke="#2563EB" stroke-width="2"/>
+<text x="190" y="102" text-anchor="middle" font-size="14" font-weight="700" fill="#2563EB">∀ε &gt; 0, ∃δ &gt; 0 (Liên tục)</text>
+<text x="190" y="132" text-anchor="middle" font-size="13" fill="#1E293B">δ được phép phụ thuộc vào ε</text>
+<text x="190" y="160" text-anchor="middle" font-size="12.5" fill="#64748B">ε₁ = 0.1  →  chọn δ₁ = 0.05</text>
+<text x="190" y="184" text-anchor="middle" font-size="12.5" fill="#64748B">ε₂ = 0.01 →  chọn δ₂ = 0.005</text>
+<text x="190" y="218" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0D9488">✓ Đúng định nghĩa liên tục</text>
+<rect x="365" y="75" width="290" height="175" rx="10" fill="url(#h-rose)" stroke="#E11D48" stroke-width="2"/>
+<text x="510" y="102" text-anchor="middle" font-size="14" font-weight="700" fill="#E11D48">∃δ &gt; 0, ∀ε &gt; 0 (Đảo lượng từ)</text>
+<text x="510" y="132" text-anchor="middle" font-size="13" fill="#1E293B">Một δ cố định dùng chung mọi ε!</text>
+<text x="510" y="164" text-anchor="middle" font-size="12.5" fill="#64748B">|f(x) − f(a)| &lt; ε với mọi ε &gt; 0</text>
+<text x="510" y="190" text-anchor="middle" font-size="12.5" fill="#64748B">⇒ f(x) = f(a) trên (a−δ, a+δ)</text>
+<text x="510" y="218" text-anchor="middle" font-size="12.5" font-weight="700" fill="#E11D48">✗ Ép f thành hàm hằng địa phương</text>
+</svg>

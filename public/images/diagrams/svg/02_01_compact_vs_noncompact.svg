@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 275" width="700" height="275" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <pattern id="dotgrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1.1" fill="#E2E8F0"/>
+    </pattern>
+    <pattern id="h-blue" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#DBEAFE" fill-opacity="0.55"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#2563EB" stroke-opacity="0.28" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="h-teal" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="8" height="8" fill="#CCFBF1" fill-opacity="0.55"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#0D9488" stroke-opacity="0.28" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="h-amber" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#FEF3C7" fill-opacity="0.6"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#D97706" stroke-opacity="0.3" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="h-rose" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="8" height="8" fill="#FFE4E6" fill-opacity="0.55"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#E11D48" stroke-opacity="0.3" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="h-violet" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#EDE9FE" fill-opacity="0.55"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#7C3AED" stroke-opacity="0.28" stroke-width="1.5"/>
+    </pattern>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#1E293B"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arr-rose" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#E11D48"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0D9488"/>
+    </marker>
+  </defs>
+  <rect width="700" height="275" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="6" y="6" width="688" height="263" rx="8" fill="url(#dotgrid)"/>
+  <text x="350.0" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1E293B">Phủ mở và Phủ con Hữu hạn: [0, 1] vs (0, 1)</text>
+  
+  <text x="60" y="92" font-size="13" font-weight="700" fill="#0D9488">✓ [0, 1] Compact: luôn trích được phủ con hữu hạn</text>
+<line x1="80" y1="125" x2="620" y2="125" stroke="#1E293B" stroke-width="4"/>
+<circle cx="80" cy="125" r="5" fill="#1E293B"/><circle cx="620" cy="125" r="5" fill="#1E293B"/>
+<rect x="60" y="108" width="200" height="34" rx="17" fill="#2563EB" fill-opacity="0.18" stroke="#2563EB" stroke-width="2" stroke-dasharray="5,3"/>
+<rect x="220" y="108" width="220" height="34" rx="17" fill="#0D9488" fill-opacity="0.18" stroke="#0D9488" stroke-width="2" stroke-dasharray="5,3"/>
+<rect x="400" y="108" width="240" height="34" rx="17" fill="#7C3AED" fill-opacity="0.18" stroke="#7C3AED" stroke-width="2" stroke-dasharray="5,3"/>
+<text x="60" y="185" font-size="13" font-weight="700" fill="#E11D48">✗ (0, 1) Không compact: phủ mở {(1/n, 1)} không có phủ con hữu hạn</text>
+<line x1="80" y1="220" x2="620" y2="220" stroke="#1E293B" stroke-width="3"/>
+<circle cx="80" cy="220" r="5" fill="#FFFFFF" stroke="#E11D48" stroke-width="2.5"/><circle cx="620" cy="220" r="5" fill="#FFFFFF" stroke="#E11D48" stroke-width="2.5"/>
+<rect x="350.0" y="204" width="270.0" height="32" rx="14" fill="#E11D48" fill-opacity="0.10" stroke="#E11D48" stroke-width="1.6"/>
+<rect x="258.2" y="204" width="361.8" height="32" rx="14" fill="#E11D48" fill-opacity="0.10" stroke="#E11D48" stroke-width="1.6"/>
+<rect x="188.0" y="204" width="432.0" height="32" rx="14" fill="#E11D48" fill-opacity="0.10" stroke="#E11D48" stroke-width="1.6"/>
+<rect x="134.0" y="204" width="486.0" height="32" rx="14" fill="#E11D48" fill-opacity="0.10" stroke="#E11D48" stroke-width="1.6"/>
+<text x="115" y="256" font-size="11.5" fill="#E11D48">Hữu hạn tập luôn bỏ sót (0, 1/N] sát 0!</text>
+</svg>
