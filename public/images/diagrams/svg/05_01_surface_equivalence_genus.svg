@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 270" width="700" height="270" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <pattern id="dotgrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#e2e8f0"/>
+    </pattern>
+    <pattern id="h-blue" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#bfdbfe" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-teal" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#99f6e4" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-violet" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#ddd6fe" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-rose" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#fecdd3" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-amber" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#fde68a" stroke-width="2"/>
+    </pattern>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="context-stroke"/>
+    </marker>
+  </defs>
+  <rect width="700" height="270" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect width="700" height="270" rx="12" fill="url(#dotgrid)"/>
+  <text x="350.0" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">Phân loại các Mặt đóng Định hướng được theo Giống g (χ = 2 − 2g)</text>
+  <line x1="36" y1="46" x2="664" y2="46" stroke="#e2e8f0" stroke-width="1.2"/>
+  <circle cx="125" cy="148" r="54" fill="url(#h-blue)" stroke="#2563eb" stroke-width="2.4"/>
+  <ellipse cx="125" cy="148" rx="54" ry="16" fill="none" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <text x="125" y="224" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2563eb">Mặt cầu S² (g = 0)</text>
+  <text x="125" y="244" text-anchor="middle" font-size="12" font-weight="600" fill="#64748b">χ = 2</text>
+  <ellipse cx="350" cy="148" rx="76" ry="46" fill="url(#h-teal)" stroke="#0d9488" stroke-width="2.4"/>
+  <ellipse cx="350" cy="148" rx="28" ry="14" fill="#ffffff" stroke="#0d9488" stroke-width="2.2"/>
+  <text x="350" y="224" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0d9488">Hình xuyến T² (g = 1)</text>
+  <text x="350" y="244" text-anchor="middle" font-size="12" font-weight="600" fill="#64748b">χ = 0</text>
+  <ellipse cx="575" cy="148" rx="92" ry="46" fill="url(#h-violet)" stroke="#7c3aed" stroke-width="2.4"/>
+  <ellipse cx="542" cy="148" rx="20" ry="12" fill="#ffffff" stroke="#7c3aed" stroke-width="2.2"/>
+  <ellipse cx="608" cy="148" rx="20" ry="12" fill="#ffffff" stroke="#7c3aed" stroke-width="2.2"/>
+  <text x="575" y="224" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7c3aed">Mặt giống 2 (T² # T²)</text>
+  <text x="575" y="244" text-anchor="middle" font-size="12" font-weight="600" fill="#64748b">χ = 2 − 2g = −2</text>
+</svg>

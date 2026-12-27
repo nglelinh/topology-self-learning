@@ -11,7 +11,7 @@ description: "Khám phá cách các nhà khoa học sử dụng topology và kno
 order: 6
 ---
 
-**Lý thuyết nút và ứng dụng trong sinh học phân tử**
+Lý thuyết nút và ứng dụng trong sinh học phân tử**
 
 ---
 
@@ -26,7 +26,7 @@ Lý thuyết nút nghiên cứu các đường cong khép kín nhúng trong khô
 ![DNA double helix]({{ site.baseurl }}/public/images/diagrams/svg/09_06_dna_linking_twist_writhe.svg)  
 *Cấu trúc xoắn kép của DNA*
 
-**Vì sao kiến thức này quan trọng?** Việc kiểm soát trạng thái xoắn và nút thắt của DNA là điều kiện quan trọng cho quá trình sao chép và phiên mã. Hiểu rõ tô-pô của DNA giúp phát triển nhiều nhóm thuốc điều trị ung thư, giải thích một số rối loạn di truyền và thúc đẩy các kỹ thuật công nghệ sinh học mới.
+Vì sao kiến thức này quan trọng?** Việc kiểm soát trạng thái xoắn và nút thắt của DNA là điều kiện quan trọng cho quá trình sao chép và phiên mã. Hiểu rõ tô-pô của DNA giúp phát triển nhiều nhóm thuốc điều trị ung thư, giải thích một số rối loạn di truyền và thúc đẩy các kỹ thuật công nghệ sinh học mới.
 
 ---
 
@@ -110,10 +110,10 @@ Cấu trúc này giúp phân tử DNA bền vững về mặt hóa học, thuậ
 
 Khi một phân tử DNA xoắn kép khép vòng (hoặc bị cố định hai đầu) tiếp tục bị xoắn quanh trục của chính nó, nó tạo thành cấu trúc **siêu xoắn** (supercoil) — tương tự hiện tượng sợi dây điện thoại xoắn chồng lên nhau thành nhiều vòng cuộn.
 
-![DNA supercoiling]({{ site.baseurl }}/public/images/diagrams/dna_supercoiling.png)  
-*Supercoiling của DNA - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DNA_supercoiling.svg)*
+![DNA supercoiling]({{ site.baseurl }}/public/images/diagrams/svg/09_06_dna_supercoiling_states.svg)  
+*Supercoiling của DNA*
 
-**Hai dạng siêu xoắn:**
+Hai dạng siêu xoắn:**
 1. **Siêu xoắn dương (positive supercoiling):** Xoắn tăng cường cùng chiều với xoắn kép tự nhiên, làm mạch DNA căng hơn và khó tách hai mạch đơn.
 2. **Siêu xoắn âm (negative supercoiling):** Xoắn ngược chiều với xoắn kép tự nhiên (phổ biến trong tế bào), giúp hai mạch đơn dễ tách nhau ra hơn khi sao chép và phiên mã.
 
@@ -127,7 +127,7 @@ Trạng thái siêu xoắn ảnh hưởng trực tiếp đến tốc độ sao c
 
 Trong tô-pô, một **nút** (knot) là một phép nhúng **hiền (tame: trơn hoặc tuyến tính từng khúc)** của đường tròn $$S^1$$ vào không gian ba chiều $$\mathbb{R}^3$$ (xem thêm lý thuyết chặt chẽ tại [Bài 08.04: Lý thuyết Nút](/contents/vi/topology-chapter08/08_04_Knot_Theory/)). Hai nút được coi là tương đương nếu có thể biến dạng liên tục nút này thành nút kia trong không gian mà không cắt hay cho dây tự xuyên qua chính nó.
 
-**Một vài nút cơ bản:**
+Một vài nút cơ bản:**
 - **Nút tầm thường / nút không (unknot):** Đường cong khép kín có thể biến dạng liên tục thành một vòng tròn phẳng đơn giản không tự cắt.
 - **Nút ba lá (trefoil knot):** Nút không tầm thường đơn giản nhất, có số giao điểm tối thiểu bằng 3.
 - **Nút số tám (figure-eight knot):** Nút có số giao điểm tối thiểu bằng 4.
@@ -147,10 +147,10 @@ Tế bào giải quyết vấn đề nút thắt và siêu xoắn nhờ nhóm en
 2. **Thay đổi cấu trúc tô-pô:** Cho phép mạch DNA xoay giảm ứng suất xoắn hoặc cho một đoạn xoắn kép khác đi xuyên qua khe cắt để tháo nút.
 3. **Nối lại:** Hàn kín lại mạch DNA mà không làm thay đổi trình tự cặp base.
 
-![Topoisomerase mechanism]({{ site.baseurl }}/public/images/diagrams/topoisomerase_i_mechanism.png)  
-*Cơ chế hoạt động của Topoisomerase - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Topoisomerase_I_mechanism.svg)*
+![Topoisomerase mechanism]({{ site.baseurl }}/public/images/diagrams/svg/09_06_topoisomerase_mechanism.svg)  
+*Cơ chế hoạt động của Topoisomerase*
 
-**Hai nhóm chính:**
+Hai nhóm chính:**
 - **Topoisomerase loại I:** Cắt một mạch đơn của DNA để giải tỏa ứng suất siêu xoắn rồi nối lại.
 - **Topoisomerase loại II:** Cắt đồng thời cả hai mạch của một đoạn DNA, cho một đoạn xoắn kép khác đi qua để tháo nút hoặc tách hai vòng DNA lồng nhau, sau đó nối kín lại.
 
@@ -198,7 +198,7 @@ Vì $$Lk$$ không đổi khi không có enzyme cắt mạch, mọi thay đổi c
 
 Nhiều thuốc hóa trị hoạt động theo cơ chế **ức chế topoisomerase** (topoisomerase inhibitors): chúng khóa chặt phức hợp enzyme–DNA ở giai đoạn cắt mạch hoặc ngăn enzyme tháo nút và giảm siêu xoắn. Khi tế bào ung thư phân chia nhanh không thể hoàn tất quá trình sao chép DNA, các đứt gãy tích tụ khiến tế bào chết theo chương trình.
 
-**Hai ví dụ tiêu biểu:**
+Hai ví dụ tiêu biểu:**
 - **Camptothecin** (và các dẫn xuất): ức chế topoisomerase I.
 - **Etoposide:** ức chế topoisomerase II.
 

@@ -12,7 +12,7 @@ tags: [optional, recent-advances, homotopy, mode-connectivity, neural-networks]
 description: "Bài tùy chọn: π₁ và homotopy gặp topology của mạng nơ-ron và mode connectivity. Không viết lại lý thuyết."
 ---
 
-**Bài tùy chọn.** Các khái niệm đồng luân, $$\pi_1$$ và không gian phủ của Chapter 06 vẫn giữ nguyên; ở đây ta thay không gian nền $$X$$ bằng cảnh quan hàm mất mát (loss landscape), không gian kích hoạt hoặc dữ liệu sau từng tầng của mạng nơ-ron.
+Bài tùy chọn.** Các khái niệm đồng luân, $$\pi_1$$ và không gian phủ của Chapter 06 vẫn giữ nguyên; ở đây ta thay không gian nền $$X$$ bằng cảnh quan hàm mất mát (loss landscape), không gian kích hoạt hoặc dữ liệu sau từng tầng của mạng nơ-ron.
 
 ---
 
@@ -25,10 +25,10 @@ description: "Bài tùy chọn: π₁ và homotopy gặp topology của mạng n
 Một phép đồng luân là một biến dạng liên tục giữa hai ánh xạ. Trong học sâu, hai bộ trọng số $$w_0, w_1$$ nằm trong cùng một "mode" nếu tồn tại một đường đi liên tục $$\gamma$$ nối chúng sao cho hàm mất mát $$L(\gamma(t))$$ không vượt quá một ngưỡng thấp $$c$$ — tức $$w_0$$ và $$w_1$$ thuộc cùng một thành phần liên thông đường trong tập mức dưới (sublevel set) $$S_c = \{w : L(w) \le c\}$$. Khảo sát của Ballester–Casacuberta–Escalera (2023) cùng các nghiên cứu về tính liên thông mode (mode connectivity) giai đoạn 2025–2026 cho thấy ngôn ngữ của Chapter 06 có thể áp dụng trực tiếp khi đọc các bài báo thực nghiệm hiện đại.
 
 ![Mạng nơ-ron]({{ site.baseurl }}/public/images/diagrams/svg/06_90_neural_topology_untangle.svg)
-*Một mạng truyền thẳng (feedforward) là ánh xạ hợp $$f:X\to Y$$ qua các tầng — đối tượng tự nhiên để xét đồng luân. Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Colored_neural_network.svg)*
+*Một mạng truyền thẳng (feedforward) là ánh xạ hợp $$f:X\to Y$$ qua các tầng — đối tượng tự nhiên để xét đồng luân.*
 
 ![Phủ vòng tròn]({{ site.baseurl }}/public/images/diagrams/svg/06_03_covering_helix_r_s1.svg)
-*Ánh xạ phủ $$\mathbb{R}\to S^1$$: hình mẫu cho cấu trúc nhiều nghịch ảnh trên cùng một đối tượng đáy. Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Covering_map.png)*
+*Ánh xạ phủ $$\mathbb{R}\to S^1$$: hình mẫu cho cấu trúc nhiều nghịch ảnh trên cùng một đối tượng đáy.*
 
 ---
 

@@ -11,7 +11,7 @@ description: "Topological manifolds: locally Euclidean spaces, smooth structures
 order: 3
 ---
 
-**Không gian Euclid địa phương — Nền tảng của hình học hiện đại**
+Không gian Euclid địa phương — Nền tảng của hình học hiện đại**
 
 ---
 
@@ -21,8 +21,8 @@ order: 3
 
 Khóa học bắt đầu từ những không gian tô-pô trừu tượng và kết thúc với **đa tạp** (manifolds) — lớp không gian có tính chất địa phương giống như không gian Euclid $$\mathbb{R}^n$$: quanh mỗi điểm đều tồn tại một lân cận mở đồng phôi với một tập mở trong $$\mathbb{R}^n$$.
 
-![Manifold charts]({{ site.baseurl }}/public/images/diagrams/atlas_on_a_manifold.png)  
-*Tập bản đồ (atlas) trên một đa tạp - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Atlas_on_a_manifold.svg)*
+![Manifold charts]({{ site.baseurl }}/public/images/diagrams/svg/08_03_manifold_atlas_charts.svg)  
+*Tập bản đồ (atlas) trên một đa tạp*
 
 Đa tạp tổng quát hóa khái niệm đường cong (1 chiều) và mặt (2 chiều) lên số chiều $$n$$ bất kỳ. Trong vật lý, không-thời gian của thuyết tương đối rộng là một đa tạp 4 chiều, còn không gian pha của cơ học cổ điển là một đa tạp symplectic. Trong hình học vi phân và tô-pô học, đa tạp là đối tượng trung tâm để nghiên cứu cấu trúc trơn, độ cong, các bất biến đại số và bài toán phân loại không gian.
 
@@ -110,7 +110,7 @@ $$
 ### 1. Tính Euclid địa phương
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Euclid địa phương — Locally Euclidean):**  
+Định nghĩa (Euclid địa phương — Locally Euclidean):**  
 Một không gian tô-pô $$M$$ gọi là **Euclid địa phương chiều $$n$$** nếu với mọi điểm $$p \in M$$, tồn tại một lân cận mở $$U$$ chứa $$p$$ và một phép đồng phôi:
 
 $$
@@ -129,7 +129,7 @@ Cặp $$(U, \phi)$$ được gọi là một **bản đồ tọa độ** (coordi
 Chỉ riêng tính Euclid địa phương là chưa đủ để loại trừ các không gian bệnh lý; ta bổ sung hai tiên đề kỹ thuật:
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Đa tạp tô-pô — Topological Manifold):**  
+Định nghĩa (Đa tạp tô-pô — Topological Manifold):**  
 Một không gian tô-pô $$M$$ gọi là **đa tạp tô-pô $$n$$-chiều** ($$n$$-manifold) nếu:
 
 1. **$$M$$ là Hausdorff:** Hai điểm phân biệt bất kỳ có hai lân cận mở rời nhau.
@@ -144,7 +144,7 @@ Một không gian tô-pô $$M$$ gọi là **đa tạp tô-pô $$n$$-chiều** ($
 ### 3. Tập bản đồ (Atlas)
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Atlas):**  
+Định nghĩa (Atlas):**  
 Một **tập bản đồ** (atlas) $$\mathcal{A} = \{(U_\alpha, \phi_\alpha)\}$$ trên $$M$$ là một họ các bản đồ tọa độ phủ toàn bộ $$M$$:
 
 $$
@@ -163,7 +163,7 @@ $$
 ### 4. Số chiều của đa tạp
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Tính bất biến của số chiều — Invariance of Dimension):**  
+Định lý (Tính bất biến của số chiều — Invariance of Dimension):**  
 Nếu không gian khác rỗng $$M$$ là Euclid địa phương của cả chiều $$n$$ và chiều $$m$$, thì $$n = m$$.
 </div>
 
@@ -187,8 +187,8 @@ Mặt cầu $$S^n = \{x \in \mathbb{R}^{n+1} : \|x\| = 1\}$$ có thể phủ b�
 
 Ánh xạ chuyển tiếp $$\phi_S \circ \phi_N^{-1}: \mathbb{R}^n \setminus \{0\} \to \mathbb{R}^n \setminus \{0\}$$ có dạng phép nghịch đảo $$x \mapsto x/\|x\|^2$$, là ánh xạ trơn $$C^\infty$$. Do đó $$S^n$$ không chỉ là đa tạp tô-pô mà còn là đa tạp trơn.
 
-![Stereographic projection]({{ site.baseurl }}/public/images/diagrams/stereoprojzero.png)  
-*Phép chiếu nổi trên mặt cầu $$S^2$$ - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stereoprojzero.svg)*
+![Stereographic projection]({{ site.baseurl }}/public/images/diagrams/svg/02_02_stereographic_projection.svg)  
+*Phép chiếu nổi trên mặt cầu $$S^2$$*
 
 ---
 
@@ -206,7 +206,7 @@ Không gian xạ ảnh thực $$\mathbb{R}P^n = (\mathbb{R}^{n+1} \setminus \{0\
 
 ### Ví dụ 5: Nhóm Lie
 
-**Nhóm Lie** là một nhóm đồng thời là một đa tạp trơn sao cho phép nhân và phép lấy nghịch đảo là các ánh xạ trơn. Một số ví dụ quen thuộc:
+Nhóm Lie** là một nhóm đồng thời là một đa tạp trơn sao cho phép nhân và phép lấy nghịch đảo là các ánh xạ trơn. Một số ví dụ quen thuộc:
 - **$$GL(n, \mathbb{R})$$:** Tập mở gồm các ma trận khả nghịch trong $$\text{Mat}_n(\mathbb{R}) \cong \mathbb{R}^{n^2}$$, có chiều $$n^2$$.
 - **$$SO(n)$$:** Nhóm các ma trận trực giao định thức $1$, có chiều $$n(n-1)/2$$.
 - **$$SU(n)$$:** Nhóm các ma trận unita định thức $1$, có chiều $$n^2 - 1$$.
@@ -221,7 +221,7 @@ Không gian xạ ảnh thực $$\mathbb{R}P^n = (\mathbb{R}^{n+1} \setminus \{0\
 Đa tạp tô-pô mới chỉ cho phép xét tính liên tục và đồng phôi. Để định nghĩa đạo hàm và giải tích trên đa tạp, ta cần cấu trúc trơn.
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Tập bản đồ trơn — Smooth Atlas):**  
+Định nghĩa (Tập bản đồ trơn — Smooth Atlas):**  
 Một tập bản đồ $$\mathcal{A} = \{(U_\alpha, \phi_\alpha)\}$$ gọi là **trơn** nếu mọi ánh xạ chuyển tiếp:
 
 $$
@@ -255,7 +255,7 @@ Một **đa tạp có biên** (manifold with boundary) chiều $$n$$ là không 
 - **Biên $$\partial M$$:** Tập các điểm ứng với siêu phẳng biên $$x_n = 0$$ trong $$\mathbb{H}^n$$.
 - **Phần trong:** Tập các điểm có lân cận đồng phôi với tập mở trong $$\mathbb{R}^n$$.
 
-**Ví dụ:** Đĩa $$D^n$$ có biên $$\partial D^n = S^{n-1}$$; hình trụ $$S^1 \times [0,1]$$ có biên gồm hai đường tròn; dải Möbius có biên gồm một đường tròn. Một đa tạp compact không có biên (như $$S^n, T^n$$) gọi là **đa tạp đóng** (closed manifold).
+Ví dụ:** Đĩa $$D^n$$ có biên $$\partial D^n = S^{n-1}$$; hình trụ $$S^1 \times [0,1]$$ có biên gồm hai đường tròn; dải Möbius có biên gồm một đường tròn. Một đa tạp compact không có biên (như $$S^n, T^n$$) gọi là **đa tạp đóng** (closed manifold).
 
 ---
 
@@ -264,7 +264,7 @@ Một **đa tạp có biên** (manifold with boundary) chiều $$n$$ là không 
 ### Chiều 1
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:**  
+Định lý:**  
 Mọi đa tạp $1$-chiều compact liên thông đều đồng phôi với:
 - **$$S^1$$** (đường tròn) nếu không có biên;
 - **$$[0,1]$$** (đoạn đóng) nếu có biên.
@@ -275,7 +275,7 @@ Mọi đa tạp $1$-chiều compact liên thông đều đồng phôi với:
 ### Chiều 2 — Các mặt
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Phân loại mặt đóng):**  
+Định lý (Phân loại mặt đóng):**  
 Mọi mặt đóng liên thông được phân loại hoàn toàn bởi hai bất biến:
 1. **Tính định hướng được** (định hướng được hoặc không định hướng được);
 2. **Đặc trưng Euler $$\chi$$**.
@@ -289,7 +289,7 @@ Mọi mặt đóng liên thông được phân loại hoàn toàn bởi hai bấ
 ### Chiều 3
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Định lý Hình học hóa — Thurston / Perelman 2003):**  
+Định lý (Định lý Hình học hóa — Thurston / Perelman 2003):**  
 Mọi $3$-đa tạp đóng, **định hướng được** sau khi phân rã nguyên tố (dọc theo các mặt cầu $$S^2$$) và phân rã JSJ (dọc theo các mặt xuyến không nén được $$T^2$$) đều tách thành các mảnh mà mỗi mảnh thừa nhận một trong 8 cấu trúc hình học chuẩn (đầy đủ, thể tích hữu hạn).
 </div>
 
@@ -300,7 +300,7 @@ Một hệ quả đặc biệt là **Giả thuyết Poincaré** (đã được P
 ### Chiều $$\geq 4$$
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Markov 1958):**  
+Định lý (Markov 1958):**  
 Với mọi $$n \geq 4$$, không tồn tại thuật toán tổng quát để quyết định xem hai $$n$$-đa tạp đóng bất kỳ có đồng phôi với nhau hay không.
 </div>
 
@@ -445,22 +445,22 @@ Dữ liệu nhiều chiều trong thực tế thường tập trung gần một 
 
 ### Giáo trình tham khảo tiếp theo
 
-**Hình học vi phân:**
+Hình học vi phân:**
 - Lee, *Introduction to Smooth Manifolds*
 - do Carmo, *Riemannian Geometry*
 - Spivak, *Comprehensive Introduction to Differential Geometry*
 
-**Tô-pô đại số:**
+Tô-pô đại số:**
 - Hatcher, *Algebraic Topology* (các chương nâng cao)
 - May, *Concise Course in Algebraic Topology*
 - Spanier, *Algebraic Topology*
 
-**Tô-pô vi phân:**
+Tô-pô vi phân:**
 - Milnor, *Topology from the Differentiable Viewpoint*
 - Guillemin & Pollack, *Differential Topology*
 - Hirsch, *Differential Topology*
 
-**Chủ đề nâng cao:**
+Chủ đề nâng cao:**
 - Bott & Tu, *Differential Forms in Algebraic Topology*
 - Bredon, *Topology and Geometry*
 - Hatcher, *Spectral Sequences in Algebraic Topology*
@@ -471,57 +471,57 @@ Dữ liệu nhiều chiều trong thực tế thường tập trung gần một 
 
 ### Các nội dung đã hoàn thành
 
-**Chương 00: Nền tảng (4 bài)**
+Chương 00: Nền tảng (4 bài)**
 ✅ Lý thuyết tập hợp, ánh xạ, quan hệ  
 ✅ Tích Descartes, Bổ đề Zorn  
 ✅ Logic và phương pháp chứng minh toán học  
 ✅ Số thực và không gian Euclid  
 
-**Chương 01: Tô-pô đại cương (5 bài)**
+Chương 01: Tô-pô đại cương (5 bài)**
 ✅ Không gian tô-pô và ví dụ cơ bản  
 ✅ Cơ sở và tiền cơ sở  
 ✅ Tập đóng, bao đóng, phần trong, biên  
 ✅ Ánh xạ liên tục và phép đồng phôi  
 ✅ Tô-pô không gian con và tô-pô tích  
 
-**Chương 02: Các tính chất cơ bản (3 bài)**
+Chương 02: Các tính chất cơ bản (3 bài)**
 ✅ Không gian liên thông  
 ✅ Không gian compact, Định lý Heine–Borel  
 ✅ Compact địa phương và compact hóa  
 
-**Chương 03: Tiên đề tách và Mêtric hóa (4 bài)**
+Chương 03: Tiên đề tách và Mêtric hóa (4 bài)**
 ✅ Các tiên đề tách $$T_0, T_1, T_2$$ (Hausdorff)  
 ✅ Không gian chính quy và chuẩn tắc  
 ✅ Các tiên đề đếm được  
 ✅ Định lý mêtric hóa Urysohn  
 
-**Chương 04: Không gian mêtric (4 bài)**
+Chương 04: Không gian mêtric (4 bài)**
 ✅ Cơ sở về không gian mêtric  
 ✅ Tính đầy đủ, Định lý phạm trù Baire  
 ✅ Mêtric tương đương, liên tục đều  
 ✅ Mêtric tích và không gian hàm  
 
-**Chương 05: Không gian thương (4 bài)**
+Chương 05: Không gian thương (4 bài)**
 ✅ Xây dựng tô-pô thương  
 ✅ Phân loại các mặt đóng  
 ✅ Phức CW  
 ✅ Tác động nhóm và không gian quỹ đạo  
 
-**Chương 06: Nhóm cơ bản (5 bài)**
+Chương 06: Nhóm cơ bản (5 bài)**
 ✅ Đồng luân và đồng luân đường đi  
 ✅ Nhóm cơ bản $$\pi_1(X, x_0)$$  
 ✅ Tính toán $$\pi_1$$ trên các ví dụ chuẩn  
 ✅ Không gian phủ  
 ✅ Định lý Seifert–van Kampen  
 
-**Chương 07: Lý thuyết đồng điều (5 bài)**
+Chương 07: Lý thuyết đồng điều (5 bài)**
 ✅ Đồng điều đơn hình  
 ✅ Đồng điều kỳ dị  
 ✅ Các phương pháp tính đồng điều  
 ✅ Dãy Mayer–Vietoris  
 ✅ Nhập môn đối đồng điều  
 
-**Chương 08: Các chủ đề nâng cao (4 bài)**
+Chương 08: Các chủ đề nâng cao (4 bài)**
 ✅ Nhóm đồng luân bậc cao $$\pi_n$$  
 ✅ Bó thớ và bó vector  
 ✅ Lý thuyết Morse  
@@ -552,8 +552,8 @@ Xuyên suốt khóa học, các khái niệm từ tập hợp, tính liên tục
 
 ---
 
-**Bài trước:** [Lecture 08.02: Morse Theory](/contents/vi/topology-chapter08/08_02_Morse_Theory/)  
-**Hoàn thành khóa học!** Quay về [Trang chủ](/) hoặc xem [Tài liệu tham khảo](/reference/)
+Bài trước:** [Lecture 08.02: Morse Theory](/contents/vi/topology-chapter08/08_02_Morse_Theory/)  
+Hoàn thành khóa học!** Quay về [Trang chủ](/) hoặc xem [Tài liệu tham khảo](/reference/)
 
 ---
 

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 260" width="700" height="260" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <pattern id="dotgrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#e2e8f0"/>
+    </pattern>
+    <pattern id="h-blue" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#bfdbfe" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-teal" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#99f6e4" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-violet" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#ddd6fe" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-rose" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#fecdd3" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-amber" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#fde68a" stroke-width="2"/>
+    </pattern>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="context-stroke"/>
+    </marker>
+  </defs>
+  <rect width="700" height="260" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect width="700" height="260" rx="12" fill="url(#dotgrid)"/>
+  <text x="350.0" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">Hệ tọa độ Hopf trên S³ và ánh xạ xạ ảnh h: (z₁, z₂) ↦ [z₁ : z₂]</text>
+  <line x1="36" y1="46" x2="664" y2="46" stroke="#e2e8f0" stroke-width="1.2"/>
+  <rect x="55" y="76" width="265" height="155" rx="12" fill="url(#h-blue)" stroke="#2563eb" stroke-width="2.0"/>
+  <text x="188" y="102" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2563eb">Mặt cầu S³ ⊂ ℂ²</text>
+  <text x="188" y="130" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">|z₁|² + |z₂|² = 1</text>
+  <text x="188" y="158" text-anchor="middle" font-size="12" font-weight="600" fill="#475569">Tọa độ Hopf (η, ξ₁, ξ₂):</text>
+  <text x="188" y="182" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0d9488">z₁ = e^{iξ₁} sin η</text>
+  <text x="188" y="204" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7c3aed">z₂ = e^{iξ₂} cos η</text>
+  <line x1="320" y1="152" x2="385" y2="152" stroke="#e11d48" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr)"/>
+  <text x="352" y="138" text-anchor="middle" font-size="11.5" font-weight="700" fill="#e11d48">h(z₁,z₂)</text>
+  <rect x="385" y="76" width="260" height="155" rx="12" fill="url(#h-violet)" stroke="#7c3aed" stroke-width="2.0"/>
+  <text x="515" y="102" text-anchor="middle" font-size="13.5" font-weight="700" fill="#7c3aed">Mặt cầu S² ≅ ℂP¹</text>
+  <text x="515" y="132" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">h(z₁, z₂) = [z₁ : z₂]</text>
+  <text x="515" y="162" text-anchor="middle" font-size="11.8" font-weight="400" fill="#475569">Phân rã S³ thành các hình xuyến</text>
+  <text x="515" y="184" text-anchor="middle" font-size="11.8" font-weight="400" fill="#475569">lồng nhau (η ∈ (0, π/2))</text>
+  <text x="515" y="210" text-anchor="middle" font-size="11.8" font-weight="700" fill="#e11d48">và 2 vòng cực (η = 0, π/2)</text>
+</svg>

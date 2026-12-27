@@ -11,7 +11,7 @@ description: "Higher homotopy groups π_n(X): definition, properties, examples, 
 order: 0
 ---
 
-**$$\pi_n(X, x_0)$$ — Vượt ra ngoài nhóm cơ bản**
+$$\pi_n(X, x_0)$$ — Vượt ra ngoài nhóm cơ bản**
 
 ---
 
@@ -27,8 +27,8 @@ Các nhóm đồng luân bậc cao có hai đặc điểm nổi bật:
 
 Bên cạnh vai trò nền tảng trong tô-pô đại số, các nhóm đồng luân bậc cao còn xuất hiện trong lý thuyết chướng ngại (kiểm soát khả năng mở rộng ánh xạ qua các khung của phức CW), lý thuyết bó vector (phân loại bó qua các không gian Grassmann), và lý thuyết đồng luân ổn định (liên hệ với lý thuyết cobordism và $$K$$-theory).
 
-![Higher homotopy groups]({{ site.baseurl }}/public/images/diagrams/hopf_fibration.png)  
-*Phân thớ Hopf — ví dụ kinh điển cho thấy $$\pi_3(S^2) = \mathbb{Z}$$, minh họa rằng mặt cầu chiều cao hơn có thể ánh xạ không tầm thường vào mặt cầu chiều thấp hơn - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hopf_Fibration.png)*
+![Higher homotopy groups]({{ site.baseurl }}/public/images/diagrams/svg/08_00_hopf_fibration_fibers.svg)  
+*Phân thớ Hopf — ví dụ kinh điển cho thấy $$\pi_3(S^2) = \mathbb{Z}$$, minh họa rằng mặt cầu chiều cao hơn có thể ánh xạ không tầm thường vào mặt cầu chiều thấp hơn*
 
 Tuy nhiên, khác với đồng điều, việc tính toán $$\pi_n(X)$$ rất khó khăn: ngay cả các nhóm $$\pi_n(S^m)$$ của các mặt cầu vẫn chưa có công thức đóng tổng quát, và $$\pi_n(S^m)$$ có thể khác không ngay cả khi $$n > m$$ (chẳng hạn $$\pi_3(S^2) = \mathbb{Z}$$).
 
@@ -120,7 +120,7 @@ $$
 Trong khi $$\pi_1(X, x_0)$$ xét các ánh xạ từ $$S^1$$ vào $$X$$ giữ cố định điểm cơ sở, nhóm đồng luân bậc $$n$$ tổng quát hóa ý tưởng này bằng cách dùng mặt cầu $$n$$-chiều $$S^n = \{x \in \mathbb{R}^{n+1} : \|x\| = 1\}$$ với điểm cơ sở $$s_0 = (1, 0, \ldots, 0)$$.
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Nhóm đồng luân bậc $$n$$):**  
+Định nghĩa (Nhóm đồng luân bậc $$n$$):**  
 Cho $$X$$ là không gian tô-pô với điểm cơ sở $$x_0 \in X$$. Một **ánh xạ có điểm cơ sở** (based map) là ánh xạ liên tục $$f: (S^n, s_0) \to (X, x_0)$$ thỏa mãn $$f(s_0) = x_0$$. Hai ánh xạ $$f, g$$ gọi là **đồng luân bảo toàn điểm cơ sở** nếu tồn tại phép đồng luân $$H: S^n \times [0,1] \to X$$ nối $$f$$ với $$g$$ sao cho $$H(s_0, t) = x_0$$ với mọi $$t \in [0,1]$$. Tập hợp tất cả các lớp đồng luân $$[f]$$ như vậy được ký hiệu là $$\pi_n(X, x_0)$$.
 </div>
 
@@ -156,19 +156,19 @@ Khi $$n = 1$$, cấu trúc này trùng khớp hoàn toàn với nhóm cơ bản 
 Khác với nhóm cơ bản $$\pi_1$$ có thể không giao hoán (chẳng hạn với hình số tám $$S^1 \vee S^1$$ hoặc mặt đóng có giống $$g \geq 2$$), các nhóm đồng luân bậc cao từ $$n = 2$$ trở lên luôn giao hoán.
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Eckmann–Hilton):**  
+Định lý (Eckmann–Hilton):**  
 Với mọi $$n \geq 2$$, nhóm đồng luân $$\pi_n(X, x_0)$$ là **nhóm Abel**: $$[f] + [g] = [g] + [f]$$ với mọi $$[f], [g] \in \pi_n(X, x_0)$$.
 </div>
 
-**Ý tưởng chứng minh:** Vì $$n \geq 2$$, trong khối lập phương $$I^n$$ ta có ít nhất hai tọa độ tự do. Xuất phát từ cấu hình của $$f + g$$ (miền của $$f$$ ở nửa trái, miền của $$g$$ ở nửa phải), ta thu nhỏ miền tác động của $$f$$ và $$g$$ thành hai hình vuông con rời nhau nằm trong $$I^n$$ (phần còn lại ánh xạ vào $$x_0$$), sau đó trượt hai hình vuông con này vòng qua nhau trong mặt phẳng hai tọa độ $$(t_1, t_2)$$ rồi phóng lớn trở lại thành cấu hình của $$g + f$$.
+Ý tưởng chứng minh:** Vì $$n \geq 2$$, trong khối lập phương $$I^n$$ ta có ít nhất hai tọa độ tự do. Xuất phát từ cấu hình của $$f + g$$ (miền của $$f$$ ở nửa trái, miền của $$g$$ ở nửa phải), ta thu nhỏ miền tác động của $$f$$ và $$g$$ thành hai hình vuông con rời nhau nằm trong $$I^n$$ (phần còn lại ánh xạ vào $$x_0$$), sau đó trượt hai hình vuông con này vòng qua nhau trong mặt phẳng hai tọa độ $$(t_1, t_2)$$ rồi phóng lớn trở lại thành cấu hình của $$g + f$$.
 
-![Eckmann-Hilton argument visualization]({{ site.baseurl }}/public/images/diagrams/sum_in_homotopy_groups.png)  
-*Minh họa phép trượt hai miền ánh xạ trong lý luận Eckmann–Hilton - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sum_in_homotopy_groups.svg)*
+![Eckmann-Hilton argument visualization]({{ site.baseurl }}/public/images/diagrams/svg/08_00_eckmann_hilton_abelian.svg)  
+*Minh họa phép trượt hai miền ánh xạ trong lý luận Eckmann–Hilton*
 
 Cách làm này không thực hiện được khi $$n = 1$$ vì trên đoạn thẳng $$[0,1]$$ hai đoạn con không thể trượt vượt qua nhau mà không cắt nhau. Theo cách phát biểu đại số của lý luận Eckmann–Hilton, với $$n \geq 2$$ ta có thể định nghĩa phép cộng dọc theo tọa độ thứ nhất hoặc tọa độ thứ hai; hai phép toán này tương thích với nhau và có cùng phần tử đơn vị, suy ra chúng trùng nhau và giao hoán.
 
 <div class="textbook-theorem" markdown="1">
-**Hệ quả:** Với mọi $$n \geq 2$$, $$\pi_n(X, x_0)$$ là một **nhóm Abel**, nên thường được viết bằng ký hiệu cộng và có thể áp dụng các công cụ của lý thuyết nhóm Abel.
+Hệ quả:** Với mọi $$n \geq 2$$, $$\pi_n(X, x_0)$$ là một **nhóm Abel**, nên thường được viết bằng ký hiệu cộng và có thể áp dụng các công cụ của lý thuyết nhóm Abel.
 </div>
 
 ---
@@ -176,7 +176,7 @@ Cách làm này không thực hiện được khi $$n = 1$$ vì trên đoạn th
 ### 4. Sự độc lập với điểm cơ sở
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:** Nếu $$X$$ liên thông đường thì với mọi hai điểm cơ sở $$x_0, x_1 \in X$$, hai nhóm $$\pi_n(X, x_0)$$ và $$\pi_n(X, x_1)$$ đẳng cấu với nhau.
+Định lý:** Nếu $$X$$ liên thông đường thì với mọi hai điểm cơ sở $$x_0, x_1 \in X$$, hai nhóm $$\pi_n(X, x_0)$$ và $$\pi_n(X, x_1)$$ đẳng cấu với nhau.
 </div>
 
 Tương tự như với nhóm cơ bản, mỗi đường đi $$\gamma$$ nối $$x_0$$ với $$x_1$$ cảm sinh một đẳng cấu $$\beta_\gamma: \pi_n(X, x_1) \xrightarrow{\cong} \pi_n(X, x_0)$$ bằng cách kéo dần điểm cơ sở của $$S^n$$ dọc theo $$\gamma$$. Vì vậy, đối với không gian liên thông đường, ta thường viết gọn $$\pi_n(X)$$ khi chỉ xét đến sai khác một đẳng cấu. Tuy nhiên, đẳng cấu này phụ thuộc vào lớp đồng luân của đường đi $$\gamma$$: các vòng đóng tại $$x_0$$ tạo ra một tác động của $$\pi_1(X, x_0)$$ lên $$\pi_n(X, x_0)$$.
@@ -215,8 +215,8 @@ Trái với đồng điều (nơi $$H_k(S^n) = 0$$ với mọi $$k > n$$), các 
 
 Ví dụ kinh điển đầu tiên là **$$\pi_3(S^2) \cong \mathbb{Z}$$**, sinh bởi **phân thớ Hopf** (Hopf fibration) $$S^1 \to S^3 \to S^2$$. Ở các bậc tiếp theo ta còn gặp các nhóm xoắn như **$$\pi_4(S^3) \cong \mathbb{Z}/2\mathbb{Z}$$** và **$$\pi_5(S^3) \cong \mathbb{Z}/2\mathbb{Z}$$**.
 
-![Hopf fibration]({{ site.baseurl }}/public/images/diagrams/hopf_fibration_showing_hopf_coordinate_system.png)  
-*Phân thớ Hopf ánh xạ $$S^3$$ lên $$S^2$$ với các thớ là đường tròn $$S^1$$ - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hopf_Fibration_showing_Hopf_coordinate_system.png)*
+![Hopf fibration]({{ site.baseurl }}/public/images/diagrams/svg/08_00_hopf_coordinates_s3.svg)  
+*Phân thớ Hopf ánh xạ $$S^3$$ lên $$S^2$$ với các thớ là đường tròn $$S^1$$*
 
 Một quy luật quan trọng được cho bởi **Định lý treo Freudenthal** (Freudenthal Suspension Theorem): với mỗi $$k \geq 0$$ cố định, khi $$k \leq n - 2$$ (tức $$n + k \leq 2n - 2$$), dãy nhóm đồng luân ổn định:
 
@@ -243,7 +243,7 @@ Theo thuật ngữ tô-pô đại số, $$S^1$$ là một không gian Eilenberg�
 ### 1. Định lý Whitehead
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (J.H.C. Whitehead):**  
+Định lý (J.H.C. Whitehead):**  
 Cho $$f: X \to Y$$ là một ánh xạ liên tục giữa hai phức CW. Nếu $$f_*: \pi_0(X) \to \pi_0(Y)$$ là **song ánh** (trên tập các thành phần liên thông đường) và $$f$$ cảm sinh các **đẳng cấu nhóm**:
 
 $$
@@ -260,7 +260,7 @@ $$ thì **$$f$$ là một tương đương đồng luân**.
 Định lý Hurewicz liên hệ trực tiếp các nhóm đồng luân với các nhóm đồng điều (vốn thường dễ tính hơn).
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Hurewicz):**  
+Định lý (Hurewicz):**  
 Cho $$X$$ là một không gian liên thông đường.
 
 - **Phần 1 ($$n = 1$$):** Tồn tại đồng cấu tự nhiên toàn ánh $$h: \pi_1(X, x_0) \to H_1(X)$$ gửi lớp đồng luân của một vòng về lớp đồng điều của nó, với hạt nhân là nhóm con giao hoán tử $$[\pi_1(X, x_0), \pi_1(X, x_0)]$$. Do đó $$H_1(X)$$ đẳng cấu với Abel hóa (abelianization) của $$\pi_1(X, x_0)$$.
@@ -282,14 +282,14 @@ Nói gọn lại, đối với một không gian đơn liên, nhóm đồng luâ
 Một **phân thớ theo nghĩa Hurewicz/Serre** (fibration) $$p: E \to B$$ với thớ $$F = p^{-1}(b_0)$$ (ký hiệu $$F \to E \to B$$) là ánh xạ thỏa mãn tính chất nâng đồng luân; mọi bó thớ cục bộ tầm thường trên không gian cơ sở paracompact đều là một fibration.
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:** Mọi fibration $$F \to E \to B$$ cảm sinh một dãy khớp dài các nhóm đồng luân:
+Định lý:** Mọi fibration $$F \to E \to B$$ cảm sinh một dãy khớp dài các nhóm đồng luân:
 
 $$
 \cdots \to \pi_n(F) \to \pi_n(E) \to \pi_n(B) \xrightarrow{\partial} \pi_{n-1}(F) \to \cdots
 $$
 </div>
 
-**Ví dụ (Phân thớ Hopf):** Áp dụng dãy khớp dài cho phân thớ Hopf $$S^1 \to S^3 \to S^2$$:
+Ví dụ (Phân thớ Hopf):** Áp dụng dãy khớp dài cho phân thớ Hopf $$S^1 \to S^3 \to S^2$$:
 
 $$
 \pi_3(S^1) \to \pi_3(S^3) \to \pi_3(S^2) \xrightarrow{\partial} \pi_2(S^1)
@@ -485,7 +485,7 @@ Các nhóm đồng luân bậc cao $$\pi_n(X, x_0)$$ mở rộng nhóm cơ bản
 
 Ba công cụ lý thuyết chủ đạo là Định lý Whitehead (ánh xạ cảm sinh đẳng cấu trên mọi $$\pi_n$$ giữa các phức CW là tương đương đồng luân), Định lý Hurewicz (nhóm đồng luân khác không đầu tiên của không gian đơn liên đẳng cấu với nhóm đồng điều tương ứng), và dãy khớp dài của fibration (cho phép tính các kết quả như $$\pi_3(S^2) \cong \mathbb{Z}$$).
 
-**Tiếp theo:** Bó thớ (Fiber Bundles) — cấu trúc hình học tầm thường địa phương nhưng có thể xoắn toàn cục.
+Tiếp theo:** Bó thớ (Fiber Bundles) — cấu trúc hình học tầm thường địa phương nhưng có thể xoắn toàn cục.
 
 ---
 
@@ -493,5 +493,5 @@ Ba công cụ lý thuyết chủ đạo là Định lý Whitehead (ánh xạ c�
 
 ---
 
-**Chương trước:** [Chapter 07: Homology Theory](/contents/vi/topology-chapter07/)  
-**Bài tiếp theo:** [Lecture 08.01: Fiber Bundles](/contents/vi/topology-chapter08/08_01_Fiber_Bundles/)
+Chương trước:** [Chapter 07: Homology Theory](/contents/vi/topology-chapter07/)  
+Bài tiếp theo:** [Lecture 08.01: Fiber Bundles](/contents/vi/topology-chapter08/08_01_Fiber_Bundles/)

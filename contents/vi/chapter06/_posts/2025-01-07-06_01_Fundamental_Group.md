@@ -11,7 +11,7 @@ description: "Fundamental group π₁(X,x₀): định nghĩa, group structure, 
 order: 1
 ---
 
-**Nhóm cơ bản $$\pi_1(X, x_0)$$ – Bất biến đại số đầu tiên**
+Nhóm cơ bản $$\pi_1(X, x_0)$$ – Bất biến đại số đầu tiên**
 
 ---
 
@@ -106,7 +106,7 @@ $$
 ### 1. Vòng khép kín và Đồng luân đường (Nhắc lại)
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Vòng khép kín – Loop):**  
+Định nghĩa (Vòng khép kín – Loop):**  
 Một **vòng khép kín** (loop) tại điểm cơ sở $$x_0 \in X$$ là một ánh xạ liên tục:
 
 $$
@@ -122,8 +122,8 @@ $$
 
 Hai vòng $$\gamma, \delta \in \Omega(X, x_0)$$ được gọi là **đồng luân đường** ($$\gamma \simeq_p \delta$$) nếu tồn tại ánh xạ liên tục $$F: [0,1] \times [0,1] \to X$$ sao cho $$F(s,0) = \gamma(s)$$, $$F(s,1) = \delta(s)$$ và $$F(0,t) = F(1,t) = x_0$$ với mọi $$s, t \in [0,1]$$.
 
-![Path homotopy loops]({{ site.baseurl }}/public/images/diagrams/homotopy_of_loops.png)  
-*Đồng luân đường giữa hai vòng khép kín – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Homotopy_of_loops.svg)*
+![Path homotopy loops]({{ site.baseurl }}/public/images/diagrams/svg/06_01_homotopy_of_loops.svg)  
+*Đồng luân đường giữa hai vòng khép kín*
 
 Ký hiệu $$[\gamma]$$ là lớp đồng luân đường của $$\gamma$$. Tập thương:
 
@@ -138,7 +138,7 @@ gồm toàn bộ các lớp đồng luân đường của các vòng tại $$x_0
 ### 2. Phép toán nhóm: Nối đường đi (Path Concatenation)
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Phép nối vòng):**  
+Định nghĩa (Phép nối vòng):**  
 Cho hai vòng $$\gamma, \delta \in \Omega(X, x_0)$$. Vòng tích $$\gamma \cdot \delta$$ được định nghĩa bằng cách đi qua $$\gamma$$ trên $$[0, 1/2]$$ rồi đi qua $$\delta$$ trên $$[1/2, 1]$$:
 
 $$
@@ -150,15 +150,15 @@ $$
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:** Nếu $$\gamma \simeq_p \gamma'$$ và $$\delta \simeq_p \delta'$$, thì $$\gamma \cdot \delta \simeq_p \gamma' \cdot \delta'$$.
+Định lý:** Nếu $$\gamma \simeq_p \gamma'$$ và $$\delta \simeq_p \delta'$$, thì $$\gamma \cdot \delta \simeq_p \gamma' \cdot \delta'$$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:** Nếu $$F_\gamma: \gamma \simeq_p \gamma'$$ và $$F_\delta: \delta \simeq_p \delta'$$, thì ánh xạ $$F(s,t) = F_\gamma(2s, t)$$ với $$0 \le s \le 1/2$$ và $$F(s,t) = F_\delta(2s-1, t)$$ với $$1/2 \le s \le 1$$ liên tục (theo bổ đề dán) và là một đồng luân đường từ $$\gamma \cdot \delta$$ đến $$\gamma' \cdot \delta'$$.
+Chứng minh:** Nếu $$F_\gamma: \gamma \simeq_p \gamma'$$ và $$F_\delta: \delta \simeq_p \delta'$$, thì ánh xạ $$F(s,t) = F_\gamma(2s, t)$$ với $$0 \le s \le 1/2$$ và $$F(s,t) = F_\delta(2s-1, t)$$ với $$1/2 \le s \le 1$$ liên tục (theo bổ đề dán) và là một đồng luân đường từ $$\gamma \cdot \delta$$ đến $$\gamma' \cdot \delta'$$.
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Hệ quả:** Phép nhân trên các lớp đồng luân được định nghĩa tốt bởi:
+Hệ quả:** Phép nhân trên các lớp đồng luân được định nghĩa tốt bởi:
 
 $$
 [\gamma] \cdot [\delta] = [\gamma \cdot \delta]
@@ -170,14 +170,14 @@ $$
 ### 3. Kiểm chứng các tiên đề nhóm
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:** $$(\pi_1(X, x_0), \cdot)$$ là một nhóm.
+Định lý:** $$(\pi_1(X, x_0), \cdot)$$ là một nhóm.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:** Ta lần lượt kiểm tra phần tử đơn vị, phần tử nghịch đảo và tính kết hợp.
+Chứng minh:** Ta lần lượt kiểm tra phần tử đơn vị, phần tử nghịch đảo và tính kết hợp.
 </div>
 
-**Phần tử đơn vị:**  
+Phần tử đơn vị:**  
 Định nghĩa vòng hằng $$e_{x_0}(t) = x_0$$ với mọi $$t \in [0,1]$$. Ta kiểm tra $$[\gamma] \cdot [e_{x_0}] = [\gamma]$$ qua phép đồng luân tường minh:
 $$
 F(s,t) = \begin{cases}
@@ -187,10 +187,10 @@ x_0 & (1+t)/2 \leq s \leq 1
 $$
 Tại $$t = 0$$, $$F(s,0) = (\gamma \cdot e_{x_0})(s)$$; tại $$t = 1$$, $$F(s,1) = \gamma(s)$$; và hai đầu mút $$s=0, s=1$$ luôn giữ tại $$x_0$$. Tương tự chứng minh $$[e_{x_0}] \cdot [\gamma] = [\gamma]$$.
 
-**Phần tử nghịch đảo:**  
+Phần tử nghịch đảo:**  
 Với vòng $$\gamma$$, xét vòng ngược $$\gamma^{-1}(t) = \gamma(1-t)$$. Phép đồng luân $$G(s,t)$$ đi dọc $$\gamma$$ đến thời điểm $$1-t$$ rồi quay ngược lại dọc $$\gamma^{-1}$$ co dần vòng $$\gamma \cdot \gamma^{-1}$$ (tại $$t=0$$) về vòng hằng $$e_{x_0}$$ (tại $$t=1$$). Do đó $$[\gamma] \cdot [\gamma^{-1}] = [e_{x_0}]$$, và tương tự $$[\gamma^{-1}] \cdot [\gamma] = [e_{x_0}]$$.
 
-**Tính kết hợp:**  
+Tính kết hợp:**  
 Hai vòng $$(\gamma \cdot \delta) \cdot \varepsilon$$ và $$\gamma \cdot (\delta \cdot \varepsilon)$$ cùng đi qua ba vòng $$\gamma, \delta, \varepsilon$$ theo cùng thứ tự, chỉ khác cách phân chia tham số trên $$[0,1]$$ (lần lượt là $$[0,1/4], [1/4,1/2], [1/2,1]$$ và $$[0,1/2], [1/2,3/4], [3/4,1]$$). Biến đổi tuyến tính các điểm chia theo $$t \in [0,1]$$ cho một đồng luân đường giữa chúng, suy ra $$([\gamma] \cdot [\delta]) \cdot [\varepsilon] = [\gamma] \cdot ([\delta] \cdot [\varepsilon])$$.
 
 Vậy $$\pi_1(X, x_0)$$ là một nhóm.
@@ -202,10 +202,10 @@ Vậy $$\pi_1(X, x_0)$$ là một nhóm.
 ### 1. $$\pi_1(\mathbb{R}^n) = 0$$ (Nhóm tầm thường)
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:** $$\mathbb{R}^n$$ là không gian đơn liên (simply connected): $$\pi_1(\mathbb{R}^n, x_0) = \{[e]\}$$.
+Định lý:** $$\mathbb{R}^n$$ là không gian đơn liên (simply connected): $$\pi_1(\mathbb{R}^n, x_0) = \{[e]\}$$.
 </div>
 
-**Chứng minh:** Mọi vòng $$\gamma$$ tại $$x_0$$ trong $$\mathbb{R}^n$$ đều đồng luân đường với vòng hằng $$e_{x_0}$$ qua đồng luân đoạn thẳng:
+Chứng minh:** Mọi vòng $$\gamma$$ tại $$x_0$$ trong $$\mathbb{R}^n$$ đều đồng luân đường với vòng hằng $$e_{x_0}$$ qua đồng luân đoạn thẳng:
 
 $$
 F(s,t) = (1-t)\gamma(s) + t x_0
@@ -218,25 +218,25 @@ Tính lồi của $$\mathbb{R}^n$$ đảm bảo $$F(s,t) \in \mathbb{R}^n$$ vớ
 ### 2. $$\pi_1(S^1) \cong \mathbb{Z}$$
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:** $$\pi_1(S^1, 1) \cong \mathbb{Z}$$.
+Định lý:** $$\pi_1(S^1, 1) \cong \mathbb{Z}$$.
 </div>
 
 Các lớp đồng luân của vòng trên $$S^1$$ được phân loại duy nhất bởi **chỉ số vòng** (winding number) $$n \in \mathbb{Z}$$ — số vòng quấn quanh $$S^1$$ (dương nếu ngược chiều kim đồng hồ, âm nếu thuận chiều kim đồng hồ).
 
-**Ý tưởng chứng minh:** Dùng ánh xạ phủ $$p: \mathbb{R} \to S^1$$, $$p(t) = e^{2\pi it}$$. Mỗi vòng $$\gamma$$ tại $$1 \in S^1$$ được nâng duy nhất lên một đường đi $$\tilde{\gamma}: [0,1] \to \mathbb{R}$$ xuất phát tại $$\tilde{\gamma}(0) = 0$$; điểm cuối $$\tilde{\gamma}(1) \in \mathbb{Z}$$ chỉ phụ thuộc vào lớp $$[\gamma]$$ và cảm sinh đẳng cấu nhóm $$\pi_1(S^1, 1) \to \mathbb{Z}$$. Phần tử sinh của nhóm là lớp của vòng $$\gamma_1(t) = e^{2\pi it}$$.
+Ý tưởng chứng minh:** Dùng ánh xạ phủ $$p: \mathbb{R} \to S^1$$, $$p(t) = e^{2\pi it}$$. Mỗi vòng $$\gamma$$ tại $$1 \in S^1$$ được nâng duy nhất lên một đường đi $$\tilde{\gamma}: [0,1] \to \mathbb{R}$$ xuất phát tại $$\tilde{\gamma}(0) = 0$$; điểm cuối $$\tilde{\gamma}(1) \in \mathbb{Z}$$ chỉ phụ thuộc vào lớp $$[\gamma]$$ và cảm sinh đẳng cấu nhóm $$\pi_1(S^1, 1) \to \mathbb{Z}$$. Phần tử sinh của nhóm là lớp của vòng $$\gamma_1(t) = e^{2\pi it}$$.
 
-![S1 fundamental group]({{ site.baseurl }}/public/images/diagrams/winding_number.png)  
-*Minh họa chỉ số vòng quanh đường tròn – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Winding_number.svg)*
+![S1 fundamental group]({{ site.baseurl }}/public/images/diagrams/svg/06_01_winding_number_s1.svg)  
+*Minh họa chỉ số vòng quanh đường tròn*
 
 ---
 
 ### 3. $$\pi_1(S^n) = 0$$ với $$n \geq 2$$
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:** Các mặt cầu $$S^n$$ với $$n \geq 2$$ đều đơn liên.
+Định lý:** Các mặt cầu $$S^n$$ với $$n \geq 2$$ đều đơn liên.
 </div>
 
-**Ý tưởng chứng minh:** Nếu một vòng $$\gamma$$ trên $$S^n$$ bỏ sót ít nhất một điểm $$p \in S^n$$, thì ảnh của nó nằm trong $$S^n \setminus \{p\} \cong \mathbb{R}^n$$ (co rút được), nên $$\gamma$$ đồng luân với vòng hằng. Lưu ý rằng một vòng liên tục tổng quát có thể phủ kín $$S^n$$ (đường cong Peano), nên để chứng minh chặt chẽ ta cần xấp xỉ $$\gamma$$ bằng một vòng đồng luân trơn (hoặc tuyến tính từng khúc) bỏ sót một điểm, hoặc áp dụng trực tiếp định lý Seifert–van Kampen cho phủ $$S^n = (S^n \setminus \{N\}) \cup (S^n \setminus \{S\})$$.
+Ý tưởng chứng minh:** Nếu một vòng $$\gamma$$ trên $$S^n$$ bỏ sót ít nhất một điểm $$p \in S^n$$, thì ảnh của nó nằm trong $$S^n \setminus \{p\} \cong \mathbb{R}^n$$ (co rút được), nên $$\gamma$$ đồng luân với vòng hằng. Lưu ý rằng một vòng liên tục tổng quát có thể phủ kín $$S^n$$ (đường cong Peano), nên để chứng minh chặt chẽ ta cần xấp xỉ $$\gamma$$ bằng một vòng đồng luân trơn (hoặc tuyến tính từng khúc) bỏ sót một điểm, hoặc áp dụng trực tiếp định lý Seifert–van Kampen cho phủ $$S^n = (S^n \setminus \{N\}) \cup (S^n \setminus \{S\})$$.
 
 Kết quả này cho thấy $$\pi_1$$ phân biệt được $$S^1$$ ($$\pi_1 \cong \mathbb{Z}$$) với $$S^2$$ ($$\pi_1 = 0$$).
 
@@ -245,7 +245,7 @@ Kết quả này cho thấy $$\pi_1$$ phân biệt được $$S^1$$ ($$\pi_1 \co
 ### 4. $$\pi_1(T^2) \cong \mathbb{Z} \times \mathbb{Z}$$
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:** $$\pi_1(T^2) \cong \mathbb{Z} \times \mathbb{Z}$$.
+Định lý:** $$\pi_1(T^2) \cong \mathbb{Z} \times \mathbb{Z}$$.
 </div>
 
 Hình xuyến $$T^2 = S^1 \times S^1$$ có hai vòng sinh độc lập $$\alpha$$ (kinh tuyến – meridian) và $$\beta$$ (vĩ tuyến – longitude), thỏa mãn quan hệ giao hoán $$\alpha\beta = \beta\alpha$$. Ta sẽ chứng minh chặt chẽ đẳng cấu này trong bài tiếp theo qua định lý tích của nhóm cơ bản và định lý Seifert–van Kampen.
@@ -265,18 +265,18 @@ $$
 (phép liên hợp bởi đường đi $$\alpha$$: xuất phát từ $$x_1$$, đi ngược $$\alpha$$ về $$x_0$$, đi hết vòng $$\gamma$$, rồi quay lại $$x_1$$ theo $$\alpha$$).
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:** $$\beta_\alpha$$ là một đẳng cấu nhóm.
+Định lý:** $$\beta_\alpha$$ là một đẳng cấu nhóm.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:** Ta có $$\beta_\alpha([\gamma][\delta]) = [\alpha^{-1} \cdot \gamma \cdot \delta \cdot \alpha] = [\alpha^{-1} \cdot \gamma \cdot \alpha \cdot \alpha^{-1} \cdot \delta \cdot \alpha] = \beta_\alpha([\gamma])\beta_\alpha([\delta])$$, nên $$\beta_\alpha$$ là đồng cấu nhóm. Hơn nữa $$\beta_{\alpha^{-1}}$$ là ánh xạ ngược hai phía của $$\beta_\alpha$$, nên $$\beta_\alpha$$ là đẳng cấu.
+Chứng minh:** Ta có $$\beta_\alpha([\gamma][\delta]) = [\alpha^{-1} \cdot \gamma \cdot \delta \cdot \alpha] = [\alpha^{-1} \cdot \gamma \cdot \alpha \cdot \alpha^{-1} \cdot \delta \cdot \alpha] = \beta_\alpha([\gamma])\beta_\alpha([\delta])$$, nên $$\beta_\alpha$$ là đồng cấu nhóm. Hơn nữa $$\beta_{\alpha^{-1}}$$ là ánh xạ ngược hai phía của $$\beta_\alpha$$, nên $$\beta_\alpha$$ là đẳng cấu.
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Hệ quả:** Với mọi $$x_0, x_1$$ thuộc cùng một thành phần liên thông đường của $$X$$, ta có $$\pi_1(X, x_0) \cong \pi_1(X, x_1)$$.
+Hệ quả:** Với mọi $$x_0, x_1$$ thuộc cùng một thành phần liên thông đường của $$X$$, ta có $$\pi_1(X, x_0) \cong \pi_1(X, x_1)$$.
 </div>
 
-**Lưu ý:** Đẳng cấu $$\beta_\alpha$$ phụ thuộc vào lớp đồng luân của đường đi $$\alpha$$ (hai đường đi khác nhau $$\alpha, \alpha'$$ cho hai đẳng cấu sai khác nhau một tự đẳng cấu trong của nhóm). Khi chỉ xét sai khác đẳng cấu trên không gian liên thông đường, ta thường viết gọn là $$\pi_1(X)$$.
+Lưu ý:** Đẳng cấu $$\beta_\alpha$$ phụ thuộc vào lớp đồng luân của đường đi $$\alpha$$ (hai đường đi khác nhau $$\alpha, \alpha'$$ cho hai đẳng cấu sai khác nhau một tự đẳng cấu trong của nhóm). Khi chỉ xét sai khác đẳng cấu trên không gian liên thông đường, ta thường viết gọn là $$\pi_1(X)$$.
 
 ---
 
@@ -285,7 +285,7 @@ $$
 Nếu $$X$$ không liên thông đường, $$\pi_1(X, x_0)$$ chỉ phụ thuộc vào thành phần liên thông đường chứa $$x_0$$:
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:** $$\pi_1(X, x_0) = \pi_1(C, x_0)$$, trong đó $$C$$ là thành phần liên thông đường của $$x_0$$.
+Định lý:** $$\pi_1(X, x_0) = \pi_1(C, x_0)$$, trong đó $$C$$ là thành phần liên thông đường của $$x_0$$.
 </div>
 
 ---
@@ -301,19 +301,19 @@ f_*([\gamma]) = [f \circ \gamma]
 $$
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:** $$f_*$$ là một đồng cấu nhóm xác định tốt.
+Định lý:** $$f_*$$ là một đồng cấu nhóm xác định tốt.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:** Nếu $$F: \gamma \simeq_p \delta$$ là đồng luân đường trong $$X$$ thì $$f \circ F$$ là đồng luân đường giữa $$f \circ \gamma$$ và $$f \circ \delta$$ trong $$Y$$, nên $$f_*$$ xác định tốt. Ngoài ra $$f_*([\gamma][\delta]) = [f \circ (\gamma \cdot \delta)] = [(f \circ \gamma) \cdot (f \circ \delta)] = f_*([\gamma])f_*([\delta])$$.
+Chứng minh:** Nếu $$F: \gamma \simeq_p \delta$$ là đồng luân đường trong $$X$$ thì $$f \circ F$$ là đồng luân đường giữa $$f \circ \gamma$$ và $$f \circ \delta$$ trong $$Y$$, nên $$f_*$$ xác định tốt. Ngoài ra $$f_*([\gamma][\delta]) = [f \circ (\gamma \cdot \delta)] = [(f \circ \gamma) \cdot (f \circ \delta)] = f_*([\gamma])f_*([\delta])$$.
 </div>
 
-**Hai tính chất hàm tử:**
+Hai tính chất hàm tử:**
 1. $$(\operatorname{id}_X)_* = \operatorname{id}_{\pi_1(X, x_0)}$$.
 2. $$(g \circ f)_* = g_* \circ f_*$$.
 
 <div class="textbook-theorem" markdown="1">
-**Hệ quả:** $$\pi_1$$ là một **hàm tử hiệp biến** (covariant functor) từ phạm trù các không gian có điểm cơ sở đến phạm trù các nhóm.
+Hệ quả:** $$\pi_1$$ là một **hàm tử hiệp biến** (covariant functor) từ phạm trù các không gian có điểm cơ sở đến phạm trù các nhóm.
 </div>
 
 ---
@@ -321,20 +321,20 @@ $$
 ### 2. Tính bất biến đồng luân
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:** Nếu $$f, g: (X, x_0) \to (Y, y_0)$$ đồng luân (cố định điểm cơ sở), thì $$f_* = g_*$$.
+Định lý:** Nếu $$f, g: (X, x_0) \to (Y, y_0)$$ đồng luân (cố định điểm cơ sở), thì $$f_* = g_*$$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:** Nếu $$F: X \times [0,1] \to Y$$ là đồng luân giữa $$f$$ và $$g$$ cố định $$x_0$$, thì $$(s,t) \mapsto F(\gamma(s), t)$$ là đồng luân đường giữa $$f \circ \gamma$$ và $$g \circ \gamma$$, suy ra $$f_*([\gamma]) = g_*([\gamma])$$.
+Chứng minh:** Nếu $$F: X \times [0,1] \to Y$$ là đồng luân giữa $$f$$ và $$g$$ cố định $$x_0$$, thì $$(s,t) \mapsto F(\gamma(s), t)$$ là đồng luân đường giữa $$f \circ \gamma$$ và $$g \circ \gamma$$, suy ra $$f_*([\gamma]) = g_*([\gamma])$$.
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Hệ quả (Tính bất biến đồng luân):**  
+Hệ quả (Tính bất biến đồng luân):**  
 Nếu $$X \simeq Y$$ (với $$X, Y$$ liên thông đường), thì $$\pi_1(X) \cong \pi_1(Y)$$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:** Nếu $$f: X \to Y$$ là tương đương đồng luân với nghịch đảo đồng luân $$g: Y \to X$$, thì $$g_* \circ f_*$$ và $$f_* \circ g_*$$ là các đẳng cấu (sai khác phép đổi điểm cơ sở nếu đồng luân không cố định điểm cơ sở), suy ra $$f_*$$ là đẳng cấu.
+Chứng minh:** Nếu $$f: X \to Y$$ là tương đương đồng luân với nghịch đảo đồng luân $$g: Y \to X$$, thì $$g_* \circ f_*$$ và $$f_* \circ g_*$$ là các đẳng cấu (sai khác phép đổi điểm cơ sở nếu đồng luân không cố định điểm cơ sở), suy ra $$f_*$$ là đẳng cấu.
 </div>
 
 ---
@@ -531,7 +531,7 @@ $$\pi_1$$ của không gian cấu hình mô tả các lớp đường đi không
 
 Trong bài học này, chúng ta đã xây dựng **nhóm cơ bản $$\pi_1(X, x_0)$$** gồm các lớp đồng luân đường của các vòng tại $$x_0$$ cùng phép toán nối vòng. Nhóm này độc lập với điểm cơ sở (sai khác đẳng cấu) trên không gian liên thông đường, mang tính hàm tử ($$f \mapsto f_*$$) và là bất biến đồng luân ($$X \simeq Y \Rightarrow \pi_1(X) \cong \pi_1(Y)$$). Các ví dụ nền tảng gồm $$\pi_1(\mathbb{R}^n) = 0$$, $$\pi_1(S^1) \cong \mathbb{Z}$$, $$\pi_1(S^n) = 0$$ ($$n \ge 2$$) và $$\pi_1(T^2) \cong \mathbb{Z}^2$$.
 
-**Tiếp theo:** Lecture 06.02 về **Tính toán nhóm cơ bản $$\pi_1$$** — các phương pháp và chứng minh chi tiết cho $$S^1$$, $$S^n$$, $$T^2$$ và các mặt.
+Tiếp theo:** Lecture 06.02 về **Tính toán nhóm cơ bản $$\pi_1$$** — các phương pháp và chứng minh chi tiết cho $$S^1$$, $$S^n$$, $$T^2$$ và các mặt.
 
 ---
 
@@ -539,5 +539,5 @@ Trong bài học này, chúng ta đã xây dựng **nhóm cơ bản $$\pi_1(X, x
 
 ---
 
-**Bài trước:** [Lecture 06.00: Homotopy](/contents/vi/topology-chapter06/06_00_Homotopy_Path_Homotopy/)  
-**Bài tiếp theo:** [Lecture 06.02: Computing π₁](/contents/vi/topology-chapter06/06_02_Computing_Fundamental_Group/)
+Bài trước:** [Lecture 06.00: Homotopy](/contents/vi/topology-chapter06/06_00_Homotopy_Path_Homotopy/)  
+Bài tiếp theo:** [Lecture 06.02: Computing π₁](/contents/vi/topology-chapter06/06_02_Computing_Fundamental_Group/)

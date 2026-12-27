@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 268" width="700" height="268" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <pattern id="dotgrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#e2e8f0"/>
+    </pattern>
+    <pattern id="h-blue" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#bfdbfe" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-teal" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#99f6e4" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-violet" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#ddd6fe" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-rose" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#fecdd3" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-amber" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#fde68a" stroke-width="2"/>
+    </pattern>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="context-stroke"/>
+    </marker>
+  </defs>
+  <rect width="700" height="268" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect width="700" height="268" rx="12" fill="url(#dotgrid)"/>
+  <text x="350.0" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">Hình bát diện đều (Đối ngẫu của Hình lập phương) — χ = 2</text>
+  <line x1="36" y1="46" x2="664" y2="46" stroke="#e2e8f0" stroke-width="1.2"/>
+  <polygon points="255,72 175,155 255,238 335,155" fill="url(#h-violet)" stroke="#7c3aed" stroke-width="2.6" stroke-linejoin="round"/>
+  <line x1="175" y1="155" x2="335" y2="155" stroke="#7c3aed" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="255" y1="72" x2="235" y2="172" stroke="#7c3aed" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="255" y1="238" x2="235" y2="172" stroke="#7c3aed" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="175" y1="155" x2="235" y2="172" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="335" y1="155" x2="235" y2="172" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="255" y1="72" x2="275" y2="138" stroke="#7c3aed" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5,4"/>
+  <line x1="255" y1="238" x2="275" y2="138" stroke="#7c3aed" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5,4"/>
+  <text x="515" y="115" text-anchor="middle" font-size="14" font-weight="700" fill="#7c3aed">Hình bát diện đều (Octahedron)</text>
+  <text x="515" y="145" text-anchor="middle" font-size="13" font-weight="600" fill="#1e293b">• Số đỉnh V = 6</text>
+  <text x="515" y="170" text-anchor="middle" font-size="13" font-weight="600" fill="#1e293b">• Số cạnh E = 12</text>
+  <text x="515" y="195" text-anchor="middle" font-size="13" font-weight="600" fill="#1e293b">• Số mặt F = 8 (tam giác đều)</text>
+  <rect x="413.0" y="218" width="204" height="28" rx="14" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.4"/>
+  <text x="515" y="236.5" text-anchor="middle" font-size="11.8" font-weight="700" fill="#0d9488">V − E + F = 6 − 12 + 8 = 2</text>
+</svg>

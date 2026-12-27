@@ -11,7 +11,7 @@ description: "Homotopy: continuous deformation, path homotopy, homotopy equivale
 order: 0
 ---
 
-**Đồng luân và Đồng luân đường**
+Đồng luân và Đồng luân đường**
 
 ---
 
@@ -25,8 +25,8 @@ Lý thuyết đồng luân (homotopy theory) là nền tảng của tô-pô đ�
 
 Phép biến dạng liên tục đó được gọi là **đồng luân** (homotopy). Khái niệm này cho phép phân loại không gian theo *kiểu đồng luân* (yếu hơn đồng phôi nhưng dễ nghiên cứu hơn bằng đại số), xây dựng nhóm cơ bản $$\pi_1$$ từ các lớp đồng luân của vòng khép kín, và chứng minh nhiều kết quả kinh điển như định lý điểm bất động Brouwer hay định lý quả bóng có lông.
 
-![Homotopy visualization]({{ site.baseurl }}/public/images/diagrams/homotopy_illustration.png)  
-*Minh họa phép biến dạng liên tục (đồng luân) – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Homotopy_Illustration.svg)*
+![Homotopy visualization]({{ site.baseurl }}/public/images/diagrams/svg/06_00_homotopy_deformation.svg)  
+*Minh họa phép biến dạng liên tục (đồng luân)*
 
 Trong bài học này, chúng ta sẽ tìm hiểu định nghĩa đồng luân giữa hai ánh xạ, tương đương đồng luân, không gian co rút được (contractible), đường đi và vòng khép kín, đồng luân đường (path homotopy), cũng như các khái niệm bổ trợ như tính chất mở rộng đồng luân (HEP) và co rút biến dạng (deformation retract).
 
@@ -117,7 +117,7 @@ $$
 ### 1. Định nghĩa
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Đồng luân – Homotopy):**  
+Định nghĩa (Đồng luân – Homotopy):**  
 Cho $$f, g: X \to Y$$ là hai ánh xạ liên tục. Một **phép đồng luân** từ $$f$$ đến $$g$$ là một ánh xạ liên tục:
 
 $$
@@ -127,21 +127,21 @@ $$
 
 thỏa mãn $$F(x, 0) = f(x)$$ và $$F(x, 1) = g(x)$$ với mọi $$x \in X$$.
 
-**Ký hiệu:** $$F: f \simeq g$$ (hoặc $$f \sim g$$). Hai ánh xạ $$f, g$$ được gọi là **đồng luân** (homotopic) nếu tồn tại một phép đồng luân giữa chúng.
+Ký hiệu:** $$F: f \simeq g$$ (hoặc $$f \sim g$$). Hai ánh xạ $$f, g$$ được gọi là **đồng luân** (homotopic) nếu tồn tại một phép đồng luân giữa chúng.
 
 Về trực quan, có thể xem tham số $$t \in [0,1]$$ là "thời gian": tại $$t = 0$$ ta có ánh xạ $$f$$, tại $$t = 1$$ ta có ánh xạ $$g$$, và tại mỗi thời điểm trung gian $$t \in (0,1)$$, ánh xạ $$f_t(x) = F(x,t)$$ là một "khung hình" biến đổi liên tục từ $$f$$ sang $$g$$.
 
 ---
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:** Quan hệ đồng luân $$\simeq$$ là một quan hệ tương đương trên tập các ánh xạ liên tục từ $$X$$ vào $$Y$$.
+Định lý:** Quan hệ đồng luân $$\simeq$$ là một quan hệ tương đương trên tập các ánh xạ liên tục từ $$X$$ vào $$Y$$.
 </div>
 
 <div class="textbook-proof" markdown="1">
 <details markdown="1">
 <summary><strong>🔍 Xem chứng minh chi tiết</strong></summary>
 
-**Chứng minh:**
+Chứng minh:**
 - **Phản xạ:** $$F(x,t) = f(x)$$ là đồng luân từ $$f$$ đến chính nó.
 - **Đối xứng:** Nếu $$F: f \simeq g$$ thì $$G(x,t) = F(x, 1-t)$$ là đồng luân từ $$g$$ đến $$f$$.
 - **Bắc cầu:** Nếu $$F: f \simeq g$$ và $$G: g \simeq h$$, thì ánh xạ $$H(x,t) = F(x, 2t)$$ khi $$0 \le t \le 1/2$$ và $$H(x,t) = G(x, 2t-1)$$ khi $$1/2 \le t \le 1$$ liên tục (theo bổ đề dán) và là đồng luân từ $$f$$ đến $$h$$.
@@ -154,13 +154,13 @@ Về trực quan, có thể xem tham số $$t \in [0,1]$$ là "thời gian": t�
 
 ### 2. Các ví dụ
 
-**Ví dụ 1: Đồng luân tầm thường**  
+Ví dụ 1: Đồng luân tầm thường**  
 Mọi ánh xạ liên tục $$f: X \to Y$$ (chẳng hạn $$f = \operatorname{id}_X$$) đều đồng luân với chính nó qua $$F(x,t) = f(x)$$.
 
-**Ví dụ 2: Các ánh xạ hằng vào không gian liên thông đường**  
+Ví dụ 2: Các ánh xạ hằng vào không gian liên thông đường**  
 Giả sử $$f(x) = y_0$$ và $$g(x) = y_1$$ là hai ánh xạ hằng từ $$X$$ vào không gian liên thông đường $$Y$$. Chọn đường đi liên tục $$\alpha: [0,1] \to Y$$ nối $$y_0$$ đến $$y_1$$; khi đó $$F(x,t) = \alpha(t)$$ là một đồng luân từ $$f$$ đến $$g$$.
 
-**Ví dụ 3: Phép đối xứng gương và ánh xạ đồng nhất trên $$S^1$$**  
+Ví dụ 3: Phép đối xứng gương và ánh xạ đồng nhất trên $$S^1$$**  
 Xét đường tròn đơn vị $$S^1 \subset \mathbb{C}$$. Phép đối xứng gương (liên hợp phức) $$f(z) = \bar{z}$$ và ánh xạ đồng nhất $$\operatorname{id}(z) = z$$ **không** đồng luân với nhau: trên nhóm cơ bản $$\pi_1(S^1) \cong \mathbb{Z}$$, $$\operatorname{id}$$ cảm sinh phép nhân với $$+1$$ còn $$f$$ cảm sinh phép nhân với $$-1$$ (đảo ngược chiều quấn). (Lưu ý rằng phép đối cực $$z \mapsto -z = e^{i\pi}z$$ trên $$S^1$$ lại *đồng luân* với ánh xạ đồng nhất qua phép quay liên tục $$F(z,t) = e^{i\pi t}z$$.)
 
 ---
@@ -170,7 +170,7 @@ Xét đường tròn đơn vị $$S^1 \subset \mathbb{C}$$. Phép đối xứng 
 ### 1. Định nghĩa
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Tương đương đồng luân):**  
+Định nghĩa (Tương đương đồng luân):**  
 Ánh xạ liên tục $$f: X \to Y$$ được gọi là một **tương đương đồng luân** nếu tồn tại ánh xạ liên tục $$g: Y \to X$$ sao cho:
 - $$g \circ f \simeq \text{id}_X$$,
 - $$f \circ g \simeq \text{id}_Y$$.
@@ -181,17 +181,17 @@ Khi đó $$g$$ được gọi là **nghịch đảo đồng luân** (homotopy in
 ---
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:** Quan hệ $$\simeq$$ là một quan hệ tương đương trên lớp các không gian tô-pô.
+Định lý:** Quan hệ $$\simeq$$ là một quan hệ tương đương trên lớp các không gian tô-pô.
 </div>
 
 ---
 
 ### 2. Các ví dụ
 
-**Ví dụ 1: Không gian co rút được (Contractible Spaces)**
+Ví dụ 1: Không gian co rút được (Contractible Spaces)**
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa:** Không gian $$X$$ được gọi là **co rút được** (contractible) nếu $$X \simeq \{pt\}$$ (tương đương đồng luân với một không gian một điểm).
+Định nghĩa:** Không gian $$X$$ được gọi là **co rút được** (contractible) nếu $$X \simeq \{pt\}$$ (tương đương đồng luân với một không gian một điểm).
 </div>
 
 Điều này tương đương với việc ánh xạ đồng nhất $$\operatorname{id}_X$$ đồng luân với một ánh xạ hằng.
@@ -200,10 +200,10 @@ Các không gian co rút được quen thuộc gồm $$\mathbb{R}^n$$, đĩa đ�
 
 ---
 
-**Ví dụ 2: $$D^2 \simeq \{pt\}$$**  
+Ví dụ 2: $$D^2 \simeq \{pt\}$$**  
 Ánh xạ $$F: D^2 \times [0,1] \to D^2$$ cho bởi $$F(x,t) = (1-t)x$$ là đồng luân giữa $$\operatorname{id}_{D^2}$$ và ánh xạ hằng tại gốc tọa độ $0$, chứng tỏ $$D^2$$ co rút được.
 
-**Ví dụ 3: $$\mathbb{R}^n \setminus \{0\} \simeq S^{n-1}$$**  
+Ví dụ 3: $$\mathbb{R}^n \setminus \{0\} \simeq S^{n-1}$$**  
 Xét phép co rút $$r: \mathbb{R}^n \setminus \{0\} \to S^{n-1}$$ cho bởi $$r(x) = x/\|x\|$$ và phép nhúng $$i: S^{n-1} \hookrightarrow \mathbb{R}^n \setminus \{0\}$$. Ta có $$r \circ i = \operatorname{id}_{S^{n-1}}$$, còn $$i \circ r \simeq \operatorname{id}_{\mathbb{R}^n \setminus \{0\}}$$ qua đồng luân $$F(x,t) = (1-t)x + t(x/\|x\|)$$ (luôn khác $0$ với mọi $$t \in [0,1]$$). Do đó $$\mathbb{R}^n \setminus \{0\} \simeq S^{n-1}$$ dù hai không gian không đồng phôi (một bên không compact, một bên compact).
 
 ---
@@ -221,7 +221,7 @@ Ngược lại, các tính chất tô-pô thuần túy như tính compact hay t�
 ### 1. Đường đi (Paths)
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Đường đi – Path):**  
+Định nghĩa (Đường đi – Path):**  
 Một **đường đi** trong $$X$$ từ $$x_0$$ đến $$x_1$$ là một ánh xạ liên tục:
 
 $$
@@ -235,7 +235,7 @@ Một **vòng khép kín** (loop) có điểm cơ sở (basepoint) $$x_0$$ là m
 
 ---
 
-**Phép nối đường đi (Concatenation):**  
+Phép nối đường đi (Concatenation):**  
 Nếu $$\gamma$$ và $$\delta$$ là hai đường đi thỏa $$\gamma(1) = \delta(0)$$, đường đi tích $$\gamma \cdot \delta$$ đi qua $$\gamma$$ trên $$[0, 1/2]$$ và $$\delta$$ trên $$[1/2, 1]$$:
 
 $$
@@ -245,14 +245,14 @@ $$
 \end{cases}
 $$
 
-**Đường đi ngược (Inverse path):** Với đường đi $$\gamma$$ từ $$x_0$$ đến $$x_1$$, đường đi ngược $$\gamma^{-1}$$ từ $$x_1$$ về $$x_0$$ được định nghĩa bởi $$\gamma^{-1}(t) = \gamma(1-t)$$.
+Đường đi ngược (Inverse path):** Với đường đi $$\gamma$$ từ $$x_0$$ đến $$x_1$$, đường đi ngược $$\gamma^{-1}$$ từ $$x_1$$ về $$x_0$$ được định nghĩa bởi $$\gamma^{-1}(t) = \gamma(1-t)$$.
 
 ---
 
 ### 2. Đồng luân đường (Path Homotopy)
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Đồng luân đường):**  
+Định nghĩa (Đồng luân đường):**  
 Cho $$\gamma, \delta: [0,1] \to X$$ là hai đường đi có cùng điểm đầu $$x_0$$ và điểm cuối $$x_1$$. Một **đồng luân đường** từ $$\gamma$$ đến $$\delta$$ (cố định hai đầu mút) là một ánh xạ liên tục:
 
 $$
@@ -262,7 +262,7 @@ $$
 
 thỏa mãn $$F(s,0) = \gamma(s)$$, $$F(s,1) = \delta(s)$$ với mọi $$s \in [0,1]$$, và $$F(0,t) = x_0$$, $$F(1,t) = x_1$$ với mọi $$t \in [0,1]$$.
 
-**Ký hiệu:** $$\gamma \simeq_p \delta$$.
+Ký hiệu:** $$\gamma \simeq_p \delta$$.
 
 Việc giữ cố định hai đầu mút trong suốt quá trình biến dạng là cần thiết để phép nối đường đi cảm sinh một phép toán nhóm xác định tốt trên các lớp đồng luân của vòng khép kín.
 
@@ -272,7 +272,7 @@ Việc giữ cố định hai đầu mút trong suốt quá trình biến dạng
 ---
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:** Quan hệ $$\simeq_p$$ là một quan hệ tương đương trên tập các đường đi có cùng điểm đầu và điểm cuối.
+Định lý:** Quan hệ $$\simeq_p$$ là một quan hệ tương đương trên tập các đường đi có cùng điểm đầu và điểm cuối.
 </div>
 
 ---
@@ -294,7 +294,7 @@ Tập thương $$\Omega(X,x_0) / {\simeq_p}$$ gồm các lớp đồng luân c�
 ### 1. Tính chất mở rộng đồng luân (Homotopy Extension Property – HEP)
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:**  
+Định lý:**  
 Cho $$(X, A)$$ là một cặp không gian thỏa điều kiện chuẩn (chẳng hạn cặp phức CW). Cho trước ánh xạ liên tục $$f: X \to Y$$ và một phép đồng luân $$F: A \times [0,1] \to Y$$ thỏa $$F(a, 0) = f(a)$$ với mọi $$a \in A$$. Khi đó tồn tại phép đồng luân $$\tilde{F}: X \times [0,1] \to Y$$ mở rộng $$F$$ và thỏa $$\tilde{F}(x, 0) = f(x)$$.
 </div>
 
@@ -303,14 +303,14 @@ Cho $$(X, A)$$ là một cặp không gian thỏa điều kiện chuẩn (chẳn
 ### 2. Co rút biến dạng (Deformation Retract)
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Co rút biến dạng):**  
+Định nghĩa (Co rút biến dạng):**  
 Tập con $$A \subseteq X$$ được gọi là một **co rút biến dạng** (deformation retract) của $$X$$ nếu tồn tại phép co rút $$r: X \to A$$ ($$r|_A = \operatorname{id}_A$$) sao cho $$i \circ r \simeq \operatorname{id}_X$$ (với $$i: A \hookrightarrow X$$ là phép nhúng; nếu phép đồng luân cố định từng điểm trên $$A$$ thì gọi là *co rút biến dạng mạnh*).
 </div>
 
-**Ví dụ:** $$S^{n-1}$$ là co rút biến dạng mạnh của $$\mathbb{R}^n \setminus \{0\}$$.
+Ví dụ:** $$S^{n-1}$$ là co rút biến dạng mạnh của $$\mathbb{R}^n \setminus \{0\}$$.
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:** Nếu $$A$$ là co rút biến dạng của $$X$$, thì $$A \simeq X$$.
+Định lý:** Nếu $$A$$ là co rút biến dạng của $$X$$, thì $$A \simeq X$$.
 </div>
 
 ---
@@ -318,7 +318,7 @@ Tập con $$A \subseteq X$$ được gọi là một **co rút biến dạng** (
 ### 3. Hệ quả của tính co rút được
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:**  
+Định lý:**  
 Nếu $$X$$ co rút được, thì $$X$$ liên thông đường, $$\pi_1(X) = \{e\}$$ và $$H_n(X) = 0$$ với mọi $$n \geq 1$$.
 </div>
 
@@ -495,7 +495,7 @@ Các nhóm đồng điều (bất biến đồng luân) được dùng trong đ�
 
 Trong bài học này, chúng ta đã giới thiệu các khái niệm mở đầu của lý thuyết đồng luân: phép đồng luân giữa hai ánh xạ liên tục, tương đương đồng luân giữa các không gian, không gian co rút được, co rút biến dạng và đồng luân đường cố định đầu mút. Tương đương đồng luân yếu hơn đồng phôi nhưng bảo toàn các bất biến đại số như $$\pi_1$$ và $$H_n$$; các lớp đồng luân đường của vòng khép kín tạo nền tảng trực tiếp để xây dựng nhóm cơ bản ở bài học kế tiếp.
 
-**Tiếp theo:** Lecture 06.01 về **Nhóm cơ bản $$\pi_1(X, x_0)$$** — bất biến đại số đầu tiên từ lý thuyết đồng luân.
+Tiếp theo:** Lecture 06.01 về **Nhóm cơ bản $$\pi_1(X, x_0)$$** — bất biến đại số đầu tiên từ lý thuyết đồng luân.
 
 ---
 
@@ -503,5 +503,5 @@ Trong bài học này, chúng ta đã giới thiệu các khái niệm mở đ�
 
 ---
 
-**Chương trước:** [Chapter 05: Quotient Spaces](/contents/vi/topology-chapter05/)  
-**Bài tiếp theo:** [Lecture 06.01: Fundamental Group](/contents/vi/topology-chapter06/06_01_Fundamental_Group/)
+Chương trước:** [Chapter 05: Quotient Spaces](/contents/vi/topology-chapter05/)  
+Bài tiếp theo:** [Lecture 06.01: Fundamental Group](/contents/vi/topology-chapter06/06_01_Fundamental_Group/)

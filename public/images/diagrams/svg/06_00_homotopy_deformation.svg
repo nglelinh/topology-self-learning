@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 280" width="700" height="280" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <pattern id="dotgrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#e2e8f0"/>
+    </pattern>
+    <pattern id="h-blue" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#bfdbfe" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-teal" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#99f6e4" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-violet" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#ddd6fe" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-rose" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#fecdd3" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-amber" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#fde68a" stroke-width="2"/>
+    </pattern>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="context-stroke"/>
+    </marker>
+  </defs>
+  <rect width="700" height="280" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect width="700" height="280" rx="12" fill="url(#dotgrid)"/>
+  <text x="350.0" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">Phép Đồng luân Đường (Path Homotopy) giữa hai đường f và g</text>
+  <line x1="36" y1="46" x2="664" y2="46" stroke="#e2e8f0" stroke-width="1.2"/>
+  <circle cx="110" cy="152" r="6" fill="#1e293b" stroke="#1e293b" stroke-width="2.0"/>
+  <text x="92" y="156" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">x₀</text>
+  <circle cx="590" cy="152" r="6" fill="#1e293b" stroke="#1e293b" stroke-width="2.0"/>
+  <text x="608" y="156" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">x₁</text>
+  <path d="M 110 152 C 220 72, 460 72, 590 152" fill="none" stroke="#2563eb" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 110 152 C 235 112, 455 112, 590 152" fill="none" stroke="#0d9488" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,4"/>
+  <path d="M 110 152 C 245 152, 455 152, 590 152" fill="none" stroke="#0d9488" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,4"/>
+  <path d="M 110 152 C 235 192, 455 192, 590 152" fill="none" stroke="#0d9488" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5,4"/>
+  <path d="M 110 152 C 220 232, 460 232, 590 152" fill="none" stroke="#e11d48" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="350" y1="96" x2="350" y2="206" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arr)"/>
+  <text x="385" y="102" text-anchor="start" font-size="12.5" font-weight="700" fill="#2563eb">f(s) = H(s, 0)</text>
+  <text x="385" y="214" text-anchor="start" font-size="12.5" font-weight="700" fill="#e11d48">g(s) = H(s, 1)</text>
+  <text x="312" y="148" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7c3aed">H(s, t)</text>
+  <rect x="81.0" y="241" width="538" height="28" rx="14" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.4"/>
+  <text x="350" y="259.5" text-anchor="middle" font-size="11.8" font-weight="700" fill="#7c3aed">Đồng luân H: [0,1] × [0,1] → X liên tục biến đổi mượt đường f thành đường g</text>
+</svg>

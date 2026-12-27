@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 255" width="700" height="255" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <pattern id="dotgrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#e2e8f0"/>
+    </pattern>
+    <pattern id="h-blue" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#bfdbfe" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-teal" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#99f6e4" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-violet" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#ddd6fe" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-rose" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#fecdd3" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-amber" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#fde68a" stroke-width="2"/>
+    </pattern>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="context-stroke"/>
+    </marker>
+  </defs>
+  <rect width="700" height="255" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect width="700" height="255" rx="12" fill="url(#dotgrid)"/>
+  <text x="350.0" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">Nút Ba lá (Trefoil Knot 3₁) — Nút không tầm thường đơn giản nhất</text>
+  <line x1="36" y1="46" x2="664" y2="46" stroke="#e2e8f0" stroke-width="1.2"/>
+  <path d="M 260 95 C 320 65, 390 125, 340 190 C 300 240, 220 210, 240 145 C 260 85, 360 85, 380 145 C 400 210, 320 240, 280 190 C 230 125, 200 125, 260 95 Z" fill="none" stroke="#7c3aed" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="252" cy="128" r="7" fill="#ffffff" stroke="#ffffff" stroke-width="2.0"/>
+  <line x1="242" y1="122" x2="262" y2="134" stroke="#7c3aed" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="368" cy="128" r="7" fill="#ffffff" stroke="#ffffff" stroke-width="2.0"/>
+  <line x1="362" y1="118" x2="374" y2="138" stroke="#7c3aed" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="310" cy="198" r="7" fill="#ffffff" stroke="#ffffff" stroke-width="2.0"/>
+  <line x1="300" y1="198" x2="320" y2="198" stroke="#7c3aed" stroke-width="3.6" stroke-linecap="round"/>
+  <text x="535" y="112" text-anchor="middle" font-size="14" font-weight="700" fill="#7c3aed">Nút Ba lá (Trefoil 3₁)</text>
+  <text x="535" y="138" text-anchor="middle" font-size="12" font-weight="600" fill="#1e293b">• Số giao cắt tối thiểu: c = 3</text>
+  <text x="535" y="162" text-anchor="middle" font-size="12" font-weight="700" fill="#0d9488">• Tô được 3 màu Fox ✓ ⇒ ≠ 0₁</text>
+  <text x="535" y="186" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">• Δ(t) = t − 1 + t⁻¹</text>
+  <text x="535" y="210" text-anchor="middle" font-size="12" font-weight="600" fill="#e11d48">• Không đối xứng gương (chiral)</text>
+</svg>

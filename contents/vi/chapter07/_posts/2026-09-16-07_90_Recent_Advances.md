@@ -12,7 +12,7 @@ tags: [optional, recent-advances, persistent-homology, ripser, giotto-tda]
 description: "Bài tùy chọn: homology gặp persistent homology, Ripser, giotto-tda, và vectorization. Không viết lại lý thuyết."
 ---
 
-**Bài tùy chọn.** Các nội dung về đồng điều đơn hình/kỳ dị, dãy Mayer–Vietoris và đối đồng điều không thay đổi; bài này bổ sung khái niệm *lọc* (filtration) cùng các phần mềm tính $$H_n$$ trực tiếp trên dữ liệu.
+Bài tùy chọn.** Các nội dung về đồng điều đơn hình/kỳ dị, dãy Mayer–Vietoris và đối đồng điều không thay đổi; bài này bổ sung khái niệm *lọc* (filtration) cùng các phần mềm tính $$H_n$$ trực tiếp trên dữ liệu.
 
 ---
 
@@ -25,10 +25,10 @@ description: "Bài tùy chọn: homology gặp persistent homology, Ripser, giot
 Đồng điều đếm các lỗ của một không gian cố định, còn **đồng điều bền vững** (persistent homology — PH) theo dõi sự xuất hiện và biến mất của các lỗ dọc theo **một họ không gian lồng nhau**. Về bản chất, đó vẫn là công thức $$H_n=\ker\partial_n/\operatorname{im}\partial_{n+1}$$ được tính lặp lại trên từng mức $$X_{\varepsilon}$$. Ba phần chính thực hành giai đoạn 2021–2026 gồm: thuật toán Ripser (cùng các biến thể cho phức hình hộp và tính toán phân tán), thư viện giotto-tda, và các phương pháp vector hóa (vectorization) ổn định để đưa biểu đồ vạch (barcode) vào mô hình học máy. Các bài khảo sát năm 2025 cũng đặt PH vào bối cảnh rộng hơn: phân tích dữ liệu tô-pô (TDA) hiện nay không còn chỉ đồng nhất với việc tính $$H_n$$.
 
 ![Phức simplicial]({{ site.baseurl }}/public/images/diagrams/svg/07_90_simplicial_complex_betti.svg)
-*Phức đơn hình: đối tượng tính $$H_n$$, đồng thời là $$X_{\varepsilon}$$ trong một phép lọc Vietoris–Rips. Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Simplicial_complex_example.svg)*
+*Phức đơn hình: đối tượng tính $$H_n$$, đồng thời là $$X_{\varepsilon}$$ trong một phép lọc Vietoris–Rips.*
 
 ![Torus lấy mẫu]({{ site.baseurl }}/public/images/diagrams/svg/00_90_point_cloud_torus_tda.svg)
-*Một hình xuyến rời rạc: các lớp $$H_1$$ thật cần tồn tại lâu hơn nhiễu. Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Point_cloud_torus.gif)*
+*Một hình xuyến rời rạc: các lớp $$H_1$$ thật cần tồn tại lâu hơn nhiễu.*
 
 ---
 
@@ -83,7 +83,7 @@ Khoảng cách giữa các cặp điểm chỉ có hai giá trị: **4 cạnh d�
 3. **Khi $$\varepsilon \ge \sqrt{2}$$:** Hai đường chéo $$AC, BD$$ xuất hiện, kéo theo cả 4 tam giác (và tứ diện $$ABCD$$) lập tức lấp kín hoàn toàn lỗ giữa hình vuông!
    - **Lớp $$H_1$$ chết tại $$\varepsilon_{\text{death}} = \sqrt{2}$$** ($$\beta_1$$ trở về $$0$$).
 
-**Kết quả Barcode chính xác:**
+Kết quả Barcode chính xác:**
 - $$H_0$$: $$[0, 1),\; [0, 1),\; [0, 1),\; [0, \infty)$$.
 - $$H_1$$: duy nhất một thanh $$[1, \sqrt{2})$$ với độ bền (persistence) bằng $$\sqrt{2} - 1 \approx 0.414$$!
 

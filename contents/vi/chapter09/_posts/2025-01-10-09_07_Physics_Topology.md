@@ -11,7 +11,7 @@ description: "Khám phá cách topology xuất hiện trong vật lý hiện đ�
 order: 7
 ---
 
-**Tô-pô trong vật lý hiện đại**
+Tô-pô trong vật lý hiện đại**
 
 ---
 
@@ -25,10 +25,10 @@ Một hướng phát triển nổi bật trong vài thập kỷ gần đây là 
 
 Trong bài học này, chúng ta sẽ tìm hiểu pha tô-pô của vật chất, pha hình học Berry và lý thuyết trường lượng tử tô-pô (TQFT), vai trò của tô-pô trong lý thuyết dây, cùng các ứng dụng trong chất cách điện tô-pô và máy tính lượng tử.
 
-![Topological insulator]({{ site.baseurl }}/public/images/diagrams/topological_insulator_surface_state.png)  
-*Topological insulator - một loại vật liệu mới với tính chất topology đặc biệt - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Topological_insulator_surface_state.svg)*
+![Topological insulator]({{ site.baseurl }}/public/images/diagrams/svg/09_07_topological_insulator_edge.svg)  
+*Topological insulator - một loại vật liệu mới với tính chất topology đặc biệt*
 
-**Vì sao kiến thức này quan trọng?** Các khái niệm tô-pô không chỉ giúp hệ thống hóa những hiện tượng lượng tử mới phát hiện, mà còn gợi mở hướng chế tạo vật liệu điện tử thế hệ mới và kiến trúc lưu trữ thông tin lượng tử ít nhạy với nhiễu.
+Vì sao kiến thức này quan trọng?** Các khái niệm tô-pô không chỉ giúp hệ thống hóa những hiện tượng lượng tử mới phát hiện, mà còn gợi mở hướng chế tạo vật liệu điện tử thế hệ mới và kiến trúc lưu trữ thông tin lượng tử ít nhạy với nhiễu.
 
 ---
 
@@ -104,19 +104,19 @@ Trong vật lý cổ điển, **pha** (phase) mô tả một trạng thái vật
 
 ### Pha tô-pô
 
-**Pha tô-pô** là những trạng thái lượng tử của vật chất được phân biệt bằng các **bất biến tô-pô** (những số nguyên không thể thay đổi liên tục mà chỉ nhảy bậc khi hệ trải qua chuyển pha đóng khe năng lượng).
+Pha tô-pô** là những trạng thái lượng tử của vật chất được phân biệt bằng các **bất biến tô-pô** (những số nguyên không thể thay đổi liên tục mà chỉ nhảy bậc khi hệ trải qua chuyển pha đóng khe năng lượng).
 
-**Các đặc điểm chính:**
+Các đặc điểm chính:**
 1. **Phân loại bằng bất biến toàn cục:** Không phụ thuộc vào hình dạng cụ thể hay các biến dạng nhỏ của mẫu vật.
 2. **Bền vững trước nhiễu loạn (robust):** Các tạp chất yếu hoặc dao động nhỏ không phá hủy được tính chất được bảo vệ bởi tô-pô, tương tự như việc kéo giãn nhẹ không làm thay đổi số lỗ của một bề mặt.
 
-**Một số ví dụ tiêu biểu:**
+Một số ví dụ tiêu biểu:**
 - **Chất cách điện tô-pô (topological insulator):** Cách điện ở phần khối bên trong nhưng có các trạng thái dẫn điện bền vững trên bề mặt (hoặc ở biên đối với hệ hai chiều).
 - **Chất siêu dẫn tô-pô (topological superconductor):** Vật liệu siêu dẫn có các trạng thái biên đặc biệt được bảo vệ bởi tô-pô.
 - **Hiệu ứng Hall lượng tử (Quantum Hall effect):** Độ dẫn Hall bị lượng tử hóa rất chính xác theo bội nguyên của hằng số cơ bản, gắn với một bất biến tô-pô (số Chern).
 
-![Quantum Hall effect]({{ site.baseurl }}/public/images/diagrams/quantum_hall_effect.png)  
-*Quantum Hall effect - một hiện tượng với tính chất topology - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Quantum_Hall_effect.svg)*
+![Quantum Hall effect]({{ site.baseurl }}/public/images/diagrams/svg/09_07_quantum_hall_plateaus.svg)  
+*Quantum Hall effect - một hiện tượng với tính chất topology*
 
 ---
 
@@ -130,7 +130,7 @@ Pha Berry phụ thuộc vào hình học của đường đi trong không gian t
 
 ### Lý thuyết trường lượng tử tô-pô (TQFT)
 
-**Lý thuyết trường lượng tử tô-pô** (Topological Quantum Field Theory — TQFT) là khuôn khổ lý thuyết trong đó các đại lượng quan sát được chỉ phụ thuộc vào cấu trúc tô-pô của không-thời gian mà không phụ thuộc vào metric (khoảng cách hay độ cong chi tiết). TQFT nối giữa toán học (lý thuyết nút, bất biến đa tạp 3 chiều và 4 chiều) với vật lý vật chất ngưng tụ và lý thuyết dây.
+Lý thuyết trường lượng tử tô-pô** (Topological Quantum Field Theory — TQFT) là khuôn khổ lý thuyết trong đó các đại lượng quan sát được chỉ phụ thuộc vào cấu trúc tô-pô của không-thời gian mà không phụ thuộc vào metric (khoảng cách hay độ cong chi tiết). TQFT nối giữa toán học (lý thuyết nút, bất biến đa tạp 3 chiều và 4 chiều) với vật lý vật chất ngưng tụ và lý thuyết dây.
 
 ---
 
@@ -138,7 +138,7 @@ Pha Berry phụ thuộc vào hình học của đường đi trong không gian t
 
 ### Ý tưởng cơ bản của lý thuyết dây
 
-**Lý thuyết dây** (string theory) là một khuôn khổ vật lý lý thuyết tìm cách thống nhất cơ học lượng tử và thuyết tương đối rộng bằng cách mô hình hóa các hạt cơ bản như những dây dao động một chiều thay vì các hạt điểm không chiều.
+Lý thuyết dây** (string theory) là một khuôn khổ vật lý lý thuyết tìm cách thống nhất cơ học lượng tử và thuyết tương đối rộng bằng cách mô hình hóa các hạt cơ bản như những dây dao động một chiều thay vì các hạt điểm không chiều.
 
 Để nhất quán về mặt toán học, các phiên bản của lý thuyết dây yêu cầu số chiều không-thời gian lớn hơn 4:
 - **Lý thuyết dây boson (bosonic string theory):** 26 chiều.
