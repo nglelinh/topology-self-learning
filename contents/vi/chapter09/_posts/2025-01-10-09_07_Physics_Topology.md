@@ -35,7 +35,7 @@ Trong bài học này, chúng ta sẽ tìm hiểu pha tô-pô của vật chất
 ## 🗺️ Kiến thức cần nhớ: Những khái niệm Tô-pô nào đang chạy trong Vật lý hiện đại?
 
 ### 1. Pha Tô-pô & Bất biến Chern / Số quấn (Vật lý vật chất ngưng tụ)
-- **Bản chất:** Trong lý thuyết pha cổ điển (Landau), chuyển pha đi kèm phá vỡ đối xứng (như nước lỏng đóng băng thành tinh thể). Ở **pha tô-pô**, hai pha có *cùng* đối xứng cục bộ nhưng khác nhau về một **bất biến tô-pô toàn cục** (số quấn $$\nu \in \mathbb{Z}$$ hoặc số Chern $$C \in \mathbb{Z}$$ tính trên vùng Brillouin hình xuyến $$T^2$$!).
+- **Bản chất:** Trong lý thuyết pha cổ điển (Landau), chuyển pha đi kèm phá vỡ đối xứng (như nước lỏng đóng băng thành tinh thể). Ở **pha tô-pô**, hai pha có *cùng* đối xứng cục bộ nhưng khác nhau về một **bất biến tô-pô toàn cục** (số quấn $$\nu \in \mathbb{Z}$$ hoặc số Chern $$C \in \mathbb{Z}$$ tính cho dải năng lượng bị chiếm của một Hamiltonian Bloch **có khe năng lượng (gapped)** trên vùng Brillouin mặt xuyến $$T^2$$!).
 
 ### 2. Pha Berry & Hình học Bó thớ trong Cơ học Lượng tử
 - **Bản chất:** Khi đẩy tham số lượng tử đi hết một vòng kín, hàm sóng tích lũy thêm **pha hình học Berry** — về bản chất toán học, đó chính là **độ xoay song song (holonomy)** của một liên kết trên **bó đường thẳng phức $$U(1)$$** (bài 08.01)!

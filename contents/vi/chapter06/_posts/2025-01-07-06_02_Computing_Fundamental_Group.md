@@ -50,7 +50,7 @@ Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc n�
 - **Định lý Điểm bất động Brouwer 2D:** Mọi ánh xạ liên tục $$f: D^2 \to D^2$$ đều có ít nhất 1 điểm $$f(x^*) = x^*$$!
 - **Định lý Cơ bản của Đại số:** Mọi đa thức phức bậc $$n \ge 1$$ đều có ít nhất 1 nghiệm phức!
 - **Định lý Borsuk–Ulam 2D:** Tại mọi thời điểm trên Trái Đất, luôn có 2 điểm đối tâm có *cùng nhiệt độ và cùng áp suất*!
-- **Định lý Bánh mì kẹp thịt (Ham Sandwich):** Luôn có 1 nhát cắt phẳng chia đôi đồng thời 3 vật thể bất kỳ trong không gian!
+- **Định lý Bánh mì kẹp thịt 2D (Pancake / 2D Ham Sandwich):** Luôn có 1 đường thẳng chia đôi đồng thời diện tích của 2 miền bị chặn bất kỳ trên mặt phẳng! *(Lưu ý: bản 3D cho 3 vật thể trong $$\mathbb{R}^3$$ cần Định lý Borsuk–Ulam trên $$S^2$$ dùng đồng điều $$H_2(S^2)$$ ở Chương 07, không suy ra chỉ từ $$\pi_1(S^1)$$.)*
 
 ---
 

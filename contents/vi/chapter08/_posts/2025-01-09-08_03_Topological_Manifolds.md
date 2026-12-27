@@ -284,7 +284,7 @@ Mọi mặt đóng liên thông được phân loại hoàn toàn bởi hai bấ
 
 <div class="textbook-theorem" markdown="1">
 **Định lý (Định lý Hình học hóa — Thurston / Perelman 2003):**  
-Mọi $3$-đa tạp đóng đều phân rã được thành các mảnh, mỗi mảnh thừa nhận một trong 8 cấu trúc hình học chuẩn.
+Mọi $3$-đa tạp đóng, **định hướng được** sau khi phân rã nguyên tố (dọc theo các mặt cầu $$S^2$$) và phân rã JSJ (dọc theo các mặt xuyến không nén được $$T^2$$) đều tách thành các mảnh mà mỗi mảnh thừa nhận một trong 8 cấu trúc hình học chuẩn (đầy đủ, thể tích hữu hạn).
 </div>
 
 Một hệ quả đặc biệt là **Giả thuyết Poincaré** (đã được Perelman chứng minh): mọi $3$-đa tạp đóng đơn liên đều đồng phôi với mặt cầu $$S^3$$.

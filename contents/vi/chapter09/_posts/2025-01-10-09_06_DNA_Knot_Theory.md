@@ -121,7 +121,7 @@ Trạng thái siêu xoắn ảnh hưởng trực tiếp đến tốc độ sao c
 
 ### Nút trong toán học
 
-Trong tô-pô, một **nút** (knot) là một đường cong khép kín đơn nhúng trong không gian ba chiều. Hai nút được coi là tương đương nếu có thể biến dạng liên tục nút này thành nút kia trong không gian mà không cắt hay cho dây tự xuyên qua chính nó.
+Trong tô-pô, một **nút** (knot) là một phép nhúng **hiền (tame: trơn hoặc tuyến tính từng khúc)** của đường tròn $$S^1$$ vào không gian ba chiều $$\mathbb{R}^3$$ (xem thêm lý thuyết chặt chẽ tại [Bài 08.04: Lý thuyết Nút](/contents/vi/topology-chapter08/08_04_Knot_Theory/)). Hai nút được coi là tương đương nếu có thể biến dạng liên tục nút này thành nút kia trong không gian mà không cắt hay cho dây tự xuyên qua chính nó.
 
 **Một vài nút cơ bản:**
 - **Nút tầm thường / nút không (unknot):** Đường cong khép kín có thể biến dạng liên tục thành một vòng tròn phẳng đơn giản không tự cắt.

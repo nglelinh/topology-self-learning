@@ -23,7 +23,7 @@ Các nhóm đồng điều $$H_n(X)$$ cung cấp một hệ bất biến nhóm A
 
 ✅ **Tích cup ($$\cup$$):** Phép nhân giữa các lớp đối đồng điều $$H^p(X) \times H^q(X) \to H^{p+q}(X)$$.
 
-✅ **Cấu trúc vành phân bậc:** Tổng trực tiếp $$H^*(X) = \bigoplus_{n=0}^\infty H^n(X)$$ lập thành một vành giao hoán phân bậc, cho bất biến chặt chẽ hơn so với các nhóm đơn thuần.
+✅ **Cấu trúc vành phân bậc:** Tổng trực tiếp $$H^*(X) = \bigoplus_{n=0}^\infty H^n(X)$$ lập thành một **vành giao hoán phân bậc theo dấu** (graded-commutative: $$\alpha \cup \beta = (-1)^{pq} \beta \cup \alpha$$ với $$\alpha \in H^p, \beta \in H^q$$), cho bất biến chặt chẽ hơn so với các nhóm đơn thuần.
 
 ✅ **Tính phản biến (contravariance):** Ánh xạ liên tục $$f: X \to Y$$ cảm sinh đồng cấu theo chiều ngược lại $$f^*: H^n(Y) \to H^n(X)$$.
 
@@ -442,7 +442,7 @@ Với $$n = 2$$:
 
 ### 4. Trường hợp không định hướng được
 
-Với đa tạp không định hướng được như $$\mathbb{R}P^2$$, Đối ngẫu Poincaré không còn đúng với hệ số $$\mathbb{Z}$$, nhưng vẫn đúng khi lấy hệ số trong $$\mathbb{Z}/2\mathbb{Z}$$.
+Với **đa tạp $$n$$-chiều đóng (compact, không biên)** không định hướng được như $$\mathbb{R}P^2$$, Đối ngẫu Poincaré không còn đúng với hệ số $$\mathbb{Z}$$, nhưng vẫn đúng với hệ số $$\mathbb{Z}/2\mathbb{Z}$$: $$H^k(M; \mathbb{Z}/2\mathbb{Z}) \cong H_{n-k}(M; \mathbb{Z}/2\mathbb{Z})$$.
 
 ---
 

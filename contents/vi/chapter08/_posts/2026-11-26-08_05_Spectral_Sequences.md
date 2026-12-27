@@ -29,7 +29,7 @@ Theo Chương 10 của [*Algebraic Topology: A Comprehensive Introduction* (L. M
    Mỗi trang $$E_r$$ ($$r \ge 2$$) là một lưới các nhóm Abel phân bậc kép $$E_r^{p,q}$$ ($$p, q \ge 0$$), trang bị vi phân $$d_r: E_r^{p,q} \to E_r^{p+r,\, q-r+1}$$ thoả mãn $$d_r^2 = 0$$, và:
    $$E_{r+1}^{p,q} \cong \frac{\ker\left(d_r: E_r^{p,q} \to E_r^{p+r, q-r+1}\right)}{\operatorname{im}\left(d_r: E_r^{p-r, q+r-1} \to E_r^{p,q}\right)}.$$
 2. **Định lý Dãy phổ Leray–Serre:**
-   Cho phân thớ $$F \hookrightarrow E \to B$$ với $$B$$ đơn liên ($$\pi_1(B)=0$$). Khi đó tồn tại dãy phổ góc phần tư I hội tụ về $$H^*(E; R)$$ ($$E_r^{p,q} \Rightarrow H^{p+q}(E; R)$$) với trang khởi đầu:
+   Cho **phân thớ Serre** $$F \hookrightarrow E \to B$$ với $$B$$ đơn liên ($$\pi_1(B)=0$$; nếu $$\pi_1(B) \neq 0$$ cần hệ hệ số địa phương). Khi đó tồn tại dãy phổ góc phần tư I hội tụ về $$H^*(E; R)$$ ($$E_r^{p,q} \Rightarrow H^{p+q}(E; R)$$) với trang khởi đầu:
    $$E_2^{p,q} \cong H^p\big(B;\, H^q(F; R)\big),$$
    và các vi phân $$d_r$$ tương thích với **tích cup** theo quy tắc Leibniz phân bậc!
 3. **Hội tụ và Đọc kết quả theo đường chéo $$p + q = n$$:**
@@ -58,7 +58,7 @@ trong đó không gian đường $$PS^n$$ **khả rút** ($$H^k(PS^n) = 0$$ vớ
 
 ## 🌊 Hai hệ quả đặc biệt: Dãy Gysin, Dãy Wang và $$\pi_{n+1}(S^n)$$
 
-- **Dãy Gysin (khi thớ là $$S^k$$):** Bảng $$E_2$$ chỉ có hai hàng $$q=0$$ và $$q=k$$, rút gọn dãy phổ thành một **dãy khớp dài**:
+- **Dãy Gysin (khi thớ là bó cầu **định hướng** $$S^k$$):** Bảng $$E_2$$ chỉ có hai hàng $$q=0$$ và $$q=k$$, rút gọn dãy phổ thành một **dãy khớp dài**:
   $$\cdots \to H^{m-k-1}(B) \xrightarrow{\smile e} H^m(B) \xrightarrow{\pi^*} H^m(E) \to H^{m-k}(B) \to \cdots$$
   Áp dụng cho phân thớ $$\mathbb{C}P^n$$: chứng minh ngay $$H^*(\mathbb{C}P^n; \mathbb{Z}) \cong \mathbb{Z}[x]/(x^{n+1})$$!
 - **Dãy Wang (khi nền là $$S^n$$):** Bảng $$E_2$$ chỉ có hai cột $$p=0$$ và $$p=n$$ (như ví dụ $$\Omega S^n$$ ở trên).
@@ -70,3 +70,21 @@ trong đó không gian đường $$PS^n$$ **khả rút** ($$H^k(PS^n) = 0$$ vớ
 2. **Tính $$H^*(\mathbb{C}P^\infty; \mathbb{Z})$$:** Áp dụng dãy Gysin cho phân thớ $$S^1 \hookrightarrow S^\infty \to \mathbb{C}P^\infty$$ (với $$S^\infty$$ khả rút).
 3. **Kiểm tra tích cup trên $$\Omega S^n$$:** Cho $$n=3$$, dùng quy tắc Leibniz $$d_3(xy) = d_3(x)y + (-1)^{\deg x} x d_3(y)$$ để chứng minh vành $$H^*(\Omega S^3; \mathbb{Z})$$ là một đại số đa thức chia (divided power algebra).
 4. **Dãy phổ đồng điều của $$S^2 \times S^3$$:** Kiểm tra tất cả các vi phân $$d_r$$ đều bằng $0$ cho phân thớ tầm thường $$S^3 \hookrightarrow S^2 \times S^3 \to S^2$$.
+## 🔬 Bảng trang $$E_2^{p,q}$$ minh họa cho không gian vòng $$\Omega S^3$$
+
+Với phân thớ đường–vòng $$\Omega S^3 \hookrightarrow PS^3 \to S^3$$ ($$n = 3$$, $$PS^3$$ co rút được), trang $$E_2^{p,q} = H^p(S^3; H^q(\Omega S^3; \mathbb{Z}))$$ chỉ khác $$0$$ tại hai cột $$p = 0$$ và $$p = 3$$, nên vi phân duy nhất có thể khác $$0$$ là $$d_3: E_3^{0,q} \to E_3^{3, q-2}$$:
+
+| $$q$$ \ $$p$$ | $$p = 0$$ | $$p = 1$$ | $$p = 2$$ | $$p = 3$$ |
+| :---: | :---: | :---: | :---: | :---: |
+| **$$q = 4$$** | $$\mathbb{Z}$$ ($$\xrightarrow{d_3, \cong}$$) | $$0$$ | $$0$$ | $$\mathbb{Z}$$ |
+| **$$q = 3$$** | $$0$$ | $$0$$ | $$0$$ | $$0$$ |
+| **$$q = 2$$** | $$\mathbb{Z}$$ ($$\xrightarrow{d_3, \cong}$$) | $$0$$ | $$0$$ | $$\mathbb{Z}$$ |
+| **$$q = 1$$** | $$0$$ | $$0$$ | $$0$$ | $$0$$ |
+| **$$q = 0$$** | $$\mathbb{Z}$$ | $$0$$ | $$0$$ | $$\mathbb{Z}$$ |
+
+Do $$PS^3$$ co rút được, mọi ô $$(p,q) \neq (0,0)$$ phải triệt tiêu ở $$E_\infty$$, ép $$d_3: E_3^{0,2k} \xrightarrow{\cong} E_3^{3, 2k-2}$$ với mọi $$k \ge 1$$, suy ra ngay $$H^q(\Omega S^3; \mathbb{Z}) = \mathbb{Z}$$ với $$q$$ chẵn và $$0$$ với $$q$$ lẻ.
+
+<details>
+<summary><strong>Gợi ý lời giải nhanh cho các bài tập trên</strong></summary>
+<p>Áp dụng dãy Gysin cho phân thớ Hopf $$S^1 \hookrightarrow S^{2n+1} \to \mathbb{C}P^n$$: vì $$H^m(S^{2n+1}) = 0$$ với $$0 < m < 2n+1$$, ánh xạ nhân với lớp Euler $$\smile e: H^{m-2}(\mathbb{C}P^n) \to H^m(\mathbb{C}P^n)$$ là đẳng cấu cho mọi $$2 \le m \le 2n$$, sinh toàn bộ vành $$\mathbb{Z}[e]/(e^{n+1})$$.</p>
+</details>

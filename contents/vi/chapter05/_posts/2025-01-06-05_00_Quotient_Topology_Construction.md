@@ -408,7 +408,8 @@ Ngay cả khi $$X$$ là không gian Hausdorff, không gian thương $$X/{\sim}$$
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:** Nếu $$[x] \neq [y]$$ thì $$(x,y) \notin R$$. Vì $$R$$ đóng trong $$X \times X$$, tồn tại các lân cận mở $$U$$ của $$x$$ và $$V$$ của $$y$$ sao cho $$(U \times V) \cap R = \emptyset$$. Khi $$\pi$$ là ánh xạ mở, $$\pi(U)$$ và $$\pi(V)$$ là hai lân cận mở rời nhau tách $$[x]$$ và $$[y]$$ (xem thêm Munkres, §22).
+**Chứng minh:** Nếu $$[x] \neq [y]$$ thì $$(x,y) \notin R$$. Vì $$R$$ đóng trong $$X \times X$$, tồn tại các lân cận mở $$U$$ của $$x$$ và $$V$$ của $$y$$ sao cho $$(U \times V) \cap R = \emptyset$$. - **Trường hợp 1 ($$\pi$$ là ánh xạ mở):** $$\pi(U)$$ và $$\pi(V)$$ lập tức là hai lân cận mở rời nhau tách $$[x]$$ và $$[y]$$.
+- **Trường hợp 2 ($$X$$ compact Hausdorff và $$R$$ đóng):** Mọi lớp tương đương $$[x], [y]$$ đều đóng trong $$X$$ (là lát cắt của $$R$$), và $$\pi$$ là ánh xạ đóng (do ảnh của tập đóng $$F$$ là compact, mà bão hòa $$\pi^{-1}(\pi(F)) = p_2((F \times X) \cap R)$$ đóng nhờ phép chiếu $$p_2$$ đóng khi $$X$$ compact). Vì $$X$$ compact Hausdorff nên $$X$$ chuẩn tắc ($$T_4$$), do đó tồn tại các tập mở rời nhau $$U' \supseteq [x]$$, $$V' \supseteq [y]$$; lấy phần lõi bão hòa mở $$U_0 = X \setminus \pi^{-1}(\pi(X \setminus U'))$$ và $$V_0 = X \setminus \pi^{-1}(\pi(X \setminus V'))$$ ta thu được hai lân cận mở rời nhau $$\pi(U_0), \pi(V_0)$$ tách $$[x]$$ và $$[y]$$. ∎
 </div>
 
 **Ví dụ:** Quan hệ đối cực trên mặt cầu compact $$S^n$$ là tập đóng trong $$S^n \times S^n$$ (và $$\pi$$ là ánh xạ mở), nên $$\mathbb{R}P^n$$ là không gian Hausdorff.
