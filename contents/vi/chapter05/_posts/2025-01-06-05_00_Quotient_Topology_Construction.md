@@ -324,7 +324,7 @@ Xét hình vuông $$X = [0,1] \times [0,1]$$ với hai phép dán cạnh đối 
 
 Kết quả thu được là hình xuyến $$T^2$$.
 
-![Torus from square]({{ site.baseurl }}/public/images/diagrams/torus_from_rectangle.png)  
+![Torus from square]({{ site.baseurl }}/public/images/diagrams/svg/05_00_square_gluing_surfaces.svg)  
 *Dán các cạnh hình vuông để tạo hình xuyến – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Torus_from_rectangle.gif)*
 
 Hình xuyến có thể nhúng vào $$\mathbb{R}^3$$ dưới dạng mặt tròn xoay với tham số hóa ($$R > r > 0$$):

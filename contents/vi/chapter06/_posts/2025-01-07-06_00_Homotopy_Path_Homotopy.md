@@ -254,7 +254,7 @@ thỏa mãn $$F(s,0) = \gamma(s)$$, $$F(s,1) = \delta(s)$$ với mọi $$s \in [
 
 Việc giữ cố định hai đầu mút trong suốt quá trình biến dạng là cần thiết để phép nối đường đi cảm sinh một phép toán nhóm xác định tốt trên các lớp đồng luân của vòng khép kín.
 
-![Path homotopy]({{ site.baseurl }}/public/images/diagrams/path_homotopy.png)  
+![Path homotopy]({{ site.baseurl }}/public/images/diagrams/svg/06_00_path_homotopy_square.svg)  
 *Minh họa đồng luân đường với hai đầu mút cố định*
 
 ---
