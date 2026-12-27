@@ -63,3 +63,16 @@ Theo [Wild Topology Bestiary](https://wildtopology.com/bestiary/) và [*Algebrai
 2. **Phép chiếu rút lên $$C_k$$:** Với mỗi $$k \ge 1$$, xét $$r_k: \mathbb{E} \to C_k$$ giữ nguyên $$C_k$$ và đưa mọi $$C_n$$ ($$n \neq k$$) về $$(0,0)$$. Chứng minh $$r_k$$ liên tục và suy ra đồng cấu toàn ánh $$\Phi: \pi_1(\mathbb{E}) \to \prod_{n=1}^\infty \mathbb{Z}$$.
 3. **Vòng tròn Warsaw:** Giải thích vì sao Vòng tròn Warsaw không đồng luân tương đương với điểm (dùng tính bất biến liên thông địa phương hoặc ánh xạ lên $$S^1$$).
 4. **Phân biệt tô-pô yếu và tô-pô không gian con:** Chứng minh ánh xạ đồng nhất $$\mathrm{id}: \bigvee_{n=1}^\infty S^1 \to \mathbb{E}$$ liên tục nhưng **không phải là đồng phôi**.
+## 🔬 Chứng minh bổ trợ: Vì sao Bông tai Hawaii không có phủ phổ dụng?
+
+<div class="textbook-proof" markdown="1">
+**Lập luận chặt chẽ:** Giả sử Bông tai Hawaii $$\mathbb{H} = \bigcup_{n=1}^\infty C_n$$ (trong đó $$C_n$$ là đường tròn tâm $$(1/n, 0)$$ bán kính $$1/n$$) có phủ phổ dụng $$p: \tilde{\mathbb{H}} \to \mathbb{H}$$. Khi đó $$\mathbb{H}$$ bắt buộc phải **nửa đơn liên địa phương** (semilocally simply connected) tại gốc $$O = (0,0)$$, nghĩa là tồn tại lân cận mở $$U \ni O$$ sao cho phép nhúng $$i_*: \pi_1(U, O) \to \pi_1(\mathbb{H}, O)$$ là đồng cấu tầm thường.
+
+Tuy nhiên, mọi hình cầu mở $$B(O, \varepsilon)$$ đều chứa trọn toàn bộ các đường tròn $$C_n$$ với $$2/n < \varepsilon$$. Xét phép co rút $$r_n: \mathbb{H} \to C_n$$ giữ nguyên $$C_n$$ và co mọi đường tròn $$C_m$$ ($$m \neq n$$) về gốc $$O$$. Vì $$r_n$$ liên tục, nếu vòng lặp $$\gamma_n$$ quấn một vòng quanh $$C_n$$ co rút được về hằng trong $$\mathbb{H}$$ thì $$r_n \circ \gamma_n$$ cũng co rút được trong $$C_n \cong S^1$$ — mâu thuẫn với $$\pi_1(S^1) \cong \mathbb{Z}$$. Vậy $$i_*([\gamma_n]) \neq 0$$ với mọi $$n > 2/\varepsilon$$, chứng tỏ $$\mathbb{H}$$ **không nửa đơn liên địa phương** và **không có không gian phủ phổ dụng**. ∎
+</div>
+
+<details>
+<summary><strong>Gợi ý lời giải nhanh cho các bài tập trên</strong></summary>
+<p>1. Với phép co rút $$r_n: \mathbb{H} \to C_n$$, với mọi dãy số nguyên bất kỳ $$(a_1, a_2, \dots)$$ ta xây dựng vòng lặp đi hết vòng $$C_n$$ đúng $$a_n$$ lần trên khoảng thời gian $$[1 - 2^{-n+1}, 1 - 2^{-n}]$$ (liên tục tại $$t = 1$$ vì bán kính $$1/n \to 0$$), tạo ra lực lượng không đếm được $$|\pi_1(\mathbb{H})| = 2^{\aleph_0}$$.<br>
+2. Trên Vòng tròn Warsaw $$W$$, bất kỳ ánh xạ liên tục $$\gamma: S^1 \to W$$ nào cũng không thể đi xuyên qua đoạn giới hạn dao động $$\{0\} \times [-1,1]$$ nên ảnh $$\gamma(S^1)$$ nằm trọn trong một cung co rút được, suy ra $$\pi_1(W) = 0$$.</p>
+</details>

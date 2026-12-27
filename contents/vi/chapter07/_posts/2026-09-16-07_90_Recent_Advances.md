@@ -50,7 +50,7 @@ Khi tham số $$\varepsilon$$ nhỏ, phức chỉ là tập các điểm rời n
 
 Video dài khoảng 10 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): ánh xạ các thanh Barcode lên mặt phẳng (Birth, Death) để phân biệt tín hiệu bền vững xa đường chéo.
 - **Bản chất:** Mỗi lỗ (thành phần liên thông $$H_0$$, vòng khép kín $$H_1$$, khoang rỗng $$H_2$$) ra đời tại một ngưỡng $$\varepsilon_{\text{birth}}$$ và bị lấp kín tại ngưỡng $$\varepsilon_{\text{death}}$$. Tập các khoảng $$[\varepsilon_{\text{birth}}, \varepsilon_{\text{death}})$$ tạo thành **barcode**.
-- **Định lý Ổn định (Stability Theorem):** Nếu dữ liệu bị nhiễu nhẹ một lượng $$\eta$$, các điểm trên biểu đồ bền vững dịch chuyển không quá $$\eta$$ theo khoảng cách bottleneck — bảo chứng toán học khiến TDA chống nhiễu cực tốt!
+- **Định lý Ổn định (Stability Theorem):** Với lọc mức dưới của hàm nhiễu bởi $$\|f - g\|_\infty \le \eta$$, khoảng cách bottleneck thỏa $$d_B(\operatorname{Dgm}(f), \operatorname{Dgm}(g)) \le \eta$$; còn với lọc **Vietoris–Rips** của hai đám mây điểm, định lý ổn định cho $$d_B(\operatorname{Dgm}(X), \operatorname{Dgm}(Y)) \le 2\,d_{GH}(X, Y)$$ — bảo chứng toán học khiến TDA chống nhiễu cực tốt!
 
 ### 3. Thuật toán tăng tốc & Vector hóa cho Học máy (2021–2026)
 - **Bản chất:** Số lượng đơn hình trong phức Vietoris–Rips bùng nổ theo tổ hợp $$\binom{N}{k+1}$$. Các công cụ hiện đại như **Ripser** (dùng đối đồng điều ẩn), **Discrete Morse Sandwich** (rút gọn phức bằng lý thuyết Morse rời rạc) và các phương pháp **vector hóa** biến barcode thành đặc trưng khả vi đưa thẳng vào mạng nơ-ron.

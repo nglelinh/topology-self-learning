@@ -238,13 +238,11 @@ Theo thuật ngữ tô-pô đại số, $$S^1$$ là một không gian Eilenberg�
 
 <div class="textbook-theorem" markdown="1">
 **Định lý (J.H.C. Whitehead):**  
-Cho $$f: X \to Y$$ là một ánh xạ liên tục giữa hai phức CW. Nếu $$f$$ cảm sinh các đẳng cấu:
+Cho $$f: X \to Y$$ là một ánh xạ liên tục giữa hai phức CW. Nếu $$f_*: \pi_0(X) \to \pi_0(Y)$$ là **song ánh** (trên tập các thành phần liên thông đường) và $$f$$ cảm sinh các **đẳng cấu nhóm**:
 
 $$
-f_* : \pi_n(X) \xrightarrow{\cong} \pi_n(Y) \quad \forall n \geq 0
-$$
-
-(tại mọi điểm cơ sở) thì **$$f$$ là một tương đương đồng luân**.
+f_* : \pi_n(X, x_0) \xrightarrow{\cong} \pi_n(Y, f(x_0)) \quad \forall n \geq 1,\; \forall x_0 \in X
+$$ thì **$$f$$ là một tương đương đồng luân**.
 </div>
 
 Định lý Whitehead cho thấy trên phạm trù các phức CW, một ánh xạ bảo toàn mọi nhóm đồng luân (tương đương đồng luân yếu) chính là một tương đương đồng luân thực sự. Lưu ý hai điều kiện quan trọng: thứ nhất, các đẳng cấu phải được cảm sinh bởi *cùng một ánh xạ* $$f: X \to Y$$ (chỉ biết $$\pi_n(X) \cong \pi_n(Y)$$ một cách trừu tượng là chưa đủ); thứ hai, giả thiết $$X, Y$$ là phức CW là cần thiết cho kết luận tổng quát.
@@ -442,7 +440,7 @@ Trong không gian cấu hình, $$\pi_n$$ phát hiện các chướng ngại tô-
 
 14. **Nhóm $$\pi_4(S^3)$$:** Tìm hiểu cách chứng minh $$\pi_4(S^3) = \mathbb{Z}/2\mathbb{Z}$$.
 
-15. **Đồng luân ổn định:** Xác định nhóm đồng luân ổn định $$\pi_1^s$$ ($$\mathbb{Z}/2\mathbb{Z}$$, sinh bởi ánh xạ Hopf).
+15. **Đồng luân ổn định:** Xác định nhóm đồng luân ổn định $$\pi_1^s \cong \mathbb{Z}/2\mathbb{Z}$$, sinh bởi phép treo lặp $$\Sigma^{n-2}\eta: S^{n+1} \to S^n$$ ($$n \ge 3$$) của ánh xạ Hopf $$\eta: S^3 \to S^2$$.
 
 16. **Tháp Postnikov:** Tìm hiểu khái niệm tháp Postnikov dùng để triệt tiêu lần lượt các nhóm đồng luân.
 

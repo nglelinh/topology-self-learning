@@ -117,7 +117,7 @@ Cột ngoài cùng bên phải của mỗi bảng chỉ chính xác số bài h�
 |-----------|---------|------------|--------|
 | **Tiên đề chọn** (Axiom of Choice) | AC | Có thể chọn đồng thời một phần tử từ mỗi tập hợp khác rỗng trong một họ bất kỳ | 00.01 |
 | **Bổ đề Zorn** (Zorn's Lemma) | - | Nếu mọi xích trong tập sắp thứ tự bộ phận đều có chặn trên thì tập đó có phần tử tối đại | 00.01 |
-| **Nguyên lý sắp thứ tự tốt** (Well-Ordering Principle) | - | Mọi tập hợp đều có thể trang bị một thứ tự tốt | 00.01 |
+| **Định lý sắp thứ tự tốt Zermelo** (Well-Ordering Theorem) | - | Mọi tập hợp đều có thể trang bị một thứ tự tốt (tương đương Tiên đề Chọn; khác với *Nguyên lý sắp thứ tự tốt* chỉ phát biểu cho tập con khác rỗng của $$\mathbb{N}$$) | 00.01 |
 | **Quy nạp toán học** (Mathematical Induction) | - | Phương pháp chứng minh mệnh đề đúng với mọi số tự nhiên | 00.02 |
 | **Phản chứng** (Proof by Contradiction) | - | Giả sử điều phủ định là đúng rồi suy ra mâu thuẫn | 00.02 |
 
@@ -222,7 +222,7 @@ Cột ngoài cùng bên phải của mỗi bảng chỉ chính xác số bài h�
 | **Không gian $$T_0$$** (T0-space) | - | Với hai điểm phân biệt bất kỳ, có tập mở chứa điểm này nhưng không chứa điểm kia | 03.00 |
 | **Không gian $$T_1$$** (T1-space) | - | Mọi tập đơn điểm đều là tập đóng | 03.00 |
 | **Hausdorff** ($$T_2$$) | - | Mọi cặp điểm phân biệt đều có hai lân cận mở rời nhau | 03.00 |
-| **Chính quy** (Regular / $$T_3$$) | - | Điểm và tập đóng không chứa nó luôn có hai lân cận mở rời nhau | 03.01 |
+| **Chính quy** (Regular; $$T_3 = \text{chính quy} + T_1$$) | $$T_3$$ | $$T_1$$ và mọi điểm với tập đóng không chứa nó đều có hai lân cận mở rời nhau | 03.01 |
 | **Chuẩn tắc** (Normal / $$T_4$$) | - | Mọi cặp tập đóng rời nhau đều có hai lân cận mở rời nhau | 03.01 |
 | **Hoàn toàn chính quy** (Completely Regular) | $$T_{3\frac{1}{2}}$$ | $$T_1$$ và tách được điểm với tập đóng bằng hàm liên tục vào $$[0,1]$$ | 03.01 |
 
@@ -240,8 +240,8 @@ Cột ngoài cùng bên phải của mỗi bảng chỉ chính xác số bài h�
 | Thuật Ngữ | Ký Hiệu | Định Nghĩa | Chương |
 |-----------|---------|------------|--------|
 | **Metric hóa được** (Metrizable) | - | Tồn tại một metric sinh ra đúng tô-pô của không gian | 03.03 |
-| **Định lý metric hóa Urysohn** | - | Không gian chính quy ($$T_3$$) và đếm được thứ hai $$\Rightarrow$$ metric hóa được | 03.03 |
-| **Bổ đề Urysohn** (Urysohn's Lemma) | - | Trong không gian chuẩn tắc, hai tập đóng rời nhau tách được bằng hàm liên tục | 03.01 |
+| **Định lý metric hóa Urysohn** | - | Không gian $$T_3$$ (chính quy + $$T_1$$) và đếm được thứ hai $$\Rightarrow$$ metric hóa được | 03.03 |
+| **Bổ đề Urysohn** (Urysohn's Lemma) | - | Trong không gian chuẩn tắc, hai tập đóng rời nhau $$A, B$$ tách được bằng hàm liên tục $$f: X \to [0,1]$$ với $$f|_A = 0, f|_B = 1$$ | 03.01 |
 | **Định lý mở rộng Tietze** | - | Hàm liên tục trên tập con đóng của không gian chuẩn tắc mở rộng được ra toàn không gian | 03.01 |
 
 ---
@@ -459,7 +459,7 @@ Cột ngoài cùng bên phải của mỗi bảng chỉ chính xác số bài h�
 | **Bó vector** (Vector Bundle) | - | Phân thớ mà mỗi thớ là một không gian vector | 08.01 |
 | **Bó tiếp tuyến** (Tangent Bundle) | $$TM$$ | Bó vector gồm các không gian tiếp tuyến tại mọi điểm của đa tạp $$M$$ | 08.01 |
 | **Bó pháp tuyến** (Normal Bundle) | $$\nu(M)$$ | Bó vector của các vector pháp tuyến với đa tạp con $$M$$ | 08.01 |
-| **Bó chính** (Principal Bundle) | - | Phân thớ với thớ là một nhóm Lie tác động tự do và bắc cầu | 08.01 |
+| **Phân thớ chính** (Principal Bundle) | - | Phân thớ với nhóm cấu trúc $$G$$ (nhóm tô-pô/nhóm Lie) tác động tự do và bắc cầu **lên từng thớ** | 08.01 |
 
 ### Lý thuyết Morse
 
@@ -487,7 +487,7 @@ Cột ngoài cùng bên phải của mỗi bảng chỉ chính xác số bài h�
 
 | Thuật Ngữ | Ký Hiệu | Định Nghĩa | Chương |
 |-----------|---------|------------|--------|
-| **Nút** (Knot) | $$K: S^1 \to \mathbb{R}^3$$ | Phép nhúng đường tròn $$S^1$$ vào không gian ba chiều | 08.04 |
+| **Nút** (Knot) | $$K: S^1 \to \mathbb{R}^3$$ | Phép nhúng hiền (tame: trơn/PL) đường tròn $$S^1$$ vào $$\mathbb{R}^3$$ hoặc $$S^3$$ | 08.04 |
 | **Nút tầm thường / Nút không** (Unknot) | - | Nút tương đương với một đường tròn phẳng đơn giản | 08.04 |
 | **Tương đương nút** (Knot Equivalence) | - | Hai nút tương đương qua đẳng luân xung quanh (ambient isotopy) | 08.04 |
 | **Biến đổi Reidemeister** (Reidemeister Move) | RI, RII, RIII | Ba phép biến đổi địa phương cơ bản trên biểu đồ nút | 08.04 |
@@ -498,7 +498,7 @@ Cột ngoài cùng bên phải của mỗi bảng chỉ chính xác số bài h�
 | **Đa thức Conway** (Conway Polynomial) | $$\nabla_K(z)$$ | Phiên bản chuẩn hóa của đa thức Alexander qua hệ thức skein | 08.04 |
 | **Đa thức Jones** (Jones Polynomial) | $$V_K(t)$$ | Đa thức bất biến lượng tử phân biệt được nhiều nút đối xứng gương | 08.04 |
 | **Ký số / Chữ ký** (Signature) | $$\sigma(K)$$ | Số nguyên bất biến tính từ dạng Seifert của nút | 08.04 |
-| **Nút lát cắt** (Slice Knot) | - | Nút trong $$S^3$$ là biên của một đĩa nhúng trơn trong $$B^4$$ | 08.04 |
+| **Nút lát cắt** (Slice Knot) | - | Nút trong $$S^3 = \partial D^4$$ là biên của một đĩa $$D^2$$ nhúng trơn trong đĩa đóng $$D^4$$ | 08.04 |
 | **Phần bù nút** (Knot Complement) | $$S^3 \setminus K$$ | Không gian thu được khi bỏ nút $$K$$ khỏi $$S^3$$ | 08.04 |
 | **Phẫu thuật Dehn** (Dehn Surgery) | - | Kỹ thuật khoét lân cận ống của nút rồi dán lại để tạo đa tạp 3 chiều | 08.04 |
 

@@ -168,8 +168,8 @@ $$
 </div>
 
 Các ánh xạ trong dãy được xác định như sau:
-- **$$\phi_n([c]) = ([c], -[c])$$:** Nhúng lớp đồng điều từ $$A \cap B$$ vào tổng trực tiếp $$H_n(A) \oplus H_n(B)$$ với dấu ngược nhau để bảo đảm $$\psi_n \circ \phi_n = 0$$.
-- **$$\psi_n([a], [b]) = [a] + [b]$$:** Cộng hai lớp đồng điều từ $$A$$ và $$B$$ trong $$X$$.
+- **$$\phi_n(x) = (i_*(x), -j_*(x))$$:** Dùng các đồng cấu cảm sinh từ hai phép nhúng $$i: A \cap B \hookrightarrow A$$ và $$j: A \cap B \hookrightarrow B$$ với dấu ngược nhau để bảo đảm $$\psi_n \circ \phi_n = 0$$.
+- **$$\psi_n(a, b) = k_*(a) + \ell_*(b)$$:** Dùng các đồng cấu cảm sinh từ $$k: A \hookrightarrow X$$ và $$\ell: B \hookrightarrow X$$ để cộng hai lớp đồng điều trong $$H_n(X)$$.
 - **$$\partial_n$$:** Đồng cấu nối liên hệ $$H_n(X)$$ với $$H_{n-1}(A \cap B)$$.
 
 Tính khớp tại mọi vị trí giúp liên kết đồng điều của phần giao $$A \cap B$$, hai mảnh $$A, B$$, và không gian tổng thể $$X = A \cup B$$.
@@ -252,7 +252,7 @@ $$
 0 \to H_2(T^2) \xrightarrow{\partial} \mathbb{Z}^2 \xrightarrow{\phi_1} \mathbb{Z} \oplus \mathbb{Z}
 $$
 
-Ánh xạ $$\phi_1$$ gửi hai đường tròn giao vào cùng một phần tử sinh của $$H_1(A)$$ và $$H_1(B)$$ theo công thức $$(m, n) \mapsto (m + n, -(m + n))$$, nên $$\ker\phi_1 \cong \mathbb{Z}$$ (gồm các cặp $$(m, -m)$$). Theo tính khớp, $$H_2(T^2) \cong \ker\phi_1 \cong \mathbb{Z}$$. ✓ Tiếp tục phân tích đoạn dãy tại $$H_1(T^2)$$ cho $$H_1(T^2) \cong \mathbb{Z}^2$$. ✓
+Ánh xạ $$\phi_1$$ gửi hai đường tròn giao vào cùng một phần tử sinh của $$H_1(A)$$ và $$H_1(B)$$ theo công thức $$(m, n) \mapsto (m + n, -(m + n))$$, nên $$\ker\phi_1 \cong \mathbb{Z}$$ (gồm các cặp $$(m, -m)$$). Theo tính khớp, $$H_2(T^2) \cong \ker\phi_1 \cong \mathbb{Z}$$. ✓ Đoạn dãy tại $$H_1(T^2)$$ là $$\mathbb{Z}^2 \xrightarrow{\phi_1} \mathbb{Z} \oplus \mathbb{Z} \xrightarrow{\psi_1} H_1(T^2) \xrightarrow{\partial_1} \tilde{H}_0(S^1 \sqcup S^1) \xrightarrow{\phi_0} 0$$. Vì $$\operatorname{im}(\phi_1) = \{(k, -k) : k \in \mathbb{Z}\}$$ nên $$\operatorname{coker}(\phi_1) \cong \mathbb{Z}$$, còn $$\tilde{H}_0(S^1 \sqcup S^1) \cong \mathbb{Z}$$ là nhóm tự do nên dãy ngắn $$0 \to \mathbb{Z} \to H_1(T^2) \to \mathbb{Z} \to 0$$ chẻ ra, suy ra $$H_1(T^2) \cong \mathbb{Z}^2$$. ✓
 
 ---
 

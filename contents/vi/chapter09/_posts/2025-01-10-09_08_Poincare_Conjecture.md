@@ -84,7 +84,7 @@ Suốt 20 năm, chương trình Hamilton bị kẹt vì không biết kỳ dị 
 Ngay trước khi cổ hẹp $$S^2 \times \mathbb{R}$$ thắt đứt, ta cắt cổ và bịt kín hai mặt cắt bằng hai quả cầu $$D^3$$ — thao tác này tương đương phân tách đa tạp thành tổng liên thông các mảnh nhỏ hơn mà **không làm hỏng tính đơn liên**.
 
 #### Bước 4: Triệt tiêu hữu hạn $$\implies M^3 \cong S^3$$
-Perelman (và Colding–Minicozzi) chứng minh rằng vì $$M^3$$ **đơn liên**, mọi mảnh sau phẫu thuật đều **co biến mất hoàn toàn trong thời gian hữu hạn**! Mà những mảnh duy nhất co biến mất êm ái về điểm dưới Dòng Ricci đều đồng phôi với $$S^3$$ — ghép ngược lại các phép phẫu thuật, ta kết luận $$M^3 \cong S^3$$!
+Perelman (và Colding–Minicozzi) chứng minh rằng vì $$M^3$$ **đơn liên**, mọi mảnh sau phẫu thuật đều **co biến mất hoàn toàn trong thời gian hữu hạn**! Những mảnh co biến mất êm ái về điểm tròn dưới Dòng Ricci đều là các **dạng không gian cầu $$S^3/\Gamma$$** (như $$S^3$$, $$\mathbb{R}P^3$$ hay không gian thấu kính); nhưng vì $$M^3$$ **đơn liên** nên mỗi mảnh cũng đơn liên, ép $$\Gamma = \{1\}$$, tức đồng phôi với $$S^3$$! Ghép ngược lại các phép phẫu thuật (xem thêm [Bài 08.03: Đa tạp Tô-pô](/contents/vi/topology-chapter08/08_03_Topological_Manifolds/)), ta kết luận $$M^3 \cong S^3$$!
 
 $$
 \text{Đa tạp đóng }M^3,\; \pi_1(M^3)=0

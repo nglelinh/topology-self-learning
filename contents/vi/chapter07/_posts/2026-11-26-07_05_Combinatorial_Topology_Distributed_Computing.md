@@ -61,3 +61,19 @@ Theo Chương 11 & 15 của *Distributed Computing Through Combinatorial Topolog
 2. **Chứng minh Bổ đề Sperner 2D bằng đồ thị đối ngẫu:** Dựng đồ thị có đỉnh là các tam giác con và một đỉnh "bên ngoài"; nối hai đỉnh qua cạnh chung có hai màu `{Đỏ, Xanh}`. Chứng minh số tam giác đủ 3 màu luôn là số lẻ.
 3. **Liên hệ Định lý Điểm bất động Brouwer:** Từ Bổ đề Sperner trên tam giác $$\Delta^2$$, hãy phác thảo cách suy ra Định lý Điểm bất động Brouwer cho ánh xạ liên tục $$f: \Delta^2 \to \Delta^2$$.
 4. **Suy ngẫm về đồng điều:** Nếu phức giao thức vẫn $$(k-1)$$-liên thông ($$H_i = 0$$ với $$i < k$$) sau mọi vòng chạy, điều đó đặt ra ngưỡng cản tô-pô nào cho bài toán $$k$$-set agreement?
+## 🔬 Chứng minh phác thảo Bổ đề Sperner 2D (Đếm cửa kép)
+
+<div class="textbook-proof" markdown="1">
+**Ý tưởng đếm đôi (Double Counting):** Gọi mỗi cạnh có hai đầu mút mang màu **1 và 2** là một *"cánh cửa"* (door).
+- Xét trên biên của tam giác lớn $$\Delta^2$$: chỉ có duy nhất cạnh nối đỉnh màu 1 và đỉnh màu 2 mới chứa các cánh cửa; theo quy nạp 1D, số đoạn chuyển màu $$1 \leftrightarrow 2$$ dọc cạnh này là một **số lẻ**.
+- Xét từng tam giác con $$T$$ bên trong phép tam giác phân:
+  - Nếu $$T$$ là tam giác **cầu vồng** (đủ 3 màu $$\{1,2,3\}$$), nó có đúng **1** cánh cửa.
+  - Nếu $$T$$ chỉ có 2 màu $$\{1,2\}$$, nó có đúng **2** cánh cửa; các trường hợp còn lại có **0** cánh cửa.
+- Gọi $$R$$ là số tam giác cầu vồng và $$D_{\text{in}}, D_{\text{bd}}$$ là số cánh cửa bên trong và trên biên. Đếm tổng số cặp $$(T, \text{cửa})$$ theo hai cách cho $$R + 2k = 2 D_{\text{in}} + D_{\text{bd}}$$, suy ra $$R \equiv D_{\text{bd}} \equiv 1 \pmod 2$$. Vậy luôn tồn tại **số lẻ** (đặc biệt ít nhất 1) tam giác cầu vồng! ∎
+</div>
+
+<details>
+<summary><strong>Gợi ý lời giải nhanh cho các bài tập trên</strong></summary>
+<p>1. Với 2 tiến trình ($$n=1$$), phức đầu vào là đoạn thẳng $$\Delta^1$$ liên thông; phép chia nhỏ sắc tố chuẩn $$\operatorname{Ch}^N(\Delta^1)$$ là đường gấp khúc gồm $$3^N$$ đoạn nối tiếp nhau nên vẫn liên thông, trong khi phức đầu ra của bài toán đồng thuận nhị phân gồm 2 đỉnh rời nhau $$\{0\} \sqcup \{1\}$$ (không liên thông). Không tồn tại ánh xạ đơn hình bảo toàn nhãn biên từ không gian liên thông sang không gian không liên thông.<br>
+2. Với $$k$$-set agreement cho $$n+1$$ tiến trình ($$k \le n$$), trường hợp $$k < n$$ quy ngay về $$k = n$$ vì mọi giao thức giải $$k$$-set agreement tự động giải $$n$$-set agreement.</p>
+</details>
