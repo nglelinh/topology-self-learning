@@ -11,7 +11,7 @@ description: "Computing fundamental groups: S¹, S^n, T², surfaces, techniques 
 order: 2
 ---
 
-**Tính toán nhóm cơ bản $$\pi_1$$ – Ví dụ và Kỹ thuật**
+Tính toán nhóm cơ bản $$\pi_1$$ – Ví dụ và Kỹ thuật**
 
 ---
 
@@ -110,13 +110,13 @@ $$
 ### 1. Phát biểu và trực giác
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:** $$\pi_1(S^1, 1) \cong \mathbb{Z}$$.
+Định lý:** $$\pi_1(S^1, 1) \cong \mathbb{Z}$$.
 </div>
 
 Mỗi vòng khép kín trên đường tròn $$S^1$$ được đặc trưng duy nhất sai khác đồng luân đường bởi **chỉ số vòng** (winding number) $$n \in \mathbb{Z}$$ — số lần vòng quấn quanh $$S^1$$ (có dấu theo chiều quay). Phép nối hai vòng có chỉ số $$n$$ và $$m$$ cho vòng có chỉ số $$n + m$$, tương ứng với phép cộng trong $$\mathbb{Z}$$.
 
-![Winding number illustration]({{ site.baseurl }}/public/images/diagrams/winding_number.png)  
-*Các vòng có chỉ số vòng khác nhau quanh đường tròn – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Winding_number.svg)*
+![Winding number illustration]({{ site.baseurl }}/public/images/diagrams/svg/06_01_winding_number_s1.svg)  
+*Các vòng có chỉ số vòng khác nhau quanh đường tròn*
 
 ---
 
@@ -124,21 +124,21 @@ Mỗi vòng khép kín trên đường tròn $$S^1$$ được đặc trưng duy 
 
 Xét ánh xạ phủ $$p: \mathbb{R} \to S^1$$ xác định bởi $$p(t) = e^{2\pi it}$$. Ánh xạ này liên tục, toàn ánh, là đồng phôi địa phương, và mỗi điểm $$e^{i\theta} \in S^1$$ có nghịch ảnh $$p^{-1}(e^{i\theta}) = \{\theta/(2\pi) + n : n \in \mathbb{Z}\}$$.
 
-**Bước 1: Nâng đường đi (Path Lifting)**
+Bước 1: Nâng đường đi (Path Lifting)**
 
 <div class="textbook-lemma" markdown="1">
-**Bổ đề (Nâng đường đi):** Với mọi vòng $$\gamma: [0,1] \to S^1$$ thỏa $$\gamma(0) = 1$$, tồn tại duy nhất một đường nâng (lift) liên tục $$\tilde{\gamma}: [0,1] \to \mathbb{R}$$ sao cho $$\tilde{\gamma}(0) = 0$$ và $$p \circ \tilde{\gamma} = \gamma$$.
+Bổ đề (Nâng đường đi):** Với mọi vòng $$\gamma: [0,1] \to S^1$$ thỏa $$\gamma(0) = 1$$, tồn tại duy nhất một đường nâng (lift) liên tục $$\tilde{\gamma}: [0,1] \to \mathbb{R}$$ sao cho $$\tilde{\gamma}(0) = 0$$ và $$p \circ \tilde{\gamma} = \gamma$$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:** Chia $$[0,1]$$ thành hữu hạn đoạn nhỏ sao cho ảnh của mỗi đoạn nằm trong một lân cận phủ đều của $$p$$, sau đó nâng lần lượt từng đoạn bằng nghịch đảo địa phương của $$p$$ và dán lại (sẽ trình bày tổng quát trong bài 06.03).
+Chứng minh:** Chia $$[0,1]$$ thành hữu hạn đoạn nhỏ sao cho ảnh của mỗi đoạn nằm trong một lân cận phủ đều của $$p$$, sau đó nâng lần lượt từng đoạn bằng nghịch đảo địa phương của $$p$$ và dán lại (sẽ trình bày tổng quát trong bài 06.03).
 </div>
 
 Vì $$\gamma(1) = 1$$ và $$p(\tilde{\gamma}(1)) = \gamma(1) = 1$$, ta có $$\tilde{\gamma}(1) \in p^{-1}(1) = \mathbb{Z}$$.
 
 ---
 
-**Bước 2: Định nghĩa ánh xạ chỉ số vòng**
+Bước 2: Định nghĩa ánh xạ chỉ số vòng**
 
 Định nghĩa $$\phi: \pi_1(S^1, 1) \to \mathbb{Z}$$ bởi:
 
@@ -150,16 +150,16 @@ trong đó $$\tilde{\gamma}$$ là đường nâng duy nhất của $$\gamma$$ xu
 
 ---
 
-**Bước 3: Kiểm tra tính đồng cấu**
+Bước 3: Kiểm tra tính đồng cấu**
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:**  
+Chứng minh:**  
 Đặt $$n = \tilde{\gamma}(1)$$ và $$m = \tilde{\delta}(1)$$. Đường nâng của $$\gamma \cdot \delta$$ xuất phát tại $0$ sẽ đi theo $$\tilde{\gamma}$$ trên $$[0, 1/2]$$ (đến $$n$$), rồi đi theo đường tịnh tiến $$t \mapsto n + \tilde{\delta}(2t-1)$$ trên $$[1/2, 1]$$ (đến $$n + m$$). Do đó $$\phi([\gamma][\delta]) = n + m = \phi([\gamma]) + \phi([\delta])$$.
 </div>
 
 ---
 
-**Bước 4: Kiểm tra song ánh**
+Bước 4: Kiểm tra song ánh**
 
 - **Đơn ánh:** Nếu $$\phi([\gamma]) = 0$$, thì $$\tilde{\gamma}(0) = \tilde{\gamma}(1) = 0$$. Vì $$\mathbb{R}$$ lồi nên $$\tilde{\gamma}$$ đồng luân đường với đường hằng $0$ trong $$\mathbb{R}$$ qua $$H(s,t) = (1-t)\tilde{\gamma}(s)$$; chiếu xuống bởi $$p$$ cho $$p \circ H: \gamma \simeq_p e_1$$, tức $$[\gamma] = [e_1]$$.
 - **Toàn ánh:** Với mọi $$n \in \mathbb{Z}$$, vòng $$\gamma_n(t) = e^{2\pi int}$$ có đường nâng $$\tilde{\gamma}_n(t) = nt$$, nên $$\phi([\gamma_n]) = n$$.
@@ -177,7 +177,7 @@ Kết quả $$\pi_1(S^1) \cong \mathbb{Z}$$ xuất hiện trong giải tích ph�
 ## 🌐 $$\pi_1(S^n) = 0$$ với $$n \geq 2$$
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:** Mặt cầu $$S^n$$ đơn liên với mọi $$n \geq 2$$:
+Định lý:** Mặt cầu $$S^n$$ đơn liên với mọi $$n \geq 2$$:
 
 $$
 \pi_1(S^n, *) = \{e\} \quad \forall n \geq 2
@@ -188,7 +188,7 @@ $$
 <details markdown="1">
 <summary><strong>🔍 Xem chứng minh chi tiết</strong></summary>
 
-**Chứng minh (Ý tưởng chính):**  
+Chứng minh (Ý tưởng chính):**  
 Cho vòng $$\gamma: [0,1] \to S^n$$. Nếu $$\gamma$$ không toàn ánh (bỏ sót ít nhất một điểm $$p \in S^n$$), thì ảnh của $$\gamma$$ nằm trong $$S^n \setminus \{p\} \cong \mathbb{R}^n$$ (qua phép chiếu lập thể), vốn co rút được, nên $$\gamma$$ đồng luân với vòng hằng.
 
 Trong trường hợp tổng quát (khi $$\gamma$$ có thể là đường cong phủ đầy $$S^n$$), ta chọn hai điểm đối cực $$p, q \in S^n$$ sao cho điểm cơ sở khác $$p$$ và $$q$$, rồi áp dụng bổ đề số Lebesgue để chia $$[0,1]$$ thành hữu hạn đoạn nhỏ sao cho mỗi đoạn chỉ rơi vào $$S^n \setminus \{p\}$$ hoặc $$S^n \setminus \{q\}$$, từ đó biến dạng đồng luân $$\gamma$$ (hoặc dùng trực tiếp định lý Seifert–van Kampen cho phủ mở $$S^n = (S^n \setminus \{p\}) \cup (S^n \setminus \{q\})$$ vì giao của chúng liên thông đường khi $$n \ge 2$$). Kết quả là mọi vòng trên $$S^n$$ ($$n \ge 2$$) đều co rút được về điểm cơ sở.
@@ -206,7 +206,7 @@ Sự tương phản $$\pi_1(S^1) \cong \mathbb{Z}$$ và $$\pi_1(S^2) = 0$$ cho t
 ### 1. Định lý tích
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Nhóm cơ bản của không gian tích):**  
+Định lý (Nhóm cơ bản của không gian tích):**  
 Với hai không gian có điểm cơ sở $$(X, x_0)$$ và $$(Y, y_0)$$:
 
 $$
@@ -214,7 +214,7 @@ $$
 $$
 </div>
 
-**Ý tưởng chứng minh:** Mỗi vòng $$\gamma: [0,1] \to X \times Y$$ tương ứng duy nhất với cặp vòng thành phần $$(\gamma_1, \gamma_2)$$ qua hai phép chiếu $$p_1: X \times Y \to X$$ và $$p_2: X \times Y \to Y$$. Ánh xạ $$\Phi([\gamma]) = ((p_1)_*[\gamma], (p_2)_*[\gamma])$$ là một đẳng cấu nhóm vì đồng luân đường và phép nối vòng đều tác động độc lập trên từng tọa độ.
+Ý tưởng chứng minh:** Mỗi vòng $$\gamma: [0,1] \to X \times Y$$ tương ứng duy nhất với cặp vòng thành phần $$(\gamma_1, \gamma_2)$$ qua hai phép chiếu $$p_1: X \times Y \to X$$ và $$p_2: X \times Y \to Y$$. Ánh xạ $$\Phi([\gamma]) = ((p_1)_*[\gamma], (p_2)_*[\gamma])$$ là một đẳng cấu nhóm vì đồng luân đường và phép nối vòng đều tác động độc lập trên từng tọa độ.
 
 ---
 
@@ -235,7 +235,7 @@ Hai phần tử sinh là $$\alpha$$ (vòng kinh tuyến) và $$\beta$$ (vòng v�
 ### 1. Mặt định hướng được giống $$g$$ ($$\Sigma_g$$)
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:**
+Định lý:**
 
 $$
 \pi_1(\Sigma_g) = \langle a_1, b_1, \ldots, a_g, b_g \mid [a_1,b_1] \cdots [a_g,b_g] = 1 \rangle
@@ -250,18 +250,18 @@ Nhóm có $$2g$$ phần tử sinh và một quan hệ duy nhất (với hoán t�
 
 ### 2. Mặt không định hướng được
 
-**Mặt phẳng xạ ảnh thực $$\mathbb{R}P^2$$:**
+Mặt phẳng xạ ảnh thực $$\mathbb{R}P^2$$:**
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:** $$\pi_1(\mathbb{R}P^2) \cong \mathbb{Z}/2\mathbb{Z}$$.
+Định lý:** $$\pi_1(\mathbb{R}P^2) \cong \mathbb{Z}/2\mathbb{Z}$$.
 </div>
 
-**Ý tưởng chứng minh:** Ánh xạ thương đối cực $$p: S^2 \to \mathbb{R}P^2$$ là ánh xạ phủ hai lá với không gian phủ đơn liên $$S^2$$, nên $$\pi_1(\mathbb{R}P^2)$$ đẳng cấu với nhóm phép biến đổi phủ $$\mathbb{Z}/2\mathbb{Z}$$. Phần tử sinh tương ứng với ảnh của một đường nối hai điểm đối cực trên $$S^2$$ (đi qua hai lần tạo thành vòng khép kín trên $$S^2$$, vốn co rút được).
+Ý tưởng chứng minh:** Ánh xạ thương đối cực $$p: S^2 \to \mathbb{R}P^2$$ là ánh xạ phủ hai lá với không gian phủ đơn liên $$S^2$$, nên $$\pi_1(\mathbb{R}P^2)$$ đẳng cấu với nhóm phép biến đổi phủ $$\mathbb{Z}/2\mathbb{Z}$$. Phần tử sinh tương ứng với ảnh của một đường nối hai điểm đối cực trên $$S^2$$ (đi qua hai lần tạo thành vòng khép kín trên $$S^2$$, vốn co rút được).
 
-**Chai Klein $$K$$:**
+Chai Klein $$K$$:**
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:** $$\pi_1(K) = \langle a, b \mid aba^{-1}b = 1 \rangle$$.
+Định lý:** $$\pi_1(K) = \langle a, b \mid aba^{-1}b = 1 \rangle$$.
 </div>
 
 Quan hệ $$aba^{-1}b = 1$$ (tức $$aba^{-1} = b^{-1}$$) cho thấy $$\pi_1(K)$$ là nhóm **không giao hoán**, khác hẳn với $$\pi_1(T^2) \cong \mathbb{Z}^2$$.
@@ -432,7 +432,7 @@ Trong bài học này, chúng ta đã tính nhóm cơ bản cho các không gian
 - $$\pi_1(T^2) \cong \mathbb{Z}^2$$ (từ định lý tích $$\pi_1(X \times Y) \cong \pi_1(X) \times \pi_1(Y)$$),
 - $$\pi_1(\Sigma_g) = \langle a_1, b_1, \ldots, a_g, b_g \mid [a_1,b_1]\cdots[a_g,b_g] = 1 \rangle$$, $$\pi_1(\mathbb{R}P^2) \cong \mathbb{Z}/2\mathbb{Z}$$, và $$\pi_1(K) = \langle a, b \mid aba^{-1}b = 1 \rangle$$.
 
-**Tiếp theo:** Lecture 06.03 về **Lý thuyết không gian phủ** — xây dựng hệ thống các định lý nâng, phủ phổ dụng, phép biến đổi phủ và định lý phân loại không gian phủ.
+Tiếp theo:** Lecture 06.03 về **Lý thuyết không gian phủ** — xây dựng hệ thống các định lý nâng, phủ phổ dụng, phép biến đổi phủ và định lý phân loại không gian phủ.
 
 ---
 
@@ -440,5 +440,5 @@ Trong bài học này, chúng ta đã tính nhóm cơ bản cho các không gian
 
 ---
 
-**Bài trước:** [Lecture 06.01: Fundamental Group](/contents/vi/topology-chapter06/06_01_Fundamental_Group/)  
-**Bài tiếp theo:** [Lecture 06.03: Covering Spaces](/contents/vi/topology-chapter06/06_03_Covering_Spaces/)
+Bài trước:** [Lecture 06.01: Fundamental Group](/contents/vi/topology-chapter06/06_01_Fundamental_Group/)  
+Bài tiếp theo:** [Lecture 06.03: Covering Spaces](/contents/vi/topology-chapter06/06_03_Covering_Spaces/)

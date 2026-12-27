@@ -11,7 +11,7 @@ description: "Covering spaces: định nghĩa, lifting properties, universal cov
 order: 3
 ---
 
-**Lý thuyết không gian phủ ($$p: \tilde{X} \to X$$)**
+Lý thuyết không gian phủ ($$p: \tilde{X} \to X$$)**
 
 ---
 
@@ -107,7 +107,7 @@ $$
 ### 1. Lân cận phủ đều (Evenly Covered Neighborhoods)
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Không gian phủ):**  
+Định nghĩa (Không gian phủ):**  
 Ánh xạ liên tục toàn ánh $$p: \tilde{X} \to X$$ được gọi là một **ánh xạ phủ** (covering map), và $$\tilde{X}$$ là **không gian phủ** (covering space) của $$X$$, nếu với mọi $$x \in X$$ tồn tại một lân cận mở $$U$$ của $$x$$ (**lân cận phủ đều** – evenly covered neighborhood) sao cho:
 
 $$
@@ -117,7 +117,7 @@ $$
 
 là hợp rời khác rỗng của các tập mở $$V_\alpha \subseteq \tilde{X}$$, và với mỗi $$\alpha \in A$$, hạn chế $$p\vert_{V_\alpha}: V_\alpha \to U$$ là một phép đồng phôi.
 
-**Thuật ngữ:** $$\tilde{X}$$ là không gian phủ (không gian toàn phần), $$X$$ là không gian đáy (base space), $$p$$ là ánh xạ phủ, và các tập $$V_\alpha$$ là các **lá** (sheets) phía trên $$U$$.
+Thuật ngữ:** $$\tilde{X}$$ là không gian phủ (không gian toàn phần), $$X$$ là không gian đáy (base space), $$p$$ là ánh xạ phủ, và các tập $$V_\alpha$$ là các **lá** (sheets) phía trên $$U$$.
 
 ![Evenly covered neighborhood]({{ site.baseurl }}/public/images/diagrams/svg/06_03_covering_helix_r_s1.svg)  
 *Minh họa lân cận phủ đều*
@@ -127,14 +127,14 @@ là hợp rời khác rỗng của các tập mở $$V_\alpha \subseteq \tilde{X
 ### 2. Các tính chất cơ bản
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:** Mọi ánh xạ phủ $$p: \tilde{X} \to X$$ đều có các tính chất sau:
+Định lý:** Mọi ánh xạ phủ $$p: \tilde{X} \to X$$ đều có các tính chất sau:
 1. Liên tục và toàn ánh,
 2. Là ánh xạ mở (ảnh của tập mở là tập mở),
 3. Là đồng phôi địa phương (mọi điểm trong $$\tilde{X}$$ đều có một lân cận mở được $$p$$ ánh xạ đồng phôi lên một tập mở trong $$X$$).
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:** Suy trực tiếp từ tính chất lân cận phủ đều (xem phần bài tập).
+Chứng minh:** Suy trực tiếp từ tính chất lân cận phủ đều (xem phần bài tập).
 </div>
 
 Lưu ý rằng một ánh xạ phủ không nhất thiết là đồng phôi toàn cục (chẳng hạn $$p: \mathbb{R} \to S^1$$ không phải đơn ánh), và ngược lại không phải mọi đồng phôi địa phương toàn ánh đều là ánh xạ phủ.
@@ -146,7 +146,7 @@ Lưu ý rằng một ánh xạ phủ không nhất thiết là đồng phôi to�
 ### Ví dụ 1: $$\mathbb{R} \to S^1$$ (Phủ phổ dụng của đường tròn)
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa:** $$p: \mathbb{R} \to S^1$$, $$p(t) = e^{2\pi it}$$.
+Định nghĩa:** $$p: \mathbb{R} \to S^1$$, $$p(t) = e^{2\pi it}$$.
 </div>
 
 Với mỗi $$z = e^{i\theta} \in S^1$$, tập mở $$U = S^1 \setminus \{-z\}$$ có nghịch ảnh $$p^{-1}(U) = \bigsqcup_{n \in \mathbb{Z}} \left(\frac{\theta}{2\pi} - \frac{1}{2} + n,\; \frac{\theta}{2\pi} + \frac{1}{2} + n\right)$$, là hợp rời đếm được của các khoảng mở mà mỗi khoảng đồng phôi với $$U$$ qua $$p$$. Vì $$\mathbb{R}$$ đơn liên, đây là **phủ phổ dụng** của $$S^1$$.
@@ -156,7 +156,7 @@ Với mỗi $$z = e^{i\theta} \in S^1$$, tập mở $$U = S^1 \setminus \{-z\}$$
 ### Ví dụ 2: $$z \mapsto z^n$$ trên $$S^1$$
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa:** $$p: S^1 \to S^1$$, $$p(z) = z^n$$ ($$n \geq 2$$).
+Định nghĩa:** $$p: S^1 \to S^1$$, $$p(z) = z^n$$ ($$n \geq 2$$).
 </div>
 
 Với $$U = S^1 \setminus \{-z_0\}$$, nghịch ảnh $$p^{-1}(U)$$ gồm $$n$$ cung mở rời nhau, mỗi cung đồng phôi với $$U$$ qua $$p$$. Đây là phủ $$n$$ lá; các phép biến đổi phủ là các phép quay góc $$2\pi k/n$$ ($$k = 0, \ldots, n-1$$).
@@ -166,7 +166,7 @@ Với $$U = S^1 \setminus \{-z_0\}$$, nghịch ảnh $$p^{-1}(U)$$ gồm $$n$$ c
 ### Ví dụ 3: $$S^n \to \mathbb{R}P^n$$ (Phủ đối cực hai lá)
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa:** $$p: S^n \to \mathbb{R}P^n$$ là ánh xạ thương đồng nhất $$x \sim -x$$.
+Định nghĩa:** $$p: S^n \to \mathbb{R}P^n$$ là ánh xạ thương đồng nhất $$x \sim -x$$.
 </div>
 
 Mỗi điểm của $$\mathbb{R}P^n$$ có đúng $2$ nghịch ảnh đối cực trên $$S^n$$, và mọi lân cận đủ nhỏ tránh các cặp đối cực đều được phủ đều bởi $2$ lá. Với $$n \geq 2$$, vì $$\pi_1(S^n) = 0$$, $$S^n$$ là **phủ phổ dụng** của $$\mathbb{R}P^n$$ (còn khi $$n = 1$$, $$S^1 \to \mathbb{R}P^1 \cong S^1$$ là phủ hai lá nhưng không phải phủ phổ dụng).
@@ -176,7 +176,7 @@ Mỗi điểm của $$\mathbb{R}P^n$$ có đúng $2$ nghịch ảnh đối cực
 ### Ví dụ 4: $$\mathbb{R}^2 \to T^2$$ (Phủ phổ dụng của hình xuyến)
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa:** $$p: \mathbb{R}^2 \to T^2$$, $$p(x,y) = (e^{2\pi ix}, e^{2\pi iy})$$.
+Định nghĩa:** $$p: \mathbb{R}^2 \to T^2$$, $$p(x,y) = (e^{2\pi ix}, e^{2\pi iy})$$.
 </div>
 
 Đây là ánh xạ thương theo tác động tịnh tiến của mạng $$\mathbb{Z}^2$$ trên $$\mathbb{R}^2$$, có đếm được vô hạn lá và là phủ phổ dụng của $$T^2$$.
@@ -194,14 +194,14 @@ Phủ phổ dụng của hình số $8$ là **cây vô hạn bậc $4$** (đồ 
 ### 1. Định lý nâng đường đi (Path Lifting Theorem)
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Nâng đường đi):**  
+Định lý (Nâng đường đi):**  
 Cho ánh xạ phủ $$p: \tilde{X} \to X$$, một đường đi $$\gamma: [0,1] \to X$$ và một điểm $$\tilde{x}_0 \in p^{-1}(\gamma(0))$$. Khi đó tồn tại duy nhất một đường nâng liên tục $$\tilde{\gamma}: [0,1] \to \tilde{X}$$ sao cho $$p \circ \tilde{\gamma} = \gamma$$ và $$\tilde{\gamma}(0) = \tilde{x}_0$$.
 </div>
 
 <details markdown="1">
 <summary><strong>🔍 Xem phác thảo chứng minh chi tiết</strong></summary>
 
-**Phác thảo chứng minh:** Bằng bổ đề số Lebesgue, chia $$[0,1]$$ thành hữu hạn đoạn nhỏ sao cho ảnh của mỗi đoạn nằm trong một lân cận phủ đều; nâng duy nhất từng đoạn qua nghịch đảo địa phương của $$p$$ và dán liên tiếp. Tính duy nhất trên toàn $$[0,1]$$ suy từ tính liên thông của $$[0,1]$$.
+Phác thảo chứng minh:** Bằng bổ đề số Lebesgue, chia $$[0,1]$$ thành hữu hạn đoạn nhỏ sao cho ảnh của mỗi đoạn nằm trong một lân cận phủ đều; nâng duy nhất từng đoạn qua nghịch đảo địa phương của $$p$$ và dán liên tiếp. Tính duy nhất trên toàn $$[0,1]$$ suy từ tính liên thông của $$[0,1]$$.
 
 ![Path lifting]({{ site.baseurl }}/public/images/diagrams/covering_space_path_lifting.png)  
 *Minh họa nâng đường đi duy nhất lên không gian phủ*
@@ -213,16 +213,16 @@ Cho ánh xạ phủ $$p: \tilde{X} \to X$$, một đường đi $$\gamma: [0,1] 
 ### 2. Định lý nâng đồng luân (Homotopy Lifting Theorem)
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Nâng đồng luân):**  
+Định lý (Nâng đồng luân):**  
 Cho ánh xạ phủ $$p: \tilde{X} \to X$$, một phép đồng luân $$F: [0,1] \times [0,1] \to X$$ và một đường nâng $$\tilde{F}_0: [0,1] \to \tilde{X}$$ của $$F(\cdot, 0)$$. Khi đó tồn tại duy nhất một phép đồng luân nâng $$\tilde{F}: [0,1] \times [0,1] \to \tilde{X}$$ sao cho $$p \circ \tilde{F} = F$$ và $$\tilde{F}(s, 0) = \tilde{F}_0(s)$$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:** Chia hình vuông $$[0,1]^2$$ thành lưới hình vuông con đủ nhỏ sao cho ảnh của từng ô nằm trong một lân cận phủ đều, rồi nâng tuần tự từng ô.
+Chứng minh:** Chia hình vuông $$[0,1]^2$$ thành lưới hình vuông con đủ nhỏ sao cho ảnh của từng ô nằm trong một lân cận phủ đều, rồi nâng tuần tự từng ô.
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Hệ quả (Bất biến điểm cuối theo đồng luân đường):**  
+Hệ quả (Bất biến điểm cuối theo đồng luân đường):**  
 Nếu $$\gamma \simeq_p \delta$$ là hai đường đi đồng luân đường từ $$x_0$$ đến $$x_1$$, thì các đường nâng $$\tilde{\gamma}, \tilde{\delta}$$ xuất phát từ cùng một điểm $$\tilde{x}_0 \in p^{-1}(x_0)$$ có **cùng điểm cuối** và đồng luân đường với nhau trong $$\tilde{X}$$.
 </div>
 
@@ -233,7 +233,7 @@ Nếu $$\gamma \simeq_p \delta$$ là hai đường đi đồng luân đường t
 ### 3. Tiêu chuẩn nâng tổng quát (Lifting Criterion)
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Tiêu chuẩn nâng):**  
+Định lý (Tiêu chuẩn nâng):**  
 Cho ánh xạ phủ $$p: (\tilde{X}, \tilde{x}_0) \to (X, x_0)$$ và ánh xạ liên tục $$f: (Y, y_0) \to (X, x_0)$$, trong đó $$Y$$ **liên thông đường và liên thông đường địa phương**. Khi đó tồn tại ánh xạ nâng liên tục $$\tilde{f}: (Y, y_0) \to (\tilde{X}, \tilde{x}_0)$$ ($$p \circ \tilde{f} = f$$) khi và chỉ khi:
 
 $$
@@ -250,7 +250,7 @@ Tiêu chuẩn này đưa bài toán tô-pô về sự tồn tại ánh xạ nân
 ### 1. Định nghĩa
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Phủ phổ dụng):**  
+Định nghĩa (Phủ phổ dụng):**  
 Không gian phủ $$p: \tilde{X} \to X$$ được gọi là **không gian phủ phổ dụng** của $$X$$ nếu $$\tilde{X}$$ đơn liên ($$\pi_1(\tilde{X}) = \{e\}$$) và liên thông đường.
 </div>
 
@@ -261,7 +261,7 @@ Thuật ngữ "phổ dụng" phản ánh việc $$\tilde{X}$$ phủ lên mọi k
 ### 2. Sự tồn tại và tính duy nhất
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Tồn tại phủ phổ dụng):**  
+Định lý (Tồn tại phủ phổ dụng):**  
 Không gian $$X$$ có phủ phổ dụng nếu $$X$$:
 1. Liên thông đường,
 2. Liên thông đường địa phương,
@@ -271,7 +271,7 @@ Không gian $$X$$ có phủ phổ dụng nếu $$X$$:
 Mọi đa tạp liên thông và mọi phức CW liên thông đều thỏa mãn ba điều kiện này. Một phản ví dụ không có phủ phổ dụng là **hoa tai Hawaii** (hợp đếm được các đường tròn tiếp xúc tại một điểm có bán kính tiến về $0$), vì nó không nửa đơn liên địa phương tại điểm chung.
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Tính duy nhất):**  
+Định lý (Tính duy nhất):**  
 Nếu $$X$$ có phủ phổ dụng, thì phủ phổ dụng đó là duy nhất sai khác một đẳng cấu không gian phủ.
 </div>
 
@@ -282,7 +282,7 @@ Nếu $$X$$ có phủ phổ dụng, thì phủ phổ dụng đó là duy nhất 
 ### 1. Định nghĩa và cấu trúc nhóm
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Phép biến đổi phủ):**  
+Định nghĩa (Phép biến đổi phủ):**  
 Với ánh xạ phủ $$p: \tilde{X} \to X$$, một **phép biến đổi phủ** (deck transformation hay covering automorphism) là một phép đồng phôi $$f: \tilde{X} \to \tilde{X}$$ thỏa mãn:
 
 $$
@@ -293,11 +293,11 @@ $$
 Tập hợp tất cả các phép biến đổi phủ ký hiệu là $$\operatorname{Aut}(\tilde{X}/X)$$ (hoặc $$G(\tilde{X})$$).
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:** $$\operatorname{Aut}(\tilde{X}/X)$$ là một nhóm dưới phép hợp ánh xạ.
+Định lý:** $$\operatorname{Aut}(\tilde{X}/X)$$ là một nhóm dưới phép hợp ánh xạ.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:** $$\operatorname{id}_{\tilde{X}} \in \operatorname{Aut}(\tilde{X}/X)$$, và nếu $$f, g$$ bảo toàn $$p$$ thì $$f \circ g$$ và $$f^{-1}$$ cũng bảo toàn $$p$$.
+Chứng minh:** $$\operatorname{id}_{\tilde{X}} \in \operatorname{Aut}(\tilde{X}/X)$$, và nếu $$f, g$$ bảo toàn $$p$$ thì $$f \circ g$$ và $$f^{-1}$$ cũng bảo toàn $$p$$.
 </div>
 
 ---
@@ -305,7 +305,7 @@ Tập hợp tất cả các phép biến đổi phủ ký hiệu là $$\operator
 ### 2. Trường hợp phủ phổ dụng
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:**  
+Định lý:**  
 Nếu $$\tilde{X}$$ là phủ phổ dụng của không gian liên thông đường và liên thông đường địa phương $$X$$, thì:
 
 $$
@@ -319,7 +319,7 @@ $$
 X = \tilde{X} / \pi_1(X)
 $$
 
-**Ví dụ:**
+Ví dụ:**
 - $$\mathbb{R} \to S^1$$: các phép biến đổi phủ là $$f_n(t) = t + n$$ ($$n \in \mathbb{Z}$$), nên $$\operatorname{Aut}(\mathbb{R}/S^1) \cong \mathbb{Z} \cong \pi_1(S^1)$$.
 - $$S^2 \to \mathbb{R}P^2$$: các phép biến đổi phủ là $$\{\operatorname{id}, x \mapsto -x\} \cong \mathbb{Z}/2\mathbb{Z} \cong \pi_1(\mathbb{R}P^2)$$.
 
@@ -330,7 +330,7 @@ $$
 ### 1. Định lý tương ứng
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Phân loại không gian phủ):**  
+Định lý (Phân loại không gian phủ):**  
 Cho $$X$$ liên thông đường, liên thông đường địa phương và nửa đơn liên địa phương. Khi đó có một song ánh giữa các lớp đẳng cấu của không gian phủ liên thông của $$X$$ và các lớp liên hợp của nhóm con của $$\pi_1(X)$$:
 
 $$
@@ -345,11 +345,11 @@ Cụ thể, mỗi không gian phủ liên thông $$p: (\tilde{X}, \tilde{x}_0) \
 ### 2. Phủ chuẩn tắc (Normal / Regular Coverings)
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa:** Không gian phủ liên thông $$p: \tilde{X} \to X$$ được gọi là **phủ chuẩn tắc** (normal hay regular) nếu $$p_*(\pi_1(\tilde{X}, \tilde{x}_0))$$ là một nhóm con chuẩn tắc của $$\pi_1(X, x_0)$$.
+Định nghĩa:** Không gian phủ liên thông $$p: \tilde{X} \to X$$ được gọi là **phủ chuẩn tắc** (normal hay regular) nếu $$p_*(\pi_1(\tilde{X}, \tilde{x}_0))$$ là một nhóm con chuẩn tắc của $$\pi_1(X, x_0)$$.
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:** Phủ liên thông $$p: \tilde{X} \to X$$ là phủ chuẩn tắc khi và chỉ khi $$\operatorname{Aut}(\tilde{X}/X)$$ tác động bắc cầu trên mỗi sợi $$p^{-1}(x)$$. Khi đó $$\operatorname{Aut}(\tilde{X}/X) \cong \pi_1(X)/p_*(\pi_1(\tilde{X}))$$.
+Định lý:** Phủ liên thông $$p: \tilde{X} \to X$$ là phủ chuẩn tắc khi và chỉ khi $$\operatorname{Aut}(\tilde{X}/X)$$ tác động bắc cầu trên mỗi sợi $$p^{-1}(x)$$. Khi đó $$\operatorname{Aut}(\tilde{X}/X) \cong \pi_1(X)/p_*(\pi_1(\tilde{X}))$$.
 </div>
 
 Đặc biệt, phủ phổ dụng luôn là phủ chuẩn tắc vì $$\{e\}$$ là nhóm con chuẩn tắc.
@@ -508,7 +508,7 @@ Phân thớ $$U(1)$$ và các phân loại cấu hình tô-pô trong lý thuyế
 
 Trong bài học này, chúng ta đã hệ thống hóa lý thuyết **không gian phủ**: định nghĩa qua lân cận phủ đều, các ví dụ tiêu biểu ($$\mathbb{R} \to S^1$$, $$S^n \to \mathbb{R}P^n$$, $$\mathbb{R}^2 \to T^2$$, cây vô hạn phủ $$S^1 \vee S^1$$), các định lý nâng đường đi, nâng đồng luân và tiêu chuẩn nâng. Dưới điều kiện liên thông đường, liên thông đường địa phương và nửa đơn liên địa phương, không gian $$X$$ có phủ phổ dụng $$\tilde{X}$$ duy nhất với $$\operatorname{Aut}(\tilde{X}/X) \cong \pi_1(X)$$ và $$X \cong \tilde{X}/\pi_1(X)$$, đồng thời các không gian phủ liên thông của $$X$$ tương ứng song ánh với các lớp liên hợp của nhóm con của $$\pi_1(X)$$.
 
-**Tiếp theo:** Lecture 06.04 về **Định lý Seifert–van Kampen** — tính nhóm cơ bản bằng cách phân tách không gian thành các phần đơn giản hơn.
+Tiếp theo:** Lecture 06.04 về **Định lý Seifert–van Kampen** — tính nhóm cơ bản bằng cách phân tách không gian thành các phần đơn giản hơn.
 
 ---
 
@@ -516,5 +516,5 @@ Trong bài học này, chúng ta đã hệ thống hóa lý thuyết **không gi
 
 ---
 
-**Bài trước:** [Lecture 06.02: Computing π₁](/contents/vi/topology-chapter06/06_02_Computing_Fundamental_Group/)  
-**Bài tiếp theo:** [Lecture 06.04: Van Kampen's Theorem](/contents/vi/topology-chapter06/06_04_Van_Kampen_Theorem/)
+Bài trước:** [Lecture 06.02: Computing π₁](/contents/vi/topology-chapter06/06_02_Computing_Fundamental_Group/)  
+Bài tiếp theo:** [Lecture 06.04: Van Kampen's Theorem](/contents/vi/topology-chapter06/06_04_Van_Kampen_Theorem/)

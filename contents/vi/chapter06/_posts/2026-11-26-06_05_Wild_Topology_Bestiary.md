@@ -11,7 +11,7 @@ tags: [wild-topology, hawaiian-earring, warsaw-circle, peano-continuum, fundamen
 description: "Tôpô Hoang dã (Wild Topology): Hawaiian Earring, Warsaw Circle, Harmonic Archipelago và giới hạn của các định lý cổ điển ngoài phạm trù phức CW"
 ---
 
-**Thế giới "hoang dã" nơi trực giác đại số thông thường bị thử thách**
+Thế giới "hoang dã" nơi trực giác đại số thông thường bị thử thách**
 
 ---
 
@@ -73,7 +73,7 @@ Theo [Wild Topology Bestiary](https://wildtopology.com/bestiary/) và [*Algebrai
 ## 🔬 Chứng minh bổ trợ: Vì sao Bông tai Hawaii không có phủ phổ dụng?
 
 <div class="textbook-proof" markdown="1">
-**Lập luận chặt chẽ:** Giả sử Bông tai Hawaii $$\mathbb{H} = \bigcup_{n=1}^\infty C_n$$ (trong đó $$C_n$$ là đường tròn tâm $$(1/n, 0)$$ bán kính $$1/n$$) có phủ phổ dụng $$p: \tilde{\mathbb{H}} \to \mathbb{H}$$. Khi đó $$\mathbb{H}$$ bắt buộc phải **nửa đơn liên địa phương** (semilocally simply connected) tại gốc $$O = (0,0)$$, nghĩa là tồn tại lân cận mở $$U \ni O$$ sao cho phép nhúng $$i_*: \pi_1(U, O) \to \pi_1(\mathbb{H}, O)$$ là đồng cấu tầm thường.
+Lập luận chặt chẽ:** Giả sử Bông tai Hawaii $$\mathbb{H} = \bigcup_{n=1}^\infty C_n$$ (trong đó $$C_n$$ là đường tròn tâm $$(1/n, 0)$$ bán kính $$1/n$$) có phủ phổ dụng $$p: \tilde{\mathbb{H}} \to \mathbb{H}$$. Khi đó $$\mathbb{H}$$ bắt buộc phải **nửa đơn liên địa phương** (semilocally simply connected) tại gốc $$O = (0,0)$$, nghĩa là tồn tại lân cận mở $$U \ni O$$ sao cho phép nhúng $$i_*: \pi_1(U, O) \to \pi_1(\mathbb{H}, O)$$ là đồng cấu tầm thường.
 
 Tuy nhiên, mọi hình cầu mở $$B(O, \varepsilon)$$ đều chứa trọn toàn bộ các đường tròn $$C_n$$ với $$2/n < \varepsilon$$. Xét phép co rút $$r_n: \mathbb{H} \to C_n$$ giữ nguyên $$C_n$$ và co mọi đường tròn $$C_m$$ ($$m \neq n$$) về gốc $$O$$. Vì $$r_n$$ liên tục, nếu vòng lặp $$\gamma_n$$ quấn một vòng quanh $$C_n$$ co rút được về hằng trong $$\mathbb{H}$$ thì $$r_n \circ \gamma_n$$ cũng co rút được trong $$C_n \cong S^1$$ — mâu thuẫn với $$\pi_1(S^1) \cong \mathbb{Z}$$. Vậy $$i_*([\gamma_n]) \neq 0$$ với mọi $$n > 2/\varepsilon$$, chứng tỏ $$\mathbb{H}$$ **không nửa đơn liên địa phương** và **không có không gian phủ phổ dụng**. ∎
 </div>

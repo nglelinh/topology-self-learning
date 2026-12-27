@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 275" width="700" height="275" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <pattern id="dotgrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#e2e8f0"/>
+    </pattern>
+    <pattern id="h-blue" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#bfdbfe" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-teal" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#99f6e4" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-violet" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#ddd6fe" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-rose" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#fecdd3" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-amber" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#fde68a" stroke-width="2"/>
+    </pattern>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="context-stroke"/>
+    </marker>
+  </defs>
+  <rect width="700" height="275" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect width="700" height="275" rx="12" fill="url(#dotgrid)"/>
+  <text x="350.0" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">Tính chất Phổ dụng của Không gian Thương X / ~</text>
+  <line x1="36" y1="46" x2="664" y2="46" stroke="#e2e8f0" stroke-width="1.2"/>
+  <rect x="70" y="75" width="130" height="56" rx="10" fill="url(#h-blue)" stroke="#2563eb" stroke-width="2.0"/>
+  <text x="135" y="108" text-anchor="middle" font-size="16" font-weight="700" fill="#2563eb">X</text>
+  <rect x="70" y="195" width="130" height="56" rx="10" fill="url(#h-violet)" stroke="#7c3aed" stroke-width="2.0"/>
+  <text x="135" y="228" text-anchor="middle" font-size="15" font-weight="700" fill="#7c3aed">X / ~</text>
+  <rect x="480" y="135" width="140" height="56" rx="10" fill="url(#h-teal)" stroke="#0d9488" stroke-width="2.0"/>
+  <text x="550" y="168" text-anchor="middle" font-size="16" font-weight="700" fill="#0d9488">Y</text>
+  <line x1="135" y1="131" x2="135" y2="193" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arr)"/>
+  <text x="110" y="166" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">q</text>
+  <line x1="200" y1="103" x2="478" y2="154" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arr)"/>
+  <text x="350" y="112" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">f liên tục (hằng trên mỗi lớp [x])</text>
+  <line x1="200" y1="222" x2="478" y2="174" stroke="#e11d48" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr)" stroke-dasharray="6,4"/>
+  <text x="360" y="218" text-anchor="middle" font-size="12.5" font-weight="700" fill="#e11d48">∃! f̄ liên tục : f̄ ∘ q = f</text>
+</svg>

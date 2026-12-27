@@ -11,7 +11,7 @@ description: "Group actions trên topological spaces, orbit spaces, và applicat
 order: 3
 ---
 
-**Tác động nhóm và Không gian quỹ đạo**
+Tác động nhóm và Không gian quỹ đạo**
 
 ---
 
@@ -23,8 +23,8 @@ order: 3
 
 Một tác động của nhóm $$G$$ lên không gian $$X$$ gán cho mỗi phần tử $$g \in G$$ một phép biến đổi (đồng phôi) của $$X$$, tương thích với phép toán nhóm. **Không gian quỹ đạo** (orbit space) $$X/G$$ là không gian thương thu được bằng cách đồng nhất các điểm nằm trên cùng một quỹ đạo của tác động.
 
-![Group action visualization]({{ site.baseurl }}/public/images/diagrams/hexagonal_tiling_3_color.png)  
-*Minh họa tác động của nhóm đối xứng trên lát gạch lục giác – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hexagonal_tiling_3-color.svg)*
+![Group action visualization]({{ site.baseurl }}/public/images/diagrams/svg/05_03_hexagonal_symmetry_tiling.svg)  
+*Minh họa tác động của nhóm đối xứng trên lát gạch lục giác*
 
 Nhiều không gian quen thuộc xuất hiện tự nhiên dưới dạng không gian quỹ đạo $$X/G$$:
 - $$\mathbb{Z}$$ tác động lên $$\mathbb{R}$$ bằng phép tịnh tiến cho $$\mathbb{R}/\mathbb{Z} \cong S^1$$,
@@ -110,7 +110,7 @@ $$
 ### 1. Định nghĩa cơ bản
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Tác động nhóm):**  
+Định nghĩa (Tác động nhóm):**  
 Cho $$G$$ là một nhóm (nhóm tô-pô hoặc nhóm rời rạc) và $$X$$ là không gian tô-pô. Một **tác động trái** (left action) của $$G$$ lên $$X$$ là một ánh xạ:
 
 $$
@@ -126,7 +126,7 @@ Tác động được gọi là **liên tục** nếu ánh xạ $$G \times X \to
 
 Tương tự có thể định nghĩa tác động phải $$x \cdot g$$ thỏa mãn $$x \cdot e = x$$ và $$x \cdot (gh) = (x \cdot g) \cdot h$$; trong bài này ta quy ước dùng tác động trái.
 
-**Cách nhìn tương đương (khi $$G$$ rời rạc):** Một tác động liên tục của $$G$$ lên $$X$$ tương ứng với một đồng cấu nhóm $$\varphi: G \to \operatorname{Homeo}(X)$$, trong đó $$\varphi(g)(x) = g \cdot x$$.
+Cách nhìn tương đương (khi $$G$$ rời rạc):** Một tác động liên tục của $$G$$ lên $$X$$ tương ứng với một đồng cấu nhóm $$\varphi: G \to \operatorname{Homeo}(X)$$, trong đó $$\varphi(g)(x) = g \cdot x$$.
 
 ---
 
@@ -145,7 +145,7 @@ Tương tự có thể định nghĩa tác động phải $$x \cdot g$$ thỏa m
 ### 1. Quỹ đạo (Orbits)
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Quỹ đạo):**  
+Định nghĩa (Quỹ đạo):**  
 Quỹ đạo của điểm $$x \in X$$ dưới tác động của $$G$$ là tập con:
 
 $$
@@ -158,19 +158,19 @@ Quỹ đạo $$G \cdot x$$ gồm tất cả các điểm mà $$x$$ có thể đi
 ---
 
 <div class="textbook-theorem" markdown="1">
-**Mệnh đề:**  
+Mệnh đề:**  
 Các quỹ đạo tạo thành một phân hoạch của $$X$$: mọi điểm thuộc một quỹ đạo, và hai quỹ đạo bất kỳ hoặc trùng nhau hoặc rời nhau.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:** Xác định quan hệ tương đương $$x \sim y \iff \exists g \in G: y = g \cdot x$$; các lớp tương đương chính là các quỹ đạo.
+Chứng minh:** Xác định quan hệ tương đương $$x \sim y \iff \exists g \in G: y = g \cdot x$$; các lớp tương đương chính là các quỹ đạo.
 </div>
 
 ---
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Không gian quỹ đạo):**  
-**Không gian quỹ đạo** (hay thương theo tác động nhóm) là tập các quỹ đạo:
+Định nghĩa (Không gian quỹ đạo):**  
+Không gian quỹ đạo** (hay thương theo tác động nhóm) là tập các quỹ đạo:
 
 $$
 X/G = \{G \cdot x : x \in X\} = \text{set of orbits}
@@ -179,7 +179,7 @@ $$
 
 Không gian $$X/G$$ được trang bị tô-pô thương cảm sinh bởi ánh xạ chiếu $$\pi: X \to X/G$$, $$\pi(x) = G \cdot x$$ (tức $$U \subseteq X/G$$ mở $$\iff \pi^{-1}(U)$$ mở trong $$X$$). Lưu ý rằng ánh xạ chiếu $$\pi: X \to X/G$$ luôn là **ánh xạ mở**, vì với mọi tập mở $$V \subseteq X$$, $$\pi^{-1}(\pi(V)) = \bigcup_{g \in G} g \cdot V$$ là hợp của các tập mở nên mở trong $$X$$.
 
-**Ví dụ:**
+Ví dụ:**
 - Trong $$\mathbb{R}/\mathbb{Z} \cong S^1$$, mỗi quỹ đạo có dạng $$\{x + n : n \in \mathbb{Z}\}$$.
 - Trong $$S^n/(\mathbb{Z}/2\mathbb{Z}) \cong \mathbb{R}P^n$$, mỗi quỹ đạo là một cặp điểm đối cực $$\{x, -x\}$$.
 
@@ -188,8 +188,8 @@ Không gian $$X/G$$ được trang bị tô-pô thương cảm sinh bởi ánh x
 ### 2. Nhóm ổn định hóa (Stabilizers)
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Nhóm ổn định hóa):**  
-**Nhóm ổn định hóa** (stabilizer hay isotropy group) của điểm $$x \in X$$ là tập hợp:
+Định nghĩa (Nhóm ổn định hóa):**  
+Nhóm ổn định hóa** (stabilizer hay isotropy group) của điểm $$x \in X$$ là tập hợp:
 
 $$
 G_x = \{g \in G : g \cdot x = x\} \subseteq G
@@ -201,17 +201,17 @@ $$
 ---
 
 <div class="textbook-theorem" markdown="1">
-**Mệnh đề:** $$G_x$$ là một nhóm con của $$G$$.
+Mệnh đề:** $$G_x$$ là một nhóm con của $$G$$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:** Kiểm tra trực tiếp $$e \in G_x$$, và $$G_x$$ đóng dưới phép nhân cũng như lấy nghịch đảo.
+Chứng minh:** Kiểm tra trực tiếp $$e \in G_x$$, và $$G_x$$ đóng dưới phép nhân cũng như lấy nghịch đảo.
 </div>
 
 ---
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Định lý Quỹ đạo – Ổn định hóa):**  
+Định lý (Định lý Quỹ đạo – Ổn định hóa):**  
 Tồn tại một song ánh tự nhiên giữa tập các lớp ghép trái $$G/G_x$$ và quỹ đạo $$G \cdot x$$:
 
 $$
@@ -222,10 +222,10 @@ $$
 Nếu $$G$$ hữu hạn, ta có công thức $$\vert G \cdot x\vert = \vert G\vert / \vert G_x\vert$$.
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:** Ánh xạ $$gG_x \mapsto g \cdot x$$ xác định tốt và là một song ánh.
+Chứng minh:** Ánh xạ $$gG_x \mapsto g \cdot x$$ xác định tốt và là một song ánh.
 </div>
 
-**Ví dụ:**
+Ví dụ:**
 - $$S^1$$ tác động lên $$\mathbb{C}$$ bằng phép quay: $$G_0 = S^1$$ (mọi phép quay đều giữ cố định gốc tọa độ), còn với $$z \neq 0$$ thì $$G_z = \{1\}$$.
 - $$SO(3)$$ tác động lên $$S^2$$: nhóm ổn định hóa của cực bắc là $$SO(2)$$ (các phép quay quanh trục $$Oz$$).
 
@@ -236,17 +236,17 @@ Nếu $$G$$ hữu hạn, ta có công thức $$\vert G \cdot x\vert = \vert G\ve
 ### 1. Tác động tự do (Free Actions)
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Tác động tự do):**  
+Định nghĩa (Tác động tự do):**  
 Tác động của $$G$$ lên $$X$$ được gọi là **tự do** (free) nếu $$G_x = \{e\}$$ với mọi $$x \in X$$.
 </div>
 
 Nói cách khác, không có phần tử nào khác $$e$$ cố định bất kỳ điểm nào của $$X$$: nếu $$g \cdot x = x$$ với một điểm $$x$$ nào đó thì $$g = e$$.
 
-**Ví dụ tự do:**
+Ví dụ tự do:**
 - $$\mathbb{Z}$$ tác động lên $$\mathbb{R}$$ bằng phép tịnh tiến,
 - $$\mathbb{Z}/2\mathbb{Z}$$ tác động lên toàn bộ $$S^n$$ bằng phép đối cực $$x \mapsto -x$$ (vì $$-x \neq x$$ với mọi $$x \in S^n$$).
 
-**Ví dụ không tự do:**
+Ví dụ không tự do:**
 - $$S^1$$ tác động lên $$\mathbb{C}$$ (gốc $0$ là điểm cố định),
 - $$SO(3)$$ tác động lên $$\mathbb{R}^3$$ (gốc $0$ là điểm cố định).
 
@@ -255,7 +255,7 @@ Nói cách khác, không có phần tử nào khác $$e$$ cố định bất k�
 ### 2. Tác động không gian phủ / Gián đoạn thực sự
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Tác động không gian phủ / Properly Discontinuous theo nghĩa Hatcher):**  
+Định nghĩa (Tác động không gian phủ / Properly Discontinuous theo nghĩa Hatcher):**  
 Tác động của nhóm rời rạc $$G$$ lên $$X$$ thỏa mãn điều kiện **tác động không gian phủ** (thường gọi là *properly discontinuous* trong một số giáo trình) nếu với mọi $$x \in X$$, tồn tại lân cận mở $$U$$ của $$x$$ sao cho:
 
 $$
@@ -265,39 +265,39 @@ $$
 
 Lưu ý rằng điều kiện trên tự động kéo theo tác động là tự do. Trong ngữ cảnh không gian Hausdorff compact địa phương, một khái niệm liên quan là tác động **thực sự** (proper): với mọi cặp tập compact $$K, L \subseteq X$$, tập $$\{g \in G : gK \cap L \neq \emptyset\}$$ là hữu hạn.
 
-**Ví dụ thỏa mãn:**
+Ví dụ thỏa mãn:**
 - $$\mathbb{Z}$$ tác động lên $$\mathbb{R}$$ bằng phép tịnh tiến,
 - $$\mathbb{Z}/2\mathbb{Z}$$ tác động lên $$S^n$$ bằng phép đối cực,
 - $$\mathbb{Z}^2$$ tác động lên $$\mathbb{R}^2$$ bằng phép tịnh tiến theo mạng nguyên.
 
-**Ví dụ không thỏa mãn:**
+Ví dụ không thỏa mãn:**
 - $$\mathbb{Q}$$ tác động lên $$\mathbb{R}$$ bằng phép cộng (các quỹ đạo trù mật),
 - $$S^1$$ tác động lên $$\mathbb{C}$$ (quỹ đạo là đường tròn liên tục, không rời rạc).
 
 ---
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Phép chiếu phủ):**  
+Định lý (Phép chiếu phủ):**  
 Nếu nhóm rời rạc $$G$$ tác động lên $$X$$ thỏa mãn điều kiện tác động không gian phủ ($$gU \cap U = \emptyset$$ với mọi $$g \neq e$$), thì ánh xạ chiếu $$\pi: X \to X/G$$ là một **ánh xạ phủ** (covering map). Đặc biệt, nếu $$X$$ đơn liên và liên thông đường địa phương thì $$X$$ là không gian phủ phổ dụng của $$X/G$$ và $$\pi_1(X/G) \cong G$$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:** Với lân cận $$U$$ như định nghĩa, $$\pi(U)$$ mở trong $$X/G$$ và $$\pi^{-1}(\pi(U)) = \bigsqcup_{g \in G} g \cdot U$$ là hợp rời các tập mở, mỗi tập được $$\pi$$ ánh xạ đồng phôi lên $$\pi(U)$$.
+Chứng minh:** Với lân cận $$U$$ như định nghĩa, $$\pi(U)$$ mở trong $$X/G$$ và $$\pi^{-1}(\pi(U)) = \bigsqcup_{g \in G} g \cdot U$$ là hợp rời các tập mở, mỗi tập được $$\pi$$ ánh xạ đồng phôi lên $$\pi(U)$$.
 </div>
 
 ---
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Không gian quỹ đạo Hausdorff):**  
+Định lý (Không gian quỹ đạo Hausdorff):**  
 Nếu $$G$$ tác động thực sự (proper) lên không gian Hausdorff compact địa phương $$X$$ (chẳng hạn $$G$$ hữu hạn hoặc tác động tịnh tiến của mạng rời rạc $$\mathbb{Z}^n$$ trên $$\mathbb{R}^n$$), thì không gian quỹ đạo $$X/G$$ là không gian Hausdorff.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:** Tính thực sự của tác động đảm bảo đồ thị quan hệ tương đương đóng trong $$X \times X$$, kết hợp với việc $$\pi$$ là ánh xạ mở suy ra $$X/G$$ Hausdorff.
+Chứng minh:** Tính thực sự của tác động đảm bảo đồ thị quan hệ tương đương đóng trong $$X \times X$$, kết hợp với việc $$\pi$$ là ánh xạ mở suy ra $$X/G$$ Hausdorff.
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Hệ quả:** $$\mathbb{R}/\mathbb{Z} \cong S^1$$ và $$S^n/(\mathbb{Z}/2\mathbb{Z}) \cong \mathbb{R}P^n$$ đều là không gian Hausdorff.
+Hệ quả:** $$\mathbb{R}/\mathbb{Z} \cong S^1$$ và $$S^n/(\mathbb{Z}/2\mathbb{Z}) \cong \mathbb{R}P^n$$ đều là không gian Hausdorff.
 </div>
 
 ---
@@ -310,7 +310,7 @@ Cho không gian phủ $$p: \tilde{X} \to X$$. Nhóm các **phép biến đổi p
 $$G = \operatorname{Aut}(\tilde{X}/X) = \{f: \tilde{X} \to \tilde{X} \text{ đồng phôi} : p \circ f = p\}$$.
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:**  
+Định lý:**  
 Nếu $$p: \tilde{X} \to X$$ là một không gian phủ **chuẩn tắc** (normal/regular, chẳng hạn phủ phổ dụng với $$\tilde{X}$$ đơn liên), trong đó $$\tilde{X}$$ liên thông đường và liên thông đường địa phương, thì $$\tilde{X}/G \cong X$$.
 </div>
 
@@ -321,7 +321,7 @@ Nếu $$p: \tilde{X} \to X$$ là một không gian phủ **chuẩn tắc** (norm
 ### 2. Miền cơ bản (Fundamental Domain)
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Miền cơ bản):**  
+Định nghĩa (Miền cơ bản):**  
 Tập con $$F \subseteq X$$ được gọi là một **miền cơ bản** cho tác động của $$G$$ trên $$X$$ nếu:
 - $$\bigcup_{g \in G} g \cdot F = X$$ (các ảnh của $$F$$ phủ toàn bộ $$X$$),
 - $$g \cdot \operatorname{int}(F) \cap \operatorname{int}(F) = \emptyset$$ với mọi $$g \neq e$$ (phần trong rời nhau).
@@ -333,8 +333,8 @@ Về trực quan, $$F$$ là một "mảnh đại diện" cắt mỗi quỹ đạ
 - **$$\mathbb{Z}^2$$ tác động lên $$\mathbb{R}^2$$:** Miền cơ bản là hình vuông đơn vị $$[0,1]^2$$; thương là hình xuyến $$T^2$$.
 - **Các nhóm giấy dán tường (Wallpaper Groups):** Có đúng $17$ nhóm đối xứng lát mặt phẳng Euclid; mỗi nhóm có một miền cơ bản lát kín mặt phẳng.
 
-![Wallpaper group]({{ site.baseurl }}/public/images/diagrams/wallpaper_group_p4m_2.png)  
-*Nhóm giấy dán tường p4m – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wallpaper_group-p4m-2.jpg)*
+![Wallpaper group]({{ site.baseurl }}/public/images/diagrams/svg/05_03_wallpaper_p4m_cell.svg)  
+*Nhóm giấy dán tường p4m*
 
 ---
 
@@ -343,11 +343,11 @@ Về trực quan, $$F$$ là một "mảnh đại diện" cắt mỗi quỹ đạ
 Các **nhóm Lie** ($$SO(n), U(n), SU(n), \ldots$$) là những nhóm mang cấu trúc đa tạp trơn. Khi một nhóm Lie tác động trơn lên một đa tạp, không gian quỹ đạo thường là một không gian phân tầng (stratified space). Chẳng hạn, $$SO(3)$$ tác động lên $$\mathbb{R}^3$$ có quỹ đạo là gốc $$\{0\}$$ và các mặt cầu $$S^2_r$$ ($$r > 0$$), cho không gian quỹ đạo $$[0, \infty)$$.
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Không gian thuần nhất – Homogeneous Space):**  
+Định nghĩa (Không gian thuần nhất – Homogeneous Space):**  
 Không gian thương $$M = G/H$$ của một nhóm Lie $$G$$ theo một nhóm con đóng $$H \subseteq G$$.
 </div>
 
-**Ví dụ:**
+Ví dụ:**
 - $$S^n \cong SO(n+1) / SO(n)$$,
 - $$\mathbb{R}P^n \cong O(n+1) / (O(n) \times O(1))$$,
 - Đa tạp Grassmann $$G_k(\mathbb{R}^n) \cong O(n) / (O(k) \times O(n-k))$$.
@@ -357,7 +357,7 @@ Không gian thương $$M = G/H$$ của một nhóm Lie $$G$$ theo một nhóm co
 ### 4. Kiểu quỹ đạo và Phân tầng (Stratification)
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Kiểu quỹ đạo – Orbit Type):**  
+Định nghĩa (Kiểu quỹ đạo – Orbit Type):**  
 Hai điểm $$x, y \in X$$ có cùng **kiểu quỹ đạo** nếu nhóm ổn định hóa $$G_x$$ và $$G_y$$ là hai nhóm con liên hợp trong $$G$$.
 </div>
 
@@ -513,9 +513,9 @@ Hệ Hamilton sử dụng phép lấy thương theo nhóm đối xứng (rút g�
 
 Trong bài học này, chúng ta đã tìm hiểu tác động nhóm và không gian quỹ đạo. Một tác động của nhóm $$G$$ lên $$X$$ phân hoạch $$X$$ thành các quỹ đạo $$G \cdot x$$, tạo nên không gian thương $$X/G$$ cùng nhóm ổn định hóa $$G_x$$ liên hệ qua định lý Quỹ đạo – Ổn định hóa. Tác động tự do và tác động không gian phủ (gián đoạn thực sự) sinh ra các ánh xạ phủ $$\pi: X \to X/G$$ và kết nối trực tiếp với nhóm phép biến đổi phủ, miền cơ bản, cũng như các không gian thuần nhất $$G/H$$ của nhóm Lie.
 
-**Hoàn thành Chapter 05.** Chúng ta đã nắm được các công cụ xây dựng không gian qua phép lấy thương: tô-pô thương, phân loại mặt đóng, phức CW và không gian quỹ đạo.
+Hoàn thành Chapter 05.** Chúng ta đã nắm được các công cụ xây dựng không gian qua phép lấy thương: tô-pô thương, phân loại mặt đóng, phức CW và không gian quỹ đạo.
 
-**Tiếp theo:** Chapter 06 về **Nhóm cơ bản và Không gian phủ** — mở đầu cho tô-pô đại số.
+Tiếp theo:** Chapter 06 về **Nhóm cơ bản và Không gian phủ** — mở đầu cho tô-pô đại số.
 
 ---
 
@@ -523,5 +523,5 @@ Trong bài học này, chúng ta đã tìm hiểu tác động nhóm và không 
 
 ---
 
-**Bài trước:** [Lecture 05.02: CW Complexes](/contents/vi/topology-chapter05/05_02_CW_Complexes/)  
-**Chương tiếp theo:** [Chapter 06: Fundamental Group and Covering Spaces](/contents/vi/topology-chapter06/)
+Bài trước:** [Lecture 05.02: CW Complexes](/contents/vi/topology-chapter05/05_02_CW_Complexes/)  
+Chương tiếp theo:** [Chapter 06: Fundamental Group and Covering Spaces](/contents/vi/topology-chapter06/)

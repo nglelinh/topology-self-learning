@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 260" width="700" height="260" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <pattern id="dotgrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#e2e8f0"/>
+    </pattern>
+    <pattern id="h-blue" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#bfdbfe" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-teal" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#99f6e4" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-violet" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#ddd6fe" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-rose" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#fecdd3" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-amber" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#fde68a" stroke-width="2"/>
+    </pattern>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="context-stroke"/>
+    </marker>
+  </defs>
+  <rect width="700" height="260" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect width="700" height="260" rx="12" fill="url(#dotgrid)"/>
+  <text x="350.0" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">Các Đơn hình Chuẩn chiều 0, 1, 2 và 3 (Δ⁰, Δ¹, Δ², Δ³)</text>
+  <line x1="36" y1="46" x2="664" y2="46" stroke="#e2e8f0" stroke-width="1.2"/>
+  <circle cx="95" cy="150" r="6.5" fill="#2563eb" stroke="#2563eb" stroke-width="2.0"/>
+  <text x="95" y="212" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2563eb">0-đơn hình</text>
+  <text x="95" y="232" text-anchor="middle" font-size="11.5" font-weight="400" fill="#64748b">(Đỉnh v₀)</text>
+  <line x1="195" y1="175" x2="285" y2="115" stroke="#0d9488" stroke-width="3.0" stroke-linecap="round"/>
+  <circle cx="195" cy="175" r="5" fill="#0d9488" stroke="#0d9488" stroke-width="2.0"/>
+  <circle cx="285" cy="115" r="5" fill="#0d9488" stroke="#0d9488" stroke-width="2.0"/>
+  <text x="240" y="212" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0d9488">1-đơn hình</text>
+  <text x="240" y="232" text-anchor="middle" font-size="11.5" font-weight="400" fill="#64748b">(Cạnh [v₀, v₁])</text>
+  <polygon points="355,182 455,182 405,98" fill="url(#h-violet)" stroke="#7c3aed" stroke-width="2.4" stroke-linejoin="round"/>
+  <circle cx="355" cy="182" r="4.5" fill="#7c3aed" stroke="#7c3aed" stroke-width="2.0"/>
+  <circle cx="455" cy="182" r="4.5" fill="#7c3aed" stroke="#7c3aed" stroke-width="2.0"/>
+  <circle cx="405" cy="98" r="4.5" fill="#7c3aed" stroke="#7c3aed" stroke-width="2.0"/>
+  <text x="405" y="212" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7c3aed">2-đơn hình</text>
+  <text x="405" y="232" text-anchor="middle" font-size="11.5" font-weight="400" fill="#64748b">(Tam giác đặc)</text>
+  <polygon points="530,178 625,184 585,94" fill="url(#h-rose)" stroke="#e11d48" stroke-width="2.4" stroke-linejoin="round"/>
+  <line x1="585" y1="94" x2="650" y2="148" stroke="#e11d48" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="625" y1="184" x2="650" y2="148" stroke="#e11d48" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="530" y1="178" x2="650" y2="148" stroke="#e11d48" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5,4"/>
+  <text x="592" y="212" text-anchor="middle" font-size="12.5" font-weight="700" fill="#e11d48">3-đơn hình</text>
+  <text x="592" y="232" text-anchor="middle" font-size="11.5" font-weight="400" fill="#64748b">(Tứ diện đặc)</text>
+</svg>

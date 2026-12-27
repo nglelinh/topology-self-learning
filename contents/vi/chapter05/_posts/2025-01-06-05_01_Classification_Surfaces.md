@@ -11,7 +11,7 @@ description: "Classification theorem cho compact surfaces: genus, orientability,
 order: 1
 ---
 
-**Phân loại các mặt compact**
+Phân loại các mặt compact**
 
 ---
 
@@ -25,8 +25,8 @@ Một trong những kết quả kinh điển của tô-pô học là **Định l
 
 Kết quả này cho một phân loại đầy đủ theo phép đồng phôi — điều rất hiếm gặp trong tô-pô chiều cao (từ chiều $3$ trở lên, việc phân loại hoàn chỉnh các đa tạp tổng quát phức tạp hơn nhiều, và ở chiều $4$ bài toán nhận diện đồng phôi là không giải được bằng thuật toán).
 
-![Surface examples]({{ site.baseurl }}/public/images/diagrams/spot_the_cow_topology.png)  
-*Minh họa sự tương đương tô-pô của các mặt – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Spot_the_cow_topology.gif)*
+![Surface examples]({{ site.baseurl }}/public/images/diagrams/svg/05_01_surface_equivalence_genus.svg)  
+*Minh họa sự tương đương tô-pô của các mặt*
 
 Danh sách chuẩn tắc gồm hai họ:
 - **Các mặt định hướng được:** mặt cầu $$S^2$$ (giống $$g = 0$$), hình xuyến $$T^2$$ ($$g = 1$$), và tổng quát là mặt giống $$g$$ ($$\Sigma_g$$) với mọi số nguyên $$g \geq 0$$.
@@ -117,7 +117,7 @@ $$
 Về trực quan, một **mặt** (surface) là không gian tô-pô mà xung quanh mỗi điểm trông cục bộ giống mặt phẳng $$\mathbb{R}^2$$.
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa chính thức:**  
+Định nghĩa chính thức:**  
 Một **mặt** (hay **2-đa tạp tô-pô không biên**) là không gian tô-pô $$X$$ thỏa mãn:
 1. **Hausdorff**,
 2. **Thỏa mãn tiên đề đếm được thứ hai** (second countable),
@@ -130,7 +130,7 @@ Trong bài học này, chúng ta tập trung vào các **mặt đóng liên thô
 
 ### 2. Các ví dụ tiêu chuẩn
 
-**Ví dụ 1: Mặt cầu $$S^2$$**
+Ví dụ 1: Mặt cầu $$S^2$$**
 
 $$
 S^2 = \{(x,y,z) \in \mathbb{R}^3 : x^2 + y^2 + z^2 = 1\}
@@ -138,25 +138,25 @@ $$
 
 $$S^2$$ là mặt compact (đóng và bị chặn trong $$\mathbb{R}^3$$), liên thông, định hướng được, có giống $$g = 0$$ và đặc trưng Euler $$\chi = 2$$.
 
-![Sphere]({{ site.baseurl }}/public/images/diagrams/sphere_wireframe_10deg_6r.png)  
-*Mặt cầu $$S^2$$ – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sphere_wireframe_10deg_6r.svg)*
+![Sphere]({{ site.baseurl }}/public/images/diagrams/svg/05_01_sphere_s2_wireframe.svg)  
+*Mặt cầu $$S^2$$*
 
 ---
 
-**Ví dụ 2: Hình xuyến $$T^2$$**
+Ví dụ 2: Hình xuyến $$T^2$$**
 
-**Cách dựng:** Lấy thương của hình vuông $$[0,1]^2$$ bằng cách dán hai cặp cạnh đối diện cùng chiều: $$(0, t) \sim (1, t)$$ và $$(s, 0) \sim (s, 1)$$.
+Cách dựng:** Lấy thương của hình vuông $$[0,1]^2$$ bằng cách dán hai cặp cạnh đối diện cùng chiều: $$(0, t) \sim (1, t)$$ và $$(s, 0) \sim (s, 1)$$.
 
-**Tính chất:** $$T^2$$ nhúng được vào $$\mathbb{R}^3$$ như một mặt tròn xoay, là mặt compact, liên thông, định hướng được, có giống $$g = 1$$ và đặc trưng Euler $$\chi = 0$$.
+Tính chất:** $$T^2$$ nhúng được vào $$\mathbb{R}^3$$ như một mặt tròn xoay, là mặt compact, liên thông, định hướng được, có giống $$g = 1$$ và đặc trưng Euler $$\chi = 0$$.
 
-![Torus]({{ site.baseurl }}/public/images/diagrams/torus.png)  
-*Hình xuyến $$T^2$$ – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Torus.png)*
+![Torus]({{ site.baseurl }}/public/images/diagrams/svg/01_04_torus_s1_x_s1.svg)  
+*Hình xuyến $$T^2$$*
 
 ---
 
-**Ví dụ 3: Mặt giống $$g$$ ($$\Sigma_g$$)**
+Ví dụ 3: Mặt giống $$g$$ ($$\Sigma_g$$)**
 
-**Cách dựng:** Tổng liên thông của $$g$$ hình xuyến ($$T^2 \# \cdots \# T^2$$, $$g$$ lần), trực quan là mặt cầu gắn thêm $$g$$ tay cầm (handles).
+Cách dựng:** Tổng liên thông của $$g$$ hình xuyến ($$T^2 \# \cdots \# T^2$$, $$g$$ lần), trực quan là mặt cầu gắn thêm $$g$$ tay cầm (handles).
 - $$g = 0$$: mặt cầu $$S^2$$,
 - $$g = 1$$: hình xuyến $$T^2$$,
 - $$g = 2$$: hình xuyến hai lỗ $$\Sigma_2$$.
@@ -168,35 +168,35 @@ Các mặt $$\Sigma_g$$ đều compact, liên thông, định hướng được 
 
 ---
 
-**Ví dụ 4: Mặt phẳng xạ ảnh thực $$\mathbb{R}P^2$$**
+Ví dụ 4: Mặt phẳng xạ ảnh thực $$\mathbb{R}P^2$$**
 
-**Cách dựng:** Lấy thương mặt cầu $$S^2$$ theo quan hệ đối cực $$x \sim -x$$ (hoặc tương đương, lấy đĩa đóng $$D^2$$ và đồng nhất các cặp điểm đối cực trên đường tròn biên).
+Cách dựng:** Lấy thương mặt cầu $$S^2$$ theo quan hệ đối cực $$x \sim -x$$ (hoặc tương đương, lấy đĩa đóng $$D^2$$ và đồng nhất các cặp điểm đối cực trên đường tròn biên).
 
-**Tính chất:** $$\mathbb{R}P^2$$ compact, liên thông, **không định hướng được**, có đặc trưng Euler $$\chi = 1$$. Mặt này không thể nhúng vào $$\mathbb{R}^3$$ mà không tự cắt (nhưng có thể dìm vào $$\mathbb{R}^3$$, ví dụ mặt Boy hay cross-cap).
+Tính chất:** $$\mathbb{R}P^2$$ compact, liên thông, **không định hướng được**, có đặc trưng Euler $$\chi = 1$$. Mặt này không thể nhúng vào $$\mathbb{R}^3$$ mà không tự cắt (nhưng có thể dìm vào $$\mathbb{R}^3$$, ví dụ mặt Boy hay cross-cap).
 
 ---
 
-**Ví dụ 5: Chai Klein $$K$$**
+Ví dụ 5: Chai Klein $$K$$**
 
-**Cách dựng:** Lấy thương của hình vuông $$[0,1]^2$$ theo quan hệ $$(0, t) \sim (1, t)$$ (dán trái–phải cùng chiều) và $$(s, 0) \sim (1-s, 1)$$ (dán dưới–trên ngược chiều).
+Cách dựng:** Lấy thương của hình vuông $$[0,1]^2$$ theo quan hệ $$(0, t) \sim (1, t)$$ (dán trái–phải cùng chiều) và $$(s, 0) \sim (1-s, 1)$$ (dán dưới–trên ngược chiều).
 
-**Tính chất:** $$K$$ compact, liên thông, có $$\chi = 0$$ giống hình xuyến nhưng **không định hướng được**. Giống $$\mathbb{R}P^2$$, chai Klein không nhúng được vào $$\mathbb{R}^3$$ mà cần không gian $$\mathbb{R}^4$$; mọi hình vẽ trong $$\mathbb{R}^3$$ đều là phép dìm có tự cắt.
+Tính chất:** $$K$$ compact, liên thông, có $$\chi = 0$$ giống hình xuyến nhưng **không định hướng được**. Giống $$\mathbb{R}P^2$$, chai Klein không nhúng được vào $$\mathbb{R}^3$$ mà cần không gian $$\mathbb{R}^4$$; mọi hình vẽ trong $$\mathbb{R}^3$$ đều là phép dìm có tự cắt.
 
-![Klein bottle]({{ site.baseurl }}/public/images/diagrams/klein_bottle.png)  
-*Phép dìm chai Klein trong $$\mathbb{R}^3$$ – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Klein_bottle.svg)*
+![Klein bottle]({{ site.baseurl }}/public/images/diagrams/svg/05_01_klein_bottle_immersion.svg)  
+*Phép dìm chai Klein trong $$\mathbb{R}^3$$*
 
 ---
 
 ### 3. Phép tổng liên thông (Connected Sum)
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Tổng liên thông):**  
+Định nghĩa (Tổng liên thông):**  
 Cho hai mặt $$S_1, S_2$$. **Tổng liên thông** $$S_1 \# S_2$$ được xây dựng bằng cách:
 1. Khoét bỏ một đĩa mở nhỏ trên mỗi mặt,
 2. Dán hai đường tròn biên vừa tạo ra với nhau bằng một phép đồng phôi.
 </div>
 
-**Ví dụ:**
+Ví dụ:**
 - $$T^2 \# T^2 \cong \Sigma_2$$ (mặt giống $2$),
 - $$\mathbb{R}P^2 \# \mathbb{R}P^2 \cong K$$ (chai Klein),
 - $$S^2 \# S \cong S$$ với mọi mặt $$S$$ (mặt cầu đóng vai trò phần tử đơn vị).
@@ -225,13 +225,13 @@ Nếu một người đi dọc theo một vòng khép kín trên mặt mang theo
 ### 3. Các tính chất cơ bản
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:**
+Định lý:**
 1. $$S^2$$, $$T^2$$ và mọi mặt $$\Sigma_g$$ đều định hướng được.
 2. $$\mathbb{R}P^2$$ và chai Klein $$K$$ không định hướng được.
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Tính định hướng của tổng liên thông):**
+Định lý (Tính định hướng của tổng liên thông):**
 - Định hướng được $$\#$$ Định hướng được $$=$$ Định hướng được.
 - Định hướng được $$\#$$ Không định hướng được $$=$$ Không định hướng được.
 - Không định hướng được $$\#$$ Không định hướng được $$=$$ Không định hướng được.
@@ -242,7 +242,7 @@ Chỉ cần một thành phần không định hướng được thì tổng li�
 ---
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:**  
+Định lý:**  
 Mọi mặt đóng định hướng được đều nhúng được vào $$\mathbb{R}^3$$. Ngược lại, không có mặt đóng không định hướng được nào nhúng được vào $$\mathbb{R}^3$$ (chúng chỉ có thể dìm vào $$\mathbb{R}^3$$ hoặc nhúng vào $$\mathbb{R}^4$$).
 </div>
 
@@ -255,7 +255,7 @@ Mọi mặt đóng định hướng được đều nhúng được vào $$\math
 Phân chia một mặt compact thành hữu hạn các tam giác (đơn hình 2 chiều) gọi là một **phép phân tam giác** (triangulation). Ký hiệu $$V$$ là số đỉnh, $$E$$ là số cạnh và $$F$$ là số mặt tam giác.
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Đặc trưng Euler):**
+Định nghĩa (Đặc trưng Euler):**
 
 $$
 \chi = V - E + F
@@ -265,7 +265,7 @@ $$
 Một kết quả cơ bản của tô-pô tổ hợp và lý thuyết đồng điều là $$\chi$$ **không phụ thuộc vào cách chọn phép phân tam giác**, và là một bất biến tô-pô (hai mặt đồng phôi có cùng đặc trưng Euler).
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:** Sử dụng tô-pô tổ hợp hoặc lý thuyết đồng điều (trong đó $$\chi = \sum_i (-1)^i \operatorname{rank} H_i(S)$$).
+Chứng minh:** Sử dụng tô-pô tổ hợp hoặc lý thuyết đồng điều (trong đó $$\chi = \sum_i (-1)^i \operatorname{rank} H_i(S)$$).
 </div>
 
 ---
@@ -282,7 +282,7 @@ Một kết quả cơ bản của tô-pô tổ hợp và lý thuyết đồng đ
 ### 3. Công thức cho mặt định hướng được giống $$g$$
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:**  
+Định lý:**  
 Với mặt đóng định hướng được giống $$g$$ ($$\Sigma_g$$):
 
 $$
@@ -297,7 +297,7 @@ Cụ thể: $$g = 0 \Rightarrow \chi = 2$$ ($$S^2$$); $$g = 1 \Rightarrow \chi =
 ### 4. Công thức cho mặt không định hướng được
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:**  
+Định lý:**  
 Với mặt đóng không định hướng được là tổng liên thông của $$k$$ mặt phẳng xạ ảnh thực ($$k \ge 1$$):
 
 $$
@@ -314,16 +314,16 @@ Cụ thể: $$k = 1 \Rightarrow \chi = 1$$ ($$\mathbb{R}P^2$$); $$k = 2 \Rightar
 ### 1. Phát biểu
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Phân loại các mặt compact liên thông không biên):**  
+Định lý (Phân loại các mặt compact liên thông không biên):**  
 Mọi mặt compact liên thông không biên đều đồng phôi với **đúng một** mặt trong hai họ sau:
 </div>
 
-**Họ định hướng được:**
+Họ định hướng được:**
 1. Mặt cầu $$S^2$$ ($$g = 0$$),
 2. Hình xuyến $$T^2$$ ($$g = 1$$),
 3. Mặt giống $$g$$: $$\Sigma_g = T^2 \# \cdots \# T^2$$ ($$g$$ lần, với $$g \geq 2$$).
 
-**Họ không định hướng được:**
+Họ không định hướng được:**
 1. Mặt phẳng xạ ảnh thực $$\mathbb{R}P^2$$ ($$k = 1$$),
 2. Chai Klein $$K = \mathbb{R}P^2 \# \mathbb{R}P^2$$ ($$k = 2$$),
 3. Tổng liên thông $$(\mathbb{R}P^2)^{\#k} = \mathbb{R}P^2 \# \cdots \# \mathbb{R}P^2$$ ($$k$$ lần, với $$k \geq 3$$).
@@ -333,12 +333,12 @@ Mọi mặt compact liên thông không biên đều đồng phôi với **đún
 ### 2. Tính duy nhất qua bất biến
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:**  
+Định lý:**  
 Hai mặt đóng liên thông đồng phôi với nhau khi và chỉ khi chúng có cùng đặc trưng Euler $$\chi$$ và cùng tính định hướng được.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:** Suy trực tiếp từ Định lý phân loại và việc cặp bất biến $$(\chi, \text{tính định hướng được})$$ nhận các giá trị phân biệt trên toàn bộ danh sách chuẩn tắc.
+Chứng minh:** Suy trực tiếp từ Định lý phân loại và việc cặp bất biến $$(\chi, \text{tính định hướng được})$$ nhận các giá trị phân biệt trên toàn bộ danh sách chuẩn tắc.
 </div>
 
 Nhờ định lý này, để nhận diện một mặt đóng liên thông bất kỳ, ta chỉ cần tính đặc trưng Euler $$\chi$$ (chẳng hạn qua phép phân tam giác) và kiểm tra xem mặt có định hướng được hay không.
@@ -553,7 +553,7 @@ Giống $$g$$ và đặc trưng Euler $$\chi$$ là các thông số cơ bản đ
 
 Trong bài học này, chúng ta đã tìm hiểu Định lý phân loại các mặt đóng liên thông. Mỗi mặt là một 2-đa tạp Hausdorff, thỏa mãn tiên đề đếm được thứ hai. Hai bất biến tô-pô — đặc trưng Euler $$\chi = V - E + F$$ và tính định hướng được — hoàn toàn phân biệt mọi mặt đóng liên thông sai khác phép đồng phôi: họ định hướng được gồm $$S^2$$ và các mặt $$\Sigma_g$$ ($$\chi = 2 - 2g$$, $$g \ge 0$$), còn họ không định hướng được gồm $$(\mathbb{R}P^2)^{\#k}$$ ($$\chi = 2 - k$$, $$k \ge 1$$).
 
-**Tiếp theo:** Lecture 05.02 về **Phức CW (CW Complexes)** — khung xây dựng không gian tô-pô tổng quát cho mọi số chiều.
+Tiếp theo:** Lecture 05.02 về **Phức CW (CW Complexes)** — khung xây dựng không gian tô-pô tổng quát cho mọi số chiều.
 
 ---
 
@@ -561,5 +561,5 @@ Trong bài học này, chúng ta đã tìm hiểu Định lý phân loại các 
 
 ---
 
-**Bài trước:** [Lecture 05.00: Quotient Topology](/contents/vi/topology-chapter05/05_00_Quotient_Topology_Construction/)  
-**Bài tiếp theo:** [Lecture 05.02: CW Complexes](/contents/vi/topology-chapter05/05_02_CW_Complexes/)
+Bài trước:** [Lecture 05.00: Quotient Topology](/contents/vi/topology-chapter05/05_00_Quotient_Topology_Construction/)  
+Bài tiếp theo:** [Lecture 05.02: CW Complexes](/contents/vi/topology-chapter05/05_02_CW_Complexes/)

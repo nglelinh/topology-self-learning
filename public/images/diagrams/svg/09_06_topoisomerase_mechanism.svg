@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 248" width="700" height="248" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <pattern id="dotgrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#e2e8f0"/>
+    </pattern>
+    <pattern id="h-blue" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#bfdbfe" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-teal" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#99f6e4" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-violet" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#ddd6fe" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-rose" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#fecdd3" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-amber" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#fde68a" stroke-width="2"/>
+    </pattern>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="context-stroke"/>
+    </marker>
+  </defs>
+  <rect width="700" height="248" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect width="700" height="248" rx="12" fill="url(#dotgrid)"/>
+  <text x="350.0" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">Cơ chế 3 bước tháo nút DNA của Enzyme Topoisomerase</text>
+  <line x1="36" y1="46" x2="664" y2="46" stroke="#e2e8f0" stroke-width="1.2"/>
+  <rect x="48" y="86" width="175" height="128" rx="12" fill="url(#h-rose)" stroke="#e11d48" stroke-width="2.0"/>
+  <text x="135" y="114" text-anchor="middle" font-size="12.5" font-weight="700" fill="#e11d48">1. Bám &amp; Cắt mạch</text>
+  <text x="135" y="142" text-anchor="middle" font-size="12" font-weight="600" fill="#1e293b">Topoisomerase I/II</text>
+  <text x="135" y="166" text-anchor="middle" font-size="11.5" font-weight="400" fill="#64748b">tạo khe hở tạm thời</text>
+  <text x="135" y="188" text-anchor="middle" font-size="11.5" font-weight="400" fill="#64748b">trên sợi DNA căng</text>
+  <line x1="223" y1="150" x2="260" y2="150" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arr)"/>
+  <rect x="260" y="86" width="180" height="128" rx="12" fill="url(#h-blue)" stroke="#2563eb" stroke-width="2.0"/>
+  <text x="350" y="114" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2563eb">2. Chuyển mạch (Pass)</text>
+  <text x="350" y="142" text-anchor="middle" font-size="12" font-weight="600" fill="#1e293b">Cho sợi còn lại đi qua</text>
+  <text x="350" y="166" text-anchor="middle" font-size="11.5" font-weight="400" fill="#64748b">để tháo nút / giảm Wr</text>
+  <text x="350" y="188" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">ΔLk = ±1 hoặc ±2</text>
+  <line x1="440" y1="150" x2="477" y2="150" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arr)"/>
+  <rect x="477" y="86" width="175" height="128" rx="12" fill="url(#h-teal)" stroke="#0d9488" stroke-width="2.0"/>
+  <text x="565" y="114" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0d9488">3. Nối lại (Religate)</text>
+  <text x="565" y="142" text-anchor="middle" font-size="12" font-weight="600" fill="#1e293b">Đóng kín mạch DNA</text>
+  <text x="565" y="166" text-anchor="middle" font-size="11.5" font-weight="400" fill="#64748b">giải phóng năng lượng</text>
+  <text x="565" y="188" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0d9488">siêu xoắn hoàn tất ✓</text>
+</svg>

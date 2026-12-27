@@ -11,7 +11,7 @@ tags: [clifford-algebra, spin-geometry, dirac-operator, atiyah-singer, index-the
 description: "Liên kết Tôpô – Hình học Vi phân – Giải tích: Đại số Clifford, nhóm Spin(n), Toán tử Dirac trên đa tạp và Định lý Chỉ số Atiyah–Singer"
 ---
 
-**Nơi số nghiệm của một phương trình vi phân bằng đúng một bất biến tô-pô toàn cục**
+Nơi số nghiệm của một phương trình vi phân bằng đúng một bất biến tô-pô toàn cục**
 
 ---
 
@@ -73,7 +73,7 @@ Theo Chương 1 & Chương 5 của [`DiracNotes.pdf`](https://people.math.harvar
 ## 🔬 Công thức siêu vết nhiệt McKean–Singer & ví dụ mặt K3
 
 <div class="textbook-theorem" markdown="1">
-**Công thức McKean–Singer:** Với mọi $$t > 0$$, chỉ số giải tích của toán tử Dirac $$D^+$$ trên đa tạp Spin đóng chẵn chiều $$X$$ độc lập với thời gian $$t$$:
+Công thức McKean–Singer:** Với mọi $$t > 0$$, chỉ số giải tích của toán tử Dirac $$D^+$$ trên đa tạp Spin đóng chẵn chiều $$X$$ độc lập với thời gian $$t$$:
 $$
 \operatorname{ind}(D^+) = \operatorname{Str}\left(e^{-t D^2}\right) = \operatorname{Tr}\left(e^{-t D^- D^+}\right) - \operatorname{Tr}\left(e^{-t D^+ D^-}\right).
 $$

@@ -12,7 +12,7 @@ tags: [optional, recent-advances, mapper, umap, quotient, manifolds]
 description: "Bài tùy chọn: quotient/surfaces gặp Mapper, phê bình UMAP, và đồ thị phủ dữ liệu. Không viết lại lý thuyết."
 ---
 
-**Bài tùy chọn.** Tô-pô thương, phân loại mặt, phức CW và tác động nhóm của Chapter 05 vẫn giữ nguyên nền tảng; ở đây ta xem cách chúng được ứng dụng trong thuật toán Mapper và so sánh với phương pháp giảm chiều UMAP.
+Bài tùy chọn.** Tô-pô thương, phân loại mặt, phức CW và tác động nhóm của Chapter 05 vẫn giữ nguyên nền tảng; ở đây ta xem cách chúng được ứng dụng trong thuật toán Mapper và so sánh với phương pháp giảm chiều UMAP.
 
 ---
 
@@ -25,7 +25,7 @@ description: "Bài tùy chọn: quotient/surfaces gặp Mapper, phê bình UMAP,
 Thuật toán Mapper (ra đời năm 2007) mang bản chất của một phép lấy thương: chọn một hàm lọc (filter) $$f:X\to\mathbb{R}^k$$, phủ miền giá trị bằng các tập mở có chồng lấn, lấy các thành phần liên thông (hoặc cụm) trong từng nghịch ảnh, rồi dán chúng thành một đồ thị (hay phức đơn hình). Đây chính là ý tưởng "dán theo sợi" của Chapter 05 áp dụng cho dữ liệu hữu hạn. Giai đoạn 2022–2026 ghi nhận các khảo sát tổng hợp về Mapper, các khung đánh giá độ ổn định, cùng nhiều phân tích chỉ rõ rằng các phương pháp giảm chiều phổ biến như UMAP *không* phải là ánh xạ thương tô-pô.
 
 ![Torus]({{ site.baseurl }}/public/images/diagrams/svg/05_90_nerve_lemma_good_cover.svg)
-*Hình xuyến là thương của hình vuông sau khi dán cạnh — hình mẫu trực quan cho phép dán trong Mapper. Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Torus.png)*
+*Hình xuyến là thương của hình vuông sau khi dán cạnh — hình mẫu trực quan cho phép dán trong Mapper.*
 
 ---
 

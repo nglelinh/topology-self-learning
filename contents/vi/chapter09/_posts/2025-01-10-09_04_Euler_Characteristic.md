@@ -11,7 +11,7 @@ description: "Khám phá Euler Characteristic - một bất biến toán học q
 order: 4
 ---
 
-**Bất biến toán học cơ bản để phân loại bề mặt**
+Bất biến toán học cơ bản để phân loại bề mặt**
 
 ---
 
@@ -31,10 +31,10 @@ Kết quả luôn bằng **2**. Đây không phải sự trùng hợp ngẫu nhi
 
 Trong bài học này, chúng ta sẽ tìm hiểu định nghĩa công thức $$V - E + F$$, vì sao nó là một bất biến tô-pô, vai trò của nó trong định lý phân loại bề mặt và mối liên hệ với các số Betti trong tô-pô đại số.
 
-![Euler's polyhedron formula]({{ site.baseurl }}/public/images/diagrams/euler_s_formula.png)  
-*Công thức Euler cho polyhedra - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Euler%27s_formula.svg)*
+![Euler's polyhedron formula]({{ site.baseurl }}/public/images/diagrams/svg/09_04_platonic_euler_formula.svg)  
+*Công thức Euler cho polyhedra*
 
-**Vì sao kiến thức này quan trọng?** Đặc trưng Euler là mối liên hệ giữa hình học tổ hợp (đếm đỉnh, cạnh, mặt) với tô-pô đại số, cho phép phân loại trực tiếp các bề mặt đóng, định hướng được.
+Vì sao kiến thức này quan trọng?** Đặc trưng Euler là mối liên hệ giữa hình học tổ hợp (đếm đỉnh, cạnh, mặt) với tô-pô đại số, cho phép phân loại trực tiếp các bề mặt đóng, định hướng được.
 
 ---
 
@@ -120,7 +120,7 @@ $$
 
 ### Định nghĩa
 
-**Đặc trưng Euler** của một đa diện (hoặc một bề mặt được chia thành các đa giác) được định nghĩa là:
+Đặc trưng Euler** của một đa diện (hoặc một bề mặt được chia thành các đa giác) được định nghĩa là:
 
 $$
 \chi = V - E + F
@@ -136,8 +136,8 @@ $$
 \chi = V - E + F = 8 - 12 + 6 = 2
 $$
 
-![Cube]({{ site.baseurl }}/public/images/diagrams/cube.png)  
-*Hình lập phương với 8 đỉnh, 12 cạnh, 6 mặt - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cube.svg)*
+![Cube]({{ site.baseurl }}/public/images/diagrams/svg/09_04_cube_8v_12e_6f.svg)  
+*Hình lập phương với 8 đỉnh, 12 cạnh, 6 mặt*
 
 ### Ví dụ: Hình tứ diện
 
@@ -159,7 +159,7 @@ $$
 Video dài khoảng 12 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): xoay khối lập phương 3D với 8 đỉnh, 12 cạnh, 6 mặt kiểm chứng bất biến V - E + F = 2.
 
 <div class="textbook-theorem" markdown="1">
-**Định lý Euler (1750):** Đối với mọi khối đa diện lồi (convex polyhedron), ta luôn có:
+Định lý Euler (1750):** Đối với mọi khối đa diện lồi (convex polyhedron), ta luôn có:
 
 $$
 V - E + F = 2
@@ -221,8 +221,8 @@ $$
 $$
 Kết quả khớp hoàn toàn với công thức $$\chi = 2 - 2g$$ tại $$g = 1$$.
 
-![Torus]({{ site.baseurl }}/public/images/diagrams/torus.png)  
-*Torus (bánh donut) với Euler Characteristic $$= 0$$ - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Torus.png)*
+![Torus]({{ site.baseurl }}/public/images/diagrams/svg/01_04_torus_s1_x_s1.svg)  
+*Torus (bánh donut) với Euler Characteristic $$= 0$$*
 
 ---
 
@@ -253,8 +253,8 @@ $$
 \chi = 6 - 12 + 8 = 2
 $$
 
-![Octahedron]({{ site.baseurl }}/public/images/diagrams/octahedron.png)  
-*Hình bát diện - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Octahedron.svg)*
+![Octahedron]({{ site.baseurl }}/public/images/diagrams/svg/09_04_octahedron_6v_12e_8f.svg)  
+*Hình bát diện*
 
 - **Hình thập nhị diện đều (dodecahedron):** $$V = 20$$, $$E = 30$$, $$F = 12$$ (mặt ngũ giác).
 $$
@@ -280,7 +280,7 @@ Một câu hỏi trung tâm của tô-pô bề mặt là: làm thế nào nhận
 #### Định lý phân loại bề mặt (trường hợp định hướng được)
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:** Mọi bề mặt đóng, liên thông và định hướng được đều được xác định duy nhất (sai khác phép đồng phôi) bởi đặc trưng Euler $$\chi$$ của nó (hay tương đương, bởi giống $$g$$ với $$\chi = 2 - 2g$$).
+Định lý:** Mọi bề mặt đóng, liên thông và định hướng được đều được xác định duy nhất (sai khác phép đồng phôi) bởi đặc trưng Euler $$\chi$$ của nó (hay tương đương, bởi giống $$g$$ với $$\chi = 2 - 2g$$).
 </div>
 
 Nói cách khác, với lớp bề mặt đóng, liên thông và định hướng được, đặc trưng Euler là một **bất biến đầy đủ**:
@@ -293,7 +293,7 @@ Nói cách khác, với lớp bề mặt đóng, liên thông và định hướ
 2. Chia bề mặt thành các đa giác hợp lệ, đếm $$V$$, $$E$$, $$F$$ và tính $$\chi = V - E + F$$.
 3. Suy ra giống $$g$$ từ công thức $$\chi = 2 - 2g$$.
 
-**Ví dụ minh họa:** Giả sử bạn chia một bề mặt đóng, liên thông, định hướng được thành các tứ giác và đếm được $$V = 10$$, $$E = 24$$, $$F = 12$$ (thỏa mãn $$4F = 2E = 48$$). Khi đó:
+Ví dụ minh họa:** Giả sử bạn chia một bề mặt đóng, liên thông, định hướng được thành các tứ giác và đếm được $$V = 10$$, $$E = 24$$, $$F = 12$$ (thỏa mãn $$4F = 2E = 48$$). Khi đó:
 - $$\chi = 10 - 24 + 12 = -2$$.
 - Từ $$-2 = 2 - 2g$$, ta suy ra $$g = 2$$.
 - Vậy bề mặt đó đồng phôi với mặt xuyến 2 lỗ.
