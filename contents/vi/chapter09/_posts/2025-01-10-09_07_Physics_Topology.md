@@ -8,6 +8,7 @@ lecture: 7
 categories: [chapter09]
 tags: [vật-lý, quantum, topology-ứng-dụng, vật-liệu]
 description: "Khám phá cách topology xuất hiện trong vật lý hiện đại, từ quantum mechanics đến vật liệu mới và string theory"
+order: 7
 ---
 
 **Tô-pô trong vật lý hiện đại**
@@ -161,9 +162,9 @@ Vì nhiễu cục bộ không thể làm thay đổi cấu trúc bện tô-pô, 
 
 ---
 
-## 🧠 Fundamental Papers & References
+## 🧠 Tài liệu Kinh điển & Tham khảo
 
-### Classic Works
+### Công trình Kinh điển
 
 1. **Michael Berry** - *"Quantal Phase Factors Accompanying Adiabatic Changes"* (1984)  
    *Berry phase và topology trong quantum mechanics*
@@ -174,7 +175,7 @@ Vì nhiễu cục bộ không thể làm thay đổi cấu trúc bện tô-pô, 
 3. **Xiao-Liang Qi & Shou-Cheng Zhang** - *"Topological Insulators and Superconductors"* (2011)  
    *Topological phases of matter*
 
-### Textbooks
+### Giáo trình Tham khảo
 
 - **Michael Nakahara** - *Geometry, Topology and Physics*, 2nd Ed.  
   *Topology trong vật lý*

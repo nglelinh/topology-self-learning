@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 04.01: Completeness and Baire Category Theorem"
+title: "Bài 04.01: Tính Đầy đủ và Định lý Phạm trù Baire"
 lang: vi
 lang-ref: lecture-04-01
 chapter: 4
@@ -8,6 +8,7 @@ lecture: 1
 categories: [chapter04]
 tags: [completeness, baire-category, nowhere-dense, residual, complete-spaces]
 description: "Completeness trong metric spaces, Baire Category Theorem, và applications"
+order: 1
 ---
 
 **Tính đầy đủ và Định lý phạm trù Baire**
@@ -530,5 +531,5 @@ Một tập không đâu trù mật có bao đóng không chứa tập mở khá
 
 ---
 
-**Previous:** [Lecture 04.00: Metric Spaces Fundamentals](/contents/vi/topology-chapter04/04_00_Metric_Spaces_Fundamentals/)  
-**Next:** [Lecture 04.02: Equivalent Metrics and Uniform Continuity](/contents/vi/topology-chapter04/04_02_Equivalent_Metrics_Uniform_Continuity/)
+**Bài trước:** [Lecture 04.00: Metric Spaces Fundamentals](/contents/vi/topology-chapter04/04_00_Metric_Spaces_Fundamentals/)  
+**Bài tiếp theo:** [Lecture 04.02: Equivalent Metrics and Uniform Continuity](/contents/vi/topology-chapter04/04_02_Equivalent_Metrics_Uniform_Continuity/)

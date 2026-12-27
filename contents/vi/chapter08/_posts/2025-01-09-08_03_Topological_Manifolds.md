@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 08.03: Topological Manifolds - Final Lecture"
+title: "Bài 08.03: Đa tạp Tô-pô và Định lý Hình học hóa"
 lang: vi
 lang-ref: lecture-08-03
 chapter: 8
@@ -8,6 +8,7 @@ lecture: 3
 categories: [chapter08]
 tags: [manifolds, dimension, charts, atlas, differential-topology]
 description: "Topological manifolds: locally Euclidean spaces, smooth structures, classification, và connections to geometry and physics"
+order: 3
 ---
 
 **Không gian Euclid địa phương — Nền tảng của hình học hiện đại**
@@ -334,7 +335,7 @@ Từ chiều $4$ trở lên, bài toán phân loại đồng phôi là không qu
 
 ## ⚖️ Đối ngẫu Poincaré (Poincaré Duality) trên Đa tạp Định hướng Đóng
 
-Theo Chương 8 của [*Algebraic Topology* (L. Maxim)](https://people.math.wisc.edu/~lmaxim/topbookf.pdf), một trong những định lý đẹp nhất gắn liền cấu trúc đa tạp $$n$$-chiều với tôpô đại số là **Đối ngẫu Poincaré**:
+Theo Chương 8 của [*Algebraic Topology* (L. Maxim)](https://people.math.wisc.edu/~lmaxim/topbookf.pdf), một trong những định lý đẹp nhất gắn liền cấu trúc đa tạp $$n$$-chiều với tô-pô đại số là **Đối ngẫu Poincaré**:
 
 ![Đối ngẫu Poincaré qua phân rã tế bào đối ngẫu]({{ site.imgurl }}/chapter_img/chapter08/08_03_poincare_duality.png)
 
@@ -514,7 +515,7 @@ Dữ liệu nhiều chiều trong thực tế thường tập trung gần một 
 ✅ Đa tạp tô-pô  
 
 ### Tổng quan khối lượng
-🎓 **33 bài học hệ thống**  
+🎓 **64 bài học hệ thống (10 chương)**  
 🎓 **~20.000 dòng nội dung**  
 🎓 **Hơn 600 bài tập**  
 🎓 **Hơn 200 hình minh họa tham khảo**  
@@ -538,7 +539,7 @@ Xuyên suốt khóa học, các khái niệm từ tập hợp, tính liên tục
 
 ---
 
-**Previous:** [Lecture 08.02: Morse Theory](/contents/vi/topology-chapter08/08_02_Morse_Theory/)  
+**Bài trước:** [Lecture 08.02: Morse Theory](/contents/vi/topology-chapter08/08_02_Morse_Theory/)  
 **Hoàn thành khóa học!** Quay về [Trang chủ](/) hoặc xem [Tài liệu tham khảo](/reference/)
 
 ---

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 03.03: Urysohn Metrization Theorem"
+title: "Bài 03.03: Định lý Metric hóa Urysohn"
 lang: vi
 lang-ref: lecture-03-03
 chapter: 3
@@ -8,6 +8,7 @@ lecture: 3
 categories: [chapter03]
 tags: [metrization, urysohn-metrization, nagata-smirnov, metric-spaces]
 description: "Urysohn Metrization Theorem và characterization của metrizable spaces"
+order: 3
 ---
 
 **Định lý Mê-tric hóa Urysohn**
@@ -361,5 +362,5 @@ Một cơ sở là **$$\sigma$$-rời rạc** nếu nó là hợp đếm đượ
 
 ---
 
-**Previous:** [Lecture 03.02: Countability Axioms](/contents/vi/topology-chapter03/03_02_Countability_Axioms/)  
-**Next Chapter:** [Chapter 04: Metric Spaces and Metrization](/contents/vi/topology-chapter04/)
+**Bài trước:** [Lecture 03.02: Countability Axioms](/contents/vi/topology-chapter03/03_02_Countability_Axioms/)  
+**Chương tiếp theo:** [Chapter 04: Metric Spaces and Metrization](/contents/vi/topology-chapter04/)

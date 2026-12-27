@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 07.02: Homology Computations"
+title: "Bài 07.02: Tính toán Đồng điều"
 lang: vi
 lang-ref: lecture-07-02
 chapter: 7
@@ -8,6 +8,7 @@ lecture: 2
 categories: [chapter07]
 tags: [homology-computations, euler-characteristic, betti-numbers]
 description: "Computing H_n: systematic examples (Sⁿ, surfaces, CW complexes), Euler characteristic, cellular homology"
+order: 2
 ---
 
 **Các phương pháp hệ thống và ví dụ chuẩn**
@@ -69,11 +70,11 @@ $$
 
 ### 2. Chứng minh Định lý Quả bóng có lông cho $$S^{2k}$$ bằng tay
 
-#### Video ngắn: Định Lý Quả Bóng Có Lông & Bậc deg(-id) Trên S²
+#### Video ngắn: Định Lý Quả Bóng Có Lông & Bậc deg(-id) Trên S^2
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0702-hairy-ball-degree.mp4"></video>
 
-Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): chải mượt trường vector trên S¹ (χ = 0) đối chiếu với điểm xoáy bắt buộc trên S² (χ = 2).
+Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): chải mượt trường vector trên S¹ (χ = 0) đối chiếu với điểm xoáy bắt buộc trên S^2 (χ = 2).
 Giả sử tồn tại một trường vector tiếp tuyến liên tục $$v(x) \neq 0$$ tại mọi $$x \in S^n$$ (vuông góc với $$x$$). Chuẩn hóa $$u(x) = v(x)/\|v(x)\|$$ (nên $$\|u(x)\|=1$$ và $$x \cdot u(x) = 0$$). Xét đường đi cung tròn đẩy mỗi điểm $$x$$ dọc theo $$u(x)$$ tới đúng điểm đối tâm $$-x$$:
 $$
 H(x, t) = \cos(\pi t)\,x + \sin(\pi t)\,u(x), \qquad t \in [0, 1].
@@ -355,7 +356,7 @@ Tính đồng điều kỳ dị trực tiếp từ định nghĩa gần như b�
 
 ![Phân rã tế bào CW của S^2 và T^2]({{ site.imgurl }}/chapter_img/chapter07/07_02_cellular_homology.png)
 
-- Định nghĩa phức dây chuyền tế bào $$C_k^{\mathrm{CW}}(X) = H_k(X^{(k)}, X^{(k-1)}) \cong \bigoplus_{\alpha} \mathbb{Z}$$ (mỗi $$k$$-tế bào đóng góp một bản sao $$\mathbb{Z}$$).
+- Định nghĩa phức xích tế bào $$C_k^{\mathrm{CW}}(X) = H_k(X^{(k)}, X^{(k-1)}) \cong \bigoplus_{\alpha} \mathbb{Z}$$ (mỗi $$k$$-tế bào đóng góp một bản sao $$\mathbb{Z}$$).
 - **Công thức biên tế bào:** Với $$k$$-tế bào $$e^k_\alpha$$ và $$(k-1)$$-tế bào $$e^{k-1}_\beta$$, hệ số biên $$d_{\alpha\beta} = \deg(\Delta_{\alpha\beta})$$ chính là **bậc (degree)** của ánh xạ hợp từ $$S^{k-1} \xrightarrow{\varphi_\alpha} X^{(k-1)} \to S^{k-1}_\beta$$.
 - **Ví dụ tính tay cho $$T^2$$:** $$T^2 = e^0 \cup (e^1_a \vee e^1_b) \cup e^2$$. Khi dán $$e^2$$ dọc theo từ $$aba^{-1}b^{-1}$$, mỗi cạnh $$a$$ và $$b$$ đi qua một lần theo chiều dương và một lần theo chiều âm nên bậc tổng bằng $$1 - 1 = 0$$. Do đó mọi $$\partial_k^{\mathrm{CW}} = 0$$, suy ra ngay $$H_0(T^2)=\mathbb{Z},\; H_1(T^2)=\mathbb{Z}^2,\; H_2(T^2)=\mathbb{Z}$$!
 - **Ví dụ $$\mathbb{R}P^n$$:** Có đúng một tế bào ở mỗi chiều $$0 \le k \le n$$, ánh xạ dán có bậc $$1 + (-1)^k$$ (luân phiên $0$ và $2$), cho kết quả kinh điển $$H_k(\mathbb{R}P^n; \mathbb{Z}) = \mathbb{Z}/2\mathbb{Z}$$ với $$k$$ lẻ ($$0 < k < n$$).
@@ -475,5 +476,5 @@ Các kết quả và công cụ tính toán đồng điều có hệ thống:
 
 ---
 
-**Previous:** [Lecture 07.01: Singular Homology](/contents/vi/topology-chapter07/07_01_Singular_Homology/)  
-**Next:** [Lecture 07.03: Mayer-Vietoris Sequence](/contents/vi/topology-chapter07/07_03_Mayer_Vietoris/)
+**Bài trước:** [Lecture 07.01: Singular Homology](/contents/vi/topology-chapter07/07_01_Singular_Homology/)  
+**Bài tiếp theo:** [Lecture 07.03: Mayer-Vietoris Sequence](/contents/vi/topology-chapter07/07_03_Mayer_Vietoris/)

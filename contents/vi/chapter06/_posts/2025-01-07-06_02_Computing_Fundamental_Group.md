@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 06.02: Computing π₁ - Examples and Techniques"
+title: "Bài 06.02: Tính toán Nhóm Cơ bản — Ví dụ và Kỹ thuật"
 lang: vi
 lang-ref: lecture-06-02
 chapter: 6
@@ -8,6 +8,7 @@ lecture: 2
 categories: [chapter06]
 tags: [π1-computations, circle, sphere, torus, simply-connected]
 description: "Computing fundamental groups: S¹, S^n, T², surfaces, techniques và detailed proofs"
+order: 2
 ---
 
 **Tính toán nhóm cơ bản $$\pi_1$$ – Ví dụ và Kỹ thuật**
@@ -420,5 +421,5 @@ Trong bài học này, chúng ta đã tính nhóm cơ bản cho các không gian
 
 ---
 
-**Previous:** [Lecture 06.01: Fundamental Group](/contents/vi/topology-chapter06/06_01_Fundamental_Group/)  
-**Next:** [Lecture 06.03: Covering Spaces](/contents/vi/topology-chapter06/06_03_Covering_Spaces/)
+**Bài trước:** [Lecture 06.01: Fundamental Group](/contents/vi/topology-chapter06/06_01_Fundamental_Group/)  
+**Bài tiếp theo:** [Lecture 06.03: Covering Spaces](/contents/vi/topology-chapter06/06_03_Covering_Spaces/)

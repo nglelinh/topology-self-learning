@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 05.00: Quotient Topology and Construction"
+title: "Bài 05.00: Tô-pô Thương và Phép Dán Không gian"
 lang: vi
 lang-ref: lecture-05-00
 chapter: 5
@@ -8,6 +8,7 @@ lecture: 0
 categories: [chapter05]
 tags: [quotient-topology, equivalence-relations, quotient-map, identification]
 description: "Quotient topology: định nghĩa, construction, equivalence relations, và quotient maps"
+order: 0
 ---
 
 **Tô-pô thương và Phép xây dựng không gian thương**
@@ -51,13 +52,13 @@ Tô-pô thương xuất hiện xuyên suốt nhiều nhánh toán học và vậ
 ---
 
 
-### Video ngắn: Tô-pô Thương 3D: Dán Hình Vuông [0, 1]² Thành Hình Xuyến T²
+### Video ngắn: Tô-pô Thương 3D: Dán Hình Vuông [0, 1]^2 Thành Hình Xuyến T^2
 
 <div class="reel-video" style="text-align:center;margin:1.5rem 0;">
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0500-quotient-square-to-torus.mp4"></video>
 </div>
 
-Video dài khoảng 26 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): uốn hình vuông phẳng trong không gian 3D thành ống trụ S¹ × [0, 1] rồi dán hai vòng biên thành hình xuyến T² cùng 3 đồ thị tọa độ đồng bộ.
+Video dài khoảng 26 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): uốn hình vuông phẳng trong không gian 3D thành ống trụ S¹ × [0, 1] rồi dán hai vòng biên thành hình xuyến T^2 cùng 3 đồ thị tọa độ đồng bộ.
 
 ## 🧮 Ví dụ tính tay làm từng bước: Dán đoạn thẳng $$[0, 1]$$ thành Đường tròn $$S^1$$
 
@@ -475,7 +476,7 @@ Các phân thớ chính và không gian cấu hình vật lý xuất hiện dư�
 
 ## Video tham khảo
 
-- **xem trước** [[Tôpô đại cương] Bài 38. Ánh xạ thương, tôpô thương và Ví dụ](https://www.youtube.com/watch?v=n8XSQwXw8Gc) — Nguyễn Thị Yến Nhi THPT Giồng Riềng, tiếng Việt. Trình bày ánh xạ thương, tô-pô thương và các ví dụ minh họa bằng tiếng Việt.
+- **xem trước** [[Tô-pô đại cương] Bài 38. Ánh xạ thương, tô-pô thương và Ví dụ](https://www.youtube.com/watch?v=n8XSQwXw8Gc) — Nguyễn Thị Yến Nhi THPT Giồng Riềng, tiếng Việt. Trình bày ánh xạ thương, tô-pô thương và các ví dụ minh họa bằng tiếng Việt.
 - [Quotient Topology for Equivalence Relations (Identification Spaces)](https://www.youtube.com/watch?v=s3LL3KQp7pQ) — Andrew McCrady, tiếng Anh. Giải thích phép dán qua quan hệ tương đương với nhịp độ chậm.
 - [Topology Lecture 14: Quotient Spaces I](https://www.youtube.com/watch?v=P7mTDR8FRMc) — Marius Furter, tiếng Anh. Bài giảng đầy đủ về không gian thương kèm nhiều ví dụ đối chiếu.
 
@@ -580,5 +581,5 @@ Nhiều đối tượng hình học quan trọng được xây dựng dưới d�
 
 ---
 
-**Previous Chapter:** [Chapter 04: Metric Spaces](/contents/vi/topology-chapter04/)  
-**Next:** [Lecture 05.01: Classification of Surfaces](/contents/vi/topology-chapter05/05_01_Classification_Surfaces/)
+**Chương trước:** [Chapter 04: Metric Spaces](/contents/vi/topology-chapter04/)  
+**Bài tiếp theo:** [Lecture 05.01: Classification of Surfaces](/contents/vi/topology-chapter05/05_01_Classification_Surfaces/)

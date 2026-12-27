@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 03.01: Regular and Normal Spaces - Urysohn's Lemma"
+title: "Bài 03.01: Không gian Chính quy, Chuẩn tắc và Bổ đề Urysohn"
 lang: vi
 lang-ref: lecture-03-01
 chapter: 3
@@ -8,6 +8,7 @@ lecture: 1
 categories: [chapter03]
 tags: [regular-spaces, normal-spaces, urysohn-lemma, tietze-extension, T3, T4]
 description: "T₃ (Regular) và T₄ (Normal) spaces, Urysohn's Lemma, Tietze Extension Theorem"
+order: 1
 ---
 
 **Không gian Chính quy, Chuẩn tắc và Bổ đề Urysohn**
@@ -186,10 +187,6 @@ Cho $$A, B$$ là hai tập đóng rời nhau khác rỗng. Đặt $$d_A(x) = \in
 
 Bổ đề Urysohn chuyển một tính chất thuần túy tập hợp (tách hai tập đóng bằng tập mở) thành sự tồn tại của hàm số liên tục, đóng vai trò quan trọng trong định lý mở rộng Tietze và định lý mê-tric hóa Urysohn.
 
-<div class="textbook-proof" markdown="1">
-**Phác thảo chứng minh (Xây dựng dãy tập mở lồng nhau):**
-</div>
-
 Nhắc lại đặc trưng tương đương của tính chuẩn tắc: với mọi tập đóng $$C$$ và tập mở $$W \supseteq C$$, tồn tại tập mở $$U$$ sao cho $$C \subseteq U \subseteq \text{cl}(U) \subseteq W$$.
 
 **Bước 1:** Đặt $$U_1 = X \setminus B$$ (tập mở chứa $$A$$). Áp dụng liên tiếp tính chuẩn tắc theo các số hữu tỉ nhị phân (hoặc toàn bộ $$\mathbb{Q} \cap [0, 1]$$), ta xây dựng họ tập mở $$\{U_r\}_{r \in \mathbb{Q} \cap [0, 1]}$$ sao cho:
@@ -228,10 +225,6 @@ X ---F---> [a,b]
 ```
 
 *(Định lý cũng đúng khi thay $$[a, b]$$ bằng $$\mathbb{R}$$.)*
-
-<div class="textbook-proof" markdown="1">
-**Phác thảo chứng minh:**
-</div>
 
 Không mất tính tổng quát, co giãn miền giá trị về $$[-1, 1]$$, tức $$f: A \to [-1, 1]$$.
 1. Đặt $$A_1 = f^{-1}([-1, -1/3])$$ và $$A_2 = f^{-1}([1/3, 1])$$ (hai tập đóng rời nhau trong $$A$$, do đó đóng trong $$X$$). Áp dụng Bổ đề Urysohn (sau khi co giãn về $$[-1/3, 1/3]$$), tồn tại hàm liên tục $$g_1: X \to [-1/3, 1/3]$$ thỏa $$g_1(A_1) = -1/3$$ và $$g_1(A_2) = 1/3$$.
@@ -404,5 +397,5 @@ $$X$$ là không gian Tychonoff $$\iff X$$ đồng phôi với một không gian
 
 ---
 
-**Previous:** [Lecture 03.00: T₀, T₁, T₂ Spaces](/contents/vi/topology-chapter03/03_00_Separation_Axioms_T0_T1_T2/)  
-**Next:** [Lecture 03.02: Countability Axioms](/contents/vi/topology-chapter03/03_02_Countability_Axioms/)
+**Bài trước:** [Lecture 03.00: T₀, T₁, T₂ Spaces](/contents/vi/topology-chapter03/03_00_Separation_Axioms_T0_T1_T2/)  
+**Bài tiếp theo:** [Lecture 03.02: Countability Axioms](/contents/vi/topology-chapter03/03_02_Countability_Axioms/)

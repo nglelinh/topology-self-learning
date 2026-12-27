@@ -8,6 +8,7 @@ lecture: 10
 categories: [chapter09]
 tags: [glossary, terminology, dictionary, reference]
 description: "Tổng hợp tất cả các thuật ngữ toán học đã được sử dụng trong toàn bộ khóa học topology, trình bày dưới dạng bảng có tổ chức"
+order: 10
 ---
 
 **Từ điển thuật ngữ toán học — Tổng hợp toàn khóa**
@@ -47,11 +48,11 @@ Toàn bộ các bảng thuật ngữ bên dưới được tổ chức theo đú
 
 ## 🧮 Ví dụ tính tay làm từng bước: "Khám sức khỏe" toàn bộ 3 tầng thuật ngữ trên Hình xuyến $$T^2 = S^1 \times S^1$$
 
-### Video ngắn: Khám Sức Khỏe 3 Tầng Thuật Ngữ Trên Hình Xuyến T²
+### Video ngắn: Khám Sức Khỏe 3 Tầng Thuật Ngữ Trên Hình Xuyến T^2
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0910-three-layers-torus.mp4"></video>
 
-Video dài khoảng 12 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): tổng hợp trên T² cả 3 tầng: Tập hợp (Hausdorff, Compact), Đại số (π₁=ℤ², H₁=ℤ²) và Đa tạp (χ=0).
+Video dài khoảng 12 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): tổng hợp trên T^2 cả 3 tầng: Tập hợp (Hausdorff, Compact), Đại số (π₁=ℤ², H₁=ℤ²) và Đa tạp (χ=0).
 
 Để thực hành tra cứu từ điển hiệu quả nhất, hãy chọn đúng **một** không gian quen thuộc là **hình xuyến $$T^2 = S^1 \times S^1$$** và tự kiểm chứng 6 nhãn thuật ngữ đại diện cho cả 3 tầng:
 
@@ -392,9 +393,9 @@ Cột ngoài cùng bên phải của mỗi bảng chỉ chính xác số bài h�
 | **Mặt của đơn hình** (Face) | $$\partial_i \sigma$$ | Đơn hình con thu được khi bỏ đỉnh $$v_i$$ | 07.00 |
 | **Phức đơn hình** (Simplicial Complex) | $$K$$ | Tập các đơn hình đóng với phép lấy mặt và giao theo mặt chung | 07.00 |
 | **Thực hóa hình học** (Geometric Realization) | $$\vert K\vert $$ | Không gian tô-pô tương ứng với phức đơn hình $$K$$ | 07.00 |
-| **Nhóm dây chuyền** (Chain Group) | $$C_n(K)$$ | Nhóm Abel tự do sinh bởi các $$n$$-đơn hình | 07.00 |
+| **Nhóm xích** (Chain Group) | $$C_n(K)$$ | Nhóm Abel tự do sinh bởi các $$n$$-đơn hình | 07.00 |
 | **Toán tử biên** (Boundary Operator) | $$\partial_n: C_n \to C_{n-1}$$ | Đồng cấu ánh xạ mỗi $$n$$-đơn hình sang tổng có dấu các mặt của nó | 07.00 |
-| **Phức dây chuyền** (Chain Complex) | $$(C_*, \partial_*)$$ | Dãy các nhóm và toán tử biên thỏa mãn $$\partial_{n-1} \circ \partial_n = 0$$ | 07.00 |
+| **Phức xích** (Chain Complex) | $$(C_*, \partial_*)$$ | Dãy các nhóm và toán tử biên thỏa mãn $$\partial_{n-1} \circ \partial_n = 0$$ | 07.00 |
 | **Chu trình** (Cycle) | $$Z_n = \ker(\partial_n)$$ | Dây chuyền có biên bằng 0 | 07.00 |
 | **Biên** (Boundary) | $$B_n = \mathrm{im}(\partial_{n+1})$$ | Dây chuyền là biên của một dây chuyền chiều cao hơn | 07.00 |
 | **Nhóm đồng điều** (Homology Group) | $$H_n(K) = Z_n / B_n$$ | Nhóm thương của chu trình theo biên | 07.00 |
@@ -409,8 +410,8 @@ Cột ngoài cùng bên phải của mỗi bảng chỉ chính xác số bài h�
 | **Ánh xạ mặt** (Face Map) | $$\delta_i: \Delta^{n-1} \to \Delta^n$$ | Ánh xạ nhúng vào mặt đối diện đỉnh thứ $$i$$ | 07.01 |
 | **Ánh xạ suy biến** (Degeneracy Map) | $$s_i: \Delta^{n+1} \to \Delta^n$$ | Ánh xạ chiếu gộp hai đỉnh liên tiếp | 07.01 |
 | **$$n$$-đơn hình kỳ dị** (Singular $$n$$-Simplex) | $$\sigma: \Delta^n \to X$$ | Ánh xạ liên tục từ đơn hình chuẩn vào không gian $$X$$ | 07.01 |
-| **Nhóm dây chuyền kỳ dị** (Singular Chain Group) | $$C_n(X)$$ | Nhóm Abel tự do sinh bởi các $$n$$-đơn hình kỳ dị | 07.01 |
-| **Đồng điều kỳ dị** (Singular Homology) | $$H_n(X)$$ | Đồng điều của phức dây chuyền kỳ dị | 07.01 |
+| **Nhóm xích kỳ dị** (Singular Chain Group) | $$C_n(X)$$ | Nhóm Abel tự do sinh bởi các $$n$$-đơn hình kỳ dị | 07.01 |
+| **Đồng điều kỳ dị** (Singular Homology) | $$H_n(X)$$ | Đồng điều của phức xích kỳ dị | 07.01 |
 
 ### Dãy Mayer–Vietoris
 
@@ -426,9 +427,9 @@ Cột ngoài cùng bên phải của mỗi bảng chỉ chính xác số bài h�
 | Thuật Ngữ | Ký Hiệu | Định Nghĩa | Chương |
 |-----------|---------|------------|--------|
 | **Đối đồng điều** (Cohomology) | $$H^n(X)$$ | Bất biến đại số đối ngẫu với đồng điều | 07.04 |
-| **Nhóm đối dây chuyền** (Cochain Group) | $$C^n(X)$$ | Nhóm đồng cấu $$\mathrm{Hom}(C_n(X), \mathbb{Z})$$ | 07.04 |
+| **Nhóm đối xích** (Cochain Group) | $$C^n(X)$$ | Nhóm đồng cấu $$\mathrm{Hom}(C_n(X), \mathbb{Z})$$ | 07.04 |
 | **Toán tử đối biên** (Coboundary Operator) | $$\delta: C^n \to C^{n+1}$$ | Toán tử đối ngẫu của toán tử biên | 07.04 |
-| **Tích cốc / Tích cup** (Cup Product) | $$\cup$$ | Phép nhân phân bậc trên đối đồng điều | 07.04 |
+| **Tích cup** (Cup Product) | $$\cup$$ | Phép nhân phân bậc trên đối đồng điều | 07.04 |
 | **Vành đối đồng điều** (Cohomology Ring) | $$H^*(X)$$ | Cấu trúc vành của đối đồng điều với phép tích cup | 07.04 |
 
 ---
@@ -449,7 +450,7 @@ Cột ngoài cùng bên phải của mỗi bảng chỉ chính xác số bài h�
 
 | Thuật Ngữ | Ký Hiệu | Định Nghĩa | Chương |
 |-----------|---------|------------|--------|
-| **Phân thớ / Bó sợi** (Fiber Bundle) | $$E \to B$$ | Không gian tầm thường địa phương có cấu trúc tích với thớ $$F$$ | 08.01 |
+| **Phân thớ (Bó thớ)** (Fiber Bundle) | $$E \to B$$ | Không gian tầm thường địa phương có cấu trúc tích với thớ $$F$$ | 08.01 |
 | **Không gian đáy** (Base Space) | $$B$$ | Không gian cơ sở của phân thớ | 08.01 |
 | **Không gian toàn phần** (Total Space) | $$E$$ | Không gian tổng chứa toàn bộ các thớ | 08.01 |
 | **Thớ / Sợi** (Fiber) | $$F$$ | Nghịch ảnh đồng phôi tại mỗi điểm trên đáy | 08.01 |
@@ -563,7 +564,7 @@ Cột ngoài cùng bên phải của mỗi bảng chỉ chính xác số bài h�
 
 ---
 
-## 🧠 Fundamental Papers & References
+## 🧠 Tài liệu Kinh điển & Tham khảo
 
 ### Tài Liệu Tham Khảo Chính
 
@@ -587,7 +588,7 @@ Cột ngoài cùng bên phải của mỗi bảng chỉ chính xác số bài h�
 ## Video tham khảo
 
 - **xem trước** [This open problem taught me what topology is](https://www.youtube.com/watch?v=IQqtsm-bBRU) — 3Blue1Brown, tiếng Anh. Một vòng các từ cơ bản: biến dạng, lỗ, mặt, trước khi tra từng mục glossary.
-- [[TÔPÔ ĐẠI CƯƠNG] Không gian Tô pô: Định nghĩa và ví dụ.](https://www.youtube.com/watch?v=1LiNBmWl-S8) — Nguyễn Thị Yến Nhi THPT Giồng Riềng, tiếng Việt. Định nghĩa không gian tô-pô bằng tiếng Việt, khớp các mục chương 01.
+- [[TÔPÔ ĐẠI CƯƠNG] Không gian Tô-pô: Định nghĩa và ví dụ.](https://www.youtube.com/watch?v=1LiNBmWl-S8) — Nguyễn Thị Yến Nhi THPT Giồng Riềng, tiếng Việt. Định nghĩa không gian tô-pô bằng tiếng Việt, khớp các mục chương 01.
 - [Algebraic topology: Introduction](https://www.youtube.com/watch?v=K4f-lk9CMz8) — Richard E Borcherds, tiếng Anh. Borcherds mở đầu tô-pô đại số, khớp các mục nhóm cơ bản và đồng điều ở cuối bảng.
 
 ## 🧩 Bài tập và suy ngẫm

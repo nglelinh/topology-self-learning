@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 04.03: Product Metrics and Function Spaces"
+title: "Bài 04.03: Metric Tích và Không gian Hàm"
 lang: vi
 lang-ref: lecture-04-03
 chapter: 4
@@ -8,6 +8,7 @@ lecture: 3
 categories: [chapter04]
 tags: [product-metrics, function-spaces, uniform-convergence, pointwise-convergence, banach-spaces]
 description: "Product metrics, function spaces, uniform vs pointwise convergence, và Banach spaces"
+order: 3
 ---
 
 **Metric tích và Không gian hàm**
@@ -719,5 +720,5 @@ Trên $$C([0,1])$$, metric đều $$d_\infty$$ là đầy đủ và gắn với 
 
 ---
 
-**Previous:** [Lecture 04.02: Equivalent Metrics and Uniform Continuity](/contents/vi/topology-chapter04/04_02_Equivalent_Metrics_Uniform_Continuity/)  
-**Next Chapter:** [Chapter 05: Quotient Spaces and Surfaces](/contents/vi/topology-chapter05/)
+**Bài trước:** [Lecture 04.02: Equivalent Metrics and Uniform Continuity](/contents/vi/topology-chapter04/04_02_Equivalent_Metrics_Uniform_Continuity/)  
+**Chương tiếp theo:** [Chapter 05: Quotient Spaces and Surfaces](/contents/vi/topology-chapter05/)

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 01.90: Tiến bộ gần đây (2022–2026) — Tô-pô của dữ liệu và phân cụm"
+title: "Bài 01.90: Tiến bộ gần đây (2022–2026) — Tô-pô của dữ liệu và phân cụm"
 lang: vi
 lang-ref: lecture-01-90
 chapter: 1

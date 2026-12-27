@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 01.04: Subspace and Product Topology"
+title: "Bài 01.04: Tô-pô Không gian con và Tô-pô Tích"
 lang: vi
 lang-ref: lecture-01-04
 chapter: 1
@@ -8,6 +8,7 @@ lecture: 4
 categories: [chapter01]
 tags: [subspace-topology, product-topology, projections, tychonoff]
 description: "Subspace topology, product topology, và Tychonoff's theorem (statement)"
+order: 4
 ---
 
 **Tô-pô con và Tô-pô tích**
@@ -32,11 +33,11 @@ Khi xét tập con $$Y \subseteq X$$, ta định nghĩa tập mở trong $$Y$$ l
 
 ### 2. Tô-pô tích và Tính chất phổ dụng của các ánh xạ chiếu
 
-#### Video ngắn: Tô-pô Tích S¹ × S¹ = Mặt Xuyến T² Phát Sáng 3D
+#### Video ngắn: Tô-pô Tích S¹ × S¹ = Mặt Xuyến T^2 Phát Sáng 3D
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0104-subspace-product-topology.mp4"></video>
 
-Video dài khoảng 15 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): hình dung không gian tích S¹ × S¹ như mặt xuyến T² với hai ánh xạ chiếu liên tục và mở.
+Video dài khoảng 15 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): hình dung không gian tích S¹ × S¹ như mặt xuyến T^2 với hai ánh xạ chiếu liên tục và mở.
 
 Với tích $$X \times Y$$, tô-pô tích được thiết kế vừa đủ mịn để hai ánh xạ chiếu $$\pi_1(x, y) = x$$ và $$\pi_2(x, y) = y$$ liên tục — và không mịn hơn một chút nào! Nhờ đó ta có **tính chất phổ dụng** cực kỳ tiện lợi: một ánh xạ $$f: Z \to X \times Y$$ (với $$f(z) = (f_1(z), f_2(z))$$) liên tục **khi và chỉ khi** từng hàm tọa độ $$f_1, f_2$$ đều liên tục.
 
@@ -123,10 +124,6 @@ Với $$S^1 = \{(x, y) : x^2 + y^2 = 1\} \subset \mathbb{R}^2$$, mỗi "cung m�
 <div class="textbook-theorem" markdown="1">
 **Định lý:**  
 $$\tau_A$$ thỏa mãn cả ba tiên đề tô-pô trên $$A$$.
-</div>
-
-<div class="textbook-proof" markdown="1">
-**Chứng minh:**
 </div>
 
 - **(T1):** $$\emptyset = \emptyset \cap A \in \tau_A$$ và $$A = X \cap A \in \tau_A$$.
@@ -398,7 +395,7 @@ Kiểu tích $$A \times B$$ trong các ngôn ngữ lập trình đi kèm hai ph�
 
 ## Video tham khảo
 
-- **xem trước** [[Tôpô đại cương] Bài 7.  Không gian tôpô con (phần 1)](https://www.youtube.com/watch?v=WhuwOeKqXaY) — Nguyễn Thị Yến Nhi THPT Giồng Riềng, tiếng Việt. Tô-pô con: tập mở tương đối, đúng nửa đầu của bài.
+- **xem trước** [[Tô-pô đại cương] Bài 7.  Không gian tô-pô con (phần 1)](https://www.youtube.com/watch?v=WhuwOeKqXaY) — Nguyễn Thị Yến Nhi THPT Giồng Riềng, tiếng Việt. Tô-pô con: tập mở tương đối, đúng nửa đầu của bài.
 - [Tô-pô tích](https://www.youtube.com/watch?v=uSQ7J4tpAWI) — Cuong Nguyen, tiếng Việt. Tô-pô tích, nửa sau của bài, bằng tiếng Việt.
 - [Topology Lecture 12: Product Spaces](https://www.youtube.com/watch?v=iwUzTAhwdh8) — Marius Furter, tiếng Anh. Không gian tích nói chậm bằng tiếng Anh, để đối chiếu với bài giảng tiếng Việt.
 
@@ -525,5 +522,5 @@ Trong bài giảng này, ta đã học hai phép xây dựng không gian tô-pô
 
 ---
 
-**Previous:** [Lecture 01.03: Continuous Functions](/contents/vi/topology-chapter01/01_03_Continuous_Functions_Homeomorphisms/)  
-**Next Chapter:** [Chapter 02: Connectedness and Compactness](/contents/vi/topology-chapter02/)
+**Bài trước:** [Lecture 01.03: Continuous Functions](/contents/vi/topology-chapter01/01_03_Continuous_Functions_Homeomorphisms/)  
+**Chương tiếp theo:** [Chapter 02: Connectedness and Compactness](/contents/vi/topology-chapter02/)

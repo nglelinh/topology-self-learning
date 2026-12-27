@@ -1,13 +1,14 @@
 ---
 layout: post
-title: "Bài 09.04: Euler Characteristic - Công Thức $V - E + F$"
+title: "Bài 09.04: Đặc trưng Euler — Công thức V - E + F"
 lang: vi
 lang-ref: lecture-09-04
 chapter: 9
 lecture: 4
 categories: [chapter09]
 tags: [euler-characteristic, bất-biến, polyhedra, topology-cơ-bản]
-description: "Khám phá Euler Characteristic - một bất biến toán học quan trọng được tính bằng công thức $V - E + F$, và tại sao nó lại quan trọng trong topology"
+description: "Khám phá Euler Characteristic - một bất biến toán học quan trọng được tính bằng công thức V - E + F, và tại sao nó lại quan trọng trong topology"
+order: 4
 ---
 
 **Bất biến toán học cơ bản để phân loại bề mặt**
@@ -323,9 +324,9 @@ Dấu đan xen $$(-1)^n$$ cộng các số Betti bậc chẵn và trừ các s�
 
 ---
 
-## 🧠 Fundamental Papers & References
+## 🧠 Tài liệu Kinh điển & Tham khảo
 
-### Classic Works
+### Công trình Kinh điển
 
 1. **Leonhard Euler** - *"Elementa doctrinae solidorum"* (1750)  
    *Bài báo gốc của Euler về công thức $$V - E + F = 2$$*
@@ -336,7 +337,7 @@ Dấu đan xen $$(-1)^n$$ cộng các số Betti bậc chẵn và trừ các s�
 3. **James W. Alexander** - *"Combinatorial Analysis Situs"* (1926)  
    *Euler Characteristic và homology*
 
-### Textbooks
+### Giáo trình Tham khảo
 
 - **James R. Munkres** - *Topology*, 2nd Ed., Ch. 2  
   *Euler Characteristic và các bất biến topology*

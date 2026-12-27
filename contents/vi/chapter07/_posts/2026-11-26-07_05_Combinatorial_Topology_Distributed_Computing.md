@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 07.05: Tôpô Tổ Hợp, Bổ Đề Sperner và Tính Toán Phân Tán"
+title: "Bài 07.05: Tôpô Tổ Hợp, Bổ Đề Sperner và Tính Toán Phân Tán"
 lang: vi
 lang-ref: lecture-07-05
 chapter: 7
@@ -17,11 +17,11 @@ description: "Tôpô Tổ hợp ứng dụng trong Tính toán Phân tán: Phứ
 
 ## 📖 Tổng quan
 
-> **Câu chuyện mở đầu:** Giả sử $$n+1$$ tiến trình máy tính giao tiếp qua bộ nhớ chia sẻ bất đồng bộ và một số tiến trình có thể bị treo bất kỳ lúc nào. Liệu chúng có thể **đồng thuận (consensus)** chọn ra một giá trị chung hay không? Năm 1985, Fischer–Lynch–Paterson chứng minh là *không*, bằng lập luận tổ hợp dài dòng. Đến thập niên 1990–2014, Herlihy, Shavit, Kozlov và Rajsbaum trong cuốn *Distributed Computing Through Combinatorial Topology* đã phát hiện ra chân lý gây chấn động: mọi trạng thái thực thi phân tán hợp thành một **phức đơn hình sắc tố**, và bài toán có giải được hay không phụ thuộc hoàn toàn vào **tính liên thông tôpô và Bổ đề Sperner**!
+> **Câu chuyện mở đầu:** Giả sử $$n+1$$ tiến trình máy tính giao tiếp qua bộ nhớ chia sẻ bất đồng bộ và một số tiến trình có thể bị treo bất kỳ lúc nào. Liệu chúng có thể **đồng thuận (consensus)** chọn ra một giá trị chung hay không? Năm 1985, Fischer–Lynch–Paterson chứng minh là *không*, bằng lập luận tổ hợp dài dòng. Đến thập niên 1990–2014, Herlihy, Shavit, Kozlov và Rajsbaum trong cuốn *Distributed Computing Through Combinatorial Topology* đã phát hiện ra chân lý gây chấn động: mọi trạng thái thực thi phân tán hợp thành một **phức đơn hình sắc tố**, và bài toán có giải được hay không phụ thuộc hoàn toàn vào **tính liên thông tô-pô và Bổ đề Sperner**!
 
 ![Bổ đề Sperner và Chia nhỏ sắc tố chuẩn]({{ site.imgurl }}/chapter_img/chapter07/07_05_sperner_chromatic.png)
 
-## 🗺️ Kiến thức cần nhớ: Ba phần chính của Tôpô Tổ hợp Phân tán
+## 🗺️ Kiến thức cần nhớ: Ba phần chính của Tô-pô Tổ hợp Phân tán
 
 1. **Mô hình hoá Hệ phân tán bằng Phức Đơn hình Sắc tố $$(K, \chi)$$:**
    Mỗi đỉnh $$v = (p_i, \mathrm{state}_i)$$ biểu diễn trạng thái cục bộ của tiến trình $$p_i$$ (màu sắc $$\chi(v) = i$$); mỗi $$k$$-đơn hình biểu diễn một lần thực thi khả dĩ mà $$k+1$$ tiến trình cùng nhìn thấy trạng thái của nhau.
@@ -60,4 +60,4 @@ Theo Chương 11 & 15 của *Distributed Computing Through Combinatorial Topolog
 1. **Đếm đơn hình trong $$\operatorname{Ch}(\Delta^1)$$ và $$\operatorname{Ch}(\Delta^2)$$:** Kiểm tra trên hình minh hoạ xem $$\operatorname{Ch}(\Delta^1)$$ có bao nhiêu 1-đơn hình và $$\operatorname{Ch}(\Delta^2)$$ có bao nhiêu 2-đơn hình (tam giác con).
 2. **Chứng minh Bổ đề Sperner 2D bằng đồ thị đối ngẫu:** Dựng đồ thị có đỉnh là các tam giác con và một đỉnh "bên ngoài"; nối hai đỉnh qua cạnh chung có hai màu `{Đỏ, Xanh}`. Chứng minh số tam giác đủ 3 màu luôn là số lẻ.
 3. **Liên hệ Định lý Điểm bất động Brouwer:** Từ Bổ đề Sperner trên tam giác $$\Delta^2$$, hãy phác thảo cách suy ra Định lý Điểm bất động Brouwer cho ánh xạ liên tục $$f: \Delta^2 \to \Delta^2$$.
-4. **Suy ngẫm về đồng điều:** Nếu phức giao thức vẫn $$(k-1)$$-liên thông ($$H_i = 0$$ với $$i < k$$) sau mọi vòng chạy, điều đó đặt ra ngưỡng cản tôpô nào cho bài toán $$k$$-set agreement?
+4. **Suy ngẫm về đồng điều:** Nếu phức giao thức vẫn $$(k-1)$$-liên thông ($$H_i = 0$$ với $$i < k$$) sau mọi vòng chạy, điều đó đặt ra ngưỡng cản tô-pô nào cho bài toán $$k$$-set agreement?

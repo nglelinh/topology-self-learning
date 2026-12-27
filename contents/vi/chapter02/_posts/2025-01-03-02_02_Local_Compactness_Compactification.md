@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 02.02: Local Compactness and Compactification"
+title: "Bài 02.02: Compact Địa phương và Compact hóa"
 lang: vi
 lang-ref: lecture-02-02
 chapter: 2
@@ -8,6 +8,7 @@ lecture: 2
 categories: [chapter02]
 tags: [locally-compact, compactification, one-point-compactification, stone-cech]
 description: "Locally compact spaces, one-point compactification, và Stone-Čech compactification"
+order: 2
 ---
 
 **Tính Compact địa phương và Phép Compact hóa**
@@ -147,10 +148,6 @@ $$
 <div class="textbook-theorem" markdown="1">
 **Định lý:**  
 Không gian $$X^*$$ là một không gian **compact Hausdorff**, chứa $$X$$ như một không gian con mở và trù mật.
-</div>
-
-<div class="textbook-proof" markdown="1">
-**Phác thảo chứng minh:**
 </div>
 
 - **Tính Hausdorff:** Hai điểm phân biệt trong $$X$$ được tách bằng tính Hausdorff của $$X$$. Nếu một điểm là $$x \in X$$ và điểm kia là $$\infty$$, chọn lân cận compact $$K$$ của $$x$$; khi đó $$U = \text{int}(K)$$ và $$V = X^* \setminus K$$ là hai tập mở rời nhau tách $$x$$ và $$\infty$$.
@@ -294,5 +291,5 @@ Cách xây dựng này mang tính phi xây dựng (dựa trên Định lý Tycho
 
 ---
 
-**Previous:** [Lecture 02.01: Compact Spaces](/contents/vi/topology-chapter02/02_01_Compact_Spaces/)  
-**Next Chapter:** [Chapter 03: Separation Axioms](/contents/vi/topology-chapter03/)
+**Bài trước:** [Lecture 02.01: Compact Spaces](/contents/vi/topology-chapter02/02_01_Compact_Spaces/)  
+**Chương tiếp theo:** [Chapter 03: Separation Axioms](/contents/vi/topology-chapter03/)

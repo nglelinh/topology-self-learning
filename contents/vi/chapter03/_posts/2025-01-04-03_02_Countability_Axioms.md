@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 03.02: Countability Axioms"
+title: "Bài 03.02: Các Tiên đề Đếm được"
 lang: vi
 lang-ref: lecture-03-02
 chapter: 3
@@ -8,6 +8,7 @@ lecture: 2
 categories: [chapter03]
 tags: [first-countable, second-countable, separable, lindelof, countability]
 description: "First countable, second countable, separable, và Lindelöf spaces"
+order: 2
 ---
 
 **Các Tiên đề Đếm được**
@@ -390,5 +391,5 @@ Trong trường hợp không gian mê-tric hóa được, ba tính chất toàn 
 
 ---
 
-**Previous:** [Lecture 03.01: Regular and Normal Spaces](/contents/vi/topology-chapter03/03_01_Regular_Normal_Spaces_Urysohn/)  
-**Next:** [Lecture 03.03: Urysohn Metrization Theorem](/contents/vi/topology-chapter03/03_03_Urysohn_Metrization_Theorem/)
+**Bài trước:** [Lecture 03.01: Regular and Normal Spaces](/contents/vi/topology-chapter03/03_01_Regular_Normal_Spaces_Urysohn/)  
+**Bài tiếp theo:** [Lecture 03.03: Urysohn Metrization Theorem](/contents/vi/topology-chapter03/03_03_Urysohn_Metrization_Theorem/)

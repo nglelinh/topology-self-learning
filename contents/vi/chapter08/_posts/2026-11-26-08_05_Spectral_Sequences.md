@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 08.05: Dãy Phổ (Spectral Sequences) — Leray–Serre, Gysin và Wang"
+title: "Bài 08.05: Dãy Phổ (Spectral Sequences) — Leray–Serre, Gysin và Wang"
 lang: vi
 lang-ref: lecture-08-05
 chapter: 8
@@ -11,7 +11,7 @@ tags: [spectral-sequences, leray-serre, gysin-sequence, homotopy-groups-of-spher
 description: "Dãy phổ trong Tôpô Đại số: Định lý Leray–Serre cho phân thớ, dãy Gysin & Wang, và cách tính nhóm đồng luân mặt cầu"
 ---
 
-**Cỗ máy "xấp xỉ liên tiếp" mạnh nhất của Tôpô Đại số hiện đại**
+**Cỗ máy "xấp xỉ liên tiếp" mạnh nhất của Tô-pô Đại số hiện đại**
 
 ---
 

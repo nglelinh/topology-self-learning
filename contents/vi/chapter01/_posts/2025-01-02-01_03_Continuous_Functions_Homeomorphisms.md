@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 01.03: Continuous Functions and Homeomorphisms"
+title: "Bài 01.03: Ánh xạ Liên tục và Phép Đồng phôi"
 lang: vi
 lang-ref: lecture-01-03
 chapter: 1
@@ -8,6 +8,7 @@ lecture: 3
 categories: [chapter01]
 tags: [continuous-functions, homeomorphisms, topological-equivalence]
 description: "Hàm liên tục trong topology, các đặc trưng tương đương, và homeomorphisms"
+order: 3
 ---
 
 **Ánh xạ liên tục và Phép đồng phôi**
@@ -136,10 +137,6 @@ Với ánh xạ $$f: X \to Y$$, năm mệnh đề sau **tương đương**:
 5. **Qua cơ sở:** Nếu $$\mathcal{B}$$ là một cơ sở của $$\tau_Y$$, thì $$\forall B \in \mathcal{B}: f^{-1}(B) \in \tau_X$$.
 </div>
 
-<div class="textbook-proof" markdown="1">
-**Chứng minh (các chiều chính):**
-</div>
-
 - **(1 $$\Rightarrow$$ 2):** Nếu $$F \subseteq Y$$ đóng thì $$Y \setminus F$$ mở, nên $$f^{-1}(Y \setminus F) = X \setminus f^{-1}(F)$$ mở, suy ra $$f^{-1}(F)$$ đóng.
 - **(2 $$\Rightarrow$$ 1):** Lập luận tương tự bằng cách lấy phần bù của tập mở $$V \subseteq Y$$.
 - **(1 $$\Rightarrow$$ 3):** Với $$A \subseteq X$$, ta có $$f(A) \subseteq \text{cl}_Y(f(A))$$, nên $$A \subseteq f^{-1}(\text{cl}_Y(f(A)))$$. Vì $$\text{cl}_Y(f(A))$$ đóng, theo (2) tập $$f^{-1}(\text{cl}_Y(f(A)))$$ cũng đóng và chứa $$A$$, do đó $$\text{cl}_X(A) \subseteq f^{-1}(\text{cl}_Y(f(A)))$$, tức $$f(\text{cl}_X(A)) \subseteq \text{cl}_Y(f(A))$$.
@@ -197,8 +194,8 @@ Cho $$X = A \cup B$$ với $$A, B$$ đều là các tập đóng trong $$X$$. N�
 $$
 h: X \to Y, \quad h(x) = \begin{cases} f(x) & x \in A \\ g(x) & x \in B \end{cases}
 $$
-</div>
 là ánh xạ liên tục. Bổ đề này cho phép ghép các ánh xạ liên tục trên các mảnh đóng lại với nhau (kết quả cũng đúng nếu $$A, B$$ đều mở).
+</div>
 
 ---
 
@@ -328,7 +325,7 @@ Sơ đồ tàu điện ngầm chỉ bảo toàn cấu trúc kết nối tô-pô 
 ## Video tham khảo
 
 - **xem trước** [Ánh xạ liên tục và phép đồng phôi](https://www.youtube.com/watch?v=rEZoSe0HjOs) — Cuong Nguyen, tiếng Việt. Liên tục rồi đồng phôi, đúng hai tầng của bài, nói bằng tiếng Việt.
-- [[Tôpô đại cương] Bài 22. Ánh xạ liên tục: định nghĩa và Ví dụ](https://www.youtube.com/watch?v=cU8HZcRSpFM) — Nguyễn Thị Yến Nhi THPT Giồng Riềng, tiếng Việt. Định nghĩa ánh xạ liên tục qua nghịch ảnh tập mở, kèm ví dụ.
+- [[Tô-pô đại cương] Bài 22. Ánh xạ liên tục: định nghĩa và Ví dụ](https://www.youtube.com/watch?v=cU8HZcRSpFM) — Nguyễn Thị Yến Nhi THPT Giồng Riềng, tiếng Việt. Định nghĩa ánh xạ liên tục qua nghịch ảnh tập mở, kèm ví dụ.
 - [Basic Topology 19 &#124; Homeomorphic Spaces](https://www.youtube.com/watch?v=1FFwuZbzbjE) — The Bright Side of Mathematics, tiếng Anh. Khi nào một song ánh liên tục thực sự là đồng phôi, và vì sao hai không gian khi đó là một.
 
 ## 🧩 Bài tập
@@ -454,5 +451,5 @@ Trong bài giảng này, ta đã học về các ánh xạ bảo toàn cấu tr�
 
 ---
 
-**Previous:** [Lecture 01.02: Closed Sets, Closure, and Interior](/contents/vi/topology-chapter01/01_02_Closed_Sets_Closure_Interior/)  
-**Next:** [Lecture 01.04: Subspace and Product Topology](/contents/vi/topology-chapter01/01_04_Subspace_Product_Topology/)
+**Bài trước:** [Lecture 01.02: Closed Sets, Closure, and Interior](/contents/vi/topology-chapter01/01_02_Closed_Sets_Closure_Interior/)  
+**Bài tiếp theo:** [Lecture 01.04: Subspace and Product Topology](/contents/vi/topology-chapter01/01_04_Subspace_Product_Topology/)

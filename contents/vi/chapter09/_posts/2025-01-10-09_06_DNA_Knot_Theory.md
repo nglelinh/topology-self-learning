@@ -8,6 +8,7 @@ lecture: 6
 categories: [chapter09]
 tags: [knot-theory, DNA, sinh-học, topology-ứng-dụng]
 description: "Khám phá cách các nhà khoa học sử dụng topology và knot theory để nghiên cứu cấu trúc của DNA và các phân tử sinh học"
+order: 6
 ---
 
 **Lý thuyết nút và ứng dụng trong sinh học phân tử**
@@ -208,9 +209,9 @@ Các đột biến ở gen mã hóa topoisomerase hoặc sai lỗi trong cơ ch�
 
 ---
 
-## 🧠 Fundamental Papers & References
+## 🧠 Tài liệu Kinh điển & Tham khảo
 
-### Classic Works
+### Công trình Kinh điển
 
 1. **James Watson & Francis Crick** - *"Molecular Structure of Nucleic Acids"* (1953)  
    *Phát hiện cấu trúc xoắn kép của DNA*
@@ -221,7 +222,7 @@ Các đột biến ở gen mã hóa topoisomerase hoặc sai lỗi trong cơ ch�
 3. **Nicholas Cozzarelli** - *"DNA Topology and Its Biological Effects"* (1980)  
    *Topology của DNA và các ứng dụng sinh học*
 
-### Textbooks
+### Giáo trình Tham khảo
 
 - **Dale Rolfsen** - *Knots and Links* (1976)  
   *Knot theory cơ bản*

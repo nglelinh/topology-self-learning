@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 05.01: Classification of Compact Surfaces"
+title: "Bài 05.01: Phân loại các Mặt Đóng"
 lang: vi
 lang-ref: lecture-05-01
 chapter: 5
@@ -8,6 +8,7 @@ lecture: 1
 categories: [chapter05]
 tags: [surfaces, classification, euler-characteristic, orientability, genus]
 description: "Classification theorem cho compact surfaces: genus, orientability, và Euler characteristic"
+order: 1
 ---
 
 **Phân loại các mặt compact**
@@ -547,5 +548,5 @@ Trong bài học này, chúng ta đã tìm hiểu Định lý phân loại các 
 
 ---
 
-**Previous:** [Lecture 05.00: Quotient Topology](/contents/vi/topology-chapter05/05_00_Quotient_Topology_Construction/)  
-**Next:** [Lecture 05.02: CW Complexes](/contents/vi/topology-chapter05/05_02_CW_Complexes/)
+**Bài trước:** [Lecture 05.00: Quotient Topology](/contents/vi/topology-chapter05/05_00_Quotient_Topology_Construction/)  
+**Bài tiếp theo:** [Lecture 05.02: CW Complexes](/contents/vi/topology-chapter05/05_02_CW_Complexes/)

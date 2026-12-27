@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 02.00: Connected Spaces"
+title: "Bài 02.00: Không gian Liên thông"
 lang: vi
 lang-ref: lecture-02-00
 chapter: 2
@@ -8,6 +8,7 @@ lecture: 0
 categories: [chapter02]
 tags: [connected-spaces, path-connected, components, disconnected]
 description: "Không gian liên thông, path-connectedness, và connected components"
+order: 0
 ---
 
 **Không gian Liên thông**
@@ -150,10 +151,6 @@ Với không gian tô-pô $$X$$, bốn mệnh đề sau **tương đương**:
 **(3)** Không tồn tại toàn ánh liên tục $$f: X \to \{0, 1\}$$ (với $$\{0, 1\}$$ mang tô-pô rời rạc).
 
 **(4)** Mọi ánh xạ liên tục $$f: X \to \{0, 1\}$$ đều là ánh xạ hằng.
-
-<div class="textbook-proof" markdown="1">
-**Chứng minh:**
-</div>
 
 - **(1 $$\Rightarrow$$ 2):** Nếu tồn tại tập vừa mở vừa đóng $$A \subseteq X$$ với $$A \neq \emptyset, X$$, thì $$U = A$$ và $$V = X \setminus A$$ tạo thành một phép phân ly của $$X$$, mâu thuẫn với (1).
 - **(2 $$\Rightarrow$$ 3):** Nếu có toàn ánh liên tục $$f: X \to \{0, 1\}$$, thì $$f^{-1}(\{0\})$$ vừa mở vừa đóng (vì $$\{0\}$$ vừa mở vừa đóng trong $$\{0, 1\}$$) và khác $$\emptyset, X$$ (vì $$f$$ toàn ánh), mâu thuẫn với (2).
@@ -371,7 +368,7 @@ Khái niệm thành phần liên thông được dùng để mô tả tính kế
 ## Video tham khảo
 
 - **xem trước** [Basic Topology 15 &#124; Connected Spaces](https://www.youtube.com/watch?v=JEZ9Psscb18) — The Bright Side of Mathematics, tiếng Anh. Không gian liên thông qua tập vừa mở vừa đóng, đúng định nghĩa của bài.
-- [[Tôpô đại cương] Bài 44. Không gian liên thông - Phần 1: Định nghĩa và Ví dụ](https://www.youtube.com/watch?v=d9E5MkJaQpg) — Nguyễn Thị Yến Nhi THPT Giồng Riềng, tiếng Việt. Cùng định nghĩa và ví dụ, bằng tiếng Việt.
+- [[Tô-pô đại cương] Bài 44. Không gian liên thông - Phần 1: Định nghĩa và Ví dụ](https://www.youtube.com/watch?v=d9E5MkJaQpg) — Nguyễn Thị Yến Nhi THPT Giồng Riềng, tiếng Việt. Cùng định nghĩa và ví dụ, bằng tiếng Việt.
 - [Weird Topological Spaces  //  Connected vs Path Connected vs Simply Connected](https://www.youtube.com/watch?v=zzeADy0MSFA) — Dr. Trefor Bazett, tiếng Anh. Liên thông, liên thông đường, và đơn liên: ba mức mà bài cần tách bạch.
 
 ## 🧩 Bài tập
@@ -455,5 +452,5 @@ Khái niệm thành phần liên thông được dùng để mô tả tính kế
 
 ---
 
-**Previous:** [Chapter 01: Topological Spaces](/contents/vi/topology-chapter01/)  
-**Next:** [Lecture 02.01: Applications of Connectedness](/contents/vi/topology-chapter02/02_01_Applications_Connectedness/)
+**Bài trước:** [Chapter 01: Topological Spaces](/contents/vi/topology-chapter01/)  
+**Bài tiếp theo:** [Bài 02.01: Không gian Compact](/contents/vi/topology-chapter02/02_01_Compact_Spaces/)

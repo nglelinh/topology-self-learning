@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 01.02: Closed Sets, Closure, and Interior"
+title: "Bài 01.02: Tập đóng, Bao đóng, Phần trong và Biên"
 lang: vi
 lang-ref: lecture-01-02
 chapter: 1
@@ -8,6 +8,7 @@ lecture: 2
 categories: [chapter01]
 tags: [closed-sets, closure, interior, boundary, limit-points]
 description: "Tập đóng, closure operator, interior, boundary, và limit points"
+order: 2
 ---
 
 **Tập đóng, Bao đóng và Phần trong**
@@ -183,10 +184,6 @@ $$
 \overline{\emptyset} = \emptyset
 $$
 
-<div class="textbook-proof" markdown="1">
-**Chứng minh:**
-</div>
-
 - **(K1):** $$\text{cl}(A)$$ là giao của các tập chứa $$A$$, nên $$A \subseteq \text{cl}(A)$$.
 - **(K2):** Vì $$\text{cl}(A)$$ là tập đóng, tập đóng nhỏ nhất chứa nó là chính nó: $$\text{cl}(\text{cl}(A)) = \text{cl}(A)$$.
 - **(K3):** Vì $$\text{cl}(A) \cup \text{cl}(B)$$ là tập đóng chứa $$A \cup B$$, ta có $$\text{cl}(A \cup B) \subseteq \text{cl}(A) \cup \text{cl}(B)$$. Ngược lại, từ $$A \subseteq A \cup B$$ và $$B \subseteq A \cup B$$ suy ra $$\text{cl}(A) \subseteq \text{cl}(A \cup B)$$ và $$\text{cl}(B) \subseteq \text{cl}(A \cup B)$$, dẫn đến $$\text{cl}(A) \cup \text{cl}(B) \subseteq \text{cl}(A \cup B)$$.
@@ -232,10 +229,6 @@ $$
 $$
 </div>
 
-<div class="textbook-proof" markdown="1">
-**Phác thảo chứng minh:**
-</div>
-
 - **Chiều ($$\subseteq$$):** Lấy $$x \in \text{cl}(A)$$. Nếu $$x \in A$$ thì xong. Nếu $$x \notin A$$, giả sử phản chứng $$x \notin A'$$; khi đó tồn tại tập mở $$U \ni x$$ sao cho $$U \cap A = \emptyset$$, suy ra $$A \subseteq X \setminus U$$ (tập đóng), dẫn đến $$\text{cl}(A) \subseteq X \setminus U$$ nên $$x \notin \text{cl}(A)$$, mâu thuẫn.
 - **Chiều ($$\supseteq$$):** Hiển nhiên $$A \subseteq \text{cl}(A)$$. Với mọi $$x \in A'$$ và mọi tập đóng $$F \supseteq A$$, nếu $$x \notin F$$ thì $$U = X \setminus F$$ là tập mở chứa $$x$$ thỏa $$U \cap A = \emptyset$$, trái với $$x \in A'$$. Vậy $$x \in F$$ với mọi tập đóng $$F \supseteq A$$, tức $$x \in \text{cl}(A)$$. ∎
 
@@ -253,10 +246,6 @@ $$
 </div>
 
 Về trực giác, $$\text{int}(A)$$ là **tập mở lớn nhất** nằm trong $$A$$. Trong $$\mathbb{R}$$, ta có $$\text{int}([0, 1]) = (0, 1)$$, $$\text{int}((0, 1)) = (0, 1)$$, $$\text{int}(\mathbb{Q}) = \emptyset$$ và $$\text{int}(\{x\}) = \emptyset$$.
-
-<div class="textbook-theorem" markdown="1">
-**Định lý (Các tính chất của phần trong):**
-</div>
 
 **(I1) Tính thu hẹp:**
 $$
@@ -385,10 +374,6 @@ Với $$A \subseteq X$$ và $$x \in X$$, bốn mệnh đề sau **tương đươ
 4. $$x \in A$$ hoặc $$x$$ là điểm tụ của $$A$$.
 </div>
 
-<div class="textbook-proof" markdown="1">
-**Chứng minh:**
-</div>
-
 - **(1 $$\Rightarrow$$ 2):** Giả sử phản chứng tồn tại lân cận $$N$$ của $$x$$ sao cho $$N \cap A = \emptyset$$. Khi đó tồn tại tập mở $$U \in \tau$$ với $$x \in U \subseteq N$$, nên $$U \cap A = \emptyset$$. Suy ra $$X \setminus U$$ là tập đóng chứa $$A$$, kéo theo $$\text{cl}(A) \subseteq X \setminus U$$, mâu thuẫn với $$x \in \text{cl}(A) \cap U$$.
 - **(2 $$\Rightarrow$$ 3):** Hiển nhiên vì mọi tập mở chứa $$x$$ đều là lân cận của $$x$$.
 - **(3 $$\Rightarrow$$ 4):** Nếu $$x \in A$$ thì đúng. Nếu $$x \notin A$$, thì với mọi tập mở $$U \ni x$$, ta có $$U \cap A \neq \emptyset$$ nên $$(U \cap A) \setminus \{x\} \neq \emptyset$$, tức $$x$$ là điểm tụ của $$A$$.
@@ -446,7 +431,7 @@ Nghịch lý đường bờ biển cho thấy đường biên giữa đất li�
 
 ## Video tham khảo
 
-- **xem trước** [[Tôpô đại cương] Bài 11.  Bao đóng và phần trong: định nghĩa và ví dụ](https://www.youtube.com/watch?v=OYSX3KdXZ8c) — Nguyễn Thị Yến Nhi THPT Giồng Riềng, tiếng Việt. Bao đóng và phần trong bằng tiếng Việt, đúng hai khái niệm trung tâm của bài.
+- **xem trước** [[Tô-pô đại cương] Bài 11.  Bao đóng và phần trong: định nghĩa và ví dụ](https://www.youtube.com/watch?v=OYSX3KdXZ8c) — Nguyễn Thị Yến Nhi THPT Giồng Riềng, tiếng Việt. Bao đóng và phần trong bằng tiếng Việt, đúng hai khái niệm trung tâm của bài.
 - [Basic Topology 3 &#124; Closed Sets and Closure](https://www.youtube.com/watch?v=P-SPQLJTxJk) — The Bright Side of Mathematics, tiếng Anh. Tập đóng như phần bù của tập mở, rồi tới bao đóng, trong ngôn ngữ của Bright Side.
 - [Topology Definitions: Closure, Boundary, Interior](https://www.youtube.com/watch?v=jhAI_irtA3M) — Mu Prime Math, tiếng Anh. Ba từ cạnh nhau: bao đóng, biên, phần trong. Xem để không trộn chúng.
 
@@ -600,5 +585,5 @@ Trong bài giảng này, ta đã xây dựng hệ thống các khái niệm và 
 
 ---
 
-**Previous:** [Lecture 01.01: Basis and Subbasis](/contents/vi/topology-chapter01/01_01_Basis_Subbasis/)  
-**Next:** [Lecture 01.03: Continuous Functions and Homeomorphisms](/contents/vi/topology-chapter01/01_03_Continuous_Functions_Homeomorphisms/)
+**Bài trước:** [Lecture 01.01: Basis and Subbasis](/contents/vi/topology-chapter01/01_01_Basis_Subbasis/)  
+**Bài tiếp theo:** [Lecture 01.03: Continuous Functions and Homeomorphisms](/contents/vi/topology-chapter01/01_03_Continuous_Functions_Homeomorphisms/)

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 00.00: Set Theory, Functions, and Relations"
+title: "Bài 00.00: Lý thuyết Tập hợp, Ánh xạ và Quan hệ"
 lang: vi
 lang-ref: lecture-00-00
 chapter: 0
@@ -8,6 +8,7 @@ lecture: 0
 categories: [chapter00]
 tags: [set-theory, functions, relations, cardinality]
 description: "Nền tảng lý thuyết tập hợp: các tiên đề, hàm số, quan hệ, và khái niệm về lực lượng (cardinality)"
+order: 0
 ---
 
 **Lý thuyết tập hợp, Ánh xạ và Quan hệ**
@@ -385,4 +386,4 @@ Trong bài giảng này, ta đã xây dựng bốn khái niệm nền tảng cho
 
 ---
 
-**Next:** [Lecture 00.01: Cartesian Products and Zorn's Lemma](/contents/vi/topology-chapter00/00_01_Cartesian_Products_Zorns_Lemma/)
+**Bài tiếp theo:** [Lecture 00.01: Cartesian Products and Zorn's Lemma](/contents/vi/topology-chapter00/00_01_Cartesian_Products_Zorns_Lemma/)

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lecture 07.90: Tiến bộ gần đây (2022–2026) — Persistent homology, Ripser, giotto-tda"
+title: "Bài 07.90: Tiến bộ gần đây (2022–2026) — Persistent homology, Ripser, giotto-tda"
 lang: vi
 lang-ref: lecture-07-90
 chapter: 7

@@ -8,6 +8,7 @@ lecture: 2
 categories: [chapter09]
 tags: [graph-theory, euler-path, liên-thông, topology-cơ-bản]
 description: "Khám phá bài toán cổ điển về bảy cây cầu ở Königsberg và cách nó mở đầu cho topology và graph theory hiện đại"
+order: 2
 ---
 
 **Bài toán cổ điển mở đầu cho tô-pô và lý thuyết đồ thị**
@@ -259,9 +260,9 @@ Xét đồ thị bốn đỉnh dưới đây:
 
 ---
 
-## 🧠 Fundamental Papers & References
+## 🧠 Tài liệu Kinh điển & Tham khảo
 
-### Classic Works
+### Công trình Kinh điển
 
 1. **Leonhard Euler** - *"Solutio problematis ad geometriam situs pertinentis"* (1736)  
    *Bài báo gốc của Euler về bài toán bảy cây cầu—khởi đầu của graph theory và topology*
@@ -269,7 +270,7 @@ Xét đồ thị bốn đỉnh dưới đây:
 2. **Felix Hausdorff** - *"Grundzüge der Mengenlehre"* (1914)  
    *Nền tảng của topology hiện đại*
 
-### Textbooks
+### Giáo trình Tham khảo
 
 - **James R. Munkres** - *Topology*, 2nd Ed., Ch. 1  
   *Tính liên thông trong topology*
