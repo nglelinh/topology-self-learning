@@ -12,7 +12,7 @@ tags: [optional, recent-advances, mapper, umap, quotient, manifolds]
 description: "Bài tùy chọn: quotient/surfaces gặp Mapper, phê bình UMAP, và đồ thị phủ dữ liệu. Không viết lại lý thuyết."
 ---
 
-Bài tùy chọn.** Tô-pô thương, phân loại mặt, phức CW và tác động nhóm của Chapter 05 vẫn giữ nguyên nền tảng; ở đây ta xem cách chúng được ứng dụng trong thuật toán Mapper và so sánh với phương pháp giảm chiều UMAP.
+**Bài tùy chọn.** Tô-pô thương, phân loại mặt, phức CW và tác động nhóm của Chapter 05 vẫn giữ nguyên nền tảng; ở đây ta xem cách chúng được ứng dụng trong thuật toán Mapper và so sánh với phương pháp giảm chiều UMAP.
 
 ---
 

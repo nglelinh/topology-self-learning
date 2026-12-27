@@ -11,7 +11,7 @@ description: "Locally compact spaces, one-point compactification, và Stone-Čec
 order: 2
 ---
 
-Tính Compact địa phương và Phép Compact hóa**
+**Tính Compact địa phương và Phép Compact hóa**
 
 ---
 
@@ -24,7 +24,7 @@ Bài giảng này mở ra nghệ thuật "thuần hóa vô cực" trong tô-pô 
 ![One-point compactification of R]({{ site.baseurl }}/public/images/diagrams/svg/02_02_compactification_diagrams.svg)  
 *Compact hóa một điểm của $$\mathbb{R}$$ thành $$S^1$$ - Nguồn minh họa khái niệm*
 
-Mạch bài học:** Kiến thức cần nhớ (compact địa phương, compact hóa một điểm Alexandroff & compact hóa Stone–Čech) → Giải thích: cầm tay tính tọa độ phép chiếu nổi biến $$\mathbb{R} \cup \{\infty\}$$ thành đường tròn $$S^1$$ → Định nghĩa & Ví dụ kinh điển → Bài tập & Tóm tắt.
+**Mạch bài học:** Kiến thức cần nhớ (compact địa phương, compact hóa một điểm Alexandroff & compact hóa Stone–Čech) → Giải thích: cầm tay tính tọa độ phép chiếu nổi biến $$\mathbb{R} \cup \{\infty\}$$ thành đường tròn $$S^1$$ → Định nghĩa & Ví dụ kinh điển → Bài tập & Tóm tắt.
 
 ---
 
@@ -81,7 +81,7 @@ Hãy tự tay kiểm tra công thức này ở từng bước:
 ### 1. Định nghĩa và ví dụ
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Compact địa phương):**  
+**Định nghĩa (Compact địa phương):**  
 Không gian tô-pô $$X$$ là **compact địa phương** (*locally compact*) nếu mỗi điểm $$x \in X$$ đều có ít nhất một **lân cận compact**, tức tồn tại tập compact $$K$$ và tập mở $$U$$ sao cho:
 
 $$
@@ -91,19 +91,19 @@ $$
 
 *(Trong không gian Hausdorff, điều kiện này tương đương với dạng mạnh hơn: với mọi $$x \in X$$ và mọi lân cận $$V$$ của $$x$$, tồn tại tập compact $$K$$ sao cho $$x \in \text{int}(K) \subseteq K \subseteq V$$.)*
 
-Ví dụ:**
+**Ví dụ:**
 - **$$\mathbb{R}^n$$:** Compact địa phương vì mọi điểm $$x$$ đều có hình cầu đóng $$\overline{B}(x, 1)$$ compact (theo Định lý Heine–Borel).
 - **Đa tạp $$n$$ chiều:** Mọi đa tạp đều compact địa phương vì cục bộ đồng phôi với $$\mathbb{R}^n$$.
 - **Không gian rời rạc:** Compact địa phương vì $$\{x\}$$ là lân cận compact của $$x$$.
 
-Phản ví dụ:**
+**Phản ví dụ:**
 - **$$\mathbb{Q}$$ (với tô-pô con từ $$\mathbb{R}$$):** Không compact địa phương.
 
 <div class="textbook-proof" markdown="1">
 <details markdown="1">
 <summary><strong>🔍 Xem chứng minh chi tiết</strong></summary>
 
-Chứng minh:** Mọi tập con compact $$K$$ của $$\mathbb{Q}$$ đều có phần trong rỗng trong $$\mathbb{Q}$$ (vì nếu $$K$$ chứa một khoảng $$(a, b) \cap \mathbb{Q}$$, ta chọn số vô tỉ $$r \in (a, b)$$ và một dãy trong $$(a, b) \cap \mathbb{Q}$$ hội tụ về $$r \notin \mathbb{Q}$$, trái với tính compact của $$K$$). Do đó không có điểm nào của $$\mathbb{Q}$$ có lân cận compact.
+**Chứng minh:** Mọi tập con compact $$K$$ của $$\mathbb{Q}$$ đều có phần trong rỗng trong $$\mathbb{Q}$$ (vì nếu $$K$$ chứa một khoảng $$(a, b) \cap \mathbb{Q}$$, ta chọn số vô tỉ $$r \in (a, b)$$ và một dãy trong $$(a, b) \cap \mathbb{Q}$$ hội tụ về $$r \notin \mathbb{Q}$$, trái với tính compact của $$K$$). Do đó không có điểm nào của $$\mathbb{Q}$$ có lân cận compact.
 
 </details>
 
@@ -116,21 +116,21 @@ Chứng minh:** Mọi tập con compact $$K$$ của $$\mathbb{Q}$$ đều có ph
 ### 2. Tính chất
 
 <div class="textbook-theorem" markdown="1">
-Định lý (Không gian con đóng):**  
+**Định lý (Không gian con đóng):**  
 Nếu $$X$$ compact địa phương Hausdorff và $$F \subseteq X$$ đóng, thì $$F$$ compact địa phương.
 </div>
 
 <div class="textbook-theorem" markdown="1">
-Định lý (Không gian con mở):**  
+**Định lý (Không gian con mở):**  
 Nếu $$X$$ compact địa phương Hausdorff và $$U \subseteq X$$ mở, thì $$U$$ compact địa phương.
 </div>
 
 <div class="textbook-proof" markdown="1">
-Chứng minh:** Dành làm bài tập (sử dụng cơ sở lân cận compact trong không gian Hausdorff).
+**Chứng minh:** Dành làm bài tập (sử dụng cơ sở lân cận compact trong không gian Hausdorff).
 </div>
 
 <div class="textbook-theorem" markdown="1">
-Định lý (Tích hữu hạn):**  
+**Định lý (Tích hữu hạn):**  
 Nếu $$X$$ và $$Y$$ compact địa phương, thì $$X \times Y$$ compact địa phương.
 </div>
 
@@ -157,7 +157,7 @@ $$
 $$
 
 <div class="textbook-theorem" markdown="1">
-Định lý:**  
+**Định lý:**  
 Không gian $$X^*$$ là một không gian **compact Hausdorff**, chứa $$X$$ như một không gian con mở và trù mật.
 </div>
 
@@ -182,12 +182,12 @@ Không gian $$X^*$$ là một không gian **compact Hausdorff**, chứa $$X$$ nh
 ### 3. Tính duy nhất
 
 <div class="textbook-theorem" markdown="1">
-Định lý (Tính duy nhất):**  
+**Định lý (Tính duy nhất):**  
 Nếu $$X$$ là không gian Hausdorff compact địa phương không compact, thì compact hóa một điểm của $$X$$ là duy nhất sai khác một phép đồng phôi cố định trên $$X$$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-Ghi chú chứng minh:** Nếu $$Y$$ là không gian compact Hausdorff chứa $$X$$ với $$Y \setminus X = \{p\}$$, thì ánh xạ đồng nhất trên $$X$$ và gửi $$\infty \mapsto p$$ là một phép đồng phôi $$X^* \to Y$$.
+**Ghi chú chứng minh:** Nếu $$Y$$ là không gian compact Hausdorff chứa $$X$$ với $$Y \setminus X = \{p\}$$, thì ánh xạ đồng nhất trên $$X$$ và gửi $$\infty \mapsto p$$ là một phép đồng phôi $$X^* \to Y$$.
 </div>
 
 ---
@@ -199,12 +199,12 @@ Ghi chú chứng minh:** Nếu $$Y$$ là không gian compact Hausdorff chứa $$
 Compact hóa một điểm tuy đơn giản nhưng không bảo đảm mọi hàm thực liên tục bị chặn trên $$X$$ đều mở rộng liên tục lên $$X^*$$ (ví dụ $$f(x) = \arctan(x)$$ trên $$\mathbb{R}$$ có hai giới hạn khác nhau ở $$+\infty$$ và $$-\infty$$ nên không mở rộng được lên $$\mathbb{R}^* = S^1$$). **Compact hóa Stone–Čech** $$\beta X$$ khắc phục điều này bằng cách trở thành compact hóa Hausdorff "lớn nhất" có thể.
 
 <div class="textbook-theorem" markdown="1">
-Định lý (Stone–Čech):**  
+**Định lý (Stone–Čech):**  
 Với mọi không gian Tychonoff ($$T_{3\frac{1}{2}}$$) $$X$$, tồn tại một không gian compact Hausdorff $$\beta X$$ cùng một phép nhúng $$i: X \to \beta X$$ (với $$i(X)$$ trù mật trong $$\beta X$$) thỏa mãn tính chất phổ dụng sau:
 </div>
 
 <div class="textbook-statement" markdown="1">
-Tính chất phổ dụng:** Với mọi không gian compact Hausdorff $$K$$ và mọi ánh xạ liên tục $$f: X \to K$$, tồn tại **duy nhất** một ánh xạ liên tục mở rộng $$\bar{f}: \beta X \to K$$ sao cho $$\bar{f} \circ i = f$$.
+**Tính chất phổ dụng:** Với mọi không gian compact Hausdorff $$K$$ và mọi ánh xạ liên tục $$f: X \to K$$, tồn tại **duy nhất** một ánh xạ liên tục mở rộng $$\bar{f}: \beta X \to K$$ sao cho $$\bar{f} \circ i = f$$.
 </div>
 
 ```
@@ -302,7 +302,7 @@ Cách xây dựng này mang tính phi xây dựng (dựa trên Định lý Tycho
 ✅ **Các trường hợp chuẩn:** $$(\mathbb{R}^n)^* \cong S^n$$ qua phép chiếu nổi.  
 ✅ **Compact hóa Stone–Čech $$\beta X$$:** Compact hóa phổ dụng cho không gian Tychonoff, cho phép mở rộng duy nhất mọi ánh xạ liên tục vào không gian compact Hausdorff.
 
-Tiếp theo:** Chương 03 sẽ nghiên cứu các **Tiên đề tách** (*Separation Axioms*).
+**Tiếp theo:** Chương 03 sẽ nghiên cứu các **Tiên đề tách** (*Separation Axioms*).
 
 ---
 
@@ -310,5 +310,5 @@ Tiếp theo:** Chương 03 sẽ nghiên cứu các **Tiên đề tách** (*Separ
 
 ---
 
-Bài trước:** [Lecture 02.01: Compact Spaces](/contents/vi/topology-chapter02/02_01_Compact_Spaces/)  
-Chương tiếp theo:** [Chapter 03: Separation Axioms](/contents/vi/topology-chapter03/)
+**Bài trước:** [Lecture 02.01: Compact Spaces](/contents/vi/topology-chapter02/02_01_Compact_Spaces/)  
+**Chương tiếp theo:** [Chapter 03: Separation Axioms](/contents/vi/topology-chapter03/)

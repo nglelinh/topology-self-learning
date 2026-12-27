@@ -11,7 +11,7 @@ description: "Completeness trong metric spaces, Baire Category Theorem, và appl
 order: 1
 ---
 
-Tính đầy đủ và Định lý phạm trù Baire**
+**Tính đầy đủ và Định lý phạm trù Baire**
 
 ---
 
@@ -123,7 +123,7 @@ $$
 Một dãy Cauchy có xu hướng hội tụ, nhưng giới hạn của nó có thể không thuộc không gian $$X$$ đang xét.
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Không gian metric đầy đủ):**  
+**Định nghĩa (Không gian metric đầy đủ):**  
 Không gian metric $$(X, d)$$ được gọi là **đầy đủ** (complete) nếu mọi dãy Cauchy trong $$X$$ đều hội tụ đến một điểm thuộc $$X$$.
 </div>
 
@@ -166,28 +166,28 @@ là không gian metric đầy đủ. Chứng minh sử dụng bất đẳng th�
 ### 3. Tính chất của không gian đầy đủ
 
 <div class="textbook-theorem" markdown="1">
-Định lý 1 (Không gian con đóng):**  
+**Định lý 1 (Không gian con đóng):**  
 Nếu $$X$$ đầy đủ và $$Y \subseteq X$$ là tập con đóng, thì $$Y$$ (với metric cảm sinh) cũng đầy đủ.
 </div>
 
 <div class="textbook-proof" markdown="1">
-Chứng minh:**  
+**Chứng minh:**  
 Giả sử $$(y_n)$$ là dãy Cauchy trong $$Y$$. Khi đó $$(y_n)$$ cũng là dãy Cauchy trong $$X$$, nên $$y_n \to x \in X$$ do $$X$$ đầy đủ. Vì $$Y$$ đóng trong $$X$$, ta suy ra $$x \in Y$$.
 </div>
 
 <div class="textbook-theorem" markdown="1">
-Hệ quả:** Đoạn $$[a,b]$$ đầy đủ vì nó là tập con đóng của $$\mathbb{R}$$.
+**Hệ quả:** Đoạn $$[a,b]$$ đầy đủ vì nó là tập con đóng của $$\mathbb{R}$$.
 </div>
 
 ---
 
 <div class="textbook-theorem" markdown="1">
-Định lý 2 (Chiều ngược lại):**  
+**Định lý 2 (Chiều ngược lại):**  
 Nếu $$Y$$ là không gian con đầy đủ của một không gian metric $$X$$ bất kỳ, thì $$Y$$ đóng trong $$X$$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-Chứng minh:**  
+**Chứng minh:**  
 Lấy $$x \in \operatorname{cl}(Y)$$. Tồn tại dãy $$(y_n)$$ trong $$Y$$ sao cho $$y_n \to x$$ trong $$X$$. Vì $$(y_n)$$ hội tụ nên nó là dãy Cauchy trong $$Y$$. Do $$Y$$ đầy đủ, tồn tại $$y \in Y$$ sao cho $$y_n \to y$$. Bởi tính duy nhất của giới hạn, $$x = y \in Y$$, suy ra $$\operatorname{cl}(Y) = Y$$.
 </div>
 
@@ -196,7 +196,7 @@ Như vậy, trong một không gian metric đầy đủ $$X$$, một tập con $
 ---
 
 <div class="textbook-theorem" markdown="1">
-Định lý 3 (Định lý Cantor về dãy tập đóng lồng nhau):**  
+**Định lý 3 (Định lý Cantor về dãy tập đóng lồng nhau):**  
 Cho $$X$$ là không gian metric đầy đủ và $$F_1 \supseteq F_2 \supseteq F_3 \supseteq \cdots$$ là một dãy giảm các tập con đóng, khác rỗng với $$\operatorname{diam}(F_n) \to 0$$. Khi đó giao $$\bigcap_{n=1}^\infty F_n$$ gồm đúng một điểm.
 </div>
 
@@ -204,7 +204,7 @@ Cho $$X$$ là không gian metric đầy đủ và $$F_1 \supseteq F_2 \supseteq 
 <details markdown="1">
 <summary><strong>🔍 Xem chứng minh chi tiết</strong></summary>
 
-Chứng minh:**  
+**Chứng minh:**  
 Chọn $$x_n \in F_n$$ với mỗi $$n$$. Với $$m \ge n$$, cả $$x_m$$ và $$x_n$$ đều thuộc $$F_n$$, nên $$d(x_m, x_n) \le \operatorname{diam}(F_n) \to 0$$. Do đó $$(x_n)$$ là dãy Cauchy, và vì $$X$$ đầy đủ nên $$x_n \to x \in X$$. Với mọi $$n$$, phần đuôi $$\{x_n, x_{n+1}, \ldots\}$$ nằm trong tập đóng $$F_n$$, suy ra $$x \in F_n$$, tức $$x \in \bigcap_{n=1}^\infty F_n$$. Nếu có điểm $$y \in \bigcap_{n=1}^\infty F_n$$, thì $$d(x, y) \le \operatorname{diam}(F_n) \to 0$$, nên $$x = y$$.
 
 </details>
@@ -220,21 +220,21 @@ Chọn $$x_n \in F_n$$ với mỗi $$n$$. Với $$m \ge n$$, cả $$x_m$$ và $$
 Mọi không gian metric chưa đầy đủ đều có thể được mở rộng một cách duy nhất thành một không gian đầy đủ chứa nó như một tập con trù mật — gọi là **phép đầy đủ hóa** (completion). Ví dụ quen thuộc nhất là $$\mathbb{R}$$ là đầy đủ hóa của $$\mathbb{Q}$$.
 
 <div class="textbook-theorem" markdown="1">
-Định lý (Định lý đầy đủ hóa):**  
+**Định lý (Định lý đầy đủ hóa):**  
 Mọi không gian metric $$(X, d)$$ đều có một **đầy đủ hóa** $$(\overline{X}, \overline{d})$$, duy nhất sai khác một phép đẳng cự cố định trên $$X$$, thỏa mãn:
 - $$(\overline{X}, \overline{d})$$ là không gian metric đầy đủ,
 - $$X$$ nhúng đẳng cự vào $$\overline{X}$$,
 - Ảnh của $$X$$ trù mật trong $$\overline{X}$$.
 </div>
 
-Ý tưởng xây dựng:**  
+**Ý tưởng xây dựng:**  
 Xét tập các lớp tương đương của các dãy Cauchy trong $$X$$, trong đó hai dãy Cauchy $$(x_n)$$ và $$(y_n)$$ tương đương nếu $$d(x_n, y_n) \to 0$$. Khoảng cách giữa hai lớp được định nghĩa bởi $$\lim_{n \to \infty} d(x_n, y_n)$$.
 
 <div class="textbook-proof" markdown="1">
-Chứng minh:** Các bước kiểm tra mang tính kỹ thuật nhưng trực tiếp; xem chi tiết trong Munkres, §43.
+**Chứng minh:** Các bước kiểm tra mang tính kỹ thuật nhưng trực tiếp; xem chi tiết trong Munkres, §43.
 </div>
 
-Ví dụ:**
+**Ví dụ:**
 - Đầy đủ hóa của $$\mathbb{Q}$$ là $$\mathbb{R}$$.
 - Đầy đủ hóa của $$(0,1)$$ là $$[0,1]$$.
 - Đầy đủ hóa của $$C([0,1])$$ với metric $$L^1$$ là không gian $$L^1([0,1])$$.
@@ -248,7 +248,7 @@ Ví dụ:**
 Khái niệm không đâu trù mật cung cấp một cách đo "độ nhỏ" của tập hợp theo nghĩa tô-pô: một tập là không đâu trù mật nếu bao đóng của nó không chứa bất kỳ tập mở khác rỗng nào.
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Không đâu trù mật):**  
+**Định nghĩa (Không đâu trù mật):**  
 Tập con $$A \subseteq X$$ được gọi là **không đâu trù mật** (nowhere dense) nếu $$\operatorname{int}(\operatorname{cl}(A)) = \emptyset$$.
 </div>
 
@@ -256,7 +256,7 @@ Tập con $$A \subseteq X$$ được gọi là **không đâu trù mật** (nowh
 
 ---
 
-Ví dụ:**
+**Ví dụ:**
 - **Ví dụ 1:** $$\{0\}$$ không đâu trù mật trong $$\mathbb{R}$$, vì $$\operatorname{cl}(\{0\}) = \{0\}$$ và $$\operatorname{int}(\{0\}) = \emptyset$$.
 - **Ví dụ 2:** $$\mathbb{N}$$ không đâu trù mật trong $$\mathbb{R}$$, vì $$\operatorname{cl}(\mathbb{N}) = \mathbb{N}$$ và $$\operatorname{int}(\mathbb{N}) = \emptyset$$.
 - **Ví dụ 3:** Tập Cantor $$C$$ không đâu trù mật trong $$[0,1]$$: $$C$$ compact, hoàn toàn bất liên thông, hoàn hảo, có độ đo $0$, với $$\operatorname{cl}(C) = C$$ và $$\operatorname{int}(C) = \emptyset$$.
@@ -266,12 +266,12 @@ Ví dụ:**
 ---
 
 <div class="textbook-theorem" markdown="1">
-Mệnh đề:**  
+**Mệnh đề:**  
 $$A$$ không đâu trù mật trong $$X$$ khi và chỉ khi $$X \setminus \operatorname{cl}(A)$$ trù mật trong $$X$$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-Chứng minh:**  
+**Chứng minh:**  
 $$A$$ không đâu trù mật $$\iff \operatorname{int}(\operatorname{cl}(A)) = \emptyset \iff \operatorname{cl}(A)$$ không chứa quả cầu mở nào $$\iff$$ mọi quả cầu mở đều cắt $$X \setminus \operatorname{cl}(A) \iff X \setminus \operatorname{cl}(A)$$ trù mật trong $$X$$.
 </div>
 
@@ -282,23 +282,23 @@ $$A$$ không đâu trù mật $$\iff \operatorname{int}(\operatorname{cl}(A)) = 
 Khái niệm phạm trù Baire phân loại các tập con của không gian tô-pô thành các tập "nhỏ" (tập gầy / phạm trù thứ nhất) và "lớn" (tập phạm trù thứ hai / tập phần dư). Lưu ý rằng thuật ngữ *category* ở đây là cách gọi lịch sử từ công trình của Baire, không liên quan đến lý thuyết phạm trù (category theory) trong đại số.
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Tập gầy / Phạm trù thứ nhất):**  
+**Định nghĩa (Tập gầy / Phạm trù thứ nhất):**  
 Tập con $$A \subseteq X$$ được gọi là **tập gầy** (meager hay first category) nếu $$A = \bigcup_{n=1}^\infty A_n$$, trong đó mỗi $$A_n$$ là tập không đâu trù mật.
 </div>
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Tập không gầy / Phạm trù thứ hai):**  
+**Định nghĩa (Tập không gầy / Phạm trù thứ hai):**  
 Tập con $$A \subseteq X$$ được gọi là **không gầy** (nonmeager hay second category) nếu $$A$$ không phải là tập gầy.
 </div>
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Tập phần dư – Residual/Comeager):**  
+**Định nghĩa (Tập phần dư – Residual/Comeager):**  
 Tập con $$A \subseteq X$$ được gọi là **tập phần dư** (residual hay comeager) nếu phần bù $$X \setminus A$$ là tập gầy.
 </div>
 
 ---
 
-Ví dụ:**
+**Ví dụ:**
 - **Ví dụ 1:** Mọi tập đếm được trong $$\mathbb{R}$$ đều là tập gầy. Đặc biệt, $$\mathbb{Q} = \bigcup_{n} \{r_n\}$$ là hợp đếm được của các tập đơn điểm không đâu trù mật, nên $$\mathbb{Q}$$ là tập gầy.
 - **Ví dụ 2:** Tập Cantor $$C$$ không đâu trù mật trong $$[0,1]$$, nên cũng là tập gầy.
 - **Ví dụ 3:** $$\mathbb{R} \setminus \mathbb{Q}$$ là tập phần dư trong $$\mathbb{R}$$ vì phần bù của nó là $$\mathbb{Q}$$ (tập gầy).
@@ -310,7 +310,7 @@ Ví dụ của $$\mathbb{Q}$$ cho thấy tính trù mật, tính phần dư và 
 ### 3. Định lý phạm trù Baire
 
 <div class="textbook-theorem" markdown="1">
-Định lý (Định lý phạm trù Baire – Dạng 1):**  
+**Định lý (Định lý phạm trù Baire – Dạng 1):**  
 Cho $$(X, d)$$ là một không gian metric đầy đủ. Nếu $$U_1, U_2, U_3, \ldots$$ là một dãy các tập mở và trù mật trong $$X$$, thì
 
 $$
@@ -323,19 +323,19 @@ Nói cách khác, giao đếm được của các tập mở trù mật trong m�
 ---
 
 <div class="textbook-theorem" markdown="1">
-Định lý (Định lý phạm trù Baire – Dạng 2):**  
+**Định lý (Định lý phạm trù Baire – Dạng 2):**  
 Một không gian metric đầy đủ khác rỗng $$X$$ không thể biểu diễn thành hợp đếm được của các tập không đâu trù mật.
 </div>
 
 Tương đương: mọi không gian metric đầy đủ khác rỗng đều thuộc phạm trù thứ hai (không gầy).
 
-Chứng minh Dạng 1 $$\Rightarrow$$ Dạng 2:**  
+**Chứng minh Dạng 1 $$\Rightarrow$$ Dạng 2:**  
 Giả sử phản chứng $$X = \bigcup_{n=1}^\infty A_n$$ với mỗi $$A_n$$ không đâu trù mật. Khi đó $$U_n = X \setminus \operatorname{cl}(A_n)$$ là tập mở và trù mật trong $$X$$ theo mệnh đề trên. Theo Dạng 1, $$\bigcap_{n=1}^\infty U_n$$ trù mật trong $$X$$, nên khác rỗng (do $$X \neq \emptyset$$). Tuy nhiên:
 $$\bigcap_{n=1}^\infty U_n = X \setminus \bigcup_{n=1}^\infty \operatorname{cl}(A_n) \subseteq X \setminus \bigcup_{n=1}^\infty A_n = \emptyset$$, mâu thuẫn.
 
 ---
 
-Chứng minh Định lý phạm trù Baire (Dạng 1):**
+**Chứng minh Định lý phạm trù Baire (Dạng 1):**
 
 Cho $$X$$ đầy đủ và $$U_1, U_2, \ldots$$ là các tập mở trù mật. Ta cần chứng minh $$\left(\bigcap_{n=1}^\infty U_n\right) \cap V \neq \emptyset$$ với mọi tập mở khác rỗng $$V \subseteq X$$.
 
@@ -353,10 +353,10 @@ Lưu ý rằng chứng minh trên mang tính kiến thiết ở chỗ chỉ ra t
 
 ### 4. Một số ứng dụng của Định lý phạm trù Baire
 
-Ứng dụng 1: Sự tồn tại hàm liên tục không đâu khả vi**
+**Ứng dụng 1: Sự tồn tại hàm liên tục không đâu khả vi**
 
 <div class="textbook-theorem" markdown="1">
-Định lý (Banach):**  
+**Định lý (Banach):**  
 Tập hợp các hàm liên tục trên $$[0,1]$$ không khả vi tại bất kỳ điểm nào là một tập phần dư trong $$C([0,1])$$.
 </div>
 
@@ -364,16 +364,16 @@ Chứng minh kết hợp Định lý phạm trù Baire với tính đầy đủ 
 
 ---
 
-Ứng dụng 2: Tính "điển hình" của số vô tỉ**
+**Ứng dụng 2: Tính "điển hình" của số vô tỉ**
 
 Tập $$\mathbb{R} \setminus \mathbb{Q}$$ là tập phần dư trong $$\mathbb{R}$$, nên theo nghĩa Baire, hầu hết các số thực là số vô tỉ (tương đồng với kết quả theo nghĩa độ đo Lebesgue khi $$\mathbb{Q}$$ có độ đo $0$).
 
 ---
 
-Ứng dụng 3: Định lý ánh xạ mở (Open Mapping Theorem)**
+**Ứng dụng 3: Định lý ánh xạ mở (Open Mapping Theorem)**
 
 <div class="textbook-theorem" markdown="1">
-Định lý (Định lý ánh xạ mở – Giải tích hàm):**  
+**Định lý (Định lý ánh xạ mở – Giải tích hàm):**  
 Nếu $$T: X \to Y$$ là một toán tử tuyến tính liên tục toàn ánh giữa hai không gian Banach, thì $$T$$ là ánh xạ mở.
 </div>
 
@@ -381,15 +381,15 @@ Nếu $$T: X \to Y$$ là một toán tử tuyến tính liên tục toàn ánh g
 
 ---
 
-Ứng dụng 4: Nguyên lý bị chặn đều (Banach–Steinhaus)**
+**Ứng dụng 4: Nguyên lý bị chặn đều (Banach–Steinhaus)**
 
 <div class="textbook-theorem" markdown="1">
-Định lý (Banach–Steinhaus):**  
+**Định lý (Banach–Steinhaus):**  
 Một họ các toán tử tuyến tính liên tục $$\{T_\alpha\}$$ từ không gian Banach $$X$$ vào không gian định chuẩn $$Y$$ bị chặn từng điểm thì bị chặn đều theo chuẩn toán tử.
 </div>
 
 <div class="textbook-proof" markdown="1">
-Chứng minh:** Áp dụng Định lý phạm trù Baire cho dãy tập đóng $$F_n = \{x \in X : \sup_\alpha \|T_\alpha x\| \le n\}$$.
+**Chứng minh:** Áp dụng Định lý phạm trù Baire cho dãy tập đóng $$F_n = \{x \in X : \sup_\alpha \|T_\alpha x\| \le n\}$$.
 </div>
 
 ---
@@ -425,19 +425,19 @@ Chứng minh:** Áp dụng Định lý phạm trù Baire cho dãy tập đóng $
 ## 🔗 Ứng dụng và liên kết
 
 ### Giải tích hàm
-Không gian Banach:** Không gian vector định chuẩn đầy đủ. Định lý Baire dẫn đến ba kết quả chính: Định lý ánh xạ mở, Định lý đồ thị đóng và Nguyên lý bị chặn đều.
+**Không gian Banach:** Không gian vector định chuẩn đầy đủ. Định lý Baire dẫn đến ba kết quả chính: Định lý ánh xạ mở, Định lý đồ thị đóng và Nguyên lý bị chặn đều.
 
 ### Giải tích thực
-Chứng minh tồn tại:** Định lý Baire cho phép chứng minh sự tồn tại của các đối tượng có tính chất điển hình (như hàm liên tục không đâu khả vi) mà không cần xây dựng tường minh từng công thức.
+**Chứng minh tồn tại:** Định lý Baire cho phép chứng minh sự tồn tại của các đối tượng có tính chất điển hình (như hàm liên tục không đâu khả vi) mà không cần xây dựng tường minh từng công thức.
 
 ### Lý thuyết tập mô tả (Descriptive Set Theory)
-Không gian Ba Lan (Polish Spaces):** Các không gian metric đầy đủ và khả ly, nơi Định lý phạm trù Baire là công cụ cơ bản.
+**Không gian Ba Lan (Polish Spaces):** Các không gian metric đầy đủ và khả ly, nơi Định lý phạm trù Baire là công cụ cơ bản.
 
 ### Phương trình vi phân
-Định lý điểm bất động:** Định lý điểm bất động Banach dựa trên tính đầy đủ để giải các phương trình vi phân thường (ODE) và đạo hàm riêng (PDE).
+**Định lý điểm bất động:** Định lý điểm bất động Banach dựa trên tính đầy đủ để giải các phương trình vi phân thường (ODE) và đạo hàm riêng (PDE).
 
 ### Lý thuyết xác suất
-Đầy đủ hóa không gian đo:** Bổ sung các tập con của tập có độ đo $0$ giúp đảm bảo tính đo được ổn định.
+**Đầy đủ hóa không gian đo:** Bổ sung các tập con của tập có độ đo $0$ giúp đảm bảo tính đo được ổn định.
 
 ---
 
@@ -548,7 +548,7 @@ Trong bài học này, chúng ta đã tìm hiểu về tính đầy đủ và Đ
 
 Một tập không đâu trù mật có bao đóng không chứa tập mở khác rỗng nào; tập gầy là hợp đếm được của các tập không đâu trù mật; tập phần dư là phần bù của một tập gầy. Định lý phạm trù Baire khẳng định giao đếm được của các tập mở trù mật trong không gian metric đầy đủ vẫn trù mật, hay tương đương, một không gian metric đầy đủ khác rỗng không thể là tập gầy. Đây là công cụ cơ bản trong giải tích hàm (Định lý ánh xạ mở, Nguyên lý bị chặn đều) và trong các chứng minh tồn tại các đối tượng điển hình.
 
-Tiếp theo:** Lecture 04.02 về **Các metric tương đương và Tính liên tục đều**.
+**Tiếp theo:** Lecture 04.02 về **Các metric tương đương và Tính liên tục đều**.
 
 ---
 
@@ -556,5 +556,5 @@ Tiếp theo:** Lecture 04.02 về **Các metric tương đương và Tính liên
 
 ---
 
-Bài trước:** [Lecture 04.00: Metric Spaces Fundamentals](/contents/vi/topology-chapter04/04_00_Metric_Spaces_Fundamentals/)  
-Bài tiếp theo:** [Lecture 04.02: Equivalent Metrics and Uniform Continuity](/contents/vi/topology-chapter04/04_02_Equivalent_Metrics_Uniform_Continuity/)
+**Bài trước:** [Lecture 04.00: Metric Spaces Fundamentals](/contents/vi/topology-chapter04/04_00_Metric_Spaces_Fundamentals/)  
+**Bài tiếp theo:** [Lecture 04.02: Equivalent Metrics and Uniform Continuity](/contents/vi/topology-chapter04/04_02_Equivalent_Metrics_Uniform_Continuity/)

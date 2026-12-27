@@ -12,7 +12,7 @@ tags: [optional, recent-advances, persistent-homology, ripser, giotto-tda]
 description: "Bài tùy chọn: homology gặp persistent homology, Ripser, giotto-tda, và vectorization. Không viết lại lý thuyết."
 ---
 
-Bài tùy chọn.** Các nội dung về đồng điều đơn hình/kỳ dị, dãy Mayer–Vietoris và đối đồng điều không thay đổi; bài này bổ sung khái niệm *lọc* (filtration) cùng các phần mềm tính $$H_n$$ trực tiếp trên dữ liệu.
+**Bài tùy chọn.** Các nội dung về đồng điều đơn hình/kỳ dị, dãy Mayer–Vietoris và đối đồng điều không thay đổi; bài này bổ sung khái niệm *lọc* (filtration) cùng các phần mềm tính $$H_n$$ trực tiếp trên dữ liệu.
 
 ---
 
@@ -83,7 +83,7 @@ Khoảng cách giữa các cặp điểm chỉ có hai giá trị: **4 cạnh d�
 3. **Khi $$\varepsilon \ge \sqrt{2}$$:** Hai đường chéo $$AC, BD$$ xuất hiện, kéo theo cả 4 tam giác (và tứ diện $$ABCD$$) lập tức lấp kín hoàn toàn lỗ giữa hình vuông!
    - **Lớp $$H_1$$ chết tại $$\varepsilon_{\text{death}} = \sqrt{2}$$** ($$\beta_1$$ trở về $$0$$).
 
-Kết quả Barcode chính xác:**
+**Kết quả Barcode chính xác:**
 - $$H_0$$: $$[0, 1),\; [0, 1),\; [0, 1),\; [0, \infty)$$.
 - $$H_1$$: duy nhất một thanh $$[1, \sqrt{2})$$ với độ bền (persistence) bằng $$\sqrt{2} - 1 \approx 0.414$$!
 

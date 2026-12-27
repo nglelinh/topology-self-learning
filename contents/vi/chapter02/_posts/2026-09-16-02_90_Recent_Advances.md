@@ -12,7 +12,7 @@ tags: [optional, recent-advances, connectedness, compactness, mode-connectivity]
 description: "Bài tùy chọn: connectedness/compactness gặp clustering, persistence 0-chiều, và mode connectivity. Không viết lại lý thuyết."
 ---
 
-Bài tùy chọn.** Các định nghĩa về tính liên thông, liên thông đường và tính compact của Chương 02 vẫn giữ nguyên. Bài này giới thiệu cách những khái niệm đó được vận dụng trong phân tích dữ liệu và nghiên cứu không gian tham số của mạng nơ-ron.
+**Bài tùy chọn.** Các định nghĩa về tính liên thông, liên thông đường và tính compact của Chương 02 vẫn giữ nguyên. Bài này giới thiệu cách những khái niệm đó được vận dụng trong phân tích dữ liệu và nghiên cứu không gian tham số của mạng nơ-ron.
 
 ---
 
@@ -27,7 +27,7 @@ Hai tính chất trọng tâm của Chương 02 — **tính liên thông** (khô
 ![Cà phê và torus]({{ site.baseurl }}/public/images/diagrams/svg/02_90_mode_connectivity_landscape.svg)
 *Liên thông đường trong không gian hình dạng: một đường biến dạng liên tục qua các phép đồng phôi.*
 
-Mạch bài học:** Kiến thức cần nhớ (liên thông đường trong cảnh quan mất mát, liên thông tuyến tính sau hoán vị & vai trò tính compact trong ổn định TDA) → Giải thích: cầm tay tính rào chắn mất mát trên đoạn thẳng vs. đường cong nối hai cực tiểu của một hàm mất mát 2 biến → Trực giác & 4 tiến bộ 2022–2026 → Bài tập.
+**Mạch bài học:** Kiến thức cần nhớ (liên thông đường trong cảnh quan mất mát, liên thông tuyến tính sau hoán vị & vai trò tính compact trong ổn định TDA) → Giải thích: cầm tay tính rào chắn mất mát trên đoạn thẳng vs. đường cong nối hai cực tiểu của một hàm mất mát 2 biến → Trực giác & 4 tiến bộ 2022–2026 → Bài tập.
 
 ---
 

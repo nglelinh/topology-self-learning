@@ -11,7 +11,7 @@ description: "Basis và subbasis cho topology, cách sinh topology từ họ t�
 order: 1
 ---
 
-Cơ sở và Tiền cơ sở của một Tô-pô**
+**Cơ sở và Tiền cơ sở của một Tô-pô**
 
 ---
 
@@ -21,7 +21,7 @@ Không một kiến trúc sư nào đi liệt kê từng ngôi nhà có thể x�
 
 Bài giảng này trang bị hai công cụ sinh tô-pô hiệu quả nhất: **cơ sở (basis)** — cho phép xây dựng và so sánh hai tô-pô mà không cần liệt kê toàn bộ tập mở — và **tiền cơ sở (subbasis)**, tầng nguyên liệu còn gọn hơn nữa, đóng vai trò nền tảng để định nghĩa tô-pô tích và tô-pô thứ tự trong các bài sau.
 
-Mạch bài học:** Kiến thức cần nhớ (cơ sở như "gạch Lego", tiền cơ sở 2 bước & tiêu chuẩn so sánh tô-pô qua cơ sở) → Giải thích: cầm tay sinh trọn vẹn một tô-pô từ tiền cơ sở trên $$\{1, 2, 3\}$$ và so sánh tô-pô Sorgenfrey với tô-pô Euclid → Trực giác & Định nghĩa hình thức → Bài tập & Tóm tắt.
+**Mạch bài học:** Kiến thức cần nhớ (cơ sở như "gạch Lego", tiền cơ sở 2 bước & tiêu chuẩn so sánh tô-pô qua cơ sở) → Giải thích: cầm tay sinh trọn vẹn một tô-pô từ tiền cơ sở trên $$\{1, 2, 3\}$$ và so sánh tô-pô Sorgenfrey với tô-pô Euclid → Trực giác & Định nghĩa hình thức → Bài tập & Tóm tắt.
 
 ---
 
@@ -53,7 +53,7 @@ Muốn chứng minh $$\tau'$$ mịn hơn $$\tau$$ ($$\tau \subseteq \tau'$$), ta
 
 #### Giải thích: Cầm tay sinh tô-pô từ tiền cơ sở và so sánh Euclid vs. Sorgenfrey
 
-Ví dụ 1 — Sinh tô-pô 2 bước trên $$X = \{1, 2, 3\}$$:**
+**Ví dụ 1 — Sinh tô-pô 2 bước trên $$X = \{1, 2, 3\}$$:**
 Cho tiền cơ sở $$\mathcal{S} = \bigl\{\{1, 2\},\; \{2, 3\}\bigr\}$$ (hiển nhiên phủ kín $$X$$).
 - **Bước 1 (lấy mọi giao hữu hạn của $$\mathcal{S}$$):**
   - Giao 0 tập (quy ước): $$X = \{1, 2, 3\}$$.
@@ -64,7 +64,7 @@ Cho tiền cơ sở $$\mathcal{S} = \bigl\{\{1, 2\},\; \{2, 3\}\bigr\}$$ (hiển
   - Hợp rỗng: $$\emptyset$$; các hợp khác cho lại đúng $$\{2\},\; \{1, 2\},\; \{2, 3\},\; X$$.
   → Tô-pô sinh bởi $$\mathcal{S}$$ có đúng **5 tập mở**: $$\tau = \bigl\{\emptyset,\; \{2\},\; \{1, 2\},\; \{2, 3\},\; X\bigr\}$$!
 
-Ví dụ 2 — So sánh tô-pô Euclid $$\mathcal{B}_E = \{(a, b)\}$$ và tô-pô Sorgenfrey $$\mathcal{B}_l = \{[a, b)\}$$ trên $$\mathbb{R}$$:**
+**Ví dụ 2 — So sánh tô-pô Euclid $$\mathcal{B}_E = \{(a, b)\}$$ và tô-pô Sorgenfrey $$\mathcal{B}_l = \{[a, b)\}$$ trên $$\mathbb{R}$$:**
 - Chiều $$\tau_E \subseteq \tau_l$$: Lấy bất kỳ khoảng mở $$(a, b)$$ và điểm $$x \in (a, b)$$. Ta luôn nhét được khoảng nửa mở $$[x, b) \in \mathcal{B}_l$$ thỏa $$x \in [x, b) \subseteq (a, b)$$ → **$$\tau_l$$ mịn hơn $$\tau_E$$**.
 - Chiều ngược lại $$\tau_l \subseteq \tau_E$$? Thử tại điểm $$x = 0 \in [0, 1) \in \mathcal{B}_l$$: mọi khoảng mở Euclid $$(a, b)$$ chứa $$0$$ đều phải có $$a < 0$$, nên nó chứa cả các số âm $$a/2 \notin [0, 1)$$! Do đó không có viên gạch Euclid nào lọt vào trong $$[0, 1)$$ chứa $$0$$ → **$$\tau_l$$ mịn hơn thực sự $$\tau_E$$** ($$\tau_E \subsetneq \tau_l$$)!
 
@@ -89,7 +89,7 @@ Có thể hình dung cơ sở của một tô-pô giống như các mảnh ghép
 ### 1. Cơ sở của một tô-pô (Basis for a Topology)
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Cơ sở — Basis):**  
+**Định nghĩa (Cơ sở — Basis):**  
 Cho $$(X, \tau)$$ là một không gian tô-pô. Một họ $$\mathcal{B} \subseteq \tau$$ được gọi là **cơ sở** (*basis*) cho $$\tau$$ nếu mọi tập mở đều viết được dưới dạng hợp các phần tử của $$\mathcal{B}$$:
 
 $$
@@ -99,15 +99,15 @@ $$
 
 *(Quy ước hợp của họ rỗng là $$\emptyset$$.)*
 
-Phát biểu tương đương:** Họ $$\mathcal{B} \subseteq \tau$$ là cơ sở cho $$\tau$$ khi và chỉ khi với mọi $$U \in \tau$$ và mọi $$x \in U$$, tồn tại $$B \in \mathcal{B}$$ sao cho $$x \in B \subseteq U$$.
+**Phát biểu tương đương:** Họ $$\mathcal{B} \subseteq \tau$$ là cơ sở cho $$\tau$$ khi và chỉ khi với mọi $$U \in \tau$$ và mọi $$x \in U$$, tồn tại $$B \in \mathcal{B}$$ sao cho $$x \in B \subseteq U$$.
 
-Ví dụ 1: Cơ sở chuẩn trên $$\mathbb{R}$$**
+**Ví dụ 1: Cơ sở chuẩn trên $$\mathbb{R}$$**
 $$
 \mathcal{B} = \{(a, b) : a, b \in \mathbb{R}, a < b\}
 $$
 Mọi tập mở trong tô-pô Euclid trên $$\mathbb{R}$$ đều là hợp của các khoảng mở dạng này.
 
-Ví dụ 2: Cơ sở với đầu mút hữu tỉ trên $$\mathbb{R}$$**
+**Ví dụ 2: Cơ sở với đầu mút hữu tỉ trên $$\mathbb{R}$$**
 $$
 \mathcal{B}' = \{(a, b) : a, b \in \mathbb{Q}, a < b\}
 $$
@@ -120,16 +120,16 @@ Họ $$\mathcal{B}'$$ cũng là một cơ sở cho tô-pô Euclid trên $$\mathb
 Khi nào một họ tập con $$\mathcal{B}$$ của $$X$$ có thể làm cơ sở cho một tô-pô nào đó trên $$X$$?
 
 <div class="textbook-theorem" markdown="1">
-Định lý (Tiêu chuẩn cơ sở):**  
+**Định lý (Tiêu chuẩn cơ sở):**  
 Một họ $$\mathcal{B}$$ các tập con của $$X$$ là cơ sở cho một tô-pô trên $$X$$ khi và chỉ khi nó thỏa mãn hai điều kiện:
 </div>
 
-(B1) Phủ toàn bộ $$X$$:**
+**(B1) Phủ toàn bộ $$X$$:**
 $$
 X = \bigcup_{B \in \mathcal{B}} B
 $$
 
-(B2) Tính chất giao:**
+**(B2) Tính chất giao:**
 $$
 \forall B_1, B_2 \in \mathcal{B}, \forall x \in B_1 \cap B_2: \exists B_3 \in \mathcal{B}: x \in B_3 \subseteq B_1 \cap B_2
 $$
@@ -139,15 +139,15 @@ Về trực giác, (B2) bảo đảm rằng quanh mỗi điểm nằm trong ph�
 ![Basis intersection property]({{ site.baseurl }}/public/images/diagrams/basis_for_a_topology_illustration.png)  
 *Tính chất giao của cơ sở - Nguồn minh họa khái niệm*
 
-Chiều thuận ($$\Rightarrow$$):** Nếu $$\mathcal{B}$$ là cơ sở cho $$\tau$$, thì vì $$X \in \tau$$ nên $$X$$ là hợp các phần tử của $$\mathcal{B}$$ (suy ra B1); hơn nữa với mọi $$B_1, B_2 \in \mathcal{B}$$, ta có $$B_1 \cap B_2 \in \tau$$, nên $$B_1 \cap B_2$$ là hợp của các phần tử thuộc $$\mathcal{B}$$ (suy ra B2).
+**Chiều thuận ($$\Rightarrow$$):** Nếu $$\mathcal{B}$$ là cơ sở cho $$\tau$$, thì vì $$X \in \tau$$ nên $$X$$ là hợp các phần tử của $$\mathcal{B}$$ (suy ra B1); hơn nữa với mọi $$B_1, B_2 \in \mathcal{B}$$, ta có $$B_1 \cap B_2 \in \tau$$, nên $$B_1 \cap B_2$$ là hợp của các phần tử thuộc $$\mathcal{B}$$ (suy ra B2).
 
-Chiều đảo ($$\Leftarrow$$):** Giả sử $$\mathcal{B}$$ thỏa (B1) và (B2). Ta định nghĩa:
+**Chiều đảo ($$\Leftarrow$$):** Giả sử $$\mathcal{B}$$ thỏa (B1) và (B2). Ta định nghĩa:
 $$
 \tau = \left\{U \subseteq X : U = \bigcup_{\alpha} B_\alpha, B_\alpha \in \mathcal{B}\right\}
 $$
 (bao gồm $$\emptyset$$ như hợp rỗng). Việc kiểm tra $$\tau$$ thỏa mãn ba tiên đề tô-pô là bài tập cơ bản.
 
-Ví dụ áp dụng:** Xét họ $$\mathcal{B} = \{[a, b) : a < b\}$$ trên $$\mathbb{R}$$.
+**Ví dụ áp dụng:** Xét họ $$\mathcal{B} = \{[a, b) : a < b\}$$ trên $$\mathbb{R}$$.
 - (B1): $$\mathbb{R} = \bigcup_{n \in \mathbb{Z}} [n, n+1)$$, thỏa mãn.
 - (B2): $$[a, b) \cap [c, d) = [\max(a, c), \min(b, d))$$; nếu giao khác rỗng thì chính nó thuộc $$\mathcal{B}$$.
 
@@ -158,7 +158,7 @@ Do đó $$\mathcal{B}$$ sinh ra một tô-pô trên $$\mathbb{R}$$, gọi là **
 ### 3. So sánh hai cơ sở (Comparing Bases)
 
 <div class="textbook-theorem" markdown="1">
-Định lý:**  
+**Định lý:**  
 Hai cơ sở $$\mathcal{B}$$ và $$\mathcal{B}'$$ sinh ra cùng một tô-pô trên $$X$$ khi và chỉ khi:
 - $$\forall B \in \mathcal{B}, \forall x \in B: \exists B' \in \mathcal{B}': x \in B' \subseteq B$$; và
 - $$\forall B' \in \mathcal{B}', \forall x \in B': \exists B \in \mathcal{B}: x \in B \subseteq B'$$.
@@ -171,7 +171,7 @@ Hai cơ sở $$\mathcal{B}$$ và $$\mathcal{B}'$$ sinh ra cùng một tô-pô tr
 ### 4. Cơ sở chuẩn cho $$\mathbb{R}^n$$
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Cơ sở chuẩn cho $$\mathbb{R}^n$$):**
+**Định nghĩa (Cơ sở chuẩn cho $$\mathbb{R}^n$$):**
 
 $$
 \mathcal{B} = \{(a_1, b_1) \times (a_2, b_2) \times \cdots \times (a_n, b_n) : a_i < b_i\}
@@ -194,11 +194,11 @@ $$
 $$
 
 <div class="textbook-theorem" markdown="1">
-Định lý:** $$\mathcal{B}$$ (các hình hộp mở) và $$\mathcal{B}_{\text{balls}}$$ (các hình cầu mở) sinh ra cùng một tô-pô trên $$\mathbb{R}^n$$ (tô-pô Euclid).
+**Định lý:** $$\mathcal{B}$$ (các hình hộp mở) và $$\mathcal{B}_{\text{balls}}$$ (các hình cầu mở) sinh ra cùng một tô-pô trên $$\mathbb{R}^n$$ (tô-pô Euclid).
 </div>
 
 <div class="textbook-proof" markdown="1">
-Phác thảo chứng minh:**
+**Phác thảo chứng minh:**
 - Quanh mỗi điểm thuộc một hình hộp mở đều có một hình cầu mở chứa trong hình hộp đó.
 - Quanh mỗi điểm thuộc một hình cầu mở đều có một hình hộp mở chứa trong hình cầu đó.
 - Áp dụng định lý so sánh hai cơ sở, suy ra hai tô-pô trùng nhau.
@@ -211,7 +211,7 @@ Phác thảo chứng minh:**
 Đôi khi ta muốn sinh một tô-pô từ một họ tập hợp còn nhỏ hơn cả cơ sở.
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Tiền cơ sở — Subbasis):**  
+**Định nghĩa (Tiền cơ sở — Subbasis):**  
 Một họ $$\mathcal{S}$$ các tập con của $$X$$ (thường yêu cầu $$\bigcup_{S \in \mathcal{S}} S = X$$, hoặc quy ước giao của họ rỗng là $$X$$) là **tiền cơ sở** (*subbasis*) cho tô-pô $$\tau$$ nếu họ tất cả các giao hữu hạn phần tử của $$\mathcal{S}$$:
 
 $$
@@ -223,13 +223,13 @@ $$
 Tóm lại, quy trình sinh tô-pô từ tiền cơ sở gồm hai bước:
 - **Tiền cơ sở** $$\xrightarrow{\text{lấy giao hữu hạn}}$$ **Cơ sở** $$\xrightarrow{\text{lấy hợp tùy ý}}$$ **Tô-pô**.
 
-Ví dụ 1: Tiền cơ sở chuẩn trên $$\mathbb{R}$$**
+**Ví dụ 1: Tiền cơ sở chuẩn trên $$\mathbb{R}$$**
 $$
 \mathcal{S} = \{(a, \infty) : a \in \mathbb{R}\} \cup \{(-\infty, b) : b \in \mathbb{R}\}
 $$
 Giao của một tia phải và một tia trái cho $$(a, \infty) \cap (-\infty, b) = (a, b)$$ (khi $$a < b$$), còn giao của hai tia cùng chiều vẫn là một tia. Do đó cơ sở sinh ra chứa mọi khoảng mở $$(a, b)$$ và sinh đúng tô-pô Euclid trên $$\mathbb{R}$$.
 
-Ví dụ 2: Tô-pô tích (gợi mở)**  
+**Ví dụ 2: Tô-pô tích (gợi mở)**  
 Cho $$(X, \tau_X)$$ và $$(Y, \tau_Y)$$. Trên $$X \times Y$$, họ
 $$
 \mathcal{S} = \{U \times Y : U \in \tau_X\} \cup \{X \times V : V \in \tau_Y\}
@@ -241,7 +241,7 @@ là một tiền cơ sở sinh ra **tô-pô tích** trên $$X \times Y$$ (vì $$
 ### 6. Tô-pô sinh bởi một họ tập hợp (Generated Topology)
 
 <div class="textbook-theorem" markdown="1">
-Định lý (Sự tồn tại của tô-pô sinh):**  
+**Định lý (Sự tồn tại của tô-pô sinh):**  
 Cho $$\mathcal{S}$$ là một họ tùy ý các tập con của $$X$$. Tồn tại **duy nhất** một tô-pô $$\tau$$ trên $$X$$ sao cho:
 1. $$\mathcal{S} \subseteq \tau$$ (mọi phần tử của $$\mathcal{S}$$ đều mở).
 2. $$\tau$$ là tô-pô **thô nhất** thỏa mãn (1).
@@ -252,19 +252,19 @@ $$
 \tau = \left\{U \subseteq X : U = \bigcup_{\alpha} \left(\bigcap_{i=1}^{n_\alpha} S_{\alpha,i}\right), S_{\alpha,i} \in \mathcal{S}\right\}
 $$
 
-Ví dụ:** Trên $$\mathbb{R}$$, xét $$\mathcal{S} = \{(0, 1), (0{,}5, 1{,}5)\}$$. Tô-pô sinh bởi $$\mathcal{S}$$ gồm $$\emptyset$$, $$\mathbb{R}$$, hai tập trong $$\mathcal{S}$$, phần giao $$(0{,}5, 1)$$ và hợp $$(0, 1{,}5)$$ — nhỏ hơn rất nhiều so với tô-pô Euclid.
+**Ví dụ:** Trên $$\mathbb{R}$$, xét $$\mathcal{S} = \{(0, 1), (0{,}5, 1{,}5)\}$$. Tô-pô sinh bởi $$\mathcal{S}$$ gồm $$\emptyset$$, $$\mathbb{R}$$, hai tập trong $$\mathcal{S}$$, phần giao $$(0{,}5, 1)$$ và hợp $$(0, 1{,}5)$$ — nhỏ hơn rất nhiều so với tô-pô Euclid.
 
 ---
 
 ### 7. Cơ sở lân cận (Neighborhood Basis)
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Lân cận — Neighborhood):**  
+**Định nghĩa (Lân cận — Neighborhood):**  
 Tập $$N \subseteq X$$ là một **lân cận** của điểm $$x$$ nếu tồn tại tập mở $$U \in \tau$$ sao cho $$x \in U \subseteq N$$.
 </div>
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Cơ sở lân cận — Neighborhood Basis):**  
+**Định nghĩa (Cơ sở lân cận — Neighborhood Basis):**  
 Họ $$\mathcal{B}_x$$ gồm các lân cận của $$x$$ là một **cơ sở lân cận** tại $$x$$ nếu:
 
 $$
@@ -272,13 +272,13 @@ $$
 $$
 </div>
 
-Ví dụ trong $$\mathbb{R}$$:** Họ các khoảng mở thu nhỏ quanh $$x$$:
+**Ví dụ trong $$\mathbb{R}$$:** Họ các khoảng mở thu nhỏ quanh $$x$$:
 $$
 \mathcal{B}_x = \{(x - 1/n, x + 1/n) : n \in \mathbb{N}\}
 $$
 là một cơ sở lân cận đếm được tại $$x$$.
 
-Ứng dụng:** Cơ sở lân cận giúp phát biểu gọn các tính chất cục bộ:
+**Ứng dụng:** Cơ sở lân cận giúp phát biểu gọn các tính chất cục bộ:
 - Dãy $$x_n \to x$$ khi và chỉ khi với mọi $$B \in \mathcal{B}_x$$, tồn tại $$N$$ sao cho $$\forall n \ge N: x_n \in B$$.
 - Ánh xạ $$f$$ liên tục tại $$x$$ khi và chỉ khi với mọi lân cận của $$f(x)$$, nghịch ảnh của nó chứa một phần tử thuộc $$\mathcal{B}_x$$.
 
@@ -464,12 +464,12 @@ Trong bài giảng này, ta đã học các công cụ giúp làm việc với t
 ✅ **Tiền cơ sở (Subbasis):** Sinh ra cơ sở qua giao hữu hạn, rồi sinh tô-pô qua hợp tùy ý.  
 ✅ **Cơ sở lân cận:** Phiên bản cục bộ của cơ sở tại từng điểm.
 
-Điểm chính:**
+**Điểm chính:**
 - Một tô-pô có thể có nhiều cơ sở khác nhau.
 - Khi định nghĩa tô-pô mới, so sánh hai tô-pô hoặc kiểm tra tính liên tục, làm việc trực tiếp trên cơ sở thường đơn giản hơn nhiều.
 - $$\mathbb{R}^n$$ có cơ sở đếm được nên thỏa mãn tiên đề đếm được thứ hai.
 
-Tiếp theo:** Trong Bài 01.02, ta sẽ nghiên cứu **Tập đóng, Bao đóng và Phần trong** — các khái niệm đối ngẫu của tập mở và những toán tử chính trong tô-pô.
+**Tiếp theo:** Trong Bài 01.02, ta sẽ nghiên cứu **Tập đóng, Bao đóng và Phần trong** — các khái niệm đối ngẫu của tập mở và những toán tử chính trong tô-pô.
 
 ---
 
@@ -479,5 +479,5 @@ Tiếp theo:** Trong Bài 01.02, ta sẽ nghiên cứu **Tập đóng, Bao đón
 
 ---
 
-Bài trước:** [Lecture 01.00: Definition of Topology](/contents/vi/topology-chapter01/01_00_Definition_Topology_Basic_Examples/)  
-Bài tiếp theo:** [Lecture 01.02: Closed Sets, Closure, and Interior](/contents/vi/topology-chapter01/01_02_Closed_Sets_Closure_Interior/)
+**Bài trước:** [Lecture 01.00: Definition of Topology](/contents/vi/topology-chapter01/01_00_Definition_Topology_Basic_Examples/)  
+**Bài tiếp theo:** [Lecture 01.02: Closed Sets, Closure, and Interior](/contents/vi/topology-chapter01/01_02_Closed_Sets_Closure_Interior/)

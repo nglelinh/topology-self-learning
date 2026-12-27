@@ -11,7 +11,7 @@ description: "Khám phá bài toán cổ điển về bảy cây cầu ở Köni
 order: 2
 ---
 
-Bài toán cổ điển mở đầu cho tô-pô và lý thuyết đồ thị**
+**Bài toán cổ điển mở đầu cho tô-pô và lý thuyết đồ thị**
 
 ---
 
@@ -28,7 +28,7 @@ Trong bài học này, chúng ta sẽ phân tích bài toán bảy cây cầu �
 ![Seven Bridges of Königsberg]({{ site.baseurl }}/public/images/diagrams/svg/09_02_konigsberg_river_map.svg)  
 *Bảy cây cầu ở Königsberg*
 
-Vì sao bài toán này quan trọng?** Nó minh họa sức mạnh của việc gạt bỏ các chi tiết hình học không cần thiết (độ dài cầu, diện tích bờ sông) để giữ lại duy nhất cấu trúc kết nối — tinh thần chính của lý thuyết đồ thị và tô-pô.
+**Vì sao bài toán này quan trọng?** Nó minh họa sức mạnh của việc gạt bỏ các chi tiết hình học không cần thiết (độ dài cầu, diện tích bờ sông) để giữ lại duy nhất cấu trúc kết nối — tinh thần chính của lý thuyết đồ thị và tô-pô.
 
 ---
 
@@ -114,7 +114,7 @@ Bảy cây cầu kết nối bốn vùng đất này như sau:
 
 ### Câu hỏi đặt ra
 
-Liệu có tồn tại một lộ trình đi qua cả bảy cây cầu, mỗi cây cầu đúng một lần, rồi quay lại điểm xuất phát (hoặc thậm chí chỉ cần đi qua cả bảy cây cầu mà không cần quay lại điểm xuất phát) hay không?**
+**Liệu có tồn tại một lộ trình đi qua cả bảy cây cầu, mỗi cây cầu đúng một lần, rồi quay lại điểm xuất phát (hoặc thậm chí chỉ cần đi qua cả bảy cây cầu mà không cần quay lại điểm xuất phát) hay không?**
 
 Dù thử xuất phát từ bất kỳ vùng đất nào, người đi bộ luôn gặp tình huống còn sót ít nhất một cây cầu hoặc buộc phải đi lặp lại một cây cầu đã qua.
 
@@ -146,7 +146,7 @@ Giả sử có một lộ trình đi qua mọi cây cầu đúng một lần và
 
 Nếu một vùng đất có số lẻ cây cầu nối tới, đến một lúc nào đó bạn sẽ đi vào vùng đó mà không còn cây cầu chưa đi nào để thoát ra.
 
-Kiểm tra trực tiếp trên bản đồ Königsberg:**
+**Kiểm tra trực tiếp trên bản đồ Königsberg:**
 
 Đếm số cây cầu nối với từng vùng đất:
 - **Vùng A:** 5 cây cầu (cầu 1, 2, 3, 4, 5) → **Số lẻ** ❌
@@ -161,7 +161,7 @@ Cả bốn vùng đất đều có số lẻ cây cầu, nên **không tồn t�
 Euler đã khái quát hóa phân tích trên thành một điều kiện đầy đủ cho đồ thị:
 
 <div class="textbook-theorem" markdown="1">
-Định lý:** Một đồ thị hữu hạn có **chu trình Euler** (đường đi khép kín qua tất cả các cạnh, mỗi cạnh đúng một lần) nếu và chỉ nếu:
+**Định lý:** Một đồ thị hữu hạn có **chu trình Euler** (đường đi khép kín qua tất cả các cạnh, mỗi cạnh đúng một lần) nếu và chỉ nếu:
 1. Đồ thị là **liên thông** (bỏ qua các đỉnh cô lập, có thể đi từ mọi đỉnh đến mọi đỉnh khác).
 2. Mọi đỉnh của đồ thị đều có **bậc chẵn** (số cạnh liên thuộc với mỗi đỉnh là số chẵn).
 </div>
@@ -202,10 +202,10 @@ Bài toán bảy cây cầu thường được coi là mốc mở đầu của t
 Một **đường đi Euler** (Euler path) là đường đi qua tất cả các cạnh của đồ thị, mỗi cạnh đúng một lần, không bắt buộc phải quay lại điểm xuất phát.
 
 <div class="textbook-theorem" markdown="1">
-Định lý:** Một đồ thị liên thông có đường đi Euler nếu và chỉ nếu số đỉnh có **bậc lẻ** bằng **0** hoặc **2**. (Cụ thể, để có đường đi Euler *không khép kín*, đồ thị phải có đúng **hai đỉnh bậc lẻ**, và đó chính là đỉnh đầu và đỉnh cuối của đường đi.)
+**Định lý:** Một đồ thị liên thông có đường đi Euler nếu và chỉ nếu số đỉnh có **bậc lẻ** bằng **0** hoặc **2**. (Cụ thể, để có đường đi Euler *không khép kín*, đồ thị phải có đúng **hai đỉnh bậc lẻ**, và đó chính là đỉnh đầu và đỉnh cuối của đường đi.)
 </div>
 
-Giải thích điều kiện:**
+**Giải thích điều kiện:**
 - **Tính liên thông:** Nếu đồ thị bị tách thành các mảnh rời nhau đều có cạnh, không một đường đi duy nhất nào có thể đi qua tất cả các cạnh.
 - **Số đỉnh bậc lẻ bằng 2 (trường hợp không khép kín):** Tại đỉnh xuất phát, số lần đi ra nhiều hơn số lần đi vào đúng 1 nên đỉnh đó có bậc lẻ; tại đỉnh kết thúc, số lần đi vào nhiều hơn số lần đi ra đúng 1 nên đỉnh đó cũng có bậc lẻ; mọi đỉnh trung gian đều có số lần vào bằng số lần ra nên có bậc chẵn.
 
@@ -216,7 +216,7 @@ Trong đồ thị Königsberg có tới 4 đỉnh bậc lẻ (A, B, C, D), vư�
 Một **chu trình Euler** (Euler circuit) là đường đi Euler khép kín, quay về đúng đỉnh xuất phát.
 
 <div class="textbook-theorem" markdown="1">
-Định lý:** Một đồ thị liên thông có chu trình Euler nếu và chỉ nếu mọi đỉnh đều có **bậc chẵn**.
+**Định lý:** Một đồ thị liên thông có chu trình Euler nếu và chỉ nếu mọi đỉnh đều có **bậc chẵn**.
 </div>
 
 Khi lộ trình khép kín, ngay cả đỉnh xuất phát cũng có số lần đi ra bằng số lần đi vào, nên không được phép còn đỉnh bậc lẻ nào.
@@ -240,13 +240,13 @@ Xét đồ thị bốn đỉnh dưới đây:
 ![Simple graph example]({{ site.baseurl }}/public/images/diagrams/svg/09_02_konigsberg_multigraph.svg)  
 *Ví dụ về một đồ thị đơn giản*
 
-Bậc của từng đỉnh:**
+**Bậc của từng đỉnh:**
 - **Đỉnh A:** Bậc 2 (chẵn) ✓ — nối với B và C.
 - **Đỉnh B:** Bậc 3 (lẻ) ✗ — nối với A, C và D.
 - **Đỉnh C:** Bậc 3 (lẻ) ✗ — nối với A, B và D.
 - **Đỉnh D:** Bậc 2 (chẵn) ✓ — nối với B và C.
 
-Kết luận:** Đồ thị liên thông và có đúng **hai đỉnh bậc lẻ** (B và C), nên nó có **đường đi Euler** bắt đầu tại B và kết thúc tại C (ví dụ: `B → A → C → B → D → C`, đi qua đủ 5 cạnh mỗi cạnh một lần), nhưng **không có chu trình Euler** vì vẫn còn đỉnh bậc lẻ.
+**Kết luận:** Đồ thị liên thông và có đúng **hai đỉnh bậc lẻ** (B và C), nên nó có **đường đi Euler** bắt đầu tại B và kết thúc tại C (ví dụ: `B → A → C → B → D → C`, đi qua đủ 5 cạnh mỗi cạnh một lần), nhưng **không có chu trình Euler** vì vẫn còn đỉnh bậc lẻ.
 
 ---
 

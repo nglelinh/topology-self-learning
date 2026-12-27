@@ -12,7 +12,7 @@ tags: [optional, recent-advances, materials, neuroscience, graph-tda, applicatio
 description: "Bài tùy chọn: topology đại chúng gặp ứng dụng TDA 2022–2026 (vật liệu, não, đồ thị, NLP). Không viết lại các câu chuyện lý thuyết."
 ---
 
-Bài đọc thêm (tùy chọn):** Các chủ đề nền tảng của Chương 09 — từ ly cà phê và bánh donut, bảy cầu Königsberg, dải Möbius, đặc trưng Euler, định lý bốn màu đến DNA, vật lý và giả thuyết Poincaré — vẫn giữ nguyên giá trị. Bài này chỉ điểm qua những nơi các ý tưởng đó đang được đưa vào nghiên cứu ứng dụng giai đoạn 2022–2026.
+**Bài đọc thêm (tùy chọn):** Các chủ đề nền tảng của Chương 09 — từ ly cà phê và bánh donut, bảy cầu Königsberg, dải Möbius, đặc trưng Euler, định lý bốn màu đến DNA, vật lý và giả thuyết Poincaré — vẫn giữ nguyên giá trị. Bài này chỉ điểm qua những nơi các ý tưởng đó đang được đưa vào nghiên cứu ứng dụng giai đoạn 2022–2026.
 
 ---
 

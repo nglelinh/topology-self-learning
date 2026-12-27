@@ -13,7 +13,7 @@ description: "Hình học đo độ dài và góc; tô-pô giữ những gì cò
 
 > **Câu chuyện mở đầu:** Cầm bản đồ tuyến tàu điện ngầm London (Tube Map) trên tay: các ga nằm thẳng tắp trên những đường ngang, dọc, chéo $$45^\circ$$ cách đều nhau — **sai hoàn toàn về khoảng cách và góc địa lý thực tế**, nhưng lại là tấm bản đồ hữu ích nhất thế giới cho hành khách! Bản đồ địa lý là **Hình học** (đo từng mét đường, từng góc cua); bản đồ tàu điện ngầm là **Tô-pô** (chỉ giữ lại thứ tự kết nối và trạm giao nhau). Hiểu rành mạch ranh giới giữa hai cách nhìn này giúp bạn chọn công cụ cho mọi bài toán toán học!
 
-Hình học** đo các đại lượng như độ dài, góc, diện tích và độ cong. **Tô-pô** nghiên cứu những tính chất vẫn được bảo toàn khi ta kéo giãn, nén hay uốn cong liên tục mà không cắt rời hay dán dính. Chẳng hạn, một chiếc ly có quai và một mặt xuyến (torus) khác nhau về mặt hình học nhưng lại đồng phôi về mặt tô-pô (xem [Bài 09.01]({{ site.baseurl }}/contents/vi/chapter09/09_01_Coffee_Donut/) và định nghĩa đồng phôi tại [Bài 01.03]({{ site.baseurl }}/contents/vi/chapter01/01_03_Continuous_Functions_Homeomorphisms/)).
+**Hình học** đo các đại lượng như độ dài, góc, diện tích và độ cong. **Tô-pô** nghiên cứu những tính chất vẫn được bảo toàn khi ta kéo giãn, nén hay uốn cong liên tục mà không cắt rời hay dán dính. Chẳng hạn, một chiếc ly có quai và một mặt xuyến (torus) khác nhau về mặt hình học nhưng lại đồng phôi về mặt tô-pô (xem [Bài 09.01]({{ site.baseurl }}/contents/vi/chapter09/09_01_Coffee_Donut/) và định nghĩa đồng phôi tại [Bài 01.03]({{ site.baseurl }}/contents/vi/chapter01/01_03_Continuous_Functions_Homeomorphisms/)).
 
 ![Ly biến thành torus]({{ site.baseurl }}/public/images/diagrams/svg/01_03_mug_to_torus_morph.svg)
 
@@ -115,7 +115,7 @@ Hai hình vuông đặc có cạnh 5 cm và 10 cm **khác nhau** về hình họ
 | Mặt cầu $$S^2$$ và khối cầu đặc $$B^3$$ | Phần vỏ rỗng vs. khối đặc | **Không** đồng phôi: khác số chiều (2 chiều và 3 chiều) |
 | Mặt cầu và mặt xuyến (torus) | Cả hai đều là mặt cong trơn | **Không** đồng phôi: khác số lỗ ($$g=0$$ và $$g=1$$) |
 
-Lưu ý thuật ngữ:** Trong tô-pô đa tạp, **mặt đóng** (closed surface) nghĩa là bề mặt compact **và không có biên**. Đĩa đóng là tập compact nhưng **có biên** (đường tròn bao quanh nó), nên đĩa đóng không phải là mặt đóng. Khi xét tính đồng phôi, cần phân biệt rõ *đường tròn* (1 chiều, không biên) với *đĩa đóng* (2 chiều, có biên).
+**Lưu ý thuật ngữ:** Trong tô-pô đa tạp, **mặt đóng** (closed surface) nghĩa là bề mặt compact **và không có biên**. Đĩa đóng là tập compact nhưng **có biên** (đường tròn bao quanh nó), nên đĩa đóng không phải là mặt đóng. Khi xét tính đồng phôi, cần phân biệt rõ *đường tròn* (1 chiều, không biên) với *đĩa đóng* (2 chiều, có biên).
 
 ## Khi nào dùng hình học, khi nào dùng tô-pô?
 
@@ -129,15 +129,15 @@ Ngoài ra, **tương đương đồng luân** là quan hệ yếu hơn đồng p
 
 1. Hình vuông đặc và đường tròn $$S^1$$ có đồng phôi với nhau không? Vì sao?
 
-Đáp án:** Không. Hình vuông đặc (đồng phôi với đĩa đóng 2 chiều) có biên, còn đường tròn $$S^1$$ (1 chiều) không có biên. Ta cũng có thể kiểm chứng bằng phép bỏ điểm: nếu bỏ đi hai điểm bất kỳ trên $$S^1$$, đường tròn bị tách thành hai mảnh rời nhau (mất tính liên thông đường), trong khi bỏ đi hai điểm bất kỳ trên hình vuông đặc thì phần còn lại vẫn liên thông đường.
+**Đáp án:** Không. Hình vuông đặc (đồng phôi với đĩa đóng 2 chiều) có biên, còn đường tròn $$S^1$$ (1 chiều) không có biên. Ta cũng có thể kiểm chứng bằng phép bỏ điểm: nếu bỏ đi hai điểm bất kỳ trên $$S^1$$, đường tròn bị tách thành hai mảnh rời nhau (mất tính liên thông đường), trong khi bỏ đi hai điểm bất kỳ trên hình vuông đặc thì phần còn lại vẫn liên thông đường.
 
 2. Khái niệm "mặt đóng" có đồng nghĩa với "mặt compact" không?
 
-Đáp án:** Không. Mặt đóng phải vừa compact **vừa không có biên**. Đĩa đóng là tập compact nhưng có biên nên không phải mặt đóng.
+**Đáp án:** Không. Mặt đóng phải vừa compact **vừa không có biên**. Đĩa đóng là tập compact nhưng có biên nên không phải mặt đóng.
 
 3. Hai mặt cầu có bán kính khác nhau có đồng phôi không? Có đẳng cự không?
 
-Đáp án:** Có đồng phôi (cả hai đều có kiểu tô-pô của $$S^2$$), nhưng không đẳng cự (vì bán kính khác nhau nên không tồn tại ánh xạ bảo toàn khoảng cách — đây là tính chất hình học).
+**Đáp án:** Có đồng phôi (cả hai đều có kiểu tô-pô của $$S^2$$), nhưng không đẳng cự (vì bán kính khác nhau nên không tồn tại ánh xạ bảo toàn khoảng cách — đây là tính chất hình học).
 
 ::: {style="margin-top: 20px; padding: 10px; background-color: #f8f9fa; border-left: 4px solid #007bff;"}
 [← Quay lại đầu chương]({{ site.baseurl }}/contents/vi/chapter09/){style="text-decoration: none; color: #007bff; font-weight: bold;"}

@@ -11,7 +11,7 @@ description: "Khám phá Poincaré Conjecture - một trong những bài toán k
 order: 8
 ---
 
-Bài toán Thiên niên kỷ và hành trình giải quyết**
+**Bài toán Thiên niên kỷ và hành trình giải quyết**
 
 ---
 
@@ -28,7 +28,7 @@ Trong bài học này, chúng ta sẽ tìm hiểu phát biểu chính xác của
 ![Poincaré]({{ site.baseurl }}/public/images/diagrams/svg/09_08_poincare_conjecture_s3.svg)  
 *Henri Poincaré - người đề xuất conjecture*
 
-Vì sao kiến thức này quan trọng?** Chứng minh của Perelman không chỉ khép lại một bài toán tồn tại gần 100 năm mà còn hoàn tất chương trình hình học hóa của William Thurston cho các đa tạp ba chiều, đồng thời phát triển nhiều công cụ giải tích hình học có sức ảnh hưởng lâu dài.
+**Vì sao kiến thức này quan trọng?** Chứng minh của Perelman không chỉ khép lại một bài toán tồn tại gần 100 năm mà còn hoàn tất chương trình hình học hóa của William Thurston cho các đa tạp ba chiều, đồng thời phát triển nhiều công cụ giải tích hình học có sức ảnh hưởng lâu dài.
 
 ---
 
@@ -111,12 +111,12 @@ Năm 1904, Henri Poincaré đặt câu hỏi: nếu một không gian ba chiều
 ### Phát biểu chính xác
 
 <div class="textbook-theorem" markdown="1">
-Giả thuyết Poincaré (nay là Định lý Poincaré–Perelman):**
+**Giả thuyết Poincaré (nay là Định lý Poincaré–Perelman):**
 
 Mọi đa tạp ba chiều đóng, **đơn liên** (simply connected) đều đồng phôi với mặt cầu ba chiều $$S^3$$.
 </div>
 
-Giải thích từng thuật ngữ:**
+**Giải thích từng thuật ngữ:**
 1. **Đa tạp ba chiều (3-manifold):** Không gian mà lân cận của mỗi điểm giống với không gian Euclid $$\mathbb{R}^3$$ (tại mỗi điểm có ba hướng di chuyển độc lập).
 2. **Đóng (closed):** Compact (hữu hạn về quy mô, không trải ra vô tận) và không có biên (không có "mép rìa").
 3. **Đơn liên (simply connected):** Liên thông đường và mọi đường cong khép kín (vòng lặp) trong không gian đều có thể co rút liên tục về một điểm (tức nhóm cơ bản tầm thường).

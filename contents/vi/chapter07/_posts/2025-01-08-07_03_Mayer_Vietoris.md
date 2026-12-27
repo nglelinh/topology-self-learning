@@ -11,7 +11,7 @@ description: "Mayer-Vietoris Sequence: powerful computational tool via decomposi
 order: 3
 ---
 
-Phương pháp chia để trị cho đồng điều**
+**Phương pháp chia để trị cho đồng điều**
 
 ---
 
@@ -122,7 +122,7 @@ $$
 ### 1. Định nghĩa
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Dãy khớp):**  
+**Định nghĩa (Dãy khớp):**  
 Một dãy các nhóm Abel và các đồng cấu:
 
 $$
@@ -136,7 +136,7 @@ $$
 $$
 </div>
 
-Dãy khớp ngắn (short exact sequence)** có dạng:
+**Dãy khớp ngắn (short exact sequence)** có dạng:
 
 $$
 0 \to A \xrightarrow{f} B \xrightarrow{g} C \to 0
@@ -144,7 +144,7 @@ $$
 
 Tính khớp tương đương với ba điều kiện: $$f$$ là đơn ánh ($$\ker f = 0$$), $$g$$ là toàn ánh ($$\text{im}\,g = C$$), và $$\text{im}\,f = \ker g$$. Về mặt đại số, $$B$$ là một mở rộng kết hợp $$A$$ (nhúng vào $$B$$) và $$C$$ (nhóm thương $$B/f(A)$$).
 
-Dãy khớp tách (split exact sequence):** Nếu tồn tại đồng cấu lát cắt (section) $$s: C \to B$$ sao cho $$g \circ s = \text{id}_C$$, thì dãy khớp tách và ta có $$B \cong A \oplus C$$.
+**Dãy khớp tách (split exact sequence):** Nếu tồn tại đồng cấu lát cắt (section) $$s: C \to B$$ sao cho $$g \circ s = \text{id}_C$$, thì dãy khớp tách và ta có $$B \cong A \oplus C$$.
 
 ---
 
@@ -165,7 +165,7 @@ trong đó $$\partial$$ là **đồng cấu nối** (connecting homomorphism) h�
 ### 1. Phát biểu
 
 <div class="textbook-theorem" markdown="1">
-Định lý (Mayer–Vietoris):**  
+**Định lý (Mayer–Vietoris):**  
 Cho $$X$$ là một không gian tô-pô, $$A$$ và $$B$$ là hai tập con mở của $$X$$ sao cho $$X = A \cup B$$. Khi đó tồn tại dãy khớp dài:
 
 $$
@@ -206,7 +206,7 @@ Phân rã $$S^2 = U \cup V$$, trong đó:
 
 Ta đã biết $$H_0(U) = H_0(V) = \mathbb{Z}$$, $$H_n(U) = H_n(V) = 0$$ với $$n > 0$$; và $$H_n(U \cap V) = H_n(S^1)$$ bằng $$\mathbb{Z}$$ khi $$n = 0, 1$$ và bằng $0$ ở các bậc khác.
 
-Tính $$H_2(S^2)$$:** Xét đoạn dãy Mayer–Vietoris quanh bậc $2$:
+**Tính $$H_2(S^2)$$:** Xét đoạn dãy Mayer–Vietoris quanh bậc $2$:
 
 $$
 H_2(U) \oplus H_2(V) \to H_2(S^2) \xrightarrow{\partial} H_1(U \cap V) \to H_1(U) \oplus H_1(V)
@@ -220,7 +220,7 @@ $$
 
 Từ tính khớp tại $$H_2(S^2)$$ ta có $$\ker\partial = 0$$ ($$\partial$$ đơn ánh), và từ tính khớp tại $$\mathbb{Z}$$ ta có $$\text{im}\,\partial = \mathbb{Z}$$ ($$\partial$$ toàn ánh). Do đó $$\partial$$ là đẳng cấu và $$H_2(S^2) \cong \mathbb{Z}$$. ✓
 
-Tính $$H_1(S^2)$$:** Xét đoạn dãy quanh bậc $1$:
+**Tính $$H_1(S^2)$$:** Xét đoạn dãy quanh bậc $1$:
 
 $$
 H_1(U) \oplus H_1(V) \to H_1(S^2) \to H_0(U \cap V) \xrightarrow{\phi_0} H_0(U) \oplus H_0(V)
@@ -326,13 +326,13 @@ Kết hợp dãy khớp dài của $$0 \to C_\bullet(A\cap B) \to C_\bullet(A) \
 ## 🔗 Ứng dụng
 
 ### Tô-pô tính toán
-Thuật toán phân rã:** Chia không gian phức tạp thành các mảnh đơn giản rồi tính đồng điều quy nạp qua dãy Mayer–Vietoris.
+**Thuật toán phân rã:** Chia không gian phức tạp thành các mảnh đơn giản rồi tính đồng điều quy nạp qua dãy Mayer–Vietoris.
 
 ### Robot học — Lập kế hoạch chuyển động
-Không gian cấu hình:** Phân rã không gian cấu hình phức tạp để tính đồng điều, từ đó phân tích tính liên thông, lỗ và các vật cản tô-pô.
+**Không gian cấu hình:** Phân rã không gian cấu hình phức tạp để tính đồng điều, từ đó phân tích tính liên thông, lỗ và các vật cản tô-pô.
 
 ### Khoa học dữ liệu — TDA
-Đồng điều bền vững:** Dãy Mayer–Vietoris hỗ trợ tính toán hiệu quả trên tập dữ liệu lớn bằng cách ghép đồng điều từ các mảnh cục bộ sang toàn cục.
+**Đồng điều bền vững:** Dãy Mayer–Vietoris hỗ trợ tính toán hiệu quả trên tập dữ liệu lớn bằng cách ghép đồng điều từ các mảnh cục bộ sang toàn cục.
 
 ---
 
@@ -429,9 +429,9 @@ Dãy Mayer–Vietoris là công cụ chủ lực để tính đồng điều b�
 ✅ **Tính quy nạp:** Cho phép tính $$H_n(S^n)$$, hình xuyến và các mặt một cách hệ thống.  
 ✅ **Bổ sung cho đồng điều tế bào:** Không yêu cầu cấu trúc CW, đặc biệt hiệu quả khi chọn $$A, B$$ co rút được và kết hợp với tương đương đồng luân.
 
-Tiếp theo:** Đối đồng điều (Cohomology) — lý thuyết đối ngẫu với cấu trúc đại số vành phong phú hơn.
+**Tiếp theo:** Đối đồng điều (Cohomology) — lý thuyết đối ngẫu với cấu trúc đại số vành phong phú hơn.
 
 ---
 
-Bài trước:** [Lecture 07.02: Homology Computations](/contents/vi/topology-chapter07/07_02_Homology_Computations/)  
-Bài tiếp theo:** [Lecture 07.04: Cohomology Introduction](/contents/vi/topology-chapter07/07_04_Cohomology_Introduction/)
+**Bài trước:** [Lecture 07.02: Homology Computations](/contents/vi/topology-chapter07/07_02_Homology_Computations/)  
+**Bài tiếp theo:** [Lecture 07.04: Cohomology Introduction](/contents/vi/topology-chapter07/07_04_Cohomology_Introduction/)

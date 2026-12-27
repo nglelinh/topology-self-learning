@@ -11,7 +11,7 @@ description: "Equivalent metrics, uniform continuity, Lipschitz maps, và contra
 order: 2
 ---
 
-Các metric tương đương và Tính liên tục đều**
+**Các metric tương đương và Tính liên tục đều**
 
 ---
 
@@ -21,7 +21,7 @@ Các metric tương đương và Tính liên tục đều**
 
 Trên cùng một tập hợp có thể tồn tại nhiều metric khác nhau nhưng lại sinh ra cùng một tô-pô. Những metric như vậy gọi là **tương đương tô-pô** (equivalent metrics): dù cách đo khoảng cách khác nhau, chúng có chung họ tập mở, chung các dãy hội tụ và chung lớp hàm liên tục.
 
-Tính liên tục đều** (uniform continuity) là điều kiện mạnh hơn tính liên tục thông thường: hằng số $$\delta$$ chỉ phụ thuộc vào $$\varepsilon$$, không phụ thuộc vào điểm $$x$$ đang xét. Nhờ đó, ta kiểm soát được độ biến thiên của hàm một cách đồng nhất trên toàn miền xác định, cho phép thác triển hàm từ một tập con trù mật hoặc tận dụng tính compact qua định lý Heine–Cantor.
+**Tính liên tục đều** (uniform continuity) là điều kiện mạnh hơn tính liên tục thông thường: hằng số $$\delta$$ chỉ phụ thuộc vào $$\varepsilon$$, không phụ thuộc vào điểm $$x$$ đang xét. Nhờ đó, ta kiểm soát được độ biến thiên của hàm một cách đồng nhất trên toàn miền xác định, cho phép thác triển hàm từ một tập con trù mật hoặc tận dụng tính compact qua định lý Heine–Cantor.
 
 ![Uniform continuity visualization]({{ site.baseurl }}/public/images/diagrams/svg/04_02_uniform_vs_lipschitz.svg)  
 *Minh họa hàm liên tục nhưng không liên tục đều*
@@ -112,7 +112,7 @@ $$
 ### 1. Định nghĩa và các đặc trưng
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Metric tương đương):**  
+**Định nghĩa (Metric tương đương):**  
 Hai metric $$d_1, d_2$$ trên tập $$X$$ được gọi là **tương đương** (hay **tương đương tô-pô**) nếu chúng sinh ra cùng một tô-pô:
 
 $$
@@ -125,19 +125,19 @@ Ký hiệu: $$d_1 \sim d_2$$. Khi đó $$(X, d_1)$$ và $$(X, d_2)$$ có cùng c
 ---
 
 <div class="textbook-theorem" markdown="1">
-Mệnh đề (Đặc trưng qua ánh xạ đồng nhất):**  
+**Mệnh đề (Đặc trưng qua ánh xạ đồng nhất):**  
 $$d_1 \sim d_2$$ khi và chỉ khi ánh xạ đồng nhất $$\operatorname{id}: (X, d_1) \to (X, d_2)$$ là một phép đồng phôi.
 </div>
 
 <div class="textbook-proof" markdown="1">
-Chứng minh:**  
+**Chứng minh:**  
 Ánh xạ $$\operatorname{id}$$ là phép đồng phôi $$\iff$$ cả $$\operatorname{id}$$ và $$\operatorname{id}^{-1}$$ đều liên tục $$\iff \tau_{d_1} = \tau_{d_2}$$.
 </div>
 
 ---
 
 <div class="textbook-theorem" markdown="1">
-Mệnh đề (Đặc trưng qua sự hội tụ của dãy):**  
+**Mệnh đề (Đặc trưng qua sự hội tụ của dãy):**  
 $$d_1 \sim d_2$$ khi và chỉ khi với mọi dãy $$(x_n)$$ và mọi $$x \in X$$:
 
 $$
@@ -146,24 +146,24 @@ $$
 </div>
 
 <div class="textbook-proof" markdown="1">
-Chứng minh ($$\Rightarrow$$):**  
+**Chứng minh ($$\Rightarrow$$):**  
 Vì $$\tau_{d_1} = \tau_{d_2}$$ nên hai không gian có cùng họ tập mở, do đó có cùng các dãy hội tụ.
 </div>
 
 <div class="textbook-proof" markdown="1">
-Chứng minh ($$\Leftarrow$$):**  
+**Chứng minh ($$\Leftarrow$$):**  
 Trong không gian metric (thỏa mãn tiên đề đếm được thứ nhất), sự hội tụ của dãy đặc trưng hoàn toàn cho các tập đóng, nên hai metric có cùng các tập đóng và do đó sinh ra cùng một tô-pô.
 </div>
 
 ---
 
 <div class="textbook-theorem" markdown="1">
-Mệnh đề (Đặc trưng qua quả cầu mở):**  
+**Mệnh đề (Đặc trưng qua quả cầu mở):**  
 $$d_1 \sim d_2$$ khi và chỉ khi với mọi $$x \in X$$ và mọi $$r_1 > 0$$, tồn tại $$r_2 > 0$$ sao cho $$B_{d_2}(x, r_2) \subseteq B_{d_1}(x, r_1)$$, và ngược lại (với vai trò $$d_1, d_2$$ đổi chỗ cho nhau).
 </div>
 
 <div class="textbook-proof" markdown="1">
-Chứng minh:** Suy trực tiếp từ tiêu chuẩn so sánh hai cơ sở sinh ra cùng một tô-pô.
+**Chứng minh:** Suy trực tiếp từ tiêu chuẩn so sánh hai cơ sở sinh ra cùng một tô-pô.
 </div>
 
 Trong thực hành, tiêu chuẩn lồng quả cầu này thường là cách trực tiếp nhất để kiểm tra tính tương đương của hai metric.
@@ -173,7 +173,7 @@ Trong thực hành, tiêu chuẩn lồng quả cầu này thường là cách tr
 ### 2. Các ví dụ trên $$\mathbb{R}^n$$
 
 <div class="textbook-theorem" markdown="1">
-Định lý (Tương đương metric trên $$\mathbb{R}^n$$):**  
+**Định lý (Tương đương metric trên $$\mathbb{R}^n$$):**  
 Trên $$\mathbb{R}^n$$, ba metric sau tương đương với nhau:
 </div>
 
@@ -182,7 +182,7 @@ Trên $$\mathbb{R}^n$$, ba metric sau tương đương với nhau:
 3. **Metric cực đại:** $$d_\infty(x,y) = \max_{1 \le i \le n} \vert x_i - y_i\vert$$
 
 <div class="textbook-proof" markdown="1">
-Chứng minh:**  
+**Chứng minh:**  
 Ta chứng minh chuỗi bất đẳng thức $$d_\infty \leq d_2 \leq d_1 \leq n \cdot d_\infty$$.
 </div>
 
@@ -195,12 +195,12 @@ Từ $$d_\infty \leq d_2 \leq d_1 \leq n \cdot d_\infty$$, ta suy ra ba metric t
 ---
 
 <div class="textbook-theorem" markdown="1">
-Hệ quả:**  
+**Hệ quả:**  
 Mọi metric $$L^p$$ trên $$\mathbb{R}^n$$ (với $$p \geq 1$$) đều tương đương với nhau.
 </div>
 
 <div class="textbook-proof" markdown="1">
-Chứng minh:** Sử dụng các bất đẳng thức so sánh tương tự giữa $$d_\infty$$, $$d_p$$ và $$d_1$$.
+**Chứng minh:** Sử dụng các bất đẳng thức so sánh tương tự giữa $$d_\infty$$, $$d_p$$ và $$d_1$$.
 </div>
 
 Hệ quả quan trọng là tô-pô chuẩn của $$\mathbb{R}^n$$ được xác định hoàn toàn độc lập với việc chọn metric nào trong họ $$L^p$$.
@@ -209,7 +209,7 @@ Hệ quả quan trọng là tô-pô chuẩn của $$\mathbb{R}^n$$ được xác
 
 ### 3. Các ví dụ về metric không tương đương
 
-Ví dụ 1: Metric rời rạc và metric Euclid trên $$\mathbb{R}$$**
+**Ví dụ 1: Metric rời rạc và metric Euclid trên $$\mathbb{R}$$**
 
 Xét metric rời rạc:
 $$
@@ -222,13 +222,13 @@ $$
 Ta có $$d_{\text{disc}} \nsim d_{\text{Euclidean}}$$ trên $$\mathbb{R}$$.
 
 <div class="textbook-proof" markdown="1">
-Chứng minh:**  
+**Chứng minh:**  
 Tập đơn điểm $$\{x\}$$ mở trong $$(\mathbb{R}, d_{\text{disc}})$$ (vì $$\{x\} = B_{d_{\text{disc}}}(x, 1/2)$$) nhưng không mở trong $$(\mathbb{R}, d_{\text{Euclidean}})$$.
 </div>
 
 ---
 
-Ví dụ 2: Hai metric khác nhau trên không gian hàm $$C([0,1])$$**
+**Ví dụ 2: Hai metric khác nhau trên không gian hàm $$C([0,1])$$**
 
 Trên $$C([0,1])$$, xét:
 1. **Metric đều:** $$d_\infty(f,g) = \sup_{x \in [0,1]} \vert f(x) - g(x)\vert$$
@@ -236,7 +236,7 @@ Trên $$C([0,1])$$, xét:
 
 Ta có $$d_\infty \nsim d_1$$.
 
-Chứng minh:**  
+**Chứng minh:**  
 Xét dãy hàm $$f_n(x) = x^n$$ trên $$[0,1]$$:
 - $$d_1(f_n, 0) = \int_0^1 x^n\,dx = \frac{1}{n+1} \to 0$$, nên $$f_n \to 0$$ theo $$d_1$$.
 - $$d_\infty(f_n, 0) = \sup_{x \in [0,1]} x^n = 1$$ với mọi $$n$$, nên $$f_n$$ không hội tụ về $0$ theo $$d_\infty$$.
@@ -248,7 +248,7 @@ Vì sự hội tụ khác nhau nên hai metric sinh ra hai tô-pô khác nhau.
 ### 4. Metric tương đương mạnh (Strongly Equivalent Metrics)
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Tương đương mạnh):**  
+**Định nghĩa (Tương đương mạnh):**  
 Hai metric $$d_1, d_2$$ trên $$X$$ được gọi là **tương đương mạnh (bi-Lipschitz)** nếu tồn tại các hằng số $$c_1, c_2 > 0$$ sao cho:
 
 $$
@@ -263,28 +263,28 @@ Ký hiệu: $$d_1 \approx d_2$$. Hai metric tương đương mạnh chỉ sai kh
 ---
 
 <div class="textbook-theorem" markdown="1">
-Định lý:**  
+**Định lý:**  
 Nếu $$d_1 \approx d_2$$ thì $$d_1 \sim d_2$$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-Chứng minh:** Từ bất đẳng thức trên, với mọi $$x$$ và $$r > 0$$, ta có $$B_{d_2}(x, c_1 r) \subseteq B_{d_1}(x, r)$$ và $$B_{d_1}(x, r/c_2) \subseteq B_{d_2}(x, r)$$.
+**Chứng minh:** Từ bất đẳng thức trên, với mọi $$x$$ và $$r > 0$$, ta có $$B_{d_2}(x, c_1 r) \subseteq B_{d_1}(x, r)$$ và $$B_{d_1}(x, r/c_2) \subseteq B_{d_2}(x, r)$$.
 </div>
 
-Chiều ngược lại không đúng.** Chẳng hạn, trên $$\mathbb{R}$$, hai metric $$d(x,y) = \vert x - y\vert$$ và $$d'(x,y) = \min(\vert x - y\vert, 1)$$ tương đương tô-pô nhưng không tương đương mạnh (vì $$d$$ không bị chặn còn $$d'$$ bị chặn bởi $1$).
+**Chiều ngược lại không đúng.** Chẳng hạn, trên $$\mathbb{R}$$, hai metric $$d(x,y) = \vert x - y\vert$$ và $$d'(x,y) = \min(\vert x - y\vert, 1)$$ tương đương tô-pô nhưng không tương đương mạnh (vì $$d$$ không bị chặn còn $$d'$$ bị chặn bởi $1$).
 
 ---
 
 <div class="textbook-theorem" markdown="1">
-Định lý:**  
+**Định lý:**  
 Nếu $$d_1 \approx d_2$$, thì hai metric có cùng các dãy Cauchy và cùng tính đầy đủ.
 </div>
 
 <div class="textbook-proof" markdown="1">
-Chứng minh:** Các bất đẳng thức với hằng số dương $$c_1, c_2$$ bảo toàn trực tiếp điều kiện Cauchy.
+**Chứng minh:** Các bất đẳng thức với hằng số dương $$c_1, c_2$$ bảo toàn trực tiếp điều kiện Cauchy.
 </div>
 
-Lưu ý:** Hai metric chỉ tương đương tô-pô có thể **khác nhau về tính đầy đủ**. Chẳng hạn trên $$\mathbb{R}$$, metric Euclid $$d(x,y) = \vert x-y\vert$$ là đầy đủ, trong khi metric tương đương tô-pô $$d''(x,y) = \vert\arctan x - \arctan y\vert$$ không đầy đủ (dãy $$x_n = n$$ là dãy Cauchy theo $$d''$$ nhưng không hội tụ trong $$\mathbb{R}$$). Trong khi đó, metric cắt cụt $$d' = \min(d, 1)$$ vẫn giữ nguyên tính đầy đủ của $$d$$ vì với mọi $$\varepsilon \in (0,1)$$, $$d(x,y) < \varepsilon \iff d'(x,y) < \varepsilon$$.
+**Lưu ý:** Hai metric chỉ tương đương tô-pô có thể **khác nhau về tính đầy đủ**. Chẳng hạn trên $$\mathbb{R}$$, metric Euclid $$d(x,y) = \vert x-y\vert$$ là đầy đủ, trong khi metric tương đương tô-pô $$d''(x,y) = \vert\arctan x - \arctan y\vert$$ không đầy đủ (dãy $$x_n = n$$ là dãy Cauchy theo $$d''$$ nhưng không hội tụ trong $$\mathbb{R}$$). Trong khi đó, metric cắt cụt $$d' = \min(d, 1)$$ vẫn giữ nguyên tính đầy đủ của $$d$$ vì với mọi $$\varepsilon \in (0,1)$$, $$d(x,y) < \varepsilon \iff d'(x,y) < \varepsilon$$.
 
 ---
 
@@ -303,7 +303,7 @@ $$
 ---
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Liên tục đều):**  
+**Định nghĩa (Liên tục đều):**  
 Ánh xạ $$f: (X, d_X) \to (Y, d_Y)$$ được gọi là **liên tục đều** (uniformly continuous) nếu:
 
 $$
@@ -316,19 +316,19 @@ $$
 ---
 
 <div class="textbook-theorem" markdown="1">
-Định lý:**  
+**Định lý:**  
 Mọi ánh xạ liên tục đều đều liên tục.
 </div>
 
 <div class="textbook-proof" markdown="1">
-Chứng minh:** Hiển nhiên bằng cách chọn cùng $$\delta$$ cho mọi điểm $$x$$.
+**Chứng minh:** Hiển nhiên bằng cách chọn cùng $$\delta$$ cho mọi điểm $$x$$.
 </div>
 
-Chiều ngược lại không đúng:** một hàm liên tục không nhất thiết liên tục đều.
+**Chiều ngược lại không đúng:** một hàm liên tục không nhất thiết liên tục đều.
 
 ---
 
-Ví dụ 1: $$f(x) = x^2$$ trên $$\mathbb{R}$$**
+**Ví dụ 1: $$f(x) = x^2$$ trên $$\mathbb{R}$$**
 
 Hàm $$f(x) = x^2$$ liên tục nhưng không liên tục đều trên $$\mathbb{R}$$.
 
@@ -336,7 +336,7 @@ Hàm $$f(x) = x^2$$ liên tục nhưng không liên tục đều trên $$\mathbb
 <details markdown="1">
 <summary><strong>🔍 Xem chứng minh chi tiết</strong></summary>
 
-Chứng minh:**  
+**Chứng minh:**  
 Chọn $$\varepsilon = 1$$. Giả sử tồn tại $$\delta > 0$$ thỏa mãn định nghĩa liên tục đều. Xét $$x = 1/\delta$$ và $$x' = x + \delta/2$$. Khi đó $$|x - x'| = \delta/2 < \delta$$, nhưng:
 $$
 |f(x') - f(x)| = |(x + \delta/2)^2 - x^2| = x\delta + \frac{\delta^2}{4} = 1 + \frac{\delta^2}{4} > 1 = \varepsilon
@@ -349,12 +349,12 @@ Mâu thuẫn với giả thiết liên tục đều.
 
 ---
 
-Ví dụ 2: $$f(x) = 1/x$$ trên $$(0,1)$$**
+**Ví dụ 2: $$f(x) = 1/x$$ trên $$(0,1)$$**
 
 Hàm $$f(x) = 1/x$$ liên tục nhưng không liên tục đều trên $$(0,1)$$.
 
 <div class="textbook-proof" markdown="1">
-Chứng minh:**  
+**Chứng minh:**  
 Xét hai dãy $$x_n = \frac{1}{n}$$ và $$x'_n = \frac{1}{n+1}$$ trong $$(0,1)$$ (với $$n \ge 2$$). Ta có $$|x_n - x'_n| = \frac{1}{n(n+1)} \to 0$$, nhưng $$|f(x_n) - f(x'_n)| = |n - (n+1)| = 1$$ với mọi $$n$$. Do đó $$f$$ không liên tục đều.
 </div>
 
@@ -365,7 +365,7 @@ Ví dụ này cho thấy ngay cả trên miền bị chặn, một hàm không b
 ### 2. Tính liên tục đều trên không gian compact
 
 <div class="textbook-theorem" markdown="1">
-Định lý (Heine–Cantor):**  
+**Định lý (Heine–Cantor):**  
 Nếu $$f: K \to Y$$ là ánh xạ liên tục và $$K$$ là không gian metric compact, thì $$f$$ liên tục đều trên $$K$$.
 </div>
 
@@ -373,7 +373,7 @@ Nếu $$f: K \to Y$$ là ánh xạ liên tục và $$K$$ là không gian metric 
 <details markdown="1">
 <summary><strong>🔍 Xem chứng minh chi tiết</strong></summary>
 
-Chứng minh:**  
+**Chứng minh:**  
 Cho $$\varepsilon > 0$$. Với mỗi $$x \in K$$, do $$f$$ liên tục tại $$x$$, tồn tại $$\delta_x > 0$$ sao cho $$B(x, \delta_x) \subseteq f^{-1}(B(f(x), \varepsilon/2))$$. Họ $$\{B(x, \delta_x/2)\}_{x \in K}$$ là một phủ mở của $$K$$. Vì $$K$$ compact, tồn tại phủ con hữu hạn ứng với các điểm $$x_1, \ldots, x_n$$. Đặt $$\delta = \min_{1 \le i \le n} (\delta_{x_i}/2) > 0$$.  
 Với mọi $$x, x' \in K$$ thỏa $$d_K(x, x') < \delta$$, tồn tại $$i$$ sao cho $$x \in B(x_i, \delta_{x_i}/2)$$. Theo bất đẳng thức tam giác, $$d_K(x', x_i) \le d_K(x', x) + d_K(x, x_i) < \delta + \delta_{x_i}/2 \le \delta_{x_i}$$, nên $$x' \in B(x_i, \delta_{x_i})$$. Do đó cả $$f(x)$$ và $$f(x')$$ đều thuộc $$B(f(x_i), \varepsilon/2)$$, suy ra $$d_Y(f(x), f(x')) < \varepsilon$$.
 
@@ -382,7 +382,7 @@ Với mọi $$x, x' \in K$$ thỏa $$d_K(x, x') < \delta$$, tồn tại $$i$$ sa
 </div>
 
 <div class="textbook-theorem" markdown="1">
-Hệ quả:** Mọi hàm liên tục trên đoạn đóng bị chặn $$[a,b]$$ đều liên tục đều.
+**Hệ quả:** Mọi hàm liên tục trên đoạn đóng bị chặn $$[a,b]$$ đều liên tục đều.
 </div>
 
 ---
@@ -390,14 +390,14 @@ Hệ quả:** Mọi hàm liên tục trên đoạn đóng bị chặn $$[a,b]$$ 
 ### 3. Định lý thác triển (Extension Theorem)
 
 <div class="textbook-theorem" markdown="1">
-Định lý (Thác triển ánh xạ liên tục đều):**  
+**Định lý (Thác triển ánh xạ liên tục đều):**  
 Cho $$A$$ là tập con trù mật của không gian metric $$X$$, $$Y$$ là không gian metric đầy đủ, và $$f: A \to Y$$ là ánh xạ liên tục đều. Khi đó $$f$$ thác triển duy nhất thành một ánh xạ liên tục đều $$\overline{f}: X \to Y$$.
 </div>
 
-Ý tưởng chứng minh:**  
+**Ý tưởng chứng minh:**  
 Với mỗi $$x \in X$$, vì $$A$$ trù mật nên tồn tại dãy $$(a_n)$$ trong $$A$$ hội tụ đến $$x$$. Do $$f$$ liên tục đều, $$(f(a_n))$$ là dãy Cauchy trong $$Y$$, và vì $$Y$$ đầy đủ nên hội tụ. Ta đặt $$\overline{f}(x) = \lim_{n \to \infty} f(a_n)$$; giá trị này không phụ thuộc vào cách chọn dãy $$(a_n)$$, và $$\overline{f}$$ liên tục đều trên $$X$$ đồng thời trùng với $$f$$ trên $$A$$.
 
-Ứng dụng:** Thác triển các hàm liên tục đều từ $$\mathbb{Q}$$ lên $$\mathbb{R}$$.
+**Ứng dụng:** Thác triển các hàm liên tục đều từ $$\mathbb{Q}$$ lên $$\mathbb{R}$$.
 
 ---
 
@@ -406,7 +406,7 @@ Với mỗi $$x \in X$$, vì $$A$$ trù mật nên tồn tại dãy $$(a_n)$$ tr
 ### 1. Định nghĩa
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Liên tục Lipschitz):**  
+**Định nghĩa (Liên tục Lipschitz):**  
 Ánh xạ $$f: (X, d_X) \to (Y, d_Y)$$ được gọi là **liên tục Lipschitz** với hằng số $$L \ge 0$$ (hay **$$L$$-Lipschitz**) nếu:
 
 $$
@@ -419,16 +419,16 @@ Về mặt trực quan, $$f$$ không làm tăng khoảng cách giữa hai điể
 ---
 
 <div class="textbook-theorem" markdown="1">
-Định lý:**  
+**Định lý:**  
 Liên tục Lipschitz $$\Rightarrow$$ liên tục đều $$\Rightarrow$$ liên tục.
 </div>
 
 <div class="textbook-proof" markdown="1">
-Chứng minh:**  
+**Chứng minh:**  
 Nếu $$L = 0$$ thì $$f$$ là hàm hằng nên hiển nhiên liên tục đều. Nếu $$L > 0$$, với mọi $$\varepsilon > 0$$, chọn $$\delta = \varepsilon/L$$: khi $$d_X(x,y) < \delta$$ ta có $$d_Y(f(x), f(y)) \leq L \cdot d_X(x,y) < L \cdot \delta = \varepsilon$$.
 </div>
 
-Chiều ngược lại không đúng:** Hàm $$f(x) = \sqrt{x}$$ trên $$[0,1]$$ liên tục đều (theo định lý Heine–Cantor) nhưng không Lipschitz vì đạo hàm không bị chặn gần $0$.
+**Chiều ngược lại không đúng:** Hàm $$f(x) = \sqrt{x}$$ trên $$[0,1]$$ liên tục đều (theo định lý Heine–Cantor) nhưng không Lipschitz vì đạo hàm không bị chặn gần $0$.
 
 ---
 
@@ -443,7 +443,7 @@ Chiều ngược lại không đúng:** Hàm $$f(x) = \sqrt{x}$$ trên $$[0,1]$$
 ### 3. Ánh xạ co (Contraction Mappings)
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Ánh xạ co):**  
+**Định nghĩa (Ánh xạ co):**  
 Ánh xạ $$f: X \to X$$ được gọi là một **ánh xạ co** (contraction mapping) nếu tồn tại hằng số $$k \in [0, 1)$$ sao cho:
 
 $$
@@ -456,15 +456,15 @@ Nói cách khác, ánh xạ co là một ánh xạ Lipschitz từ $$X$$ vào ch�
 ---
 
 <div class="textbook-theorem" markdown="1">
-Định lý (Định lý điểm bất động Banach):**  
+**Định lý (Định lý điểm bất động Banach):**  
 Cho $$(X, d)$$ là không gian metric đầy đủ khác rỗng và $$f: X \to X$$ là một ánh xạ co. Khi đó tồn tại duy nhất một điểm $$x^* \in X$$ sao cho $$f(x^*) = x^*$$ (**điểm bất động**).
 </div>
 
 Hơn nữa, với mọi điểm xuất phát $$x_0 \in X$$, dãy lặp $$x_{n+1} = f(x_n)$$ hội tụ về $$x^*$$.
 
-Bước 1 (Xây dựng dãy lặp):** Chọn $$x_0 \in X$$ tùy ý và định nghĩa $$x_{n+1} = f(x_n)$$ với mọi $$n \ge 0$$.
+**Bước 1 (Xây dựng dãy lặp):** Chọn $$x_0 \in X$$ tùy ý và định nghĩa $$x_{n+1} = f(x_n)$$ với mọi $$n \ge 0$$.
 
-Bước 2 (Chứng minh $$(x_n)$$ là dãy Cauchy):**  
+**Bước 2 (Chứng minh $$(x_n)$$ là dãy Cauchy):**  
 Bằng quy nạp, $$d(x_{n+1}, x_n) = d(f(x_n), f(x_{n-1})) \leq k \cdot d(x_n, x_{n-1}) \leq \cdots \leq k^n d(x_1, x_0)$$. Với mọi $$m > n$$:
 $$
 d(x_m, x_n) \leq d(x_m, x_{m-1}) + \cdots + d(x_{n+1}, x_n) \leq (k^{m-1} + \cdots + k^n) d(x_1, x_0)
@@ -474,16 +474,16 @@ $$
 $$
 khi $$n \to \infty$$ (do $$0 \le k < 1$$). Vậy $$(x_n)$$ là dãy Cauchy.
 
-Bước 3 (Sự hội tụ):** Vì $$X$$ đầy đủ, tồn tại $$x^* \in X$$ sao cho $$x_n \to x^*$$.
+**Bước 3 (Sự hội tụ):** Vì $$X$$ đầy đủ, tồn tại $$x^* \in X$$ sao cho $$x_n \to x^*$$.
 
-Bước 4 (Kiểm tra điểm bất động):** Vì $$f$$ liên tục, $$f(x^*) = f(\lim x_n) = \lim f(x_n) = \lim x_{n+1} = x^*$$.
+**Bước 4 (Kiểm tra điểm bất động):** Vì $$f$$ liên tục, $$f(x^*) = f(\lim x_n) = \lim f(x_n) = \lim x_{n+1} = x^*$$.
 
-Bước 5 (Tính duy nhất):** Giả sử $$f(y) = y$$. Khi đó $$d(x^*, y) = d(f(x^*), f(y)) \leq k \cdot d(x^*, y)$$. Do $$k < 1$$, ta suy ra $$d(x^*, y) = 0$$, tức $$x^* = y$$.
+**Bước 5 (Tính duy nhất):** Giả sử $$f(y) = y$$. Khi đó $$d(x^*, y) = d(f(x^*), f(y)) \leq k \cdot d(x^*, y)$$. Do $$k < 1$$, ta suy ra $$d(x^*, y) = 0$$, tức $$x^* = y$$.
 
 ---
 
 <div class="textbook-theorem" markdown="1">
-Hệ quả (Tốc độ hội tụ):**
+**Hệ quả (Tốc độ hội tụ):**
 
 $$
 d(x_n, x^*) \leq \frac{k^n}{1-k} d(x_1, x_0)
@@ -494,11 +494,11 @@ Sai số giảm theo cấp số nhân theo số bước lặp $$n$$.
 
 ---
 
-Ứng dụng: Giải phương trình**
+**Ứng dụng: Giải phương trình**
 
 Để giải phương trình $$g(x) = 0$$, ta có thể viết lại dưới dạng bài toán tìm điểm bất động $$x = f(x)$$ (chẳng hạn $$f(x) = x - g(x)$$). Nếu $$f$$ là ánh xạ co trên một không gian metric đầy đủ, phương trình có nghiệm duy nhất.
 
-Ví dụ:** Giải phương trình $$x = \cos(x)$$ trên $$[0,1]$$. Xét $$f(x) = \cos(x)$$ ánh xạ $$[0,1]$$ vào $$[0,1]$$. Ta có $$\vert f'(x)\vert = \vert\sin(x)\vert \leq \sin(1) < 1$$ trên $$[0,1]$$, nên $$f$$ là ánh xạ co trên đoạn đóng $$[0,1]$$ và có duy nhất một điểm bất động $$x^* \approx 0.739$$.
+**Ví dụ:** Giải phương trình $$x = \cos(x)$$ trên $$[0,1]$$. Xét $$f(x) = \cos(x)$$ ánh xạ $$[0,1]$$ vào $$[0,1]$$. Ta có $$\vert f'(x)\vert = \vert\sin(x)\vert \leq \sin(1) < 1$$ trên $$[0,1]$$, nên $$f$$ là ánh xạ co trên đoạn đóng $$[0,1]$$ và có duy nhất một điểm bất động $$x^* \approx 0.739$$.
 
 ---
 
@@ -529,19 +529,19 @@ Ví dụ:** Giải phương trình $$x = \cos(x)$$ trên $$[0,1]$$. Xét $$f(x) 
 ## 🔗 Ứng dụng và liên kết
 
 ### Phương trình vi phân
-Định lý Picard–Lindelöf:** Chứng minh sự tồn tại và duy nhất nghiệm địa phương của phương trình vi phân thường nhờ Định lý điểm bất động Banach.
+**Định lý Picard–Lindelöf:** Chứng minh sự tồn tại và duy nhất nghiệm địa phương của phương trình vi phân thường nhờ Định lý điểm bất động Banach.
 
 ### Giải tích số
-Các phương pháp lặp:** Phương pháp Newton và hạ gradient (gradient descent) hội tụ khi ánh xạ lặp mang tính co cục bộ.
+**Các phương pháp lặp:** Phương pháp Newton và hạ gradient (gradient descent) hội tụ khi ánh xạ lặp mang tính co cục bộ.
 
 ### Kinh tế học
-Cân bằng Nash:** Sử dụng Định lý điểm bất động Kakutani (mở rộng cho ánh xạ đa trị) để chứng minh sự tồn tại cân bằng.
+**Cân bằng Nash:** Sử dụng Định lý điểm bất động Kakutani (mở rộng cho ánh xạ đa trị) để chứng minh sự tồn tại cân bằng.
 
 ### Xử lý ảnh
-Nén ảnh fractal:** Sử dụng hệ các ánh xạ co để mã hóa và tái tạo hình ảnh.
+**Nén ảnh fractal:** Sử dụng hệ các ánh xạ co để mã hóa và tái tạo hình ảnh.
 
 ### Học máy
-Thuật toán huấn luyện:** Phân tích sự hội tụ của nhiều thuật toán tối ưu dựa trên tính chất co.
+**Thuật toán huấn luyện:** Phân tích sự hội tụ của nhiều thuật toán tối ưu dựa trên tính chất co.
 
 ---
 
@@ -652,7 +652,7 @@ Trong bài học này, chúng ta đã nghiên cứu các metric tương đương
 
 Tính liên tục đều kiểm soát sự biến thiên của hàm một cách đồng nhất trên toàn miền xác định; theo định lý Heine–Cantor, mọi hàm liên tục trên không gian metric compact đều liên tục đều. Tính liên tục Lipschitz kéo theo tính liên tục đều, và trường hợp đặc biệt với hằng số $$k < 1$$ là ánh xạ co. Định lý điểm bất động Banach đảm bảo mọi ánh xạ co trên không gian metric đầy đủ khác rỗng đều có duy nhất một điểm bất động và dãy lặp hội tụ về đó với tốc độ hàm mũ.
 
-Tiếp theo:** Lecture 04.03 về **Metric tích và Không gian hàm** — mở rộng cấu trúc metric lên các không gian vô hạn chiều.
+**Tiếp theo:** Lecture 04.03 về **Metric tích và Không gian hàm** — mở rộng cấu trúc metric lên các không gian vô hạn chiều.
 
 ---
 
@@ -660,5 +660,5 @@ Tiếp theo:** Lecture 04.03 về **Metric tích và Không gian hàm** — mở
 
 ---
 
-Bài trước:** [Lecture 04.01: Completeness and Baire Category](/contents/vi/topology-chapter04/04_01_Completeness_Baire_Category/)  
-Bài tiếp theo:** [Lecture 04.03: Product Metrics and Function Spaces](/contents/vi/topology-chapter04/04_03_Product_Metrics_Function_Spaces/)
+**Bài trước:** [Lecture 04.01: Completeness and Baire Category](/contents/vi/topology-chapter04/04_01_Completeness_Baire_Category/)  
+**Bài tiếp theo:** [Lecture 04.03: Product Metrics and Function Spaces](/contents/vi/topology-chapter04/04_03_Product_Metrics_Function_Spaces/)
