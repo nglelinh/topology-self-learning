@@ -11,7 +11,7 @@ description: "Urysohn Metrization Theorem và characterization của metrizable 
 order: 3
 ---
 
-**Định lý Mê-tric hóa Urysohn**
+Định lý Mê-tric hóa Urysohn**
 
 ---
 
@@ -28,7 +28,7 @@ $$
 ![Metrization concept]({{ site.baseurl }}/public/images/diagrams/svg/03_03_urysohn_embedding.svg)  
 *Cấu trúc không gian mê-tric*
 
-**Mạch bài học:** Kiến thức cần nhớ (bài toán mê-tric hóa, chiến lược nhúng vào khối lập phương Hilbert $$[0,1]^\omega$$ & định lý Nagata–Smirnov) → Giải thích: cầm tay tính khoảng cách trong khối lập phương Hilbert $$[0, 1]^\omega$$ với trọng số $$1/2^n$$ → Điều kiện cần, chứng minh Định lý Urysohn & Bảng phản ví dụ → Bài tập & Tóm tắt.
+Mạch bài học:** Kiến thức cần nhớ (bài toán mê-tric hóa, chiến lược nhúng vào khối lập phương Hilbert $$[0,1]^\omega$$ & định lý Nagata–Smirnov) → Giải thích: cầm tay tính khoảng cách trong khối lập phương Hilbert $$[0, 1]^\omega$$ với trọng số $$1/2^n$$ → Điều kiện cần, chứng minh Định lý Urysohn & Bảng phản ví dụ → Bài tập & Tóm tắt.
 
 ---
 
@@ -94,7 +94,7 @@ Hãy tự tay kiểm tra bằng số cụ thể vì sao công thức này luôn 
 ### 1. Không gian mê-tric hóa được (Metrizable Spaces)
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Mê-tric hóa được):**  
+Định nghĩa (Mê-tric hóa được):**  
 Không gian tô-pô $$(X, \tau)$$ được gọi là **mê-tric hóa được** (*metrizable*) nếu tồn tại ít nhất một mê-tric $$d$$ trên $$X$$ sao cho tô-pô $$\tau_d$$ cảm sinh bởi $$d$$ trùng với $$\tau$$:
 
 $$
@@ -102,16 +102,16 @@ $$
 $$
 </div>
 
-**Ví dụ mê-tric hóa được:** $$\mathbb{R}^n$$ với tô-pô Euclid, các đa tạp compact, mọi không gian con của không gian mê-tric hóa được và mọi tích đếm được của các không gian mê-tric hóa được.
+Ví dụ mê-tric hóa được:** $$\mathbb{R}^n$$ với tô-pô Euclid, các đa tạp compact, mọi không gian con của không gian mê-tric hóa được và mọi tích đếm được của các không gian mê-tric hóa được.
 
-**Ví dụ không mê-tric hóa được:** Tô-pô đồng hữu hạn trên tập vô hạn, tô-pô đồng đếm được trên tập không đếm được, tô-pô tầm thường (có ít nhất $2$ điểm) và mặt phẳng Sorgenfrey $$\mathbb{R}_\ell \times \mathbb{R}_\ell$$.
+Ví dụ không mê-tric hóa được:** Tô-pô đồng hữu hạn trên tập vô hạn, tô-pô đồng đếm được trên tập không đếm được, tô-pô tầm thường (có ít nhất $2$ điểm) và mặt phẳng Sorgenfrey $$\mathbb{R}_\ell \times \mathbb{R}_\ell$$.
 
 ---
 
 ### 2. Các điều kiện cần
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:**  
+Định lý:**  
 Nếu $$X$$ mê-tric hóa được, thì $$X$$ đồng thời là:
 1. Không gian Hausdorff ($$T_2$$);
 2. Không gian chính quy ($$T_3$$);
@@ -120,11 +120,11 @@ Nếu $$X$$ mê-tric hóa được, thì $$X$$ đồng thời là:
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:** Các tính chất này đều đã được chứng minh cho mọi không gian mê-tric ở các bài trước.
+Chứng minh:** Các tính chất này đều đã được chứng minh cho mọi không gian mê-tric ở các bài trước.
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Hệ quả:**  
+Hệ quả:**  
 Nếu một không gian vi phạm bất kỳ tính chất nào ở trên thì nó **không** mê-tric hóa được.
 </div>
 
@@ -139,7 +139,7 @@ Tuy nhiên, bốn điều kiện cần trên **chưa đủ**. Phản ví dụ ki
 ### 1. Phát biểu
 
 <div class="textbook-theorem" markdown="1">
-**Định lý Mê-tric hóa Urysohn:**
+Định lý Mê-tric hóa Urysohn:**
 
 > **Mọi không gian tô-pô $$T_3$$ (chính quy + $$T_1$$) và thỏa mãn tiên đề đếm được thứ hai đều mê-tric hóa được.**
 </div>
@@ -165,7 +165,7 @@ $$
 <details markdown="1">
 <summary><strong>🔍 Xem phác thảo chứng minh chi tiết</strong></summary>
 
-**Phác thảo chứng minh:**
+Phác thảo chứng minh:**
 1. **Suy ra tính chuẩn tắc:** Vì $$X$$ đếm được thứ hai nên $$X$$ là không gian Lindelöf; kết hợp với giả thiết $$T_3$$ suy ra $$X$$ là không gian chuẩn tắc ($$T_4$$), cho phép áp dụng Bổ đề Urysohn.
 2. **Xây dựng họ đếm được $$\{f_n\}$$:** Cho $$\{B_k\}$$ là một cơ sở đếm được của $$X$$. Xét tất cả các cặp $$(B_i, B_j)$$ sao cho $$\text{cl}(B_i) \subseteq B_j$$ (có tối đa đếm được cặp như vậy). Với mỗi cặp $$(B_i, B_j)$$, hai tập đóng $$\text{cl}(B_i)$$ và $$X \setminus B_j$$ rời nhau, nên theo Bổ đề Urysohn tồn tại hàm liên tục $$f_{ij}: X \to [0, 1]$$ thỏa $$f_{ij}(\text{cl}(B_i)) = \{0\}$$ và $$f_{ij}(X \setminus B_j) = \{1\}$$. Đánh số lại toàn bộ các hàm này thành dãy $$\{f_n\}_{n=1}^{\infty}$$.
 3. **Định nghĩa mê-tric:** Từ dãy $$\{f_n\}$$, định nghĩa mê-tric hội tụ đều trên $$X$$:
@@ -184,25 +184,25 @@ Vì $$X$$ là $$T_3$$, với mọi $$x \neq y$$ tồn tại $$B_i, B_j$$ với $
 ### 3. Một số hệ quả
 
 <div class="textbook-theorem" markdown="1">
-**Hệ quả 1 (Không gian con):**  
+Hệ quả 1 (Không gian con):**  
 Mọi không gian con của không gian mê-tric hóa được đều mê-tric hóa được.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:** Thu hẹp mê-tric của không gian bao lên tập con cho đúng tô-pô con.
+Chứng minh:** Thu hẹp mê-tric của không gian bao lên tập con cho đúng tô-pô con.
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Hệ quả 2 (Tích đếm được):**  
+Hệ quả 2 (Tích đếm được):**  
 Tích đếm được của các không gian mê-tric hóa được (với tô-pô tích) là mê-tric hóa được.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:** Nếu $$d_n$$ là mê-tric trên $$X_n$$, thay $$d_n$$ bởi mê-tric bị chặn tương đương $$\bar{d}_n = \min\{d_n, 1\}$$ và đặt $$d((x_n), (y_n)) = \sum_{n=1}^{\infty} \frac{1}{2^n}\bar{d}_n(x_n, y_n)$$. Mê-tric này cảm sinh đúng tô-pô tích trên $$\prod_{n=1}^{\infty} X_n$$.
+Chứng minh:** Nếu $$d_n$$ là mê-tric trên $$X_n$$, thay $$d_n$$ bởi mê-tric bị chặn tương đương $$\bar{d}_n = \min\{d_n, 1\}$$ và đặt $$d((x_n), (y_n)) = \sum_{n=1}^{\infty} \frac{1}{2^n}\bar{d}_n(x_n, y_n)$$. Mê-tric này cảm sinh đúng tô-pô tích trên $$\prod_{n=1}^{\infty} X_n$$.
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Hệ quả 3:**  
+Hệ quả 3:**  
 Mọi không gian compact Hausdorff đếm được thứ hai đều mê-tric hóa được.
 </div>
 
@@ -215,26 +215,26 @@ Mọi không gian compact Hausdorff đếm được thứ hai đều mê-tric h�
 ### 1. Định lý Mê-tric hóa Nagata–Smirnov
 
 <div class="textbook-theorem" markdown="1">
-**Định lý Nagata–Smirnov:**
+Định lý Nagata–Smirnov:**
 
 > **Không gian $$X$$ mê-tric hóa được $$\iff X$$ là $$T_3$$ (chính quy + $$T_1$$) và có một cơ sở hữu hạn địa phương đếm được (*countably locally finite / $$\sigma$$-locally finite basis*).**
 </div>
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Hữu hạn địa phương — Locally Finite):**  
+Định nghĩa (Hữu hạn địa phương — Locally Finite):**  
 Một họ tập hợp $$\{U_\alpha\}$$ là **hữu hạn địa phương** nếu mỗi điểm $$x \in X$$ đều có một lân cận chỉ giao với hữu hạn tập trong họ. Một họ là *hữu hạn địa phương đếm được* nếu nó là hợp đếm được của các họ hữu hạn địa phương.
 </div>
 
 ### 2. Định lý Mê-tric hóa Bing
 
 <div class="textbook-theorem" markdown="1">
-**Định lý Bing:**
+Định lý Bing:**
 
 > **Không gian $$X$$ mê-tric hóa được $$\iff X$$ là $$T_3$$ và có một cơ sở $$\sigma$$-rời rạc (*$$\sigma$$-discrete basis*).**
 </div>
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa ($$\sigma$$-rời rạc):**  
+Định nghĩa ($$\sigma$$-rời rạc):**  
 Một cơ sở là **$$\sigma$$-rời rạc** nếu nó là hợp đếm được của các họ rời rạc (trong đó mỗi điểm của $$X$$ có một lân cận giao với tối đa một tập trong họ).
 </div>
 
@@ -373,9 +373,9 @@ Một cơ sở là **$$\sigma$$-rời rạc** nếu nó là hợp đếm đượ
 ✅ **Định lý Mê-tric hóa Urysohn:** $$T_3$$ + đếm được thứ hai $$\Rightarrow$$ mê-tric hóa được (chứng minh bằng cách nhúng vào $$[0, 1]^{\mathbb{N}}$$ qua họ đếm được các hàm Urysohn).  
 ✅ **Điều kiện cần và đủ tổng quát:** Định lý Nagata–Smirnov (cơ sở hữu hạn địa phương đếm được) và Định lý Bing (cơ sở $$\sigma$$-rời rạc).
 
-**Kết thúc Chương 03:** Ta đã hoàn thiện hệ thống các tiên đề tách ($$T_0$$–$$T_4$$), Bổ đề Urysohn, Định lý Tietze, các tiên đề đếm được và bài toán mê-tric hóa.
+Kết thúc Chương 03:** Ta đã hoàn thiện hệ thống các tiên đề tách ($$T_0$$–$$T_4$$), Bổ đề Urysohn, Định lý Tietze, các tiên đề đếm được và bài toán mê-tric hóa.
 
-**Tiếp theo:** Chương 04 sẽ đi sâu vào **Không gian Mê-tric** — tính đầy đủ, Định lý phạm trù Baire và không gian hàm số.
+Tiếp theo:** Chương 04 sẽ đi sâu vào **Không gian Mê-tric** — tính đầy đủ, Định lý phạm trù Baire và không gian hàm số.
 
 ---
 
@@ -385,5 +385,5 @@ Một cơ sở là **$$\sigma$$-rời rạc** nếu nó là hợp đếm đượ
 
 ---
 
-**Bài trước:** [Lecture 03.02: Countability Axioms](/contents/vi/topology-chapter03/03_02_Countability_Axioms/)  
-**Chương tiếp theo:** [Chapter 04: Metric Spaces and Metrization](/contents/vi/topology-chapter04/)
+Bài trước:** [Lecture 03.02: Countability Axioms](/contents/vi/topology-chapter03/03_02_Countability_Axioms/)  
+Chương tiếp theo:** [Chapter 04: Metric Spaces and Metrization](/contents/vi/topology-chapter04/)

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 278" width="700" height="278" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <pattern id="dotgrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#e2e8f0"/>
+    </pattern>
+    <pattern id="h-blue" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#bfdbfe" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-teal" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#99f6e4" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-violet" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#ddd6fe" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-rose" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#fecdd3" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-amber" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#fde68a" stroke-width="2"/>
+    </pattern>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="context-stroke"/>
+    </marker>
+  </defs>
+  <rect width="700" height="278" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect width="700" height="278" rx="12" fill="url(#dotgrid)"/>
+  <text x="350.0" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">Tiên đề tách Hausdorff (T₂): tách hai điểm phân biệt bằng hai tập mở rời nhau</text>
+  <line x1="36" y1="46" x2="664" y2="46" stroke="#e2e8f0" stroke-width="1.2"/>
+  <rect x="65" y="72" width="570" height="155" rx="22" fill="#ffffff" stroke="#475569" stroke-width="2.0"/>
+  <text x="95" y="98" text-anchor="start" font-size="13" font-weight="700" fill="#475569">X (Hausdorff / T₂)</text>
+  <circle cx="235" cy="152" r="62" fill="url(#h-blue)" stroke="#2563eb" stroke-width="2.4" stroke-dasharray="6,4"/>
+  <circle cx="235" cy="152" r="5" fill="#2563eb" stroke="#2563eb" stroke-width="2.0"/>
+  <text x="235" y="174" text-anchor="middle" font-size="14" font-weight="700" fill="#2563eb">x</text>
+  <text x="190" y="118" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2563eb">U mở</text>
+  <circle cx="465" cy="152" r="62" fill="url(#h-teal)" stroke="#0d9488" stroke-width="2.4" stroke-dasharray="6,4"/>
+  <circle cx="465" cy="152" r="5" fill="#0d9488" stroke="#0d9488" stroke-width="2.0"/>
+  <text x="465" y="174" text-anchor="middle" font-size="14" font-weight="700" fill="#0d9488">y</text>
+  <text x="508" y="118" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0d9488">V mở</text>
+  <text x="350" y="156" text-anchor="middle" font-size="14" font-weight="700" fill="#e11d48">U ∩ V = ∅</text>
+  <rect x="139.0" y="238" width="422" height="28" rx="14" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.4"/>
+  <text x="350" y="256.5" text-anchor="middle" font-size="11.8" font-weight="700" fill="#0d9488">∀x ≠ y ∈ X, tồn tại hai lân cận mở rời nhau U ∋ x và V ∋ y</text>
+</svg>

@@ -12,7 +12,7 @@ tags: [optional, recent-advances, tda, finite-spaces, point-clouds]
 description: "Bài tùy chọn: các tiến bộ 2022–2026 nối nền tảng tập hợp/Euclid với TDA trên dữ liệu hữu hạn. Không thay thế lý thuyết."
 ---
 
-**Bài tùy chọn.** Phần lý thuyết chính của Chương 00 không thay đổi; bài này chỉ giới thiệu nơi các khái niệm tập hợp, ánh xạ và không gian Euclid được vận dụng trực tiếp trong khoa học dữ liệu gần đây.
+Bài tùy chọn.** Phần lý thuyết chính của Chương 00 không thay đổi; bài này chỉ giới thiệu nơi các khái niệm tập hợp, ánh xạ và không gian Euclid được vận dụng trực tiếp trong khoa học dữ liệu gần đây.
 
 ---
 
@@ -25,9 +25,9 @@ Hãy tưởng tượng bạn đứng trước một bảng dữ liệu gồm 10.
 Chương 00 cho thấy mọi không gian tô-pô đều bắt đầu từ một **tập hợp** $$X$$ cùng một họ tập con. Trong khoa học dữ liệu hiện đại, $$X$$ hầu như luôn là tập hữu hạn: một đám mây điểm $$\{x_1,\ldots,x_N\}\subset\mathbb{R}^d$$, một đồ thị hay tọa độ nguyên tử của một phân tử protein. Liên kết biến nền tảng tập hợp và không gian Euclid của Chương 00 thành công cụ khai phá hình dạng dữ liệu thực tế chính là **Phân tích dữ liệu tô-pô (Topological Data Analysis — TDA)**.
 
 ![Đám mây điểm trên torus]({{ site.baseurl }}/public/images/diagrams/svg/00_90_point_cloud_torus_tda.svg)
-*Một hình xuyến được lấy mẫu hữu hạn — đúng loại đối tượng mà TDA tìm cách nhận diện hình dạng. Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Point_cloud_torus.gif)*
+*Một hình xuyến được lấy mẫu hữu hạn — đúng loại đối tượng mà TDA tìm cách nhận diện hình dạng.*
 
-**Mạch bài học:** Kiến thức cần nhớ (đám mây điểm & phức Vietoris–Rips, homology bền vững & khoảng cách Gromov–Hausdorff) → Giải thích: cầm tay dựng lọc Vietoris–Rips và đọc thanh barcode cho 4 điểm trên hình vuông → Trực giác & 4 tiến bộ 2022–2026 → Bài tập.
+Mạch bài học:** Kiến thức cần nhớ (đám mây điểm & phức Vietoris–Rips, homology bền vững & khoảng cách Gromov–Hausdorff) → Giải thích: cầm tay dựng lọc Vietoris–Rips và đọc thanh barcode cho 4 điểm trên hình vuông → Trực giác & 4 tiến bộ 2022–2026 → Bài tập.
 
 ---
 
@@ -88,7 +88,7 @@ Hãy tưởng tượng bạn không nhìn thấy chiếc bánh donut, mà chỉ 
 Kayacan (2025) chỉ ra rằng homology bền vững (*persistent homology*) có thể được diễn đạt hoàn toàn trên **không gian tô-pô hữu hạn** (không gian Alexandroff): mỗi bước lọc là một tập hữu hạn với tô-pô xác định bởi một quan hệ thứ tự. Cách tiếp cận này nối trực tiếp các khái niệm tập hợp, quan hệ và ánh xạ của Chương 00 với quy trình tính toán: dữ liệu không nhất thiết phải nhúng sẵn vào $$\mathbb{R}^d$$ mới xác định được homology.
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (nhắc lại, không thay thế lý thuyết):** Một không gian Alexandroff hữu hạn có cơ sở gồm các lân cận tối thiểu $$U_x$$. Một phép lọc (*filtration*) hữu hạn là một dãy đơn điệu
+Định nghĩa (nhắc lại, không thay thế lý thuyết):** Một không gian Alexandroff hữu hạn có cơ sở gồm các lân cận tối thiểu $$U_x$$. Một phép lọc (*filtration*) hữu hạn là một dãy đơn điệu
 $$
 X_0\subseteq X_1\subseteq\cdots\subseteq X_m
 $$

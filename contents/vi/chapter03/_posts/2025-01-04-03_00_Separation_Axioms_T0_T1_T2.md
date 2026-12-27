@@ -11,7 +11,7 @@ description: "Các tiên đề tách T₀, T₁, T₂: Kolmogorov, Fréchet, và
 order: 0
 ---
 
-**Các Tiên đề tách — $$T_0$$, $$T_1$$, $$T_2$$ (Hausdorff)**
+Các Tiên đề tách — $$T_0$$, $$T_1$$, $$T_2$$ (Hausdorff)**
 
 ---
 
@@ -30,7 +30,7 @@ $$
 
 Bài giảng này khai mở ba nấc thang đầu tiên — **$$T_0$$ (Kolmogorov)**, **$$T_1$$ (Fréchet)** và đặc biệt là **$$T_2$$ (Hausdorff)**, điều kiện vàng bảo đảm giới hạn là duy nhất và mọi tập con compact đều đóng.
 
-**Mạch bài học:** Kiến thức cần nhớ (ý nghĩa chiếc thang $$T_0 \to T_1 \to T_2$$ & vai trò đặc biệt của Hausdorff) → Giải thích: cầm tay phân loại 3 không gian mẫu để chứng minh bao hàm ngặt $$T_2 \subsetneq T_1 \subsetneq T_0$$ → Trực giác & Định nghĩa hình thức → Tính chất không gian Hausdorff → Bài tập & Tóm tắt.
+Mạch bài học:** Kiến thức cần nhớ (ý nghĩa chiếc thang $$T_0 \to T_1 \to T_2$$ & vai trò đặc biệt của Hausdorff) → Giải thích: cầm tay phân loại 3 không gian mẫu để chứng minh bao hàm ngặt $$T_2 \subsetneq T_1 \subsetneq T_0$$ → Trực giác & Định nghĩa hình thức → Tính chất không gian Hausdorff → Bài tập & Tóm tắt.
 
 ---
 
@@ -103,7 +103,7 @@ Xét hai điểm phân biệt $$x$$ và $$y$$:
 ### 1. Không gian $$T_0$$ (Kolmogorov)
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Không gian $$T_0$$):**  
+Định nghĩa (Không gian $$T_0$$):**  
 Không gian $$X$$ là **$$T_0$$** (*Kolmogorov*) nếu với mọi $$x \neq y \in X$$, tồn tại tập mở $$U$$ chứa đúng một trong hai điểm đó:
 
 $$
@@ -111,19 +111,19 @@ $$
 $$
 </div>
 
-**Ví dụ 1: Không gian Sierpiński**  
+Ví dụ 1: Không gian Sierpiński**  
 $$X = \{0, 1\}$$, $$\tau = \{\emptyset, \{0\}, \{0, 1\}\}$$. Tập mở $$U = \{0\}$$ chứa $0$ nhưng không chứa $1$, nên $$X$$ là không gian $$T_0$$ (dù không có tập mở nào chứa $1$ mà không chứa $0$).
 
-**Ví dụ 2:** Mọi không gian rời rạc và mọi không gian có tô-pô đồng hữu hạn đều là $$T_0$$.
+Ví dụ 2:** Mọi không gian rời rạc và mọi không gian có tô-pô đồng hữu hạn đều là $$T_0$$.
 
-**Phản ví dụ:** Không gian có ít nhất $2$ điểm với tô-pô tầm thường không phải $$T_0$$.
+Phản ví dụ:** Không gian có ít nhất $2$ điểm với tô-pô tầm thường không phải $$T_0$$.
 
 ---
 
 ### 2. Không gian $$T_1$$ (Fréchet)
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Không gian $$T_1$$):**  
+Định nghĩa (Không gian $$T_1$$):**  
 Không gian $$X$$ là **$$T_1$$** (*Fréchet*) nếu với mọi $$x \neq y$$, mỗi điểm đều có một lân cận mở không chứa điểm kia:
 
 $$
@@ -131,20 +131,20 @@ $$
 $$
 </div>
 
-**Đặc trưng tương đương:** $$X$$ là không gian $$T_1 \iff$$ mọi tập đơn điểm $$\{x\}$$ đều là **tập đóng**.
+Đặc trưng tương đương:** $$X$$ là không gian $$T_1 \iff$$ mọi tập đơn điểm $$\{x\}$$ đều là **tập đóng**.
 
 - **($$\Rightarrow$$):** Nếu $$X$$ là $$T_1$$, với mỗi $$y \in X \setminus \{x\}$$ tồn tại tập mở $$U_y \ni y$$ sao cho $$x \notin U_y$$. Khi đó $$X \setminus \{x\} = \bigcup_{y \neq x} U_y$$ mở, nên $$\{x\}$$ đóng.
 - **($$\Leftarrow$$):** Nếu mọi tập đơn điểm đều đóng, thì với $$x \neq y$$, hai tập $$U = X \setminus \{y\}$$ và $$V = X \setminus \{x\}$$ là các tập mở thỏa $$x \in U, y \notin U$$ và $$y \in V, x \notin V$$.
 
-**Ví dụ:** $$\mathbb{R}$$ (tô-pô Euclid) và mọi tập vô hạn với tô-pô đồng hữu hạn đều là không gian $$T_1$$. Ngược lại, không gian Sierpiński $$\{0, 1\}$$ với $$\tau = \{\emptyset, \{0\}, \{0, 1\}\}$$ không phải $$T_1$$ vì $$\{0\}$$ không đóng (phần bù $$X \setminus \{0\} = \{1\}$$ không mở).
+Ví dụ:** $$\mathbb{R}$$ (tô-pô Euclid) và mọi tập vô hạn với tô-pô đồng hữu hạn đều là không gian $$T_1$$. Ngược lại, không gian Sierpiński $$\{0, 1\}$$ với $$\tau = \{\emptyset, \{0\}, \{0, 1\}\}$$ không phải $$T_1$$ vì $$\{0\}$$ không đóng (phần bù $$X \setminus \{0\} = \{1\}$$ không mở).
 
 <div class="textbook-theorem" markdown="1">
-**Định lý ($$T_1 \Rightarrow T_0$$):**  
+Định lý ($$T_1 \Rightarrow T_0$$):**  
 Mọi không gian $$T_1$$ đều là không gian $$T_0$$.
 </div>
 
 <div class="textbook-proof textbook-proof-marked" markdown="1">
-**Chứng minh:** Suy trực tiếp từ định nghĩa. ∎
+Chứng minh:** Suy trực tiếp từ định nghĩa. ∎
 </div>
 
 ---
@@ -152,7 +152,7 @@ Mọi không gian $$T_1$$ đều là không gian $$T_0$$.
 ### 3. Không gian $$T_2$$ (Hausdorff)
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Không gian Hausdorff):**  
+Định nghĩa (Không gian Hausdorff):**  
 Không gian $$X$$ là **$$T_2$$** (*Hausdorff*) nếu với mọi $$x \neq y$$, tồn tại hai lân cận mở **rời nhau** tách $$x$$ và $$y$$:
 
 $$
@@ -160,35 +160,35 @@ $$
 $$
 </div>
 
-![Hausdorff property]({{ site.baseurl }}/public/images/diagrams/hausdorff_space.png)  
-*Tính chất Hausdorff: hai lân cận mở rời nhau - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hausdorff_space.svg)*
+![Hausdorff property]({{ site.baseurl }}/public/images/diagrams/svg/03_00_hausdorff_disjoint_nbhds.svg)  
+*Tính chất Hausdorff: hai lân cận mở rời nhau*
 
-**Ví dụ 1: Không gian mê-tric**
+Ví dụ 1: Không gian mê-tric**
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:** Mọi không gian mê-tric đều là không gian Hausdorff.
+Định lý:** Mọi không gian mê-tric đều là không gian Hausdorff.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:**  
+Chứng minh:**  
 Với $$x \neq y$$ trong $$(X, d)$$, đặt $$\varepsilon = d(x, y)/2 > 0$$. Hai hình cầu mở $$U = B(x, \varepsilon)$$ và $$V = B(y, \varepsilon)$$ rời nhau theo bất đẳng thức tam giác.
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Hệ quả:** $$\mathbb{R}^n$$ với mê-tric Euclid là không gian Hausdorff.
+Hệ quả:** $$\mathbb{R}^n$$ với mê-tric Euclid là không gian Hausdorff.
 </div>
 
-**Ví dụ 2:** Mọi không gian rời rạc đều là Hausdorff (chọn $$U = \{x\}$$ và $$V = \{y\}$$).
+Ví dụ 2:** Mọi không gian rời rạc đều là Hausdorff (chọn $$U = \{x\}$$ và $$V = \{y\}$$).
 
-**Phản ví dụ:** Tập vô hạn $$X$$ với tô-pô đồng hữu hạn **không** Hausdorff, vì nếu $$U = X \setminus A$$ và $$V = X \setminus B$$ ($$A, B$$ hữu hạn) thì $$U \cap V = X \setminus (A \cup B)$$ vẫn vô hạn nên khác rỗng. Tô-pô tầm thường (trên tập có ít nhất $2$ điểm) cũng không Hausdorff.
+Phản ví dụ:** Tập vô hạn $$X$$ với tô-pô đồng hữu hạn **không** Hausdorff, vì nếu $$U = X \setminus A$$ và $$V = X \setminus B$$ ($$A, B$$ hữu hạn) thì $$U \cap V = X \setminus (A \cup B)$$ vẫn vô hạn nên khác rỗng. Tô-pô tầm thường (trên tập có ít nhất $2$ điểm) cũng không Hausdorff.
 
 <div class="textbook-theorem" markdown="1">
-**Định lý ($$T_2 \Rightarrow T_1$$):**  
+Định lý ($$T_2 \Rightarrow T_1$$):**  
 Mọi không gian Hausdorff đều là không gian $$T_1$$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:**  
+Chứng minh:**  
 Nếu $$U \ni x$$ và $$V \ni y$$ rời nhau thì hiển nhiên $$y \notin U$$ và $$x \notin V$$.
 </div>
 
@@ -202,7 +202,7 @@ $$
 ### 4. Các tính chất quan trọng của không gian Hausdorff
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Tính duy nhất của giới hạn):**  
+Định lý (Tính duy nhất của giới hạn):**  
 Trong không gian Hausdorff, nếu một dãy hội tụ thì giới hạn của nó là **duy nhất**.
 </div>
 
@@ -210,7 +210,7 @@ Trong không gian Hausdorff, nếu một dãy hội tụ thì giới hạn của
 <details markdown="1">
 <summary><strong>🔍 Xem chứng minh chi tiết</strong></summary>
 
-**Chứng minh:**  
+Chứng minh:**  
 Giả sử $$x_n \to x$$ và $$x_n \to y$$ với $$x \neq y$$. Do $$X$$ Hausdorff, tồn tại hai tập mở rời nhau $$U \ni x$$ và $$V \ni y$$. Theo định nghĩa hội tụ, tồn tại $$N_1, N_2$$ sao cho $$x_n \in U$$ với mọi $$n \ge N_1$$ và $$x_n \in V$$ với mọi $$n \ge N_2$$. Với $$n \ge \max\{N_1, N_2\}$$, ta có $$x_n \in U \cap V = \emptyset$$ — mâu thuẫn. ∎
 
 </details>
@@ -218,7 +218,7 @@ Giả sử $$x_n \to x$$ và $$x_n \to y$$ với $$x \neq y$$. Do $$X$$ Hausdorf
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Tập con compact là tập đóng):**  
+Định lý (Tập con compact là tập đóng):**  
 Trong không gian Hausdorff, mọi tập con compact đều là tập đóng.
 </div>
 
@@ -226,7 +226,7 @@ Trong không gian Hausdorff, mọi tập con compact đều là tập đóng.
 <details markdown="1">
 <summary><strong>🔍 Xem chứng minh chi tiết</strong></summary>
 
-**Chứng minh:**  
+Chứng minh:**  
 Nếu $$K = \emptyset$$ thì $$K$$ đóng tầm thường. Với $$K \neq \emptyset$$, lấy $$x \in X \setminus K$$. Với mỗi $$y \in K$$, chọn hai tập mở rời nhau $$U_y \ni x$$ và $$V_y \ni y$$. Vì $$\{V_y\}_{y \in K}$$ phủ $$K$$ nên có phủ con hữu hạn $$V_{y_1}, \dots, V_{y_n}$$. Khi đó $$U = U_{y_1} \cap \dots \cap U_{y_n}$$ là tập mở chứa $$x$$ và rời với $$K$$, chứng tỏ $$X \setminus K$$ mở.
 
 </details>
@@ -234,12 +234,12 @@ Nếu $$K = \emptyset$$ thì $$K$$ đóng tầm thường. Với $$K \neq \empty
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Đường chéo đóng):**  
+Định lý (Đường chéo đóng):**  
 $$X$$ là không gian Hausdorff $$\iff$$ đường chéo $$\Delta = \{(x, x) : x \in X\}$$ là tập đóng trong $$X \times X$$ (với tô-pô tích).
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:** Dành làm bài tập (kiểm tra phần bù $$(X \times X) \setminus \Delta$$ là tập mở).
+Chứng minh:** Dành làm bài tập (kiểm tra phần bù $$(X \times X) \setminus \Delta$$ là tập mở).
 </div>
 
 ---
@@ -255,7 +255,7 @@ $$X$$ là không gian Hausdorff $$\iff$$ đường chéo $$\Delta = \{(x, x) : x
 | $$\mathbb{R}^n$$ (Euclid) | ✓ | ✓ | ✓ |
 | Không gian mê-tric | ✓ | ✓ | ✓ |
 
-**Ví dụ đáng chú ý — Tô-pô Zariski trên $$\mathbb{C}^n$$:** Các tập đóng là các tập nghiệm chung của các họ đa thức (đa tạp đại số). Tô-pô này là $$T_1$$ (mỗi điểm là tập đóng) nhưng không phải $$T_2$$ (mọi cặp tập mở khác rỗng đều giao nhau) — cho thấy hình học đại số làm việc tự nhiên với các không gian không Hausdorff.
+Ví dụ đáng chú ý — Tô-pô Zariski trên $$\mathbb{C}^n$$:** Các tập đóng là các tập nghiệm chung của các họ đa thức (đa tạp đại số). Tô-pô này là $$T_1$$ (mỗi điểm là tập đóng) nhưng không phải $$T_2$$ (mọi cặp tập mở khác rỗng đều giao nhau) — cho thấy hình học đại số làm việc tự nhiên với các không gian không Hausdorff.
 
 ---
 
@@ -385,7 +385,7 @@ $$X$$ là không gian Hausdorff $$\iff$$ đường chéo $$\Delta = \{(x, x) : x
 ✅ **Hệ phân tầng:** $$T_2 \Rightarrow T_1 \Rightarrow T_0$$ (các chiều đảo đều sai).  
 ✅ **Tính chất của không gian Hausdorff:** Giới hạn dãy là duy nhất, mọi tập con compact đều đóng và đường chéo $$\Delta$$ đóng trong $$X \times X$$.
 
-**Tiếp theo:** Bài 03.01 sẽ mở rộng lên các bậc tách cao hơn là **Không gian chính quy ($$T_3$$), chuẩn tắc ($$T_4$$), Bổ đề Urysohn và Định lý mở rộng Tietze**.
+Tiếp theo:** Bài 03.01 sẽ mở rộng lên các bậc tách cao hơn là **Không gian chính quy ($$T_3$$), chuẩn tắc ($$T_4$$), Bổ đề Urysohn và Định lý mở rộng Tietze**.
 
 ---
 
@@ -395,5 +395,5 @@ $$X$$ là không gian Hausdorff $$\iff$$ đường chéo $$\Delta = \{(x, x) : x
 
 ---
 
-**Chương trước:** [Chapter 02: Connectedness and Compactness](/contents/vi/topology-chapter02/)  
-**Bài tiếp theo:** [Lecture 03.01: Regular and Normal Spaces](/contents/vi/topology-chapter03/03_01_Regular_Normal_Spaces_Urysohn/)
+Chương trước:** [Chapter 02: Connectedness and Compactness](/contents/vi/topology-chapter02/)  
+Bài tiếp theo:** [Lecture 03.01: Regular and Normal Spaces](/contents/vi/topology-chapter03/03_01_Regular_Normal_Spaces_Urysohn/)

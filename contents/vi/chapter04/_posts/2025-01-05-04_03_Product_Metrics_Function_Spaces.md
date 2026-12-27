@@ -11,7 +11,7 @@ description: "Product metrics, function spaces, uniform vs pointwise convergence
 order: 3
 ---
 
-**Metric tích và Không gian hàm**
+Metric tích và Không gian hàm**
 
 ---
 
@@ -104,55 +104,55 @@ $$
 
 Cho hai không gian metric $$(X_1, d_1)$$ và $$(X_2, d_2)$$. Để định nghĩa metric trên tích Descartes $$X_1 \times X_2$$, có ba cách tự nhiên:
 
-**(1) Metric cực đại:**
+(1) Metric cực đại:**
 $$
 d_\infty((x_1, x_2), (y_1, y_2)) = \max\{d_1(x_1, y_1), d_2(x_2, y_2)\}
 $$
 
-**(2) Metric tổng:**
+(2) Metric tổng:**
 $$
 d_1((x_1, x_2), (y_1, y_2)) = d_1(x_1, y_1) + d_2(x_2, y_2)
 $$
 
-**(3) Metric Euclid:**
+(3) Metric Euclid:**
 $$
 d_2((x_1, x_2), (y_1, y_2)) = \sqrt{d_1(x_1, y_1)^2 + d_2(x_2, y_2)^2}
 $$
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:**  
+Định lý:**  
 Cả ba hàm trên đều là metric trên $$X_1 \times X_2$$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:** Kiểm tra trực tiếp ba tiên đề metric (xem phần bài tập).
+Chứng minh:** Kiểm tra trực tiếp ba tiên đề metric (xem phần bài tập).
 </div>
 
 ---
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Tính tương đương):**  
+Định lý (Tính tương đương):**  
 Các metric $$d_1, d_2, d_\infty$$ tương đương mạnh với nhau trên tích hữu hạn $$X_1 \times X_2$$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:**  
+Chứng minh:**  
 Ta có $$d_\infty \leq d_2 \leq d_1 \leq 2 \cdot d_\infty$$.
 </div>
 
 ---
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Quan hệ với tô-pô tích):**  
+Định lý (Quan hệ với tô-pô tích):**  
 Mỗi metric tích $$d_1, d_2, d_\infty$$ đều sinh ra đúng **tô-pô tích** $$\tau_{X_1} \times \tau_{X_2}$$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:**  
+Chứng minh:**  
 Cơ sở của tô-pô tích gồm các tập dạng $$U_1 \times U_2$$ với $$U_i$$ mở trong $$X_i$$. Trong metric $$d_\infty$$, quả cầu mở $$B_{d_\infty}((x_1, x_2), r)$$ chính là tích $$B_{d_1}(x_1, r) \times B_{d_2}(x_2, r)$$, nên tô-pô sinh bởi $$d_\infty$$ (và do đó cả $$d_1, d_2$$) trùng với tô-pô tích.
 </div>
 
-**Ví dụ:** Với $$\mathbb{R}^n = \mathbb{R} \times \cdots \times \mathbb{R}$$, các metric tích $$d_1, d_2, d_\infty$$ tương đương nhau và đều sinh ra tô-pô chuẩn của $$\mathbb{R}^n$$.
+Ví dụ:** Với $$\mathbb{R}^n = \mathbb{R} \times \cdots \times \mathbb{R}$$, các metric tích $$d_1, d_2, d_\infty$$ tương đương nhau và đều sinh ra tô-pô chuẩn của $$\mathbb{R}^n$$.
 
 ---
 
@@ -163,7 +163,7 @@ Cho dãy không gian metric $$(X_n, d_n)$$ với $$n = 1, 2, 3, \ldots$$. Khi m�
 ---
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Metric đều trên tích vô hạn):**  
+Định nghĩa (Metric đều trên tích vô hạn):**  
 Giả sử $$d_n \leq 1$$ với mọi $$n$$. Định nghĩa:
 
 $$
@@ -172,16 +172,16 @@ $$
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:** Nếu $$d_n \leq 1$$ với mọi $$n$$, thì $$d$$ là một metric trên $$\prod_{n=1}^\infty X_n$$.
+Định lý:** Nếu $$d_n \leq 1$$ với mọi $$n$$, thì $$d$$ là một metric trên $$\prod_{n=1}^\infty X_n$$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:** Kiểm tra trực tiếp ba tiên đề metric.
+Chứng minh:** Kiểm tra trực tiếp ba tiên đề metric.
 </div>
 
 ---
 
-**Metric có trọng số (Weighted Metric):**
+Metric có trọng số (Weighted Metric):**
 
 $$
 d((x_n), (y_n)) = \sum_{n=1}^\infty \frac{1}{2^n} d_n(x_n, y_n)
@@ -190,44 +190,44 @@ $$
 (vẫn giả sử $$d_n \leq 1$$ để chuỗi hội tụ).
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:** Metric có trọng số trên là một metric và sinh ra đúng tô-pô tích trên $$\prod_{n=1}^\infty X_n$$.
+Định lý:** Metric có trọng số trên là một metric và sinh ra đúng tô-pô tích trên $$\prod_{n=1}^\infty X_n$$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:** Mang tính kỹ thuật; xem Munkres, §20.
+Chứng minh:** Mang tính kỹ thuật; xem Munkres, §20.
 </div>
 
 ---
 
-**Lưu ý quan trọng:** Trên tích vô hạn, các metric khác nhau có thể **không tương đương**. Cụ thể, metric có trọng số sinh ra **tô-pô tích**, còn metric đều $$\sup_n d_n$$ sinh ra **tô-pô đều** (uniform topology), vốn mịn hơn thực sự so với tô-pô tích (nên hai metric này không tương đương nhau trên tích vô hạn).
+Lưu ý quan trọng:** Trên tích vô hạn, các metric khác nhau có thể **không tương đương**. Cụ thể, metric có trọng số sinh ra **tô-pô tích**, còn metric đều $$\sup_n d_n$$ sinh ra **tô-pô đều** (uniform topology), vốn mịn hơn thực sự so với tô-pô tích (nên hai metric này không tương đương nhau trên tích vô hạn).
 
 ---
 
 ### 3. Tính đầy đủ của không gian tích
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Tích hữu hạn):**  
+Định lý (Tích hữu hạn):**  
 Nếu $$(X_1, d_1)$$ và $$(X_2, d_2)$$ đầy đủ, thì $$(X_1 \times X_2, d)$$ cũng đầy đủ (với bất kỳ metric tích chuẩn nào).
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:**  
+Chứng minh:**  
 Nếu $$(x_1^{(k)}, x_2^{(k)})$$ là dãy Cauchy trong $$X_1 \times X_2$$, thì $$(x_1^{(k)})$$ là dãy Cauchy trong $$X_1$$ và $$(x_2^{(k)})$$ là dãy Cauchy trong $$X_2$$. Do $$X_1, X_2$$ đầy đủ nên $$x_1^{(k)} \to x_1 \in X_1$$ và $$x_2^{(k)} \to x_2 \in X_2$$, suy ra $$(x_1^{(k)}, x_2^{(k)}) \to (x_1, x_2)$$.
 </div>
 
 ---
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Tích vô hạn với metric có trọng số):**  
+Định lý (Tích vô hạn với metric có trọng số):**  
 Nếu $$(X_n, d_n)$$ đầy đủ với mọi $$n$$ (và $$d_n \le 1$$ hoặc dùng metric cắt cụt $$\min(d_n, 1)$$), thì $$\left(\prod_{n=1}^\infty X_n, d_{\text{weighted}}\right)$$ đầy đủ.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:** Dãy Cauchy theo metric có trọng số kéo theo từng tọa độ là dãy Cauchy trong $$X_n$$, nên hội tụ theo từng tọa độ, và do đuôi chuỗi $$\sum_{n > N} 2^{-n}$$ nhỏ tùy ý nên dãy hội tụ theo metric có trọng số.
+Chứng minh:** Dãy Cauchy theo metric có trọng số kéo theo từng tọa độ là dãy Cauchy trong $$X_n$$, nên hội tụ theo từng tọa độ, và do đuôi chuỗi $$\sum_{n > N} 2^{-n}$$ nhỏ tùy ý nên dãy hội tụ theo metric có trọng số.
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Hệ quả:** $$\mathbb{R}^\infty = \mathbb{R} \times \mathbb{R} \times \cdots$$ đầy đủ với metric có trọng số (dùng metric cắt cụt trên từng nhân tử).
+Hệ quả:** $$\mathbb{R}^\infty = \mathbb{R} \times \mathbb{R} \times \cdots$$ đầy đủ với metric có trọng số (dùng metric cắt cụt trên từng nhân tử).
 </div>
 
 ---
@@ -237,7 +237,7 @@ Nếu $$(X_n, d_n)$$ đầy đủ với mọi $$n$$ (và $$d_n \le 1$$ hoặc d�
 ### 1. Không gian các hàm liên tục $$C([0,1])$$
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa:**  
+Định nghĩa:**  
 $$C([0,1]) = \{f: [0,1] \to \mathbb{R} : f \text{ liên tục}\}$$.
 </div>
 
@@ -245,7 +245,7 @@ $$C([0,1]) = \{f: [0,1] \to \mathbb{R} : f \text{ liên tục}\}$$.
 
 ---
 
-**Metric 1: Metric đều (Supremum Metric)**
+Metric 1: Metric đều (Supremum Metric)**
 
 $$
 d_\infty(f, g) = \sup_{x \in [0,1]} |f(x) - g(x)|
@@ -254,11 +254,11 @@ $$
 Còn gọi là chuẩn supremum hay chuẩn đều, ký hiệu $$\|f - g\|_\infty = d_\infty(f,g)$$.
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:** $$d_\infty$$ là một metric trên $$C([0,1])$$.
+Định lý:** $$d_\infty$$ là một metric trên $$C([0,1])$$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:**
+Chứng minh:**
 - (M1): $$\sup \vert f - g\vert \geq 0$$, và bằng $0$ khi và chỉ khi $$f = g$$.
 - (M2): Đối xứng hiển nhiên.
 - (M3): $$\sup \vert f - h\vert \leq \sup \vert f - g\vert + \sup \vert g - h\vert$$.
@@ -267,7 +267,7 @@ Còn gọi là chuẩn supremum hay chuẩn đều, ký hiệu $$\|f - g\|_\inft
 ---
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Tính đầy đủ):**  
+Định lý (Tính đầy đủ):**  
 $$(C([0,1]), d_\infty)$$ là không gian metric đầy đủ.
 </div>
 
@@ -275,7 +275,7 @@ $$(C([0,1]), d_\infty)$$ là không gian metric đầy đủ.
 <details markdown="1">
 <summary><strong>🔍 Xem chứng minh chi tiết</strong></summary>
 
-**Chứng minh:**  
+Chứng minh:**  
 Nếu $$(f_n)$$ là dãy Cauchy theo $$d_\infty$$, thì $$(f_n)$$ là dãy Cauchy đều. Với mỗi $$x \in [0,1]$$, dãy số thực $$(f_n(x))$$ là dãy Cauchy nên tồn tại giới hạn $$f(x) = \lim_{n \to \infty} f_n(x)$$. Hơn nữa, $$f_n \to f$$ đều trên $$[0,1]$$. Theo định lý cơ bản của giải tích, giới hạn đều của dãy hàm liên tục là hàm liên tục, nên $$f \in C([0,1])$$ và $$d_\infty(f_n, f) \to 0$$.
 
 </details>
@@ -284,25 +284,25 @@ Nếu $$(f_n)$$ là dãy Cauchy theo $$d_\infty$$, thì $$(f_n)$$ là dãy Cauch
 
 ---
 
-**Metric 2: Metric $$L^1$$ (Metric tích phân)**
+Metric 2: Metric $$L^1$$ (Metric tích phân)**
 
 $$
 d_1(f,g) = \int_0^1 |f(x) - g(x)| \, dx
 $$
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:** $$d_1$$ là một metric trên $$C([0,1])$$.
+Định lý:** $$d_1$$ là một metric trên $$C([0,1])$$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:** Kiểm tra các tiên đề metric dựa trên tính chất tuyến tính, không âm của tích phân và tính liên tục của $$|f - g|$$.
+Chứng minh:** Kiểm tra các tiên đề metric dựa trên tính chất tuyến tính, không âm của tích phân và tính liên tục của $$|f - g|$$.
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:** $$d_1 \nsim d_\infty$$ trên $$C([0,1])$$.
+Định lý:** $$d_1 \nsim d_\infty$$ trên $$C([0,1])$$.
 </div>
 
-**Chứng minh (Phản ví dụ):**  
+Chứng minh (Phản ví dụ):**  
 Xét dãy $$f_n(x) = x^n$$:
 - $$d_1(f_n, 0) = \int_0^1 x^n\,dx = \frac{1}{n+1} \to 0$$,
 - $$d_\infty(f_n, 0) = \sup_{x \in [0,1]} x^n = 1 \neq 0$$.
@@ -312,11 +312,11 @@ Do sự hội tụ khác nhau nên hai metric không tương đương.
 ---
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Không đầy đủ):**  
+Định lý (Không đầy đủ):**  
 $$(C([0,1]), d_1)$$ **không** đầy đủ.
 </div>
 
-**Ý tưởng chứng minh:**  
+Ý tưởng chứng minh:**  
 Xây dựng một dãy hàm liên tục tuyến tính từng khúc $$(f_n)$$ xấp xỉ một hàm bậc thang gián đoạn. Dãy $$(f_n)$$ là dãy Cauchy theo metric $$d_1$$, nhưng giới hạn của nó là hàm bậc thang không thuộc $$C([0,1])$$. Điều này một lần nữa minh họa rằng tính đầy đủ phụ thuộc vào metric được chọn.
 
 ---
@@ -324,7 +324,7 @@ Xây dựng một dãy hàm liên tục tuyến tính từng khúc $$(f_n)$$ x�
 ### 2. Hội tụ đều và hội tụ từng điểm
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Hội tụ đều):**  
+Định nghĩa (Hội tụ đều):**  
 Dãy hàm $$(f_n)$$ **hội tụ đều** về $$f$$ (ký hiệu $$f_n \rightrightarrows f$$) nếu:
 
 $$
@@ -337,7 +337,7 @@ Trong ngôn ngữ không gian metric, $$f_n \rightrightarrows f$$ chính là $$f
 ---
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Hội tụ từng điểm):**  
+Định nghĩa (Hội tụ từng điểm):**  
 Dãy hàm $$(f_n)$$ **hội tụ từng điểm** về $$f$$ nếu:
 
 $$
@@ -348,22 +348,22 @@ $$
 ---
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:**  
+Định lý:**  
 Hội tụ đều $$\Rightarrow$$ hội tụ từng điểm.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:** Với mọi $$x$$, $$|f_n(x) - f(x)| \le \sup_t |f_n(t) - f(t)| \to 0$$.
+Chứng minh:** Với mọi $$x$$, $$|f_n(x) - f(x)| \le \sup_t |f_n(t) - f(t)| \to 0$$.
 </div>
 
-**Chiều ngược lại không đúng.** Xét $$f_n(x) = x^n$$ trên $$[0,1]$$:
+Chiều ngược lại không đúng.** Xét $$f_n(x) = x^n$$ trên $$[0,1]$$:
 - Hội tụ từng điểm về hàm $$f(x) = 0$$ với $$x < 1$$ và $$f(1) = 1$$.
 - Không hội tụ đều vì $$\sup_{x \in [0,1]} \vert f_n(x) - f(x)\vert = 1$$ với mọi $$n$$.
 
 ---
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Bảo toàn tính liên tục):**
+Định lý (Bảo toàn tính liên tục):**
 - Giới hạn đều của một dãy hàm liên tục là hàm liên tục.
 - Giới hạn từng điểm của một dãy hàm liên tục có thể gián đoạn (như ví dụ $$f_n(x) = x^n$$ ở trên).
 </div>
@@ -373,30 +373,30 @@ Hội tụ đều $$\Rightarrow$$ hội tụ từng điểm.
 ### 3. Không gian dãy $$\ell^p$$
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa:**  
+Định nghĩa:**  
 Với $$1 \leq p < \infty$$, đặt $$\ell^p = \left\{(x_n) : \sum_{n=1}^\infty |x_n|^p < \infty\right\}$$.
 </div>
 
-**Metric trên $$\ell^p$$:**
+Metric trên $$\ell^p$$:**
 $$
 d_p((x_n), (y_n)) = \left(\sum_{n=1}^\infty |x_n - y_n|^p\right)^{1/p}
 $$
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:** $$d_p$$ là một metric trên $$\ell^p$$ (chứng minh dùng bất đẳng thức Minkowski).
+Định lý:** $$d_p$$ là một metric trên $$\ell^p$$ (chứng minh dùng bất đẳng thức Minkowski).
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:** Không gian $$\ell^p$$ đầy đủ với mọi $$p \geq 1$$.
+Định lý:** Không gian $$\ell^p$$ đầy đủ với mọi $$p \geq 1$$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:** Dùng tính hội tụ theo tọa độ kết hợp với định lý hội tụ bị chặn (hoặc bổ đề Fatou).
+Chứng minh:** Dùng tính hội tụ theo tọa độ kết hợp với định lý hội tụ bị chặn (hoặc bổ đề Fatou).
 </div>
 
 ---
 
-**Trường hợp đặc biệt: $$\ell^2$$**
+Trường hợp đặc biệt: $$\ell^2$$**
 
 $$\ell^2 = \left\{(x_n) : \sum_{n=1}^\infty x_n^2 < \infty\right\}$$ là một **không gian Hilbert** với tích vô hướng:
 $$
@@ -407,7 +407,7 @@ Chuẩn tương ứng là $$\|x\| = \sqrt{\langle x,x \rangle}$$ và metric là 
 
 ---
 
-**Không gian $$\ell^\infty$$:**
+Không gian $$\ell^\infty$$:**
 
 $$\ell^\infty$$ là không gian các dãy bị chặn $$(x_n)$$ với metric:
 $$
@@ -415,7 +415,7 @@ d_\infty((x_n), (y_n)) = \sup_n |x_n - y_n|
 $$
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:** $$\ell^\infty$$ là không gian metric đầy đủ.
+Định lý:** $$\ell^\infty$$ là không gian metric đầy đủ.
 </div>
 
 ---
@@ -423,27 +423,27 @@ $$
 ### 4. Không gian hàm $$L^p$$
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (mô tả sơ lược):**  
+Định nghĩa (mô tả sơ lược):**  
 $$L^p([0,1])$$ là tập các lớp tương đương (bằng nhau hầu khắp nơi) của các hàm đo được $$f$$ thỏa mãn $$\int_0^1 |f(x)|^p\,dx < \infty$$.
 </div>
 
-**Metric:**
+Metric:**
 $$
 d_p(f,g) = \left(\int_0^1 |f(x) - g(x)|^p \, dx\right)^{1/p}
 $$
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Riesz–Fischer):** Không gian $$L^p([0,1])$$ đầy đủ với mọi $$1 \le p \le \infty$$.
+Định lý (Riesz–Fischer):** Không gian $$L^p([0,1])$$ đầy đủ với mọi $$1 \le p \le \infty$$.
 </div>
 
-**Mối liên hệ với $$C([0,1])$$:**
+Mối liên hệ với $$C([0,1])$$:**
 - $$C([0,1]) \subsetneq L^p([0,1])$$ (mọi hàm liên tục trên $$[0,1]$$ đều khả tích bậc $$p$$),
 - $$C([0,1])$$ trù mật trong $$L^p([0,1])$$ (với $$1 \le p < \infty$$),
 - Với $$1 \le p < \infty$$, đầy đủ hóa của $$(C([0,1]), d_p)$$ chính là $$L^p([0,1])$$. *(Lưu ý: với $$p = \infty$$, không gian $$(C([0,1]), d_\infty)$$ đã đầy đủ sẵn nên đầy đủ hóa là chính nó, nhỏ hơn thực sự so với $$L^\infty([0,1])$$.)*
 
 ---
 
-**Không gian $$L^2$$:**
+Không gian $$L^2$$:**
 
 $$L^2([0,1])$$ là một không gian Hilbert với tích vô hướng:
 $$
@@ -459,7 +459,7 @@ Không gian này là môi trường tự nhiên cho chuỗi Fourier, nghiệm y�
 ### 1. Không gian vector định chuẩn
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Chuẩn – Norm):**  
+Định nghĩa (Chuẩn – Norm):**  
 Cho $$V$$ là một không gian vector (trên $$\mathbb{R}$$ hoặc $$\mathbb{C}$$). Một **chuẩn** trên $$V$$ là hàm $$\|\cdot\| : V \to \mathbb{R}$$ thỏa mãn:
 </div>
 
@@ -468,23 +468,23 @@ Cho $$V$$ là một không gian vector (trên $$\mathbb{R}$$ hoặc $$\mathbb{C}
 - **(N3) Bất đẳng thức tam giác:** $$\|x + y\| \leq \|x\| + \|y\|$$.
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Không gian định chuẩn):** Cặp $$(V, \|\cdot\|)$$ được gọi là một **không gian vector định chuẩn**.
+Định nghĩa (Không gian định chuẩn):** Cặp $$(V, \|\cdot\|)$$ được gọi là một **không gian vector định chuẩn**.
 </div>
 
 ---
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:**  
+Định lý:**  
 Mọi chuẩn đều sinh ra một metric qua công thức $$d(x,y) = \|x - y\|$$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:** Kiểm tra trực tiếp ba tiên đề metric từ ba tiên đề chuẩn.
+Chứng minh:** Kiểm tra trực tiếp ba tiên đề metric từ ba tiên đề chuẩn.
 </div>
 
 ---
 
-**Ví dụ:**
+Ví dụ:**
 - **$$\mathbb{R}^n$$:** $$\|x\|_1 = \sum \vert x_i\vert$$, $$\|x\|_2 = \left(\sum x_i^2\right)^{1/2}$$, $$\|x\|_\infty = \max_i \vert x_i\vert$$.
 - **$$C([0,1])$$:** $$\|f\|_\infty = \sup_{x \in [0,1]} \vert f(x)\vert$$.
 - **$$\ell^p$$:** $$\|(x_n)\|_p = \left(\sum \vert x_n\vert^p\right)^{1/p}$$.
@@ -495,31 +495,31 @@ Mọi chuẩn đều sinh ra một metric qua công thức $$d(x,y) = \|x - y\|$
 ### 2. Không gian Banach
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Không gian Banach):**  
+Định nghĩa (Không gian Banach):**  
 Một không gian vector định chuẩn $$(V, \|\cdot\|)$$ đầy đủ (theo metric sinh bởi chuẩn) được gọi là một **không gian Banach**.
 </div>
 
-**Ví dụ về không gian Banach:**
+Ví dụ về không gian Banach:**
 - $$\mathbb{R}^n$$ với bất kỳ chuẩn nào,
 - $$C([0,1])$$ với $$\|\cdot\|_\infty$$,
 - $$\ell^p$$ với $$1 \leq p \leq \infty$$,
 - $$L^p([0,1])$$ với $$1 \leq p \leq \infty$$.
 
-**Phản ví dụ:** $$C([0,1])$$ với chuẩn $$\|\cdot\|_1$$ không phải là không gian Banach (vì không đầy đủ).
+Phản ví dụ:** $$C([0,1])$$ với chuẩn $$\|\cdot\|_1$$ không phải là không gian Banach (vì không đầy đủ).
 
 ---
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Trường hợp hữu hạn chiều):**  
+Định lý (Trường hợp hữu hạn chiều):**  
 Mọi không gian vector định chuẩn hữu hạn chiều (trên $$\mathbb{R}$$ hoặc $$\mathbb{C}$$) đều là không gian Banach.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:** Mọi chuẩn trên không gian hữu hạn chiều đều tương đương với chuẩn Euclid trên $$\mathbb{R}^n$$ (hoặc $$\mathbb{C}^n$$), vốn đầy đủ.
+Chứng minh:** Mọi chuẩn trên không gian hữu hạn chiều đều tương đương với chuẩn Euclid trên $$\mathbb{R}^n$$ (hoặc $$\mathbb{C}^n$$), vốn đầy đủ.
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Hệ quả:** $$\mathbb{R}^n$$ với bất kỳ chuẩn nào cũng là không gian Banach.
+Hệ quả:** $$\mathbb{R}^n$$ với bất kỳ chuẩn nào cũng là không gian Banach.
 </div>
 
 ---
@@ -527,7 +527,7 @@ Mọi không gian vector định chuẩn hữu hạn chiều (trên $$\mathbb{R}
 ### 3. Không gian Hilbert
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Không gian có tích vô hướng):**  
+Định nghĩa (Không gian có tích vô hướng):**  
 Không gian vector $$V$$ trang bị **tích vô hướng** $$\langle \cdot, \cdot \rangle$$ thỏa mãn:
 </div>
 
@@ -536,18 +536,18 @@ Không gian vector $$V$$ trang bị **tích vô hướng** $$\langle \cdot, \cdo
 - **(IP3) Xác định dương:** $$\langle x,x \rangle \geq 0$$, và $$\langle x,x \rangle = 0 \iff x = 0$$.
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:**  
+Định lý:**  
 Tích vô hướng sinh ra một chuẩn qua công thức $$\|x\| = \sqrt{\langle x,x \rangle}$$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:** Kiểm tra các tiên đề chuẩn bằng bất đẳng thức Cauchy–Schwarz.
+Chứng minh:** Kiểm tra các tiên đề chuẩn bằng bất đẳng thức Cauchy–Schwarz.
 </div>
 
 ---
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Không gian Hilbert):**  
+Định nghĩa (Không gian Hilbert):**  
 Một không gian có tích vô hướng đầy đủ (theo metric sinh bởi chuẩn tương ứng) được gọi là một **không gian Hilbert**.
 </div>
 
@@ -555,17 +555,17 @@ Nói cách khác, không gian Hilbert là không gian Banach mà chuẩn đượ
 
 ---
 
-**Ví dụ về không gian Hilbert:**
+Ví dụ về không gian Hilbert:**
 - $$\mathbb{R}^n$$ với tích vô hướng chuẩn,
 - $$\ell^2$$,
 - $$L^2([0,1])$$.
 
-**Lưu ý:** $$\ell^1$$ và $$L^1$$ là các không gian Banach nhưng không phải không gian Hilbert vì chuẩn của chúng không sinh từ tích vô hướng nào.
+Lưu ý:** $$\ell^1$$ và $$L^1$$ là các không gian Banach nhưng không phải không gian Hilbert vì chuẩn của chúng không sinh từ tích vô hướng nào.
 
 ---
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Đẳng thức hình bình hành):**  
+Định lý (Đẳng thức hình bình hành):**  
 Một chuẩn được sinh bởi tích vô hướng khi và chỉ khi nó thỏa mãn:
 
 $$
@@ -729,9 +729,9 @@ Trong bài học này, chúng ta đã mở rộng lý thuyết metric sang khôn
 
 Trên $$C([0,1])$$, metric đều $$d_\infty$$ là đầy đủ và gắn với sự hội tụ đều (bảo toàn tính liên tục), trong khi metric $$L^1$$ không đầy đủ (và đầy đủ hóa của nó là $$L^1([0,1])$$). Các không gian dãy $$\ell^p$$ và không gian hàm $$L^p$$ ($$1 \le p \le \infty$$) đều là không gian Banach, còn $$\ell^2$$ và $$L^2$$ là các không gian Hilbert nhờ có tích vô hướng.
 
-**Hoàn thành Chapter 04.** Chúng ta đã đi qua các phần chính của không gian metric: định nghĩa, tính đầy đủ, Định lý phạm trù Baire, metric tương đương, không gian hàm, không gian Banach và không gian Hilbert.
+Hoàn thành Chapter 04.** Chúng ta đã đi qua các phần chính của không gian metric: định nghĩa, tính đầy đủ, Định lý phạm trù Baire, metric tương đương, không gian hàm, không gian Banach và không gian Hilbert.
 
-**Tiếp theo:** Chapter 05 về **Không gian thương và Mặt** — cấu trúc tô-pô của phép dán và đa tạp.
+Tiếp theo:** Chapter 05 về **Không gian thương và Mặt** — cấu trúc tô-pô của phép dán và đa tạp.
 
 ---
 
@@ -739,5 +739,5 @@ Trên $$C([0,1])$$, metric đều $$d_\infty$$ là đầy đủ và gắn với 
 
 ---
 
-**Bài trước:** [Lecture 04.02: Equivalent Metrics and Uniform Continuity](/contents/vi/topology-chapter04/04_02_Equivalent_Metrics_Uniform_Continuity/)  
-**Chương tiếp theo:** [Chapter 05: Quotient Spaces and Surfaces](/contents/vi/topology-chapter05/)
+Bài trước:** [Lecture 04.02: Equivalent Metrics and Uniform Continuity](/contents/vi/topology-chapter04/04_02_Equivalent_Metrics_Uniform_Continuity/)  
+Chương tiếp theo:** [Chapter 05: Quotient Spaces and Surfaces](/contents/vi/topology-chapter05/)

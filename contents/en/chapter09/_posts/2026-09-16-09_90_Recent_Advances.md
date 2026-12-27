@@ -32,11 +32,11 @@ How do Chapter 09's classic visual stories translate into quantitative lab measu
 
 Chapter 09 teaches topology by pictures. Groups in 2022–2026 do the symmetric thing: take those pictures — holes, knots, networks, surfaces — and measure them on porous materials, biological neural nets, social graphs, and language. This page is a reading map, not a new physics or biology lecture.
 
-![Brain network](https://upload.wikimedia.org/wikipedia/commons/0/0e/Brain_network.png)
-*A brain network: a graph whose holes and scales TDA reads. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Brain_network.png)*
+![Brain network]({{ site.baseurl }}/public/images/diagrams/svg/09_90_brain_clique_complex.svg)
+*A brain network: a graph whose holes and scales TDA reads.*
 
-![Graph](https://upload.wikimedia.org/wikipedia/commons/3/3d/Undirected_graph.svg)
-*An undirected graph: a direct descendant of the seven bridges. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Undirected_graph.svg)*
+![Graph]({{ site.baseurl }}/public/images/diagrams/svg/09_02_konigsberg_multigraph.svg)
+*An undirected graph: a direct descendant of the seven bridges.*
 
 ---
 

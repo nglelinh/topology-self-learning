@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 285" width="700" height="285" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <pattern id="dotgrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#e2e8f0"/>
+    </pattern>
+    <pattern id="h-blue" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#bfdbfe" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-teal" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#99f6e4" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-violet" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#ddd6fe" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-rose" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#fecdd3" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-amber" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#fde68a" stroke-width="2"/>
+    </pattern>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="context-stroke"/>
+    </marker>
+  </defs>
+  <rect width="700" height="285" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect width="700" height="285" rx="12" fill="url(#dotgrid)"/>
+  <text x="350.0" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">Hình xuyến T² = S¹ × S¹ (Tích hai đường tròn)</text>
+  <line x1="36" y1="46" x2="664" y2="46" stroke="#e2e8f0" stroke-width="1.2"/>
+  <ellipse cx="350" cy="152" rx="170" ry="82" fill="url(#h-violet)" stroke="#7c3aed" stroke-width="2.6"/>
+  <ellipse cx="350" cy="152" rx="68" ry="28" fill="#ffffff" stroke="#7c3aed" stroke-width="2.4"/>
+  <ellipse cx="350" cy="152" rx="120" ry="54" fill="none" stroke="#2563eb" stroke-width="2.2" stroke-dasharray="6,4"/>
+  <ellipse cx="468" cy="152" rx="24" ry="48" fill="none" stroke="#e11d48" stroke-width="2.2"/>
+  <text x="350" y="86" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">vòng kinh tuyến S¹</text>
+  <text x="565" y="155" text-anchor="middle" font-size="12" font-weight="700" fill="#e11d48">vòng vĩ tuyến S¹</text>
+  <rect x="115.0" y="244" width="470" height="28" rx="14" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.4"/>
+  <text x="350" y="262.5" text-anchor="middle" font-size="11.8" font-weight="700" fill="#7c3aed">Hình xuyến T² = S¹ × S¹  (đặc trưng Euler χ(T²) = 0, giống g = 1)</text>
+</svg>

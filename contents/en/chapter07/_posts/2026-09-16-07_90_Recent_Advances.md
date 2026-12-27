@@ -32,11 +32,11 @@ To understand what Ripser and `giotto-tda` are actually computing under the hood
 
 Homology counts holes. Persistent homology tracks holes **through a nested family of spaces**. It is the same $$H_n=\ker\partial_n/\operatorname{im}\partial_{n+1}$$, repeated for each $$X_{\varepsilon}$$. The three practical main parts of 2021–2026 are: Ripser (and cubical / distributed heirs), the giotto-tda library, and stable vectorizations that feed barcodes to machine learning. Surveys in 2025 place PH in a larger picture — TDA is no longer identical with $$H_n$$.
 
-![Simplicial complex](https://upload.wikimedia.org/wikipedia/commons/5/50/Simplicial_complex_example.svg)
-*A simplicial complex: the object whose $$H_n$$ we compute, and also $$X_{\varepsilon}$$ in a Vietoris–Rips filtration. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Simplicial_complex_example.svg)*
+![Simplicial complex]({{ site.baseurl }}/public/images/diagrams/svg/07_90_simplicial_complex_betti.svg)
+*A simplicial complex: the object whose $$H_n$$ we compute, and also $$X_{\varepsilon}$$ in a Vietoris–Rips filtration.*
 
-![Sampled torus](https://upload.wikimedia.org/wikipedia/commons/4/4c/Point_cloud_torus.gif)
-*A discrete torus: persistent $$H_1$$ must outlive noise. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Point_cloud_torus.gif)*
+![Sampled torus]({{ site.baseurl }}/public/images/diagrams/svg/00_90_point_cloud_torus_tda.svg)
+*A discrete torus: persistent $$H_1$$ must outlive noise.*
 
 ---
 

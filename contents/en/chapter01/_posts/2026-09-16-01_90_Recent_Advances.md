@@ -32,8 +32,8 @@ To a university graduate, the axioms of a topological space can feel oddly detac
 
 A topology on $$X$$ is a way to say which points sit next to which, without a metric. Clustering is the same question written as an algorithm: which pieces of the data are natural “open chunks”? From 2022 to 2026, topological clustering left the appendix of TDA books and became multiscale, multiparameter, and stable.
 
-![Clustering](https://upload.wikimedia.org/wikipedia/commons/c/c8/Cluster-2.svg)
-*Two planar clusters: a discrete picture of disconnectedness. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cluster-2.svg)*
+![Clustering]({{ site.baseurl }}/public/images/diagrams/svg/01_90_mapper_clustering.svg)
+*Two planar clusters: a discrete picture of disconnectedness.*
 
 ---
 

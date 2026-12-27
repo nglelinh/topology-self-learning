@@ -32,8 +32,8 @@ Chapter 05 builds complex spaces by gluing simpler pieces together. Three main p
 
 Mapper (2007) is a quotient algorithm: choose a filter $$f:X\to\mathbb{R}^k$$, cover the range by overlapping opens, take connected components of preimages, and glue them into a graph. That is Chapter 05 — “glue along fibres” — written for finite data. The years 2022–2026 brought a comprehensive survey, stability frameworks, and a wave of UMAP critique: the popular dimension reduction is *not* a topological quotient.
 
-![Torus](https://upload.wikimedia.org/wikipedia/commons/1/17/Torus.png)
-*The torus is a quotient of a square after edge gluings — the prototype for Mapper. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Torus.png)*
+![Torus]({{ site.baseurl }}/public/images/diagrams/svg/01_04_torus_s1_x_s1.svg)
+*The torus is a quotient of a square after edge gluings — the prototype for Mapper.*
 
 ---
 

@@ -32,8 +32,8 @@ Why do mathematicians bother distinguishing $$T_0$$, $$T_1$$, $$T_2$$ (Hausdorff
 
 Hausdorff means distinct points have disjoint neighbourhoods — limits, when they exist, are unique. Machine learning often *assumes* this when it draws a UMAP: distinct points should sit in two places. Work from 2022–2026 shows the assumption is both necessary (barcode stability) and fragile (UMAP is not a topological embedding).
 
-![Hausdorff distance](https://upload.wikimedia.org/wikipedia/commons/2/21/Hausdorff_distance_sample.svg)
-*Hausdorff distance between two sets: the $$T_2$$ idea, metrized. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hausdorff_distance_sample.svg)*
+![Hausdorff distance]({{ site.baseurl }}/public/images/diagrams/svg/03_90_hausdorff_distance.svg)
+*Hausdorff distance between two sets: the $$T_2$$ idea, metrized.*
 
 ---
 

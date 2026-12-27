@@ -32,11 +32,11 @@ Three advanced topological main parts from Chapter 08 now sit directly inside mo
 
 Topological deep learning (TDL) trains models on data supported by simplicial complexes, cell complexes, and hypergraphs — the domains Chapter 08 just named. Hajij et al. (2022/23) set the foundation; Papillon et al. (2023/24) classify message-passing architectures; Papamarkou et al. (ICML 2024 position) call TDL the frontier of relational learning. In parallel, discrete Morse theory became the reduction engine for persistence on huge data.
 
-![Simplicial complex](https://upload.wikimedia.org/wikipedia/commons/5/50/Simplicial_complex_example.svg)
-*TDL’s domain: not only graphs, but simplices of every dimension. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Simplicial_complex_example.svg)*
+![Simplicial complex]({{ site.baseurl }}/public/images/diagrams/svg/07_90_simplicial_complex_betti.svg)
+*TDL’s domain: not only graphs, but simplices of every dimension.*
 
-![Klein bottle](https://upload.wikimedia.org/wikipedia/commons/4/46/KleinBottle-01.png)
-*A manifold that does not embed in $$\mathbb{R}^3$$: Chapter 08 manifolds are larger than surfaces in Euclidean space. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:KleinBottle-01.png)*
+![Klein bottle]({{ site.baseurl }}/public/images/diagrams/svg/05_00_square_gluing_surfaces.svg)
+*A manifold that does not embed in $$\mathbb{R}^3$$: Chapter 08 manifolds are larger than surfaces in Euclidean space.*
 
 ---
 

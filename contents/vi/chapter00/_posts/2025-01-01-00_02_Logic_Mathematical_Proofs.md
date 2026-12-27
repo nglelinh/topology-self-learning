@@ -11,7 +11,7 @@ description: "Logic toán học, các kỹ thuật chứng minh: trực tiếp, 
 order: 2
 ---
 
-**Logic và Chứng minh Toán học**
+Logic và Chứng minh Toán học**
 
 ---
 
@@ -21,7 +21,7 @@ Trong giải tích năm nhất, đôi khi chỉ cần đảo vị trí hai chữ
 
 Bài giảng này hệ thống hóa bốn phần chính của tư duy chứng minh toán học: **logic mệnh đề**, **lượng từ ($$\forall, \exists$$)**, **các chiến lược chứng minh** (trực tiếp, phản đảo, phản chứng, quy nạp) và **bản đồ các lỗi logic kinh điển** mà người mới học tô-pô hay vấp phải.
 
-**Mạch bài học:** Kiến thức cần nhớ (logic mệnh đề–phản đảo, thứ tự lượng từ & các kỹ thuật chứng minh trong tô-pô) → Giải thích: cầm tay đảo lượng từ và viết phủ định để chứng minh hàm bước nhảy gián đoạn → Trực giác & Định nghĩa hình thức → Lỗi logic phổ biến → Bài tập & Tóm tắt.
+Mạch bài học:** Kiến thức cần nhớ (logic mệnh đề–phản đảo, thứ tự lượng từ & các kỹ thuật chứng minh trong tô-pô) → Giải thích: cầm tay đảo lượng từ và viết phủ định để chứng minh hàm bước nhảy gián đoạn → Trực giác & Định nghĩa hình thức → Lỗi logic phổ biến → Bài tập & Tóm tắt.
 
 ---
 
@@ -79,14 +79,14 @@ Có thể ví việc chứng minh toán học với suy luận của một thám
 
 Chứng minh toán học hoạt động theo nguyên tắc tương tự: đó là một chuỗi các bước suy luận hợp lệ xuất phát từ **giả thiết** (tiên đề, định nghĩa, định lý đã chứng minh) và dẫn đến **kết luận**. Mỗi bước đều phải suy ra từ các bước trước theo đúng quy tắc logic.
 
-**Ví dụ đơn giản:**
+Ví dụ đơn giản:**
 
 <div class="textbook-theorem" markdown="1">
-**Mệnh đề:** Nếu $$n$$ là số chẵn, thì $$n^2$$ là số chẵn.
+Mệnh đề:** Nếu $$n$$ là số chẵn, thì $$n^2$$ là số chẵn.
 </div>
 
 <div class="textbook-proof textbook-proof-marked" markdown="1">
-**Chứng minh:**  
+Chứng minh:**  
 Giả sử $$n$$ chẵn. Theo định nghĩa, tồn tại $$k \in \mathbb{Z}$$ sao cho $$n = 2k$$.  
 Khi đó: $$n^2 = (2k)^2 = 4k^2 = 2(2k^2)$$.  
 Vì $$2k^2 \in \mathbb{Z}$$, nên $$n^2$$ là số chẵn. ∎
@@ -101,10 +101,10 @@ Cấu trúc suy luận đơn giản này chính là khuôn mẫu cơ bản cho m
 ### 1. Logic mệnh đề (Propositional Logic)
 
 <div class="textbook-theorem" markdown="1">
-**Mệnh đề (Proposition):** Một phát biểu khẳng định có giá trị chân lý xác định: hoặc đúng (T), hoặc sai (F).
+Mệnh đề (Proposition):** Một phát biểu khẳng định có giá trị chân lý xác định: hoặc đúng (T), hoặc sai (F).
 </div>
 
-**Ví dụ:**
+Ví dụ:**
 - "$$2 + 2 = 4$$" $$\to$$ Đúng (T).
 - "Paris là thủ đô của Đức" $$\to$$ Sai (F).
 - "$$x > 5$$" $$\to$$ Không phải mệnh đề (vì tính đúng/sai phụ thuộc vào giá trị của $$x$$).
@@ -119,7 +119,7 @@ Cấu trúc suy luận đơn giản này chính là khuôn mẫu cơ bản cho m
 | $$P \Rightarrow Q$$ | Kéo theo (Implication) | "Nếu $$P$$ thì $$Q$$" | "Nếu $$n$$ chẵn thì $$n^2$$ chẵn" |
 | $$P \Leftrightarrow Q$$ | Tương đương (Biconditional) | $$P \Rightarrow Q$$ và $$Q \Rightarrow P$$ | "$$n$$ chẵn $$\Leftrightarrow n = 2k$$" |
 
-**Bảng chân trị của phép kéo theo:**
+Bảng chân trị của phép kéo theo:**
 
 | $$P$$ | $$Q$$ | $$P \Rightarrow Q$$ |
 |---|---|-------|
@@ -128,9 +128,9 @@ Cấu trúc suy luận đơn giản này chính là khuôn mẫu cơ bản cho m
 | F | T | T |
 | F | F | T |
 
-**Lưu ý quan trọng:** Phép kéo theo $$P \Rightarrow Q$$ luôn đúng khi giả thiết $$P$$ sai (gọi là *đúng một cách hiển nhiên / chân lý rỗng*, tiếng Anh: *vacuous truth*).
+Lưu ý quan trọng:** Phép kéo theo $$P \Rightarrow Q$$ luôn đúng khi giả thiết $$P$$ sai (gọi là *đúng một cách hiển nhiên / chân lý rỗng*, tiếng Anh: *vacuous truth*).
 
-**Ví dụ:** Mệnh đề "Nếu $$1 + 1 = 3$$ thì tôi là Napoleon" là mệnh đề ĐÚNG theo bảng chân trị vì giả thiết "$$1 + 1 = 3$$" sai.
+Ví dụ:** Mệnh đề "Nếu $$1 + 1 = 3$$ thì tôi là Napoleon" là mệnh đề ĐÚNG theo bảng chân trị vì giả thiết "$$1 + 1 = 3$$" sai.
 
 ![Logic gates visualization]({{ site.baseurl }}/public/images/diagrams/svg/00_02_quantifier_order.svg)  
 *Biểu đồ Venn cho phép tuyển (OR)*
@@ -141,13 +141,13 @@ Cấu trúc suy luận đơn giản này chính là khuôn mẫu cơ bản cho m
 
 #### Lượng từ phổ quát ($$\forall$$)
 
-**$$\forall x \in S: P(x)$$** đọc là "Với mọi $$x$$ thuộc $$S$$, $$P(x)$$ đúng".
+$$\forall x \in S: P(x)$$** đọc là "Với mọi $$x$$ thuộc $$S$$, $$P(x)$$ đúng".
 
-**Ví dụ:**
+Ví dụ:**
 - $$\forall n \in \mathbb{N}: n^2 \ge 0$$
 - $$\forall x \in \mathbb{R}: x^2 - 1 = (x - 1)(x + 1)$$
 
-**Phủ định:**
+Phủ định:**
 $$
 \neg(\forall x: P(x)) \equiv \exists x: \neg P(x)
 $$
@@ -156,13 +156,13 @@ $$
 
 #### Lượng từ tồn tại ($$\exists$$)
 
-**$$\exists x \in S: P(x)$$** đọc là "Tồn tại $$x$$ thuộc $$S$$ sao cho $$P(x)$$ đúng".
+$$\exists x \in S: P(x)$$** đọc là "Tồn tại $$x$$ thuộc $$S$$ sao cho $$P(x)$$ đúng".
 
-**Ví dụ:**
+Ví dụ:**
 - $$\exists n \in \mathbb{N}: n^2 = 16$$ (Đúng, với $$n = 4$$)
 - $$\exists x \in \mathbb{R}: x^2 = -1$$ (Sai trong $$\mathbb{R}$$, đúng trong $$\mathbb{C}$$)
 
-**Phủ định:**
+Phủ định:**
 $$
 \neg(\exists x: P(x)) \equiv \forall x: \neg P(x)
 $$
@@ -175,17 +175,17 @@ Thứ tự của các lượng từ khác loại không thể tùy ý đổi ch�
 
 - **$$\forall x \, \exists y: P(x, y)$$** nói chung khác với **$$\exists y \, \forall x: P(x, y)$$**.
 
-**Ví dụ:**
+Ví dụ:**
 1. **$$\forall x \in \mathbb{R} \, \exists y \in \mathbb{R}: y > x$$**  
    "Với mọi $$x$$, tồn tại $$y$$ lớn hơn $$x$$" $$\to$$ ĐÚNG (chọn $$y = x + 1$$).
 
 2. **$$\exists y \in \mathbb{R} \, \forall x \in \mathbb{R}: y > x$$**  
    "Tồn tại một số $$y$$ lớn hơn mọi $$x$$" $$\to$$ SAI (tập số thực không có phần tử lớn nhất).
 
-**Trong giải tích và tô-pô:**
+Trong giải tích và tô-pô:**
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Tính liên tục tại $$a$$):**
+Định nghĩa (Tính liên tục tại $$a$$):**
 $$
 \forall \varepsilon > 0 \; \exists \delta > 0 \; \forall x: (|x - a| < \delta \implies |f(x) - f(a)| < \varepsilon)
 $$
@@ -199,19 +199,19 @@ Chính thứ tự các lượng từ xác định bản chất của tính liên
 
 #### A. Chứng minh trực tiếp (Direct Proof)
 
-**Cấu trúc:** Giả sử $$P$$ đúng $$\to$$ suy luận từng bước hợp lệ $$\to$$ kết luận $$Q$$ đúng.
+Cấu trúc:** Giả sử $$P$$ đúng $$\to$$ suy luận từng bước hợp lệ $$\to$$ kết luận $$Q$$ đúng.
 
-**Ví dụ:**
+Ví dụ:**
 
 <div class="textbook-theorem" markdown="1">
-**Mệnh đề:** Nếu $$a, b$$ là các số lẻ, thì $$a + b$$ là số chẵn.
+Mệnh đề:** Nếu $$a, b$$ là các số lẻ, thì $$a + b$$ là số chẵn.
 </div>
 
 <div class="textbook-proof textbook-proof-marked" markdown="1">
 <details markdown="1">
 <summary><strong>🔍 Xem chứng minh chi tiết</strong></summary>
 
-**Chứng minh:**  
+Chứng minh:**  
 Giả sử $$a, b$$ lẻ. Theo định nghĩa:
 - $$a = 2k + 1$$ với $$k \in \mathbb{Z}$$
 - $$b = 2m + 1$$ với $$m \in \mathbb{Z}$$
@@ -227,22 +227,22 @@ Vì $$k + m + 1 \in \mathbb{Z}$$, nên $$a + b$$ là số chẵn. ∎
 
 </div>
 
-**Khi nào dùng:** Khi có đường suy luận thẳng từ giả thiết sang kết luận.
+Khi nào dùng:** Khi có đường suy luận thẳng từ giả thiết sang kết luận.
 
 ---
 
 #### B. Chứng minh bằng mệnh đề phản đảo (Proof by Contrapositive)
 
-**Nguyên tắc:** Để chứng minh $$P \Rightarrow Q$$, ta chứng minh mệnh đề tương đương logic $$\neg Q \Rightarrow \neg P$$ (mệnh đề phản đảo).
+Nguyên tắc:** Để chứng minh $$P \Rightarrow Q$$, ta chứng minh mệnh đề tương đương logic $$\neg Q \Rightarrow \neg P$$ (mệnh đề phản đảo).
 
-**Ví dụ:**
+Ví dụ:**
 
 <div class="textbook-theorem" markdown="1">
-**Mệnh đề:** Nếu $$n^2$$ chẵn, thì $$n$$ chẵn.
+Mệnh đề:** Nếu $$n^2$$ chẵn, thì $$n$$ chẵn.
 </div>
 
 <div class="textbook-proof textbook-proof-marked" markdown="1">
-**Chứng minh (bằng mệnh đề phản đảo):**  
+Chứng minh (bằng mệnh đề phản đảo):**  
 Ta chứng minh: nếu $$n$$ lẻ, thì $$n^2$$ lẻ.
 
 Giả sử $$n$$ lẻ, tức $$n = 2k + 1$$ với $$k \in \mathbb{Z}$$.  
@@ -254,24 +254,24 @@ $$
 Vì $$2k^2 + 2k \in \mathbb{Z}$$, nên $$n^2$$ lẻ. ∎
 </div>
 
-**Khi nào dùng:** Khi giả thiết $$\neg Q$$ dễ khai thác hơn $$P$$ (chẳng hạn khi $$P$$ hoặc $$Q$$ ở dạng phủ định).
+Khi nào dùng:** Khi giả thiết $$\neg Q$$ dễ khai thác hơn $$P$$ (chẳng hạn khi $$P$$ hoặc $$Q$$ ở dạng phủ định).
 
 ---
 
 #### C. Chứng minh bằng phản chứng (Proof by Contradiction)
 
-**Cấu trúc:** Giả sử kết luận cần chứng minh là SAI $$\to$$ suy luận hợp lệ $$\to$$ dẫn tới một mâu thuẫn với giả thiết hoặc sự thật đã biết $$\to$$ suy ra kết luận ban đầu ĐÚNG.
+Cấu trúc:** Giả sử kết luận cần chứng minh là SAI $$\to$$ suy luận hợp lệ $$\to$$ dẫn tới một mâu thuẫn với giả thiết hoặc sự thật đã biết $$\to$$ suy ra kết luận ban đầu ĐÚNG.
 
-**Ví dụ kinh điển:**
+Ví dụ kinh điển:**
 
 <div class="textbook-theorem" markdown="1">
-**Mệnh đề:** $$\sqrt{2}$$ là số vô tỉ.
+Mệnh đề:** $$\sqrt{2}$$ là số vô tỉ.
 </div>
 
 <details markdown="1">
 <summary><strong>🔍 Xem chứng minh chi tiết</strong></summary>
 
-**Chứng minh:**  
+Chứng minh:**  
 Giả sử phản chứng rằng $$\sqrt{2}$$ là số hữu tỉ. Khi đó tồn tại $$p, q \in \mathbb{Z}$$ ($$q \neq 0$$) với $$\gcd(p, q) = 1$$ (phân số tối giản) sao cho:
 $$
 \sqrt{2} = \frac{p}{q}
@@ -293,10 +293,10 @@ Do đó $$q^2$$ chẵn $$\Rightarrow q$$ chẵn.
 
 Vậy $$\sqrt{2}$$ là số vô tỉ. ∎
 
-![Proof by contradiction flowchart]({{ site.baseurl }}/public/images/diagrams/proof_by_contradiction_diagram.png)  
-*Sơ đồ chứng minh phản chứng - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Proof_by_Contradiction_Diagram.svg)*
+![Proof by contradiction flowchart]({{ site.baseurl }}/public/images/diagrams/svg/00_02_proof_by_contradiction.svg)  
+*Sơ đồ chứng minh phản chứng*
 
-**Khi nào dùng:** Khi khó chứng minh trực tiếp, đặc biệt với các mệnh đề khẳng định tính duy nhất hoặc sự "không tồn tại".
+Khi nào dùng:** Khi khó chứng minh trực tiếp, đặc biệt với các mệnh đề khẳng định tính duy nhất hoặc sự "không tồn tại".
 
 </details>
 
@@ -304,25 +304,25 @@ Vậy $$\sqrt{2}$$ là số vô tỉ. ∎
 
 #### D. Quy nạp toán học (Mathematical Induction)
 
-**Nguyên tắc:** Để chứng minh $$P(n)$$ đúng với mọi số nguyên dương $$n \ge 1$$:
+Nguyên tắc:** Để chứng minh $$P(n)$$ đúng với mọi số nguyên dương $$n \ge 1$$:
 1. **Bước cơ sở (Base case):** Chứng minh $$P(1)$$ đúng (hoặc $$P(0)$$ nếu xét từ $0$).
 2. **Bước quy nạp (Inductive step):** Giả sử $$P(k)$$ đúng (giả thiết quy nạp), chứng minh $$P(k + 1)$$ cũng đúng.
 
-**Ví dụ:**
+Ví dụ:**
 
 <div class="textbook-theorem" markdown="1">
-**Mệnh đề:** Với mọi số nguyên $$n \ge 1$$:
+Mệnh đề:** Với mọi số nguyên $$n \ge 1$$:
 $$
 1 + 2 + 3 + \cdots + n = \frac{n(n+1)}{2}
 $$
 </div>
 
-**Bước cơ sở ($$n = 1$$):**
+Bước cơ sở ($$n = 1$$):**
 $$
 1 = \frac{1 \cdot 2}{2} = 1 \quad \checkmark
 $$
 
-**Bước quy nạp:**  
+Bước quy nạp:**  
 Giả sử công thức đúng với $$n = k$$:
 $$
 1 + 2 + \cdots + k = \frac{k(k+1)}{2}
@@ -343,14 +343,14 @@ $$
 
 Vậy công thức đúng với mọi số nguyên $$n \ge 1$$. ∎
 
-![Mathematical induction dominoes]({{ site.baseurl }}/public/images/diagrams/dominoeffect.png)  
-*Hiệu ứng domino minh họa quy nạp - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dominoeffect.png)*
+![Mathematical induction dominoes]({{ site.baseurl }}/public/images/diagrams/svg/00_02_induction_dominoes.svg)  
+*Hiệu ứng domino minh họa quy nạp*
 
-**Các biến thể thường gặp:**
+Các biến thể thường gặp:**
 - **Quy nạp mạnh (Strong induction):** Giả sử $$P(1), \dots, P(k)$$ đều đúng để chứng minh $$P(k + 1)$$.
 - **Nguyên lý thứ tự tốt (Well-ordering principle):** Tương đương với nguyên lý quy nạp trên $$\mathbb{N}$$.
 
-**Khi nào dùng:** Khi chứng minh các công thức hoặc tính chất phụ thuộc vào chỉ số $$n \in \mathbb{N}$$.
+Khi nào dùng:** Khi chứng minh các công thức hoặc tính chất phụ thuộc vào chỉ số $$n \in \mathbb{N}$$.
 
 ---
 
@@ -358,29 +358,29 @@ Vậy công thức đúng với mọi số nguyên $$n \ge 1$$. ∎
 
 #### Lỗi 1: Nhầm lẫn mệnh đề kéo theo với mệnh đề đảo (Converse Error)
 
-**Sai lầm:** $$P \Rightarrow Q$$ đúng KHÔNG kéo theo mệnh đề đảo $$Q \Rightarrow P$$ đúng.
+Sai lầm:** $$P \Rightarrow Q$$ đúng KHÔNG kéo theo mệnh đề đảo $$Q \Rightarrow P$$ đúng.
 
-**Ví dụ đời thường:**
+Ví dụ đời thường:**
 - **Đúng:** "Nếu trời mưa thì đường ướt" ($$P \Rightarrow Q$$).
 - **Sai:** "Nếu đường ướt thì trời mưa" ($$Q \Rightarrow P$$) — đường có thể ướt do xe tưới nước.
 
-**Ví dụ trong tô-pô:**
+Ví dụ trong tô-pô:**
 - **Đúng:** "Nếu một không gian tô-pô là compact và Hausdorff, thì nó là không gian chuẩn tắc."
 - **Sai:** "Nếu một không gian là chuẩn tắc, thì nó compact" (phản ví dụ: đường thẳng thực $$\mathbb{R}$$ là chuẩn tắc nhưng không compact).
 
 #### Lỗi 2: Đảo thứ tự lượng từ (Quantifier Order)
 
-**Sai lầm:** Tự ý đổi vị trí $$\forall$$ và $$\exists$$.
+Sai lầm:** Tự ý đổi vị trí $$\forall$$ và $$\exists$$.
 
-**Ví dụ:**
+Ví dụ:**
 - **$$\forall \varepsilon > 0 \, \exists \delta > 0 \dots$$:** "Với mỗi $$\varepsilon > 0$$, tồn tại $$\delta > 0$$ phụ thuộc vào $$\varepsilon$$" $$\to$$ định nghĩa liên tục.
 - **$$\exists \delta > 0 \, \forall \varepsilon > 0 \dots$$:** "Tồn tại **ít nhất một** $$\delta > 0$$ dùng chung cho mọi $$\varepsilon > 0$$" *(chú ý $$\exists$$ nghĩa là "tồn tại ít nhất một", không phải "duy nhất" $$\exists!$$)* $$\to$$ kéo theo $$f$$ là hàm hằng trên lân cận $$a$$, hoàn toàn khác với tính liên tục.
 
 #### Lỗi 3: Hiểu nhầm chân lý rỗng (Vacuous Truth)
 
-**Sai lầm:** Quên rằng $$P \Rightarrow Q$$ luôn đúng khi $$P$$ sai.
+Sai lầm:** Quên rằng $$P \Rightarrow Q$$ luôn đúng khi $$P$$ sai.
 
-**Ví dụ:** Mệnh đề "Mọi số nguyên vừa chẵn vừa lẻ đều chia hết cho $7$" là ĐÚNG, vì không tồn tại số nguyên nào vừa chẵn vừa lẻ để làm phản ví dụ.
+Ví dụ:** Mệnh đề "Mọi số nguyên vừa chẵn vừa lẻ đều chia hết cho $7$" là ĐÚNG, vì không tồn tại số nguyên nào vừa chẵn vừa lẻ để làm phản ví dụ.
 
 ---
 
@@ -425,10 +425,10 @@ Các **trợ lý chứng minh** (*proof assistants*) như Coq, Lean và Isabelle
 Trong bất kỳ hệ hình thức nhất quán nào đủ mạnh để chứa số học cơ bản, luôn tồn tại những mệnh đề đúng nhưng không thể chứng minh hay bác bỏ bên trong hệ đó. Kết quả này cho thấy giới hạn nội tại của khái niệm "chứng minh hình thức".
 
 ### Triết học và cơ sở toán học
-**Logic trực giác (Intuitionistic Logic):** Một trường phái toán học không chấp nhận Luật bài trung ($$P \lor \neg P$$ luôn đúng) và do đó hạn chế phép chứng minh phản chứng. Trong toán học kiến thiết (*constructive mathematics*), để chứng minh $$\exists x: P(x)$$, ta cần chỉ ra thuật toán hoặc cách xây dựng tường minh đối tượng $$x$$.
+Logic trực giác (Intuitionistic Logic):** Một trường phái toán học không chấp nhận Luật bài trung ($$P \lor \neg P$$ luôn đúng) và do đó hạn chế phép chứng minh phản chứng. Trong toán học kiến thiết (*constructive mathematics*), để chứng minh $$\exists x: P(x)$$, ta cần chỉ ra thuật toán hoặc cách xây dựng tường minh đối tượng $$x$$.
 
 ### Ví dụ thực tế
-**Lập luận pháp lý:** Tư duy pháp luật cũng sử dụng cấu trúc kéo theo ("Nếu hành vi $$X$$ thỏa điều kiện $$Y$$, thì áp dụng chế tài $$Z$$") và phép lập luận phản chứng khi bác bỏ một giả thuyết dựa trên mâu thuẫn với chứng cứ.
+Lập luận pháp lý:** Tư duy pháp luật cũng sử dụng cấu trúc kéo theo ("Nếu hành vi $$X$$ thỏa điều kiện $$Y$$, thì áp dụng chế tài $$Z$$") và phép lập luận phản chứng khi bác bỏ một giả thuyết dựa trên mâu thuẫn với chứng cứ.
 
 ---
 
@@ -499,7 +499,7 @@ Trong bất kỳ hệ hình thức nhất quán nào đủ mạnh để chứa s
 <details markdown="1">
 <summary><strong>🔍 Xem chứng minh chi tiết</strong></summary>
 
-**Chứng minh:** Giả sử phản chứng chỉ có hữu hạn số nguyên tố $$p_1, p_2, \dots, p_n$$.  
+Chứng minh:** Giả sử phản chứng chỉ có hữu hạn số nguyên tố $$p_1, p_2, \dots, p_n$$.  
     Xét số $$N = p_1 p_2 \cdots p_n + 1$$.  
     Số $$N$$ không chia hết cho bất kỳ $$p_i$$ nào (luôn dư $1$).  
     Do đó $$N$$ hoặc là số nguyên tố mới, hoặc có một ước nguyên tố không nằm trong danh sách trên — mâu thuẫn. ∎
@@ -544,17 +544,17 @@ Trong bài giảng này, ta đã hệ thống lại các công cụ suy luận c
    - Quy nạp toán học: $$P(1) \land [P(k) \Rightarrow P(k+1)] \to \forall n \ge 1: P(n)$$.  
 ✅ **Lỗi thường gặp:** Nhầm với mệnh đề đảo, đảo thứ tự lượng từ và hiểu nhầm chân lý rỗng.
 
-**Điểm chính:**
+Điểm chính:**
 - Logic là ngôn ngữ lập luận của toán học; nắm chắc cấu trúc logic giúp đọc và viết chứng minh chính xác.
 - Mỗi kỹ thuật chứng minh thích hợp với những dạng mệnh đề khác nhau.
 - Thứ tự lượng từ quyết định hoàn toàn ý nghĩa của định nghĩa.
 
-**Liên hệ với tô-pô:**
+Liên hệ với tô-pô:**
 - Nhiều định nghĩa chính trong tô-pô chứa các lượng từ lồng nhau.
 - Chứng minh phản chứng xuất hiện thường xuyên khi nghiên cứu tính compact và tính liên thông.
 - Quy nạp được dùng trong các phép xây dựng từng bước (chẳng hạn phức CW).
 
-**Tiếp theo:** Trong Bài 00.03, ta sẽ tìm hiểu **Số thực và Không gian Euclid** — ví dụ cụ thể đầu tiên dẫn dắt sang định nghĩa không gian tô-pô.
+Tiếp theo:** Trong Bài 00.03, ta sẽ tìm hiểu **Số thực và Không gian Euclid** — ví dụ cụ thể đầu tiên dẫn dắt sang định nghĩa không gian tô-pô.
 
 ---
 
@@ -564,5 +564,5 @@ Trong bài giảng này, ta đã hệ thống lại các công cụ suy luận c
 
 ---
 
-**Bài trước:** [Lecture 00.01: Cartesian Products and Zorn's Lemma](/contents/vi/topology-chapter00/00_01_Cartesian_Products_Zorns_Lemma/)  
-**Bài tiếp theo:** [Lecture 00.03: Real Numbers and Euclidean Space](/contents/vi/topology-chapter00/00_03_Real_Numbers_Euclidean_Space/)
+Bài trước:** [Lecture 00.01: Cartesian Products and Zorn's Lemma](/contents/vi/topology-chapter00/00_01_Cartesian_Products_Zorns_Lemma/)  
+Bài tiếp theo:** [Lecture 00.03: Real Numbers and Euclidean Space](/contents/vi/topology-chapter00/00_03_Real_Numbers_Euclidean_Space/)

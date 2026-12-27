@@ -11,7 +11,7 @@ description: "Tích Cartesian, Tiên đề Lựa chọn, Bổ đề Zorn và ứ
 order: 1
 ---
 
-**Tích Đề-các và Bổ đề Zorn**
+Tích Đề-các và Bổ đề Zorn**
 
 ---
 
@@ -21,7 +21,7 @@ Triết gia kiêm nhà toán học Bertrand Russell từng kể một câu chuy�
 
 Trong bài này, ta đi từ phép xây dựng quen thuộc nhất — **tích Đề-các** (nơi đường thẳng $$\mathbb{R}$$ nhân với chính nó tạo ra mặt phẳng $$\mathbb{R}^2$$, hay hai đường tròn $$S^1 \times S^1$$ dệt nên hình xuyến $$T^2$$) — sang thế giới của **tích vô hạn**, nơi chỉ riêng câu hỏi *"tích vô hạn của các tập khác rỗng có khác rỗng không?"* cũng đã tương đương hoàn toàn với Tiên đề Lựa chọn.
 
-**Mạch bài học:** Kiến thức cần nhớ (tích vô hạn như không gian hàm, Tiên đề Lựa chọn & Bổ đề Zorn) → Giải thích: cầm tay phân biệt phần tử cực đại và phần tử lớn nhất trên một tập sắp thứ tự bộ phận hữu hạn → Trực giác & Định nghĩa hình thức → Ứng dụng trong tô-pô (Định lý Tychonoff) → Bài tập & Tóm tắt.
+Mạch bài học:** Kiến thức cần nhớ (tích vô hạn như không gian hàm, Tiên đề Lựa chọn & Bổ đề Zorn) → Giải thích: cầm tay phân biệt phần tử cực đại và phần tử lớn nhất trên một tập sắp thứ tự bộ phận hữu hạn → Trực giác & Định nghĩa hình thức → Ứng dụng trong tô-pô (Định lý Tychonoff) → Bài tập & Tóm tắt.
 
 ---
 
@@ -79,8 +79,8 @@ Xét một ví dụ quen thuộc: giả sử bạn thiết kế áo thun với t
 
 Về mặt hình học, nếu đặt $$C$$ trên trục hoành và $$S$$ trên trục tung, thì $$C \times S$$ tương ứng với toàn bộ các điểm nút của một lưới $$3 \times 3$$. Mặt phẳng $$\mathbb{R}^2$$ cũng được xây dựng theo đúng cách này từ hai đường thẳng $$\mathbb{R}$$: mỗi điểm $$(x, y)$$ là một cặp có thứ tự với hoành độ $$x$$ thuộc trục thứ nhất và tung độ $$y$$ thuộc trục thứ hai.
 
-![Cartesian product visualization]({{ site.baseurl }}/public/images/diagrams/cartesian_product_qtl1.png)  
-*Tích Đề-các của hai tập hợp - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cartesian_Product_qtl1.svg)*
+![Cartesian product visualization]({{ site.baseurl }}/public/images/diagrams/svg/00_01_cartesian_product_grid.svg)  
+*Tích Đề-các của hai tập hợp*
 
 ### Từ hữu hạn đến vô hạn
 
@@ -93,7 +93,7 @@ Nếu có **vô hạn** tập hợp $$\{A_1, A_2, A_3, \dots\}$$, ta định ngh
 ### 1. Cặp có thứ tự và tích Đề-các
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Cặp có thứ tự — Ordered Pair):**  
+Định nghĩa (Cặp có thứ tự — Ordered Pair):**  
 Cặp có thứ tự $$(a, b)$$ được định nghĩa theo Kuratowski là:
 
 $$
@@ -102,16 +102,16 @@ $$
 </div>
 
 <div class="textbook-statement" markdown="1">
-**Tính chất đặc trưng:**
+Tính chất đặc trưng:**
 $$
 (a, b) = (c, d) \iff (a = c) \land (b = d)
 $$
 </div>
 
-**Trực giác:** Thứ tự các thành phần đóng vai trò quyết định, chẳng hạn $$(1, 2) \neq (2, 1)$$.
+Trực giác:** Thứ tự các thành phần đóng vai trò quyết định, chẳng hạn $$(1, 2) \neq (2, 1)$$.
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Tích Đề-các — Cartesian Product):**  
+Định nghĩa (Tích Đề-các — Cartesian Product):**  
 Với hai tập $$A$$ và $$B$$, tích Đề-các của chúng là:
 
 $$
@@ -119,9 +119,9 @@ A \times B = \{(a, b) : a \in A, b \in B\}
 $$
 </div>
 
-**Ví dụ cụ thể:** $$\mathbb{R} \times \mathbb{R} = \mathbb{R}^2$$ là mặt phẳng tọa độ; $$\mathbb{R} \times \mathbb{R} \times \mathbb{R} = \mathbb{R}^3$$ là không gian ba chiều; và $$\{0, 1\} \times \{0, 1\} = \{(0, 0), (0, 1), (1, 0), (1, 1)\}$$ là tập gồm $4$ cặp nhị phân.
+Ví dụ cụ thể:** $$\mathbb{R} \times \mathbb{R} = \mathbb{R}^2$$ là mặt phẳng tọa độ; $$\mathbb{R} \times \mathbb{R} \times \mathbb{R} = \mathbb{R}^3$$ là không gian ba chiều; và $$\{0, 1\} \times \{0, 1\} = \{(0, 0), (0, 1), (1, 0), (1, 1)\}$$ là tập gồm $4$ cặp nhị phân.
 
-**Một số tính chất cơ bản:** Thứ nhất, tích Đề-các không giao hoán: $$A \times B \neq B \times A$$ (trừ khi $$A = B$$ hoặc một trong hai tập rỗng) vì $$(a, b) \neq (b, a)$$ khi $$a \neq b$$. Thứ hai, lực lượng của tích bằng tích các lực lượng: $$\vert A \times B\vert = \vert A\vert \cdot \vert B\vert$$ với tập hữu hạn (và mở rộng sang trường hợp vô hạn theo phép nhân lực lượng). Thứ ba, tích với tập rỗng luôn rỗng: $$A \times \emptyset = \emptyset$$, vì không thể lập được cặp có thứ tự nào khi một thành phần không có phần tử.
+Một số tính chất cơ bản:** Thứ nhất, tích Đề-các không giao hoán: $$A \times B \neq B \times A$$ (trừ khi $$A = B$$ hoặc một trong hai tập rỗng) vì $$(a, b) \neq (b, a)$$ khi $$a \neq b$$. Thứ hai, lực lượng của tích bằng tích các lực lượng: $$\vert A \times B\vert = \vert A\vert \cdot \vert B\vert$$ với tập hữu hạn (và mở rộng sang trường hợp vô hạn theo phép nhân lực lượng). Thứ ba, tích với tập rỗng luôn rỗng: $$A \times \emptyset = \emptyset$$, vì không thể lập được cặp có thứ tự nào khi một thành phần không có phần tử.
 
 ---
 
@@ -130,7 +130,7 @@ $$
 Làm thế nào để định nghĩa tích của một họ gồm vô hạn tập hợp $$\{A_i : i \in I\}$$, với $$I$$ là tập chỉ số (*index set*)? Theo trực giác, mỗi phần tử của tích ứng với một cách chọn một phần tử từ mỗi tập $$A_i$$. Để diễn đạt chính xác điều này, ta định nghĩa tích bằng ngôn ngữ ánh xạ:
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Tích của một họ tập hợp có chỉ số):**  
+Định nghĩa (Tích của một họ tập hợp có chỉ số):**  
 Tích Đề-các của họ $$\{A_i\}_{i \in I}$$ là:
 
 $$
@@ -138,30 +138,30 @@ $$
 $$
 </div>
 
-**Trực giác:** Mỗi phần tử của tích là một **hàm lựa chọn** (*choice function*) gán cho mỗi chỉ số $$i \in I$$ một phần tử thuộc $$A_i$$.
+Trực giác:** Mỗi phần tử của tích là một **hàm lựa chọn** (*choice function*) gán cho mỗi chỉ số $$i \in I$$ một phần tử thuộc $$A_i$$.
 
-**Ví dụ về tích vô hạn:** $$\mathbb{R}^{\mathbb{N}}$$ (tích của đếm được bản sao của $$\mathbb{R}$$) là tập tất cả các dãy số thực vô hạn — mỗi dãy $$(x_1, x_2, x_3, \dots)$$ là một ánh xạ chọn $$x_i \in \mathbb{R}$$ ứng với mỗi chỉ số $$i \in \mathbb{N}$$. Tương tự, $$\{0, 1\}^{\mathbb{N}}$$ là tập tất cả các dãy nhị phân vô hạn, một đối tượng cơ bản trong tô-pô được gọi là không gian Cantor.
+Ví dụ về tích vô hạn:** $$\mathbb{R}^{\mathbb{N}}$$ (tích của đếm được bản sao của $$\mathbb{R}$$) là tập tất cả các dãy số thực vô hạn — mỗi dãy $$(x_1, x_2, x_3, \dots)$$ là một ánh xạ chọn $$x_i \in \mathbb{R}$$ ứng với mỗi chỉ số $$i \in \mathbb{N}$$. Tương tự, $$\{0, 1\}^{\mathbb{N}}$$ là tập tất cả các dãy nhị phân vô hạn, một đối tượng cơ bản trong tô-pô được gọi là không gian Cantor.
 
-![Infinite product visualization]({{ site.baseurl }}/public/images/diagrams/binary_tree_structure.png)  
-*Cây nhị phân biểu diễn $$\{0,1\}^{\mathbb{N}}$$ - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Binary_tree_structure.svg)*
+![Infinite product visualization]({{ site.baseurl }}/public/images/diagrams/svg/00_01_binary_tree_cantor.svg)  
+*Cây nhị phân biểu diễn $$\{0,1\}^{\mathbb{N}}$$*
 
 ---
 
 ### 3. Tiên đề Lựa chọn (Axiom of Choice — AC)
 
-**Phát biểu trực quan:**  
+Phát biểu trực quan:**  
 Cho một họ các tập hợp khác rỗng $$\{A_i\}_{i \in I}$$. Luôn tồn tại một hàm lựa chọn lấy đúng một phần tử từ mỗi tập $$A_i$$.
 
-**Phát biểu hình thức:**
+Phát biểu hình thức:**
 
 $$
 \forall \mathcal{F}: \left(\emptyset \notin \mathcal{F}\right) \implies \exists f: \mathcal{F} \to \bigcup \mathcal{F} \text{ sao cho } \forall A \in \mathcal{F}: f(A) \in A
 $$
 
-**Ví dụ minh họa của Bertrand Russell:** Giả sử bạn có vô hạn đôi giày; ta có thể chọn một chiếc từ mỗi đôi mà không cần Tiên đề Lựa chọn nhờ một quy tắc tường minh: "luôn chọn chiếc bên trái". Nhưng nếu thay bằng vô hạn đôi tất hoàn toàn giống nhau (không phân biệt trái phải), ta không có quy tắc rõ ràng nào để chọn một chiếc từ mỗi đôi. Khi đó, ta cần Tiên đề Lựa chọn để khẳng định rằng một hàm lựa chọn như vậy vẫn tồn tại, dù tiên đề này không chỉ ra cách xây dựng cụ thể hàm đó.
+Ví dụ minh họa của Bertrand Russell:** Giả sử bạn có vô hạn đôi giày; ta có thể chọn một chiếc từ mỗi đôi mà không cần Tiên đề Lựa chọn nhờ một quy tắc tường minh: "luôn chọn chiếc bên trái". Nhưng nếu thay bằng vô hạn đôi tất hoàn toàn giống nhau (không phân biệt trái phải), ta không có quy tắc rõ ràng nào để chọn một chiếc từ mỗi đôi. Khi đó, ta cần Tiên đề Lựa chọn để khẳng định rằng một hàm lựa chọn như vậy vẫn tồn tại, dù tiên đề này không chỉ ra cách xây dựng cụ thể hàm đó.
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:**  
+Định lý:**  
 Mệnh đề "Với mọi họ $$\{A_i\}_{i \in I}$$ gồm các tập khác rỗng ($$A_i \neq \emptyset$$ với mọi $$i \in I$$), tích $$\prod_{i \in I} A_i$$ khác rỗng" *(kể cả khi $$I = \emptyset$$ vì $$\prod_{i \in \emptyset} A_i = \{\emptyset\} \neq \emptyset$$)* tương đương với Tiên đề Lựa chọn:
 
 $$
@@ -169,41 +169,41 @@ $$
 $$
 </div>
 
-**Vai trò của Tiên đề Lựa chọn trong tô-pô:** Nhiều kết quả chính của tô-pô phụ thuộc trực tiếp vào AC. **Định lý Tychonoff** khẳng định tích tùy ý các không gian compact là compact — kết quả này thậm chí tương đương với AC trong hệ ZF. Trong đại số tuyến tính, định lý khẳng định mọi không gian vector đều có cơ sở (cơ sở Hamel) cũng cần AC trong trường hợp vô hạn chiều. Trong tô-pô, sự tồn tại của **compact hóa Stone–Čech** cho mọi không gian hoàn toàn chính quy (Tychonoff) cũng dựa trên AC.
+Vai trò của Tiên đề Lựa chọn trong tô-pô:** Nhiều kết quả chính của tô-pô phụ thuộc trực tiếp vào AC. **Định lý Tychonoff** khẳng định tích tùy ý các không gian compact là compact — kết quả này thậm chí tương đương với AC trong hệ ZF. Trong đại số tuyến tính, định lý khẳng định mọi không gian vector đều có cơ sở (cơ sở Hamel) cũng cần AC trong trường hợp vô hạn chiều. Trong tô-pô, sự tồn tại của **compact hóa Stone–Čech** cho mọi không gian hoàn toàn chính quy (Tychonoff) cũng dựa trên AC.
 
 ---
 
 ### 4. Bổ đề Zorn (Zorn's Lemma)
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Tập sắp thứ tự bộ phận — Poset):**  
+Định nghĩa (Tập sắp thứ tự bộ phận — Poset):**  
 Một **tập sắp thứ tự bộ phận** (*partially ordered set*, viết tắt *poset*) $$(A, \le)$$ là tập $$A$$ cùng với quan hệ $$\le$$ thỏa mãn:
 1. **Phản xạ (Reflexive):** $$a \le a$$
 2. **Phản đối xứng (Antisymmetric):** $$(a \le b) \land (b \le a) \Rightarrow (a = b)$$
 3. **Bắc cầu (Transitive):** $$(a \le b) \land (b \le c) \Rightarrow (a \le c)$$
 </div>
 
-**Ví dụ về poset:** Tập số thực với thứ tự thông thường $$(\mathbb{R}, \le)$$ là một poset. Tập lũy thừa $$\mathcal{P}(X)$$ với quan hệ bao hàm $$(\mathcal{P}(X), \subseteq)$$ cũng là một poset, vì $$A \subseteq B$$ và $$B \subseteq A$$ kéo theo $$A = B$$. Trong tô-pô, họ tất cả các tô-pô trên một tập cố định $$X$$ sắp thứ tự theo quan hệ bao hàm tạo thành một poset: $$\tau_1 \subseteq \tau_2$$ nghĩa là $$\tau_1$$ thô hơn (*coarser*, ít tập mở hơn) $$\tau_2$$.
+Ví dụ về poset:** Tập số thực với thứ tự thông thường $$(\mathbb{R}, \le)$$ là một poset. Tập lũy thừa $$\mathcal{P}(X)$$ với quan hệ bao hàm $$(\mathcal{P}(X), \subseteq)$$ cũng là một poset, vì $$A \subseteq B$$ và $$B \subseteq A$$ kéo theo $$A = B$$. Trong tô-pô, họ tất cả các tô-pô trên một tập cố định $$X$$ sắp thứ tự theo quan hệ bao hàm tạo thành một poset: $$\tau_1 \subseteq \tau_2$$ nghĩa là $$\tau_1$$ thô hơn (*coarser*, ít tập mở hơn) $$\tau_2$$.
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Xích — Chain):**  
+Định nghĩa (Xích — Chain):**  
 Một **xích** (*chain*, hay tập con sắp thứ tự toàn phần) trong poset $$(A, \le)$$ là tập con $$C \subseteq A$$ sao cho mọi $$a, b \in C$$ đều so sánh được với nhau: $$a \le b$$ hoặc $$b \le a$$.
 </div>
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Cận trên — Upper Bound):**  
+Định nghĩa (Cận trên — Upper Bound):**  
 Phần tử $$u \in A$$ là **cận trên** (*upper bound*) của $$C$$ nếu $$\forall c \in C: c \le u$$.
 </div>
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Phần tử cực đại — Maximal Element):**  
+Định nghĩa (Phần tử cực đại — Maximal Element):**  
 Phần tử $$m \in A$$ là **phần tử cực đại** (*maximal element*) nếu không tồn tại $$a \in A$$ sao cho $$m < a$$.
 </div>
 
-**Lưu ý:** Phần tử cực đại (*maximal*) khác với phần tử lớn nhất (*maximum*). Một poset có thể có nhiều phần tử cực đại mà không có phần tử lớn nhất.
+Lưu ý:** Phần tử cực đại (*maximal*) khác với phần tử lớn nhất (*maximum*). Một poset có thể có nhiều phần tử cực đại mà không có phần tử lớn nhất.
 
 <div class="textbook-theorem" markdown="1">
-**Bổ đề Zorn (Zorn's Lemma):**
+Bổ đề Zorn (Zorn's Lemma):**
 
 > **Cho tập sắp thứ tự bộ phận khác rỗng $$(A, \le)$$ ($$A \neq \emptyset$$). Nếu mọi xích trong $$A$$ đều có ít nhất một cận trên trong $$A$$, thì $$A$$ có ít nhất một phần tử cực đại.** *(Lưu ý: điều kiện $$A \neq \emptyset$$ được tự động kéo theo nếu xét cả xích rỗng $$\emptyset \subseteq A$$.)*
 </div>
@@ -215,7 +215,7 @@ $$
 ![Zorn's Lemma visualization]({{ site.baseurl }}/public/images/diagrams/svg/00_01_zorn_poset_chain.svg)  
 *Biểu đồ Hasse minh họa phần tử cực đại*
 
-**Trực giác:** Nếu dọc theo mọi con đường đi lên (xích) trong $$A$$ ta luôn tìm được một điểm chặn ở phía trên trong $$A$$, thì phải tồn tại ít nhất một "đỉnh" mà từ đó không thể đi cao hơn nữa.
+Trực giác:** Nếu dọc theo mọi con đường đi lên (xích) trong $$A$$ ta luôn tìm được một điểm chặn ở phía trên trong $$A$$, thì phải tồn tại ít nhất một "đỉnh" mà từ đó không thể đi cao hơn nữa.
 
 ---
 
@@ -228,26 +228,26 @@ Ba mệnh đề sau đây **tương đương nhau** trong hệ tiên đề ZF:
 3. **Nguyên lý Sắp thứ tự tốt (Well-Ordering Principle — WOP):** Mọi tập hợp đều có thể trang bị một quan hệ thứ tự tốt.
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Tập sắp thứ tự tốt — Well-ordered set):**  
+Định nghĩa (Tập sắp thứ tự tốt — Well-ordered set):**  
 Một tập $$A$$ với quan hệ thứ tự toàn phần $$\le$$ là **sắp thứ tự tốt** (*well-ordered*) nếu mọi tập con khác rỗng của $$A$$ đều có phần tử nhỏ nhất.
 </div>
 
-**Ví dụ về thứ tự tốt:** Tập số tự nhiên $$(\mathbb{N}, \le)$$ được sắp thứ tự tốt — mọi tập con khác rỗng của $$\mathbb{N}$$ đều có phần tử nhỏ nhất, và đó là cơ sở của phép quy nạp toán học. Ngược lại, tập số nguyên $$(\mathbb{Z}, \le)$$ không sắp thứ tự tốt vì bản thân $$\mathbb{Z}$$ không có phần tử nhỏ nhất. Tương tự, $$(\mathbb{R}, \le)$$ không sắp thứ tự tốt vì khoảng mở $$(0, 1)$$ không có phần tử nhỏ nhất.
+Ví dụ về thứ tự tốt:** Tập số tự nhiên $$(\mathbb{N}, \le)$$ được sắp thứ tự tốt — mọi tập con khác rỗng của $$\mathbb{N}$$ đều có phần tử nhỏ nhất, và đó là cơ sở của phép quy nạp toán học. Ngược lại, tập số nguyên $$(\mathbb{Z}, \le)$$ không sắp thứ tự tốt vì bản thân $$\mathbb{Z}$$ không có phần tử nhỏ nhất. Tương tự, $$(\mathbb{R}, \le)$$ không sắp thứ tự tốt vì khoảng mở $$(0, 1)$$ không có phần tử nhỏ nhất.
 
 <div class="textbook-theorem" markdown="1">
-**Hệ quả của WOP:** Tồn tại một quan hệ thứ tự $$\preceq$$ trên $$\mathbb{R}$$ (khác thứ tự $$\le$$ thông thường) sao cho $$(\mathbb{R}, \preceq)$$ là tập sắp thứ tự tốt, dù không thể viết ra một cách tường minh.
+Hệ quả của WOP:** Tồn tại một quan hệ thứ tự $$\preceq$$ trên $$\mathbb{R}$$ (khác thứ tự $$\le$$ thông thường) sao cho $$(\mathbb{R}, \preceq)$$ là tập sắp thứ tự tốt, dù không thể viết ra một cách tường minh.
 </div>
 
-**Nhận xét:** WOP thoạt nhìn rất xa lạ với trực giác, nhưng lại tương đương logic với AC — một tiên đề thường được chấp nhận khá tự nhiên.
+Nhận xét:** WOP thoạt nhìn rất xa lạ với trực giác, nhưng lại tương đương logic với AC — một tiên đề thường được chấp nhận khá tự nhiên.
 
 ---
 
 ### 6. Ứng dụng trong tô-pô
 
-**Ứng dụng 1: Tồn tại họ cực đại có tính chất giao hữu hạn (siêu lọc / ultrafilter)**
+Ứng dụng 1: Tồn tại họ cực đại có tính chất giao hữu hạn (siêu lọc / ultrafilter)**
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:**  
+Định lý:**  
 Mọi họ tập con $$\mathcal{F}_0$$ của $$X$$ có tính chất giao hữu hạn (giao của hữu hạn phần tử bất kỳ đều khác rỗng) đều mở rộng được thành một họ cực đại $$\mathcal{F}$$ có tính chất giao hữu hạn.
 </div>
 
@@ -255,7 +255,7 @@ Mọi họ tập con $$\mathcal{F}_0$$ của $$X$$ có tính chất giao hữu h
 <details markdown="1">
 <summary><strong>🔍 Xem phác thảo chứng minh chi tiết</strong></summary>
 
-**Phác thảo chứng minh:** Xét poset gồm tất cả các họ tập con của $$X$$ chứa $$\mathcal{F}_0$$ và có tính chất giao hữu hạn, sắp thứ tự theo quan hệ bao hàm $$\subseteq$$. Hợp của một xích bất kỳ các họ như vậy vẫn có tính chất giao hữu hạn nên là một cận trên của xích. Theo Bổ đề Zorn, tồn tại một họ cực đại $$\mathcal{F}$$.
+Phác thảo chứng minh:** Xét poset gồm tất cả các họ tập con của $$X$$ chứa $$\mathcal{F}_0$$ và có tính chất giao hữu hạn, sắp thứ tự theo quan hệ bao hàm $$\subseteq$$. Hợp của một xích bất kỳ các họ như vậy vẫn có tính chất giao hữu hạn nên là một cận trên của xích. Theo Bổ đề Zorn, tồn tại một họ cực đại $$\mathcal{F}$$.
 
 </details>
 
@@ -263,23 +263,23 @@ Mọi họ tập con $$\mathcal{F}_0$$ của $$X$$ có tính chất giao hữu h
 
 *(Lưu ý: Bản thân một không gian tô-pô $$(X, \tau)$$ luôn hiển nhiên có một cơ sở là chính $$\tau$$ mà không cần dùng Bổ đề Zorn; ngược lại, việc chứng minh mọi không gian vector vô hạn chiều có cơ sở Hamel hay sự tồn tại của siêu lọc mới thực sự cần Bổ đề Zorn.)*
 
-**Ứng dụng 2: Định lý Tychonoff**
+Ứng dụng 2: Định lý Tychonoff**
 
 <div class="textbook-theorem" markdown="1">
-**Định lý Tychonoff:**  
+Định lý Tychonoff:**  
 Tích tùy ý của các không gian compact là một không gian compact (với tô-pô tích).
 </div>
 
-**Lưu ý:** Chứng minh định lý Tychonoff sử dụng trực tiếp Bổ đề Zorn (thông qua họ cực đại có tính chất giao hữu hạn ở Ứng dụng 1); hơn nữa, trong ZF, định lý Tychonoff tương đương với Tiên đề Lựa chọn.
+Lưu ý:** Chứng minh định lý Tychonoff sử dụng trực tiếp Bổ đề Zorn (thông qua họ cực đại có tính chất giao hữu hạn ở Ứng dụng 1); hơn nữa, trong ZF, định lý Tychonoff tương đương với Tiên đề Lựa chọn.
 
-**Ứng dụng 3: Nguyên lý cực đại Hausdorff**
+Ứng dụng 3: Nguyên lý cực đại Hausdorff**
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:**  
+Định lý:**  
 Mọi xích trong một poset đều có thể mở rộng thành một xích cực đại.
 </div>
 
-**Ý nghĩa:** Nguyên lý này (cũng tương đương với Bổ đề Zorn) thường được dùng trong tô-pô để chứng minh sự tồn tại của các đối tượng cực đại như siêu lọc và các phép compact hóa.
+Ý nghĩa:** Nguyên lý này (cũng tương đương với Bổ đề Zorn) thường được dùng trong tô-pô để chứng minh sự tồn tại của các đối tượng cực đại như siêu lọc và các phép compact hóa.
 
 ---
 
@@ -315,19 +315,19 @@ Mọi xích trong một poset đều có thể mở rộng thành một xích c�
 ## 🔗 Ứng dụng và liên hệ
 
 ### Vật lý — Cơ học lượng tử
-**Không gian Fock:** Trong lý thuyết trường lượng tử, không gian Fock được xây dựng từ tổng trực tiếp các tích tensor; sự tồn tại cơ sở của các không gian vô hạn chiều liên quan chặt chẽ tới các nguyên lý lựa chọn.
+Không gian Fock:** Trong lý thuyết trường lượng tử, không gian Fock được xây dựng từ tổng trực tiếp các tích tensor; sự tồn tại cơ sở của các không gian vô hạn chiều liên quan chặt chẽ tới các nguyên lý lựa chọn.
 
 ### Giải tích hàm
-**Định lý Hahn–Banach:** Một trong những định lý nền tảng của giải tích hàm, có chứng minh sử dụng Bổ đề Zorn (thực tế yếu hơn AC một chút nhưng không chứng minh được chỉ trong ZF).
+Định lý Hahn–Banach:** Một trong những định lý nền tảng của giải tích hàm, có chứng minh sử dụng Bổ đề Zorn (thực tế yếu hơn AC một chút nhưng không chứng minh được chỉ trong ZF).
 
 ### Đại số
-**Cơ sở của không gian vector:** Mệnh đề "mọi không gian vector đều có cơ sở" được chứng minh nhờ Bổ đề Zorn; trong ZF không có AC, có thể tồn tại không gian vector không có cơ sở.
+Cơ sở của không gian vector:** Mệnh đề "mọi không gian vector đều có cơ sở" được chứng minh nhờ Bổ đề Zorn; trong ZF không có AC, có thể tồn tại không gian vector không có cơ sở.
 
 ### Lý thuyết độ đo và hình học
-**Nghịch lý Banach–Tarski:** Sử dụng Tiên đề Lựa chọn, có thể phân hoạch một hình cầu đặc trong $$\mathbb{R}^3$$ thành hữu hạn mảnh (chẳng hạn $5$ mảnh) rồi dùng phép dời hình lắp lại thành hai hình cầu đặc giống hệt hình cầu ban đầu. Điều này không xảy ra với vật thể vật lý vì các mảnh đó không đo được theo nghĩa Lebesgue.
+Nghịch lý Banach–Tarski:** Sử dụng Tiên đề Lựa chọn, có thể phân hoạch một hình cầu đặc trong $$\mathbb{R}^3$$ thành hữu hạn mảnh (chẳng hạn $5$ mảnh) rồi dùng phép dời hình lắp lại thành hai hình cầu đặc giống hệt hình cầu ban đầu. Điều này không xảy ra với vật thể vật lý vì các mảnh đó không đo được theo nghĩa Lebesgue.
 
 ### Ví dụ thực tế
-**Phép nối bảng trong cơ sở dữ liệu (Database Joins):** Phép tích chéo (*cross join*) hai bảng dữ liệu thực hiện đúng tích Đề-các trên tập các bản ghi, với số hàng kết quả bằng tích số hàng của hai bảng. Tô-pô tích là phiên bản có cấu trúc tô-pô của phép xây dựng này.
+Phép nối bảng trong cơ sở dữ liệu (Database Joins):** Phép tích chéo (*cross join*) hai bảng dữ liệu thực hiện đúng tích Đề-các trên tập các bản ghi, với số hàng kết quả bằng tích số hàng của hai bảng. Tô-pô tích là phiên bản có cấu trúc tô-pô của phép xây dựng này.
 
 ---
 
@@ -425,18 +425,18 @@ Trong bài giảng này, ta đã tìm hiểu các nội dung chính:
 ✅ **Bổ đề Zorn:** Công cụ chứng minh sự tồn tại của các phần tử cực đại trong poset.  
 ✅ **Tính tương đương:** AC $$\iff$$ Bổ đề Zorn $$\iff$$ Nguyên lý Sắp thứ tự tốt.
 
-**Điểm chính:**
+Điểm chính:**
 - Tích Đề-các là cơ sở tập hợp của tô-pô tích.
 - AC có phát biểu đơn giản nhưng kéo theo nhiều hệ quả sâu rộng.
 - Bổ đề Zorn thường là dạng thuận tiện nhất để chứng minh sự tồn tại của các đối tượng cực đại.
 - Ba phát biểu AC, Bổ đề Zorn và WOP tương đương nhau trong ZF, tùy bài toán mà chọn dạng phù hợp.
 
-**Liên hệ với tô-pô:**
+Liên hệ với tô-pô:**
 - Tô-pô tích cho các không gian như $$\mathbb{R}^n$$, hình xuyến $$S^1 \times S^1$$ và các không gian vô hạn chiều.
 - Định lý Tychonoff: tích tùy ý của các không gian compact là compact.
 - Sự tồn tại của siêu lọc và họ cực đại có tính chất giao hữu hạn.
 
-**Tiếp theo:** Trong Bài 00.02, ta sẽ ôn tập về **Logic toán học và các kỹ thuật chứng minh** — nền tảng để đọc hiểu và tự viết các chứng minh tô-pô chặt chẽ.
+Tiếp theo:** Trong Bài 00.02, ta sẽ ôn tập về **Logic toán học và các kỹ thuật chứng minh** — nền tảng để đọc hiểu và tự viết các chứng minh tô-pô chặt chẽ.
 
 ---
 
@@ -446,5 +446,5 @@ Trong bài giảng này, ta đã tìm hiểu các nội dung chính:
 
 ---
 
-**Bài trước:** [Lecture 00.00: Set Theory, Functions, and Relations](/contents/vi/topology-chapter00/00_00_Set_Theory_Functions_Relations/)  
-**Bài tiếp theo:** [Lecture 00.02: Logic and Mathematical Proofs](/contents/vi/topology-chapter00/00_02_Logic_Mathematical_Proofs/)
+Bài trước:** [Lecture 00.00: Set Theory, Functions, and Relations](/contents/vi/topology-chapter00/00_00_Set_Theory_Functions_Relations/)  
+Bài tiếp theo:** [Lecture 00.02: Logic and Mathematical Proofs](/contents/vi/topology-chapter00/00_02_Logic_Mathematical_Proofs/)

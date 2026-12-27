@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 255" width="700" height="255" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <pattern id="dotgrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#e2e8f0"/>
+    </pattern>
+    <pattern id="h-blue" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#bfdbfe" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-teal" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#99f6e4" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-violet" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#ddd6fe" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-rose" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#fecdd3" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-amber" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#fde68a" stroke-width="2"/>
+    </pattern>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="context-stroke"/>
+    </marker>
+  </defs>
+  <rect width="700" height="255" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect width="700" height="255" rx="12" fill="url(#dotgrid)"/>
+  <text x="350.0" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">Sơ đồ Chứng minh Phản chứng (Proof by Contradiction)</text>
+  <line x1="36" y1="46" x2="664" y2="46" stroke="#e2e8f0" stroke-width="1.2"/>
+  <rect x="45" y="105" width="130" height="68" rx="10" fill="url(#h-blue)" stroke="#2563eb" stroke-width="2.0"/>
+  <text x="110" y="135" text-anchor="middle" font-size="13" font-weight="700" fill="#2563eb">Giả sử ¬P</text>
+  <text x="110" y="155" text-anchor="middle" font-size="11" font-weight="400" fill="#64748b">(phủ định kết luận)</text>
+  <line x1="175" y1="139" x2="235" y2="139" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arr)"/>
+  <rect x="235" y="105" width="155" height="68" rx="10" fill="url(#h-violet)" stroke="#7c3aed" stroke-width="2.0"/>
+  <text x="312" y="135" text-anchor="middle" font-size="13" font-weight="700" fill="#7c3aed">Suy luận logic</text>
+  <text x="312" y="155" text-anchor="middle" font-size="12" font-weight="700" fill="#1e293b">⇒ Q  và  ¬Q</text>
+  <line x1="390" y1="139" x2="450" y2="139" stroke="#e11d48" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arr)"/>
+  <rect x="450" y="105" width="95" height="68" rx="10" fill="url(#h-rose)" stroke="#e11d48" stroke-width="2.0"/>
+  <text x="497" y="135" text-anchor="middle" font-size="12.5" font-weight="700" fill="#e11d48">Mâu thuẫn!</text>
+  <text x="497" y="156" text-anchor="middle" font-size="12" font-weight="700" fill="#1e293b">⊥ (Vô lý)</text>
+  <line x1="545" y1="139" x2="590" y2="139" stroke="#0d9488" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arr)"/>
+  <rect x="590" y="105" width="78" height="68" rx="10" fill="url(#h-teal)" stroke="#0d9488" stroke-width="2.0"/>
+  <text x="629" y="136" text-anchor="middle" font-size="13" font-weight="700" fill="#0d9488">Vậy P</text>
+  <text x="629" y="156" text-anchor="middle" font-size="12" font-weight="700" fill="#0d9488">ĐÚNG ✓</text>
+  <rect x="81.0" y="208" width="538" height="28" rx="14" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.4"/>
+  <text x="350" y="226.5" text-anchor="middle" font-size="11.8" font-weight="700" fill="#1e293b">Ví dụ kinh điển: Giả sử √2 = p/q tối giản ⇒ p và q cùng chẵn (⊥) ⇒ √2 vô tỷ</text>
+</svg>

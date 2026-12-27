@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 270" width="700" height="270" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <pattern id="dotgrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#e2e8f0"/>
+    </pattern>
+    <pattern id="h-blue" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#bfdbfe" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-teal" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#99f6e4" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-violet" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#ddd6fe" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-rose" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#fecdd3" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-amber" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#fde68a" stroke-width="2"/>
+    </pattern>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="context-stroke"/>
+    </marker>
+  </defs>
+  <rect width="700" height="270" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect width="700" height="270" rx="12" fill="url(#dotgrid)"/>
+  <text x="350.0" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">Nguyên lý Quy nạp Toán học — Hiệu ứng Domino</text>
+  <line x1="36" y1="46" x2="664" y2="46" stroke="#e2e8f0" stroke-width="1.2"/>
+  <line x1="60" y1="210" x2="640" y2="210" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+  <polygon points="115,210 139,210 159,118 135,118" fill="#ffffff" stroke="#e11d48" stroke-width="2.4" stroke-linejoin="round"/>
+  <text x="137.0" y="168" text-anchor="middle" font-size="11.5" font-weight="700" fill="#e11d48">P(1)</text>
+  <polygon points="205,210 229,210 243,118 219,118" fill="#ffffff" stroke="#2563eb" stroke-width="2.4" stroke-linejoin="round"/>
+  <text x="224.0" y="168" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2563eb">P(2)</text>
+  <polygon points="295,210 319,210 327,118 303,118" fill="#ffffff" stroke="#2563eb" stroke-width="2.4" stroke-linejoin="round"/>
+  <text x="311.0" y="168" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2563eb">P(3)</text>
+  <polygon points="415,210 439,210 443,118 419,118" fill="#ffffff" stroke="#0d9488" stroke-width="2.4" stroke-linejoin="round"/>
+  <text x="429.0" y="168" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0d9488">P(k)</text>
+  <polygon points="505,210 529,210 529,118 505,118" fill="#ffffff" stroke="#7c3aed" stroke-width="2.4" stroke-linejoin="round"/>
+  <text x="517.0" y="168" text-anchor="middle" font-size="11.5" font-weight="700" fill="#7c3aed">P(k+1)</text>
+  <text x="355" y="165" text-anchor="middle" font-size="20" font-weight="700" fill="#64748b">· · ·</text>
+  <line x1="65" y1="132" x2="112" y2="132" stroke="#e11d48" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr)"/>
+  <text x="86" y="118" text-anchor="middle" font-size="11" font-weight="700" fill="#e11d48">Bước cơ sở</text>
+  <line x1="446" y1="102" x2="502" y2="102" stroke="#0d9488" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arr)"/>
+  <text x="475" y="90" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0d9488">Bước quy nạp: P(k) ⇒ P(k+1)</text>
+  <rect x="139.0" y="231" width="422" height="28" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-width="1.4"/>
+  <text x="350" y="249.5" text-anchor="middle" font-size="11.8" font-weight="700" fill="#2563eb">P(1) đúng  ∧  (∀k, P(k) ⇒ P(k+1))   ⟹   ∀n ∈ ℕ*, P(n) đúng</text>
+</svg>
