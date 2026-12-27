@@ -157,7 +157,7 @@ $$S^2$$ là mặt compact (đóng và bị chặn trong $$\mathbb{R}^3$$), liên
 
 Các mặt $$\Sigma_g$$ đều compact, liên thông, định hướng được và có đặc trưng Euler $$\chi = 2 - 2g$$.
 
-![Genus 2 surface]({{ site.baseurl }}/public/images/diagrams/double_torus_illustration.png)  
+![Genus 2 surface]({{ site.baseurl }}/public/images/diagrams/svg/05_01_orientable_surfaces_genus.svg)  
 *Mặt giống $2$ – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Double_torus_illustration.png)*
 
 ---

@@ -22,10 +22,10 @@ description: "Bài tùy chọn: π₁ và homotopy gặp topology của mạng n
 
 Một phép đồng luân là một biến dạng liên tục giữa hai ánh xạ. Trong học sâu, hai bộ trọng số $$w_0, w_1$$ nằm trong cùng một "mode" nếu tồn tại một đường đi liên tục $$\gamma$$ nối chúng sao cho hàm mất mát $$L(\gamma(t))$$ không vượt quá một ngưỡng thấp $$c$$ — tức $$w_0$$ và $$w_1$$ thuộc cùng một thành phần liên thông đường trong tập mức dưới (sublevel set) $$S_c = \{w : L(w) \le c\}$$. Khảo sát của Ballester–Casacuberta–Escalera (2023) cùng các nghiên cứu về tính liên thông mode (mode connectivity) giai đoạn 2025–2026 cho thấy ngôn ngữ của Chapter 06 có thể áp dụng trực tiếp khi đọc các bài báo thực nghiệm hiện đại.
 
-![Mạng nơ-ron](https://upload.wikimedia.org/wikipedia/commons/4/46/Colored_neural_network.svg)
+![Mạng nơ-ron]({{ site.baseurl }}/public/images/diagrams/svg/06_90_neural_topology_untangle.svg)
 *Một mạng truyền thẳng (feedforward) là ánh xạ hợp $$f:X\to Y$$ qua các tầng — đối tượng tự nhiên để xét đồng luân. Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Colored_neural_network.svg)*
 
-![Phủ vòng tròn](https://upload.wikimedia.org/wikipedia/commons/5/54/Covering_map.png)
+![Phủ vòng tròn]({{ site.baseurl }}/public/images/diagrams/svg/06_03_covering_helix_r_s1.svg)
 *Ánh xạ phủ $$\mathbb{R}\to S^1$$: hình mẫu cho cấu trúc nhiều nghịch ảnh trên cùng một đối tượng đáy. Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Covering_map.png)*
 
 ---

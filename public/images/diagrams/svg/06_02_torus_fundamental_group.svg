@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 265" width="700" height="265" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <pattern id="dotgrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1.1" fill="#E2E8F0"/>
+    </pattern>
+    <pattern id="h-blue" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#DBEAFE" fill-opacity="0.55"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#2563EB" stroke-opacity="0.28" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="h-teal" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="8" height="8" fill="#CCFBF1" fill-opacity="0.55"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#0D9488" stroke-opacity="0.28" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="h-amber" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#FEF3C7" fill-opacity="0.6"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#D97706" stroke-opacity="0.3" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="h-rose" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="8" height="8" fill="#FFE4E6" fill-opacity="0.55"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#E11D48" stroke-opacity="0.3" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="h-violet" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#EDE9FE" fill-opacity="0.55"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#7C3AED" stroke-opacity="0.28" stroke-width="1.5"/>
+    </pattern>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#1E293B"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arr-rose" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#E11D48"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0D9488"/>
+    </marker>
+  </defs>
+  <rect width="700" height="265" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="6" y="6" width="688" height="253" rx="8" fill="url(#dotgrid)"/>
+  <text x="350.0" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1E293B">Nhóm Cơ bản của Mặt xuyến: Hai vòng sinh a, b giao hoán</text>
+  
+  <ellipse cx="230" cy="160" rx="125" ry="72" fill="url(#h-blue)" stroke="#1E293B" stroke-width="2.2"/>
+<ellipse cx="230" cy="160" rx="44" ry="20" fill="#FFFFFF" stroke="#1E293B" stroke-width="2"/>
+<ellipse cx="230" cy="160" rx="85" ry="44" fill="none" stroke="#E11D48" stroke-width="3" stroke-dasharray="7,3"/>
+<ellipse cx="314" cy="160" rx="20" ry="38" fill="none" stroke="#0D9488" stroke-width="3"/>
+<circle cx="294" cy="160" r="5.5" fill="#1E293B"/>
+<text x="280" y="164" font-size="12" font-weight="700" fill="#1E293B">x₀</text>
+<text x="230" y="108" text-anchor="middle" font-size="13" font-weight="700" fill="#E11D48">vòng a (vĩ tuyến)</text>
+<text x="358" y="134" font-size="13" font-weight="700" fill="#0D9488">vòng b (kinh tuyến)</text>
+<rect x="425" y="92" width="245" height="140" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<text x="547" y="122" text-anchor="middle" font-size="14" font-weight="700" fill="#7C3AED">π₁(T², x₀) ≅ ℤ × ℤ</text>
+<text x="547" y="152" text-anchor="middle" font-size="12.5" fill="#1E293B">⟨ a, b | aba⁻¹b⁻¹ = 1 ⟩</text>
+<text x="547" y="182" text-anchor="middle" font-size="12" fill="#64748B">Hai vòng sinh a và b giao hoán:</text>
+<text x="547" y="204" text-anchor="middle" font-size="12" font-weight="700" fill="#0D9488">ab = ba (nhóm Abel tự do bậc 2)</text>
+</svg>

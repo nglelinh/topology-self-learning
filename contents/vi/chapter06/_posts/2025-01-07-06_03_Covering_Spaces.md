@@ -113,7 +113,7 @@ là hợp rời khác rỗng của các tập mở $$V_\alpha \subseteq \tilde{X
 
 **Thuật ngữ:** $$\tilde{X}$$ là không gian phủ (không gian toàn phần), $$X$$ là không gian đáy (base space), $$p$$ là ánh xạ phủ, và các tập $$V_\alpha$$ là các **lá** (sheets) phía trên $$U$$.
 
-![Evenly covered neighborhood]({{ site.baseurl }}/public/images/diagrams/covering_map.png)  
+![Evenly covered neighborhood]({{ site.baseurl }}/public/images/diagrams/svg/06_03_covering_helix_r_s1.svg)  
 *Minh họa lân cận phủ đều – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Covering_map.svg)*
 
 ---

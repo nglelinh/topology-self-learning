@@ -27,7 +27,7 @@ Việc tính toán nhóm cơ bản thường kết hợp trực giác hình họ
 
 Trong bài học này, chúng ta trình bày chi tiết chứng minh $$\pi_1(S^1) \cong \mathbb{Z}$$ bằng không gian phủ $$\mathbb{R} \to S^1$$, chứng minh $$\pi_1(S^n) = 0$$ với $$n \geq 2$$, thiết lập định lý tích để suy ra $$\pi_1(T^2) \cong \mathbb{Z}^2$$, giới thiệu biểu diễn nhóm cơ bản của các mặt đóng ($$\Sigma_g$$, $$\mathbb{R}P^2$$, chai Klein $$K$$), và tổng kết các kỹ thuật tính toán chính.
 
-![Fundamental group computations]({{ site.baseurl }}/public/images/diagrams/torus_cycles.png)  
+![Fundamental group computations]({{ site.baseurl }}/public/images/diagrams/svg/06_02_torus_fundamental_group.svg)  
 *Hai vòng sinh của nhóm cơ bản trên hình xuyến – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Torus_cycles.svg)*
 
 ---

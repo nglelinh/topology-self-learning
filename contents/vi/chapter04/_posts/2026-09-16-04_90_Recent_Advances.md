@@ -22,7 +22,7 @@ description: "Bài tùy chọn: metric spaces gặp GH, bottleneck, interleaving
 
 Một metric trên $$X$$ đo khoảng cách giữa từng cặp điểm. Trong khoa học dữ liệu hiện đại, ta thường cần thêm một tầng trừu tượng: đo khoảng cách giữa hai **không gian**. Khoảng cách Gromov–Hausdorff, khoảng cách bottleneck, khoảng cách Wasserstein trên biểu đồ bền vững (persistence diagram) và khoảng cách xen kẽ (interleaving distance) trên module bền vững là những metric ở cấp độ không gian, được nghiên cứu rộng rãi trong các công trình giai đoạn 2023–2026.
 
-![Khoảng cách Hausdorff](https://upload.wikimedia.org/wikipedia/commons/2/21/Hausdorff_distance_sample.svg)
+![Khoảng cách Hausdorff]({{ site.baseurl }}/public/images/diagrams/svg/04_90_gromov_hausdorff.svg)
 *Khoảng cách Hausdorff giữa hai tập trong cùng một không gian — bước đệm trước khi định nghĩa Gromov–Hausdorff. Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hausdorff_distance_sample.svg)*
 
 ---
