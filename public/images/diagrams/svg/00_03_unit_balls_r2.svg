@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 280" width="700" height="280" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <pattern id="dotgrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1.1" fill="#E2E8F0"/>
+    </pattern>
+    <pattern id="h-blue" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#DBEAFE" fill-opacity="0.55"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#2563EB" stroke-opacity="0.28" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="h-teal" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="8" height="8" fill="#CCFBF1" fill-opacity="0.55"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#0D9488" stroke-opacity="0.28" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="h-amber" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#FEF3C7" fill-opacity="0.6"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#D97706" stroke-opacity="0.3" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="h-rose" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="8" height="8" fill="#FFE4E6" fill-opacity="0.55"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#E11D48" stroke-opacity="0.3" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="h-violet" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#EDE9FE" fill-opacity="0.55"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#7C3AED" stroke-opacity="0.28" stroke-width="1.5"/>
+    </pattern>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#1E293B"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arr-rose" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#E11D48"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0D9488"/>
+    </marker>
+  </defs>
+  <rect width="700" height="280" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="6" y="6" width="688" height="268" rx="8" fill="url(#dotgrid)"/>
+  <text x="350.0" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1E293B">Hình cầu mở đơn vị B(0, 1) trong ℝ² theo ℓ₁, ℓ₂ và ℓ∞</text>
+  <text x="350.0" y="46" text-anchor="middle" font-size="12.5" fill="#64748B">Khác hình học nhưng lồng nhau được ⇒ sinh cùng một tô-pô chuẩn trên ℝ²</text>
+  <line x1="60" y1="165" x2="210" y2="165" stroke="#64748B" stroke-width="1.3" marker-end="url(#arr)"/>
+<line x1="135" y1="240" x2="135" y2="90" stroke="#64748B" stroke-width="1.3" marker-end="url(#arr)"/>
+<polygon points="135,110 190,165 135,220 80,165" fill="url(#h-blue)" stroke="#2563EB" stroke-width="2.2" stroke-dasharray="5,3"/>
+<text x="135" y="258" text-anchor="middle" font-size="13" font-weight="700" fill="#2563EB">Chuẩn ℓ₁ (Hình thoi)</text>
+<line x1="275" y1="165" x2="425" y2="165" stroke="#64748B" stroke-width="1.3" marker-end="url(#arr)"/>
+<line x1="350" y1="240" x2="350" y2="90" stroke="#64748B" stroke-width="1.3" marker-end="url(#arr)"/>
+<circle cx="350" cy="165" r="55" fill="url(#h-teal)" stroke="#0D9488" stroke-width="2.2" stroke-dasharray="5,3"/>
+<text x="350" y="258" text-anchor="middle" font-size="13" font-weight="700" fill="#0D9488">Chuẩn ℓ₂ (Hình tròn)</text>
+<line x1="490" y1="165" x2="640" y2="165" stroke="#64748B" stroke-width="1.3" marker-end="url(#arr)"/>
+<line x1="565" y1="240" x2="565" y2="90" stroke="#64748B" stroke-width="1.3" marker-end="url(#arr)"/>
+<rect x="510" y="110" width="110" height="110" fill="url(#h-violet)" stroke="#7C3AED" stroke-width="2.2" stroke-dasharray="5,3"/>
+<text x="565" y="258" text-anchor="middle" font-size="13" font-weight="700" fill="#7C3AED">Chuẩn ℓ∞ (Hình vuông)</text>
+</svg>

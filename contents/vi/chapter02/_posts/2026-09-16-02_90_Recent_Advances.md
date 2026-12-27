@@ -22,7 +22,7 @@ Khi huấn luyện cùng một mạng nơ-ron sâu từ hai bộ trọng số kh
 
 Hai tính chất trọng tâm của Chương 02 — **tính liên thông** (không thể phân tách) và **tính compact** (mọi phủ mở đều có phủ con hữu hạn) — đang trở thành ngôn ngữ nền tảng để giải mã cả cấu trúc cụm của dữ liệu lẫn địa hình tối ưu của trí tuệ nhân tạo hiện đại.
 
-![Cà phê và torus](https://upload.wikimedia.org/wikipedia/commons/2/26/Mug_and_Torus_morph.gif)
+![Cà phê và torus]({{ site.baseurl }}/public/images/diagrams/svg/02_90_mode_connectivity_landscape.svg)
 *Liên thông đường trong không gian hình dạng: một đường biến dạng liên tục qua các phép đồng phôi. Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mug_and_Torus_morph.gif)*
 
 **Mạch bài học:** Kiến thức cần nhớ (liên thông đường trong cảnh quan mất mát, liên thông tuyến tính sau hoán vị & vai trò tính compact trong ổn định TDA) → Giải thích: cầm tay tính rào chắn mất mát trên đoạn thẳng vs. đường cong nối hai cực tiểu của một hàm mất mát 2 biến → Trực giác & 4 tiến bộ 2022–2026 → Bài tập.

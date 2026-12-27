@@ -21,7 +21,7 @@ Hầu hết những không gian quan trọng nhất của vật lý và giải t
 
 Bài giảng này mở ra nghệ thuật "thuần hóa vô cực" trong tô-pô học qua ba khái niệm nối tiếp nhau: **không gian compact địa phương**, **compact hóa một điểm (Alexandroff)** — phép đóng gói gọn gàng nhất — và **compact hóa Stone–Čech**, phiên bản "lớn nhất và phổ dụng nhất" cho phép mở rộng mọi hàm liên tục bị chặn.
 
-![One-point compactification of R]({{ site.baseurl }}/public/images/diagrams/compactification.png)  
+![One-point compactification of R]({{ site.baseurl }}/public/images/diagrams/svg/02_02_compactification_diagrams.svg)  
 *Compact hóa một điểm của $$\mathbb{R}$$ thành $$S^1$$ - Nguồn minh họa khái niệm*
 
 **Mạch bài học:** Kiến thức cần nhớ (compact địa phương, compact hóa một điểm Alexandroff & compact hóa Stone–Čech) → Giải thích: cầm tay tính tọa độ phép chiếu nổi biến $$\mathbb{R} \cup \{\infty\}$$ thành đường tròn $$S^1$$ → Định nghĩa & Ví dụ kinh điển → Bài tập & Tóm tắt.

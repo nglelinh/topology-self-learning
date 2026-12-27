@@ -178,7 +178,7 @@ $$
 f \text{ is bijective} \iff f \text{ is injective and surjective}
 $$
 
-![Function types visualization]({{ site.baseurl }}/public/images/diagrams/injective_composition.png)  
+![Function types visualization]({{ site.baseurl }}/public/images/diagrams/svg/00_00_function_types.svg)  
 *Các loại ánh xạ - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Injective_composition.svg)*
 
 **Vai trò trong tô-pô:** Sự phân biệt giữa đơn ánh, toàn ánh và song ánh phản ánh trực tiếp các tính chất hình học và cấu trúc của không gian. **Phép đồng phôi** (*homeomorphism*), khái niệm trung tâm của tô-pô, là một song ánh liên tục có ánh xạ ngược cũng liên tục, qua đó bảo toàn cấu trúc tô-pô theo cả hai chiều. Ánh xạ đơn ánh bảo toàn tính phân biệt giữa các điểm (không có hai điểm phân biệt nào bị gộp làm một), đóng vai trò thiết yếu khi nhúng (*embed*) một không gian vào không gian khác. Ngược lại, ánh xạ toàn ánh bảo đảm ảnh phủ toàn bộ không gian đích, rất quan trọng khi xét ánh xạ thương (*quotient map*) và không gian phủ (*covering space*).
@@ -242,8 +242,11 @@ Một tập $$A$$ là **vô hạn đếm được** (thường gọi gọn là *
 
 **Ví dụ về tập đếm được:** Tập số nguyên $$\mathbb{Z} = \{\dots, -2, -1, 0, 1, 2, \dots\}$$ là tập đếm được dù về trực giác có vẻ "lớn hơn" $$\mathbb{N}$$. Với quy ước $$\mathbb{N} = \{0, 1, 2, \dots\}$$, ta có thể xây dựng một song ánh tường minh $$f: \mathbb{N} \to \mathbb{Z}$$ bởi $$f(n) = n/2$$ nếu $$n$$ chẵn, và $$f(n) = -(n+1)/2$$ nếu $$n$$ lẻ. Ánh xạ này cho $$0 \mapsto 0, 1 \mapsto -1, 2 \mapsto 1, 3 \mapsto -2, 4 \mapsto 2, \dots$$, phủ toàn bộ $$\mathbb{Z}$$. Đáng chú ý hơn, tập số hữu tỉ $$\mathbb{Q}$$ cũng đếm được: Cantor đã chứng minh bằng cách sắp xếp các phân số theo bảng hai chiều rồi đếm lần lượt theo đường chéo ziczac. Kết quả này đi ngược trực giác thông thường vì $$\mathbb{Q}$$ trù mật (*dense*) trong $$\mathbb{R}$$ (giữa hai số hữu tỉ bất kỳ luôn có vô số số hữu tỉ khác), nhưng lực lượng của nó vẫn chỉ bằng $$\vert\mathbb{N}\vert$$.
 
-![Cantor's diagonal argument for rationals](https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Diagonal_argument.svg/500px-Diagonal_argument.svg.png)  
-*Lưu ý sư phạm: Phép lập luận đường chéo Cantor (hình trên) dùng để chứng minh $$[0,1]$$ và $$\mathbb{R}$$ **không đếm được** (mục kế tiếp), còn tính đếm được của $$\mathbb{Q}$$ dùng phép đếm zíc-zắc trên lưới $$\mathbb{N} \times \mathbb{N}^*$$.*
+![Cantor's diagonal argument for rationals]({{ site.baseurl }}/public/images/diagrams/svg/00_00_rationals_zigzag.svg)  
+*Sơ đồ đếm zíc-zắc chứng minh $$\mathbb{Q}$$ đếm được.*
+
+![Lập luận đường chéo Cantor chứng minh [0,1] không đếm được]({{ site.baseurl }}/public/images/diagrams/svg/00_00_cantor_diagonal.svg)
+*Lập luận đường chéo Cantor chứng minh $$[0, 1]$$ và $$\mathbb{R}$$ không đếm được.*
 
 **Không đếm được (Uncountable):**  
 Một tập hợp là **không đếm được** nếu nó vô hạn và không tồn tại song ánh với $$\mathbb{N}$$.

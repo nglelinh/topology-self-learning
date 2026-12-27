@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 290" width="720" height="290" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <pattern id="dotgrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1.1" fill="#E2E8F0"/>
+    </pattern>
+    <pattern id="h-blue" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#DBEAFE" fill-opacity="0.55"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#2563EB" stroke-opacity="0.28" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="h-teal" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="8" height="8" fill="#CCFBF1" fill-opacity="0.55"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#0D9488" stroke-opacity="0.28" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="h-amber" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#FEF3C7" fill-opacity="0.6"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#D97706" stroke-opacity="0.3" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="h-rose" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="8" height="8" fill="#FFE4E6" fill-opacity="0.55"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#E11D48" stroke-opacity="0.3" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="h-violet" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#EDE9FE" fill-opacity="0.55"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#7C3AED" stroke-opacity="0.28" stroke-width="1.5"/>
+    </pattern>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#1E293B"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arr-rose" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#E11D48"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0D9488"/>
+    </marker>
+  </defs>
+  <rect width="720" height="290" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="6" y="6" width="708" height="278" rx="8" fill="url(#dotgrid)"/>
+  <text x="360.0" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1E293B">Phân loại Ánh xạ: Đơn ánh — Toàn ánh — Song ánh</text>
+  <text x="360.0" y="46" text-anchor="middle" font-size="12.5" fill="#64748B">Mỗi phần tử miền A nối đúng 1 phần tử miền B</text>
+  <text x="115" y="72" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2563EB">Đơn ánh (Injective)</text>
+<ellipse cx="60" cy="175" rx="32" ry="75" fill="url(#h-blue)" stroke="#1E293B" stroke-width="1.8"/>
+<ellipse cx="170" cy="175" rx="32" ry="75" fill="url(#h-teal)" stroke="#1E293B" stroke-width="1.8"/>
+<text x="60" y="268" text-anchor="middle" font-size="12" fill="#64748B">A</text>
+<text x="170" y="268" text-anchor="middle" font-size="12" fill="#64748B">B</text>
+<circle cx="60" cy="125.0" r="4.5" fill="#1E293B"/>
+<circle cx="60" cy="175.0" r="4.5" fill="#1E293B"/>
+<circle cx="60" cy="225.0" r="4.5" fill="#1E293B"/>
+<circle cx="170" cy="125.0" r="4.5" fill="#1E293B"/>
+<circle cx="170" cy="158.3" r="4.5" fill="#1E293B"/>
+<circle cx="170" cy="191.7" r="4.5" fill="#1E293B"/>
+<circle cx="170" cy="225.0" r="4.5" fill="#1E293B"/>
+<line x1="67" y1="125.0" x2="162" y2="125.0" stroke="#2563EB" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="67" y1="175.0" x2="162" y2="191.7" stroke="#2563EB" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="67" y1="225.0" x2="162" y2="158.3" stroke="#2563EB" stroke-width="2" marker-end="url(#arr)"/>
+<text x="360" y="72" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0D9488">Toàn ánh (Surjective)</text>
+<ellipse cx="305" cy="175" rx="32" ry="75" fill="url(#h-blue)" stroke="#1E293B" stroke-width="1.8"/>
+<ellipse cx="415" cy="175" rx="32" ry="75" fill="url(#h-teal)" stroke="#1E293B" stroke-width="1.8"/>
+<text x="305" y="268" text-anchor="middle" font-size="12" fill="#64748B">A</text>
+<text x="415" y="268" text-anchor="middle" font-size="12" fill="#64748B">B</text>
+<circle cx="305" cy="125.0" r="4.5" fill="#1E293B"/>
+<circle cx="305" cy="158.3" r="4.5" fill="#1E293B"/>
+<circle cx="305" cy="191.7" r="4.5" fill="#1E293B"/>
+<circle cx="305" cy="225.0" r="4.5" fill="#1E293B"/>
+<circle cx="415" cy="125.0" r="4.5" fill="#1E293B"/>
+<circle cx="415" cy="175.0" r="4.5" fill="#1E293B"/>
+<circle cx="415" cy="225.0" r="4.5" fill="#1E293B"/>
+<line x1="312" y1="125.0" x2="407" y2="125.0" stroke="#0D9488" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="312" y1="158.3" x2="407" y2="175.0" stroke="#0D9488" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="312" y1="191.7" x2="407" y2="175.0" stroke="#0D9488" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="312" y1="225.0" x2="407" y2="225.0" stroke="#0D9488" stroke-width="2" marker-end="url(#arr)"/>
+<text x="605" y="72" text-anchor="middle" font-size="13.5" font-weight="700" fill="#7C3AED">Song ánh (Bijective)</text>
+<ellipse cx="550" cy="175" rx="32" ry="75" fill="url(#h-blue)" stroke="#1E293B" stroke-width="1.8"/>
+<ellipse cx="660" cy="175" rx="32" ry="75" fill="url(#h-teal)" stroke="#1E293B" stroke-width="1.8"/>
+<text x="550" y="268" text-anchor="middle" font-size="12" fill="#64748B">A</text>
+<text x="660" y="268" text-anchor="middle" font-size="12" fill="#64748B">B</text>
+<circle cx="550" cy="125.0" r="4.5" fill="#1E293B"/>
+<circle cx="550" cy="175.0" r="4.5" fill="#1E293B"/>
+<circle cx="550" cy="225.0" r="4.5" fill="#1E293B"/>
+<circle cx="660" cy="125.0" r="4.5" fill="#1E293B"/>
+<circle cx="660" cy="175.0" r="4.5" fill="#1E293B"/>
+<circle cx="660" cy="225.0" r="4.5" fill="#1E293B"/>
+<line x1="557" y1="125.0" x2="652" y2="125.0" stroke="#7C3AED" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="557" y1="175.0" x2="652" y2="175.0" stroke="#7C3AED" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="557" y1="225.0" x2="652" y2="225.0" stroke="#7C3AED" stroke-width="2" marker-end="url(#arr)"/>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 275" width="700" height="275" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <pattern id="dotgrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1.1" fill="#E2E8F0"/>
+    </pattern>
+    <pattern id="h-blue" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#DBEAFE" fill-opacity="0.55"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#2563EB" stroke-opacity="0.28" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="h-teal" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="8" height="8" fill="#CCFBF1" fill-opacity="0.55"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#0D9488" stroke-opacity="0.28" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="h-amber" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#FEF3C7" fill-opacity="0.6"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#D97706" stroke-opacity="0.3" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="h-rose" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="8" height="8" fill="#FFE4E6" fill-opacity="0.55"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#E11D48" stroke-opacity="0.3" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="h-violet" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#EDE9FE" fill-opacity="0.55"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#7C3AED" stroke-opacity="0.28" stroke-width="1.5"/>
+    </pattern>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#1E293B"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arr-rose" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#E11D48"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0D9488"/>
+    </marker>
+  </defs>
+  <rect width="700" height="275" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="6" y="6" width="688" height="263" rx="8" fill="url(#dotgrid)"/>
+  <text x="350.0" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1E293B">Quan hệ giữa các Tiên đề Đếm được</text>
+  
+  <rect x="258" y="68" width="184" height="40" rx="8" fill="url(#h-violet)" stroke="#7C3AED" stroke-width="2"/>
+<text x="350" y="93" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1E293B">Đếm được thứ hai (C₂)</text>
+<rect x="58" y="155" width="184" height="40" rx="8" fill="url(#h-blue)" stroke="#2563EB" stroke-width="2"/>
+<text x="150" y="180" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1E293B">Đếm được thứ nhất (C₁)</text>
+<rect x="258" y="155" width="184" height="40" rx="8" fill="url(#h-teal)" stroke="#0D9488" stroke-width="2"/>
+<text x="350" y="180" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1E293B">Khả ly (Separable)</text>
+<rect x="458" y="155" width="184" height="40" rx="8" fill="url(#h-amber)" stroke="#D97706" stroke-width="2"/>
+<text x="550" y="180" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1E293B">Lindelöf</text>
+<line x1="295" y1="108" x2="185" y2="152" stroke="#1E293B" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="350" y1="108" x2="350" y2="152" stroke="#1E293B" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="405" y1="108" x2="515" y2="152" stroke="#1E293B" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="115" y="220" width="470" height="36" rx="8" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.8"/>
+<text x="350" y="243" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0D9488">Trong không gian Metric:  C₂  ⇔  Khả ly  ⇔  Lindelöf  (tương đương hoàn toàn!)</text>
+</svg>

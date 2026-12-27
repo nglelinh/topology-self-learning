@@ -22,7 +22,7 @@ Hãy tưởng tượng bạn đứng trước một bảng dữ liệu gồm 10.
 
 Chương 00 cho thấy mọi không gian tô-pô đều bắt đầu từ một **tập hợp** $$X$$ cùng một họ tập con. Trong khoa học dữ liệu hiện đại, $$X$$ hầu như luôn là tập hữu hạn: một đám mây điểm $$\{x_1,\ldots,x_N\}\subset\mathbb{R}^d$$, một đồ thị hay tọa độ nguyên tử của một phân tử protein. Liên kết biến nền tảng tập hợp và không gian Euclid của Chương 00 thành công cụ khai phá hình dạng dữ liệu thực tế chính là **Phân tích dữ liệu tô-pô (Topological Data Analysis — TDA)**.
 
-![Đám mây điểm trên torus](https://upload.wikimedia.org/wikipedia/commons/4/4c/Point_cloud_torus.gif)
+![Đám mây điểm trên torus]({{ site.baseurl }}/public/images/diagrams/svg/00_90_point_cloud_torus_tda.svg)
 *Một hình xuyến được lấy mẫu hữu hạn — đúng loại đối tượng mà TDA tìm cách nhận diện hình dạng. Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Point_cloud_torus.gif)*
 
 **Mạch bài học:** Kiến thức cần nhớ (đám mây điểm & phức Vietoris–Rips, homology bền vững & khoảng cách Gromov–Hausdorff) → Giải thích: cầm tay dựng lọc Vietoris–Rips và đọc thanh barcode cho 4 điểm trên hình vuông → Trực giác & 4 tiến bộ 2022–2026 → Bài tập.

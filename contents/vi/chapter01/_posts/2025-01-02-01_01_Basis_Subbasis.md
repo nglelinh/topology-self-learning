@@ -74,7 +74,7 @@ Cho tiền cơ sở $$\mathcal{S} = \bigl\{\{1, 2\},\; \{2, 3\}\bigr\}$$ (hiển
 
 Có thể hình dung cơ sở của một tô-pô giống như các mảnh ghép LEGO cơ bản: ta không cần chuẩn bị sẵn mọi mô hình phức tạp, mà chỉ cần một tập hợp mảnh ghép chuẩn rồi ghép chúng lại với nhau. Trong tô-pô, các phần tử cơ sở (như các khoảng mở $$(a, b)$$ trong $$\mathbb{R}$$) là những mảnh ghép cơ bản, còn mọi tập mở bất kỳ đều thu được bằng phép lấy hợp. Chẳng hạn, tập mở $$U = (0, 1) \cup (2, 5) \cup (7, 10)$$ đơn giản là hợp của ba phần tử cơ sở $$(0, 1)$$, $$(2, 5)$$ và $$(7, 10)$$.
 
-![LEGO analogy for basis]({{ site.baseurl }}/public/images/diagrams/lego_color_bricks.png)  
+![LEGO analogy for basis]({{ site.baseurl }}/public/images/diagrams/svg/01_01_subbasis_to_basis.svg)  
 *Các mảnh ghép LEGO minh họa cho phần tử cơ sở - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lego_Color_Bricks.jpg)*
 
 ---
