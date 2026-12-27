@@ -135,7 +135,7 @@ Nếu $$K \subseteq X$$ compact và $$X$$ là không gian Hausdorff, thì $$K$$ 
 
 <div class="textbook-proof textbook-proof-marked" markdown="1">
 **Phác thảo chứng minh:**  
-Lấy điểm bất kỳ $$x \notin K$$. Với mỗi $$y \in K$$, do $$X$$ Hausdorff nên tồn tại hai tập mở rời nhau $$U_y \ni x$$ và $$V_y \ni y$$. Họ $$\{V_y\}_{y \in K}$$ là phủ mở của $$K$$ nên trích ra được phủ con hữu hạn $$V_{y_1}, \dots, V_{y_n}$$. Khi đó $$U = U_{y_1} \cap \dots \cap U_{y_n}$$ là một tập mở chứa $$x$$ và rời với $$K$$. Do đó $$X \setminus K$$ mở, tức $$K$$ đóng. ∎
+Nếu $$K = \emptyset$$ thì $$K$$ đóng tầm thường. Với $$K \neq \emptyset$$, lấy điểm bất kỳ $$x \notin K$$. Với mỗi $$y \in K$$, do $$X$$ Hausdorff nên tồn tại hai tập mở rời nhau $$U_y \ni x$$ và $$V_y \ni y$$. Họ $$\{V_y\}_{y \in K}$$ là phủ mở của $$K$$ nên trích ra được phủ con hữu hạn $$V_{y_1}, \dots, V_{y_n}$$. Khi đó $$U = U_{y_1} \cap \dots \cap U_{y_n}$$ là một tập mở chứa $$x$$ và rời với $$K$$. Do đó $$X \setminus K$$ mở, tức $$K$$ đóng. ∎
 </div>
 
 *(Lưu ý: giả thiết Hausdorff là thiết yếu; trong tô-pô tầm thường, mọi tập con đều compact nhưng không nhất thiết đóng.)*
@@ -185,7 +185,7 @@ $$
 
 <div class="textbook-proof" markdown="1">
 **Chứng minh:**  
-Vì $$X$$ compact và $$f$$ liên tục nên $$f(X) \subseteq \mathbb{R}$$ compact, suy ra $$f(X)$$ đóng và bị chặn (theo Heine–Borel). Do bị chặn và khác rỗng nên $$\sup f(X)$$ và $$\inf f(X)$$ tồn tại hữu hạn; do $$f(X)$$ đóng nên hai giá trị này thuộc $$f(X)$$.
+Vì $$X$$ compact và $$f$$ liên tục nên $$f(X) \subseteq \mathbb{R}$$ compact. Do $$\mathbb{R}$$ Hausdorff nên $$f(X)$$ **đóng** (Định lý ở trên); đồng thời phủ mở $$\{(-n, n)\}_{n=1}^\infty$$ của $$f(X)$$ có phủ con hữu hạn nên $$f(X)$$ **bị chặn** *(không cần trích trước Định lý Heine–Borel ở Mục 3)*. Do bị chặn và khác rỗng nên $$\sup f(X)$$ và $$\inf f(X)$$ tồn tại hữu hạn; do $$f(X)$$ đóng nên hai giá trị này thuộc $$f(X)$$.
 </div>
 
 ![Extreme Value Theorem]({{ site.baseurl }}/public/images/diagrams/extreme_value_theorem.png)  
@@ -206,7 +206,11 @@ Trong **$$\mathbb{R}^n$$** với tô-pô Euclid, một tập con $$K \subseteq \
 Giả sử phản chứng $$[a, b]$$ có phủ mở $$\{U_\alpha\}$$ không có phủ con hữu hạn. Chia đôi $$[a, b]$$ thành $$[a, m]$$ và $$[m, b]$$ với $$m = (a + b)/2$$: ít nhất một nửa cũng không có phủ con hữu hạn, gọi là $$[a_1, b_1]$$. Lặp lại quy trình chia đôi, ta thu được dãy đoạn lồng nhau $$[a, b] \supseteq [a_1, b_1] \supseteq [a_2, b_2] \supseteq \dots$$ với độ dài $$b_n - a_n = (b - a)/2^n \to 0$$. Theo tính đầy đủ của $$\mathbb{R}$$, tồn tại điểm chung $$x \in \bigcap_n [a_n, b_n]$$. Vì $$x \in [a, b]$$, có một tập mở $$U_{\alpha_0}$$ chứa $$x$$, nên tồn tại $$\varepsilon > 0$$ sao cho $$(x - \varepsilon, x + \varepsilon) \subseteq U_{\alpha_0}$$. Chọn $$n$$ đủ lớn để $$b_n - a_n < \varepsilon$$, khi đó $$[a_n, b_n] \subseteq U_{\alpha_0}$$, mâu thuẫn với việc $$[a_n, b_n]$$ không có phủ con hữu hạn. ∎
 
 <div class="textbook-theorem" markdown="1">
+**Mở rộng lên $$\mathbb{R}^n$$:** Theo Định lý Tychonoff hữu hạn (tích hữu hạn các không gian compact là compact), mọi hình hộp đóng $$\prod_{i=1}^n [a_i, b_i] \subset \mathbb{R}^n$$ đều compact; do đó mọi tập con đóng và bị chặn $$K \subset \mathbb{R}^n$$ (là tập con đóng của một hình hộp đóng đủ lớn) đều compact.
+
 **Hệ quả:** Các đoạn đóng $$[a, b]$$ trong $$\mathbb{R}$$ và các hình cầu đóng trong $$\mathbb{R}^n$$ đều compact.
+
+**Định lý (Song ánh liên tục từ Compact sang Hausdorff):** Nếu $$f: X \to Y$$ là song ánh liên tục với $$X$$ compact và $$Y$$ Hausdorff, thì $$f$$ là một phép đồng phôi. *(Chứng minh: mọi tập đóng $$F \subseteq X$$ đều compact $$\implies f(F)$$ compact trong Hausdorff $$Y \implies f(F)$$ đóng trong $$Y$$, suy ra $$f^{-1}$$ liên tục. ∎)*
 </div>
 
 Ngược lại, các tập $$(a, b)$$, $$[a, b)$$, $$(a, b]$$, $$\mathbb{R}$$ và $$\mathbb{N}$$ đều không compact (vì không đóng hoặc không bị chặn).
@@ -376,7 +380,7 @@ Hình cầu đơn vị đóng trong không gian đối ngẫu của một không
 4. **Đóng và bị chặn trong $$\mathbb{R}$$:**  
    Các tập sau trong $$\mathbb{R}$$ có compact không?
    - a) $$[0, 1] \cup [2, 3]$$
-   - b) $$\{1/n : n \in \mathbb{N}\} \cup \{0\}$$
+   - b) $$\{1/n : n \in \mathbb{N}^*\} \cup \{0\}$$
    - c) $$[0, \infty)$$
    - d) Tập Cantor
 

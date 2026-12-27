@@ -48,7 +48,7 @@ Khoảng cách Hausdorff $$d_H(A,B)$$ đo xem mỗi điểm của $$A$$ gần t�
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0490-gromov-hausdorff.mp4"></video>
 
 Video dài khoảng 12 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): nhúng đẳng cự và xoay khớp hai hình dạng X, Y trong cùng không gian Z để tìm khoảng cách Hausdorff nhỏ nhất.
-- **Bản chất:** Khi $$X$$ và $$Y$$ không nằm chung không gian (hai đám mây điểm, hai đa tạp trừu tượng), ta thử **mọi** phép nhúng đẳng cự $$\varphi: X \hookrightarrow Z,\; \psi: Y \hookrightarrow Z$$ vào một không gian metric chung $$Z$$ rồi lấy cận dưới của $$d_H(\varphi(X), \psi(Y))$$! Kết quả là $$d_{GH}(X, Y) = 0$$ khi và chỉ khi $$X$$ và $$Y$$ **đẳng cự** với nhau!
+- **Bản chất:** Khi $$X$$ và $$Y$$ không nằm chung không gian (hai đám mây điểm, hai đa tạp trừu tượng), ta thử **mọi** phép nhúng đẳng cự $$\varphi: X \hookrightarrow Z,\; \psi: Y \hookrightarrow Z$$ vào một không gian metric chung $$Z$$ rồi lấy cận dưới của $$d_H(\varphi(X), \psi(Y))$$! Trên lớp các không gian metric **compact**, $$d_{GH}(X, Y) = 0$$ khi và chỉ khi $$X$$ và $$Y$$ **đẳng cự** với nhau! *(Giả thiết compact là thiết yếu: chẳng hạn $$d_{GH}(\mathbb{Q}, \mathbb{R}) = 0$$ nhưng $$\mathbb{Q}$$ không đẳng cự với $$\mathbb{R}$$.)*
 
 ### 3. Khoảng cách Xen kẽ (Interleaving Distance $$d_I$$) trên Module Bền vững
 - **Bản chất:** Phiên bản đại số của khoảng cách metric cho hai bộ barcode / module bền vững $$M, N$$: đo độ dịch chuyển tỷ lệ $$\varepsilon$$ nhỏ nhất sao cho $$M$$ và $$N$$ có thể "xen kẽ" (nhúng qua lại) dọc theo trục tham số $$t$$.
@@ -70,7 +70,7 @@ Cho $$A = \{0, 1\}$$ và $$B = \{0, 1, 2\}$$ nằm trong $$\mathbb{R}$$ với me
 Cho $$X = \{a, b\}$$ với $$d_X(a, b) = 1$$ và $$P = \{p\}$$ (không gian 1 điểm duy nhất).
 - **Chặn trên:** Nhúng đẳng cự $$X$$ vào $$\mathbb{R}$$ tại $$\{-\tfrac{1}{2}, +\tfrac{1}{2}\}$$ và nhúng $$P$$ vào đúng tâm $$\{0\}$$. Khi đó khoảng cách Hausdorff giữa $$\{-\tfrac{1}{2}, +\tfrac{1}{2}\}$$ và $$\{0\}$$ là đúng **$$\frac{1}{2}$$** $$\implies d_{GH}(X, P) \le \frac{1}{2}$$!
 - **Chặn dưới:** Trong mọi phép nhúng đẳng cự vào bất kỳ không gian $$Z$$ nào, hai ảnh $$a', b'$$ cách nhau $$1$$; theo bất đẳng thức tam giác, $$1 = d_Z(a', b') \le d_Z(a', p') + d_Z(p', b') \implies \max(d_Z(a', p'), d_Z(b', p')) \ge \frac{1}{2}$$!
-- Kết luận chính xác: **$$d_{GH}(X, P) = \frac{1}{2} = \frac{1}{2}\operatorname{diam}(X)$$**! (Và tổng quát, khoảng cách Gromov–Hausdorff từ bất kỳ không gian bị chặn $$X$$ nào đến 1 điểm luôn bằng đúng nửa đường kính của $$X$$!)
+- Kết luận chính xác: **$$d_{GH}(X, P) = \frac{1}{2} = \frac{1}{2}\operatorname{diam}(X)$$**! (Và tổng quát, khoảng cách Gromov–Hausdorff từ bất kỳ không gian bị chặn khác rỗng $$X$$ nào đến 1 điểm luôn bằng đúng nửa đường kính của $$X$$!)
 
 ### Giải thích: Vì sao "Metric giữa các không gian" lại bùng nổ trong 2022–2026?
 

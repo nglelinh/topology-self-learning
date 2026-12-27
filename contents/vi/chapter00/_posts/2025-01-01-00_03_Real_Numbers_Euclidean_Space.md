@@ -73,7 +73,7 @@ Xét gốc tọa độ $$O = (0, 0)$$ và điểm $$P = (0.6,\; 0.6) \in \mathbb
 ### Vì sao cần tập số thực?
 
 Ta đã quen thuộc với các tập số cơ bản:
-- **$$\mathbb{N} = \{1, 2, 3, \dots\}$$:** Tập số tự nhiên, dùng để đếm.
+- **$$\mathbb{N} = \{0, 1, 2, \dots\}$$** và **$$\mathbb{N}^* = \{1, 2, 3, \dots\}$$:** Tập số tự nhiên và tập số nguyên dương (thống nhất với Bài 00.00 để tránh chia cho $$0$$ trong các biểu thức $$1/n$$).
 - **$$\mathbb{Z} = \{\dots, -2, -1, 0, 1, 2, \dots\}$$:** Tập số nguyên, đóng với phép trừ.
 - **$$\mathbb{Q} = \{p/q : p, q \in \mathbb{Z}, q \neq 0\}$$:** Tập số hữu tỉ, đóng với phép chia (cho số khác $0$).
 
@@ -104,7 +104,7 @@ Một **lát cắt Dedekind** là một cặp $$(A, B)$$ với $$A, B \subseteq 
 
 **Ví dụ:**
 - **$$\sqrt{2}$$:** $$A = \{x \in \mathbb{Q} : x < 0 \text{ hoặc } x^2 < 2\}$$, $$B = \{x \in \mathbb{Q} : x > 0 \text{ và } x^2 \ge 2\}$$.
-- **$$\pi$$:** $$A = \{x \in \mathbb{Q} : x < \pi\}$$, $$B = \{x \in \mathbb{Q} : x \ge \pi\}$$.
+- **$$\sqrt[3]{2}$$:** $$A = \{x \in \mathbb{Q} : x^3 < 2\}$$, $$B = \{x \in \mathbb{Q} : x^3 \ge 2\}$$ *(tránh định nghĩa luẩn quẩn kiểu $$x < \pi$$ vì chưa có định nghĩa $$\pi$$ trước khi xây dựng $$\mathbb{R}$$)* .
 
 <div class="textbook-definition" markdown="1">
 **Định nghĩa:** $$\mathbb{R}$$ là tập hợp tất cả các lát cắt Dedekind của $$\mathbb{Q}$$.
@@ -147,7 +147,7 @@ Tương tự, cận dưới lớn nhất (*Greatest Lower Bound — GLB*) đư�
 
 **Ví dụ:**
 - $$A = (0, 1)$$: $$\sup A = 1$$ (lưu ý $$1 \notin A$$).
-- $$B = \{1 - 1/n : n \in \mathbb{N}\}$$: $$\sup B = 1$$.
+- $$B = \{1 - 1/n : n \in \mathbb{N}^*\}$$: $$\sup B = 1$$.
 - $$C = \mathbb{Q} \cap [0, \sqrt{2}]$$: $$\sup C = \sqrt{2}$$ (tồn tại trong $$\mathbb{R}$$, không tồn tại trong $$\mathbb{Q}$$).
 
 **Hai hệ quả quan trọng:**
@@ -412,7 +412,7 @@ Dạng này không xác định dương nên không phải là mê-tric theo đ�
 
 1. **Supremum và Infimum:**  
    Tìm $$\sup A$$ và $$\inf A$$ (nếu tồn tại):
-   - a) $$A = \{1/n : n \in \mathbb{N}\}$$
+   - a) $$A = \{1/n : n \in \mathbb{N}^*\}$$
    - b) $$A = \{x \in \mathbb{Q} : x^2 < 3\}$$
    - c) $$A = \{x \in \mathbb{R} : \sin(x) = 1\}$$
 

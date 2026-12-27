@@ -210,7 +210,7 @@ $$
 Một họ $$\mathcal{S}$$ các tập con của $$X$$ (thường yêu cầu $$\bigcup_{S \in \mathcal{S}} S = X$$, hoặc quy ước giao của họ rỗng là $$X$$) là **tiền cơ sở** (*subbasis*) cho tô-pô $$\tau$$ nếu họ tất cả các giao hữu hạn phần tử của $$\mathcal{S}$$:
 
 $$
-\mathcal{B} = \left\{\bigcap_{i=1}^n S_i : S_i \in \mathcal{S}, n \in \mathbb{N}\right\}
+\mathcal{B} = \left\{\bigcap_{i=1}^n S_i : S_i \in \mathcal{S},\; n \ge 0\right\} \quad \left(\text{với quy ước } \bigcap_{i=1}^0 S_i = X\right)
 $$
 </div>
 (cùng với $$X$$ theo quy ước giao rỗng nếu cần) tạo thành một cơ sở cho $$\tau$$.

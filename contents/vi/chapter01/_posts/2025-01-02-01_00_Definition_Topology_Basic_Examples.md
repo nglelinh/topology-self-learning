@@ -272,7 +272,7 @@ $$
 $$
 </div>
 
-Trong $$\mathbb{R}$$: $$\text{cl}((0, 1)) = [0, 1]$$, $$\text{cl}(\mathbb{Q}) = \mathbb{R}$$ ($$\mathbb{Q}$$ trù mật trong $$\mathbb{R}$$), và $$\text{cl}(\{1/n : n \in \mathbb{N}\}) = \{1/n : n \in \mathbb{N}\} \cup \{0\}$$.
+Trong $$\mathbb{R}$$: $$\text{cl}((0, 1)) = [0, 1]$$, $$\text{cl}(\mathbb{Q}) = \mathbb{R}$$ ($$\mathbb{Q}$$ trù mật trong $$\mathbb{R}$$), và $$\text{cl}(\{1/n : n \in \mathbb{N}^*\}) = \{1/n : n \in \mathbb{N}^*\} \cup \{0\}$$.
 
 <div class="textbook-definition" markdown="1">
 **Định nghĩa (Biên — Boundary):**  
@@ -374,12 +374,12 @@ Khi phóng to hay thu nhỏ bản đồ GPS, tỷ lệ khoảng cách thay đổ
    Trong $$\mathbb{R}$$ với tô-pô Euclid, tìm $$\text{int}(A)$$:
    - a) $$A = [0, 1] \cup \{2\}$$
    - b) $$A = \mathbb{Q} \cap [0, 1]$$
-   - c) $$A = \{1/n : n \in \mathbb{N}\}$$
+   - c) $$A = \{1/n : n \in \mathbb{N}^*\}$$
 
 5. **Tính bao đóng:**  
    Trong $$\mathbb{R}$$ với tô-pô Euclid, tìm $$\text{cl}(A)$$:
    - a) $$A = (0, 1) \cup (2, 3)$$
-   - b) $$A = \{1/n : n \in \mathbb{N}\}$$
+   - b) $$A = \{1/n : n \in \mathbb{N}^*\}$$
    - c) $$A = \mathbb{Z}$$
 
 6. **Tính biên:**  

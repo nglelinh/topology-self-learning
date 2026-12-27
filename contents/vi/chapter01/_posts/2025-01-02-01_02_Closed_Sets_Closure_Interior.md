@@ -156,7 +156,7 @@ $$
 
 Về trực giác, $$\text{cl}(A)$$ là **tập đóng nhỏ nhất** chứa $$A$$.
 
-**Ví dụ trong $$\mathbb{R}$$:** $$\text{cl}((0, 1)) = [0, 1]$$; $$\text{cl}([0, 1]) = [0, 1]$$; $$\text{cl}(\mathbb{Q}) = \mathbb{R}$$; và $$\text{cl}(\{1/n : n \in \mathbb{N}\}) = \{1/n : n \in \mathbb{N}\} \cup \{0\}$$.
+**Ví dụ trong $$\mathbb{R}$$:** $$\text{cl}((0, 1)) = [0, 1]$$; $$\text{cl}([0, 1]) = [0, 1]$$; $$\text{cl}(\mathbb{Q}) = \mathbb{R}$$; và $$\text{cl}(\{1/n : n \in \mathbb{N}^*\}) = \{1/n : n \in \mathbb{N}^*\} \cup \{0\}$$.
 
 <div class="textbook-theorem" markdown="1">
 **Định lý (Các tính chất của bao đóng):**
@@ -208,7 +208,7 @@ Nói bằng lời, mọi lân cận mở của $$x$$ đều chứa ít nhất m�
 
 **Ví dụ trong $$\mathbb{R}$$:**
 1. Với $$A = (0, 1)$$, mọi điểm $$x \in [0, 1]$$ đều là điểm tụ của $$A$$ (kể cả $0$ và $1$, vì mọi khoảng mở quanh $0$ đều chứa điểm thuộc $$(0, 1)$$); các điểm ngoài $$[0, 1]$$ không phải điểm tụ.
-2. Với $$A = \{1/n : n \in \mathbb{N}\}$$, $0$ là điểm tụ duy nhất của $$A$$; mọi điểm $$1/n$$ đều không phải điểm tụ vì đều có khoảng mở đủ nhỏ chỉ chứa duy nhất điểm đó của $$A$$.
+2. Với $$A = \{1/n : n \in \mathbb{N}^*\}$$, $0$ là điểm tụ duy nhất của $$A$$; mọi điểm $$1/n$$ đều không phải điểm tụ vì đều có khoảng mở đủ nhỏ chỉ chứa duy nhất điểm đó của $$A$$.
 
 ![Limit points visualization]({{ site.baseurl }}/public/images/diagrams/limit_point_illustration.png)  
 *Điểm tụ của một tập hợp - Nguồn minh họa khái niệm*
@@ -218,7 +218,7 @@ Nói bằng lời, mọi lân cận mở của $$x$$ đều chứa ít nhất m�
 Điểm $$x \in A$$ là **điểm cô lập** nếu $$x$$ không phải là điểm tụ của $$A$$, tức tồn tại lân cận mở $$U$$ của $$x$$ sao cho $$U \cap A = \{x\}$$.
 </div>
 
-Chẳng hạn, trong $$A = \{1/n : n \in \mathbb{N}\}$$ mọi phần tử đều là điểm cô lập; trong $$(0, 1)$$ không có điểm cô lập nào; còn trong $$\{0\} \cup (1, 2)$$ thì $0$ là điểm cô lập.
+Chẳng hạn, trong $$A = \{1/n : n \in \mathbb{N}^*\}$$ mọi phần tử đều là điểm cô lập; trong $$(0, 1)$$ không có điểm cô lập nào; còn trong $$\{0\} \cup (1, 2)$$ thì $0$ là điểm cô lập.
 
 Ký hiệu $$A'$$ là tập tất cả các điểm tụ của $$A$$ (gọi là *tập dẫn xuất*, *derived set*).
 
@@ -350,7 +350,7 @@ $$
 Tập $$A$$ được gọi là **không đâu trù mật** nếu $$\text{int}(\text{cl}(A)) = \emptyset$$.
 </div>
 
-Về trực giác, $$A$$ "mỏng" đến mức ngay cả bao đóng của nó cũng không chứa bất kỳ tập mở khác rỗng nào. Ví dụ trong $$\mathbb{R}$$ gồm $$\mathbb{N}$$, tập Cantor và $$\{1/n : n \in \mathbb{N}\}$$.
+Về trực giác, $$A$$ "mỏng" đến mức ngay cả bao đóng của nó cũng không chứa bất kỳ tập mở khác rỗng nào. Ví dụ trong $$\mathbb{R}$$ gồm $$\mathbb{N}$$, tập Cantor và $$\{1/n : n \in \mathbb{N}^*\}$$.
 
 <div class="textbook-theorem" markdown="1">
 **Định lý phạm trù Baire (gợi mở):** Trong một không gian mê-tric đầy đủ, hợp đếm được các tập không đâu trù mật luôn có phần trong rỗng.
@@ -442,7 +442,7 @@ Nghịch lý đường bờ biển cho thấy đường biên giữa đất li�
 1. **Kiểm tra tập đóng:**  
    Trong $$\mathbb{R}$$ với tô-pô Euclid, các tập sau có đóng không?
    - a) $$[0, 1]$$
-   - b) $$\{1/n : n \in \mathbb{N}\}$$
+   - b) $$\{1/n : n \in \mathbb{N}^*\}$$
    - c) $$\mathbb{Q}$$
    - d) $$\{x \in \mathbb{R} : \sin(x) = 0\}$$
 
@@ -463,7 +463,7 @@ Nghịch lý đường bờ biển cho thấy đường biên giữa đất li�
 4. **Tính bao đóng:**  
    Trong $$\mathbb{R}$$, tìm $$\text{cl}(A)$$:
    - a) $$A = (0, 1) \cup \{2\}$$
-   - b) $$A = \{1 + 1/n : n \in \mathbb{N}\}$$
+   - b) $$A = \{1 + 1/n : n \in \mathbb{N}^*\}$$
    - c) $$A = \{x \in \mathbb{Q} : 0 < x < \sqrt{2}\}$$
    - d) $$A = \mathbb{Z}$$
 
@@ -480,7 +480,7 @@ Nghịch lý đường bờ biển cho thấy đường biên giữa đất li�
    - a) $$A = [0, 1]$$
    - b) $$A = \mathbb{Q}$$
    - c) $$A = [0, 1] \cup [2, 3]$$
-   - d) $$A = \{1/n : n \in \mathbb{N}\}$$
+   - d) $$A = \{1/n : n \in \mathbb{N}^*\}$$
 
 8. **Đối ngẫu phần trong — bao đóng:**  
    Chứng minh $$\text{int}(A) = X \setminus \text{cl}(X \setminus A)$$.
@@ -493,7 +493,7 @@ Nghịch lý đường bờ biển cho thấy đường biên giữa đất li�
 10. **Tìm tập điểm tụ:**  
     Trong $$\mathbb{R}$$, tìm tập điểm tụ $$A'$$ của:
     - a) $$A = (0, 1)$$
-    - b) $$A = \{1/n : n \in \mathbb{N}\}$$
+    - b) $$A = \{1/n : n \in \mathbb{N}^*\}$$
     - c) $$A = \mathbb{Q}$$
     - d) $$A$$ là tập Cantor
 

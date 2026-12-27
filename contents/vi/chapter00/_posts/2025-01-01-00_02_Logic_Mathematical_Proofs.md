@@ -358,7 +358,7 @@ Vậy công thức đúng với mọi số nguyên $$n \ge 1$$. ∎
 
 **Ví dụ:**
 - **$$\forall \varepsilon > 0 \, \exists \delta > 0 \dots$$:** "Với mỗi $$\varepsilon > 0$$, tồn tại $$\delta > 0$$ phụ thuộc vào $$\varepsilon$$" $$\to$$ định nghĩa liên tục.
-- **$$\exists \delta > 0 \, \forall \varepsilon > 0 \dots$$:** "Tồn tại một $$\delta > 0$$ duy nhất dùng chung cho mọi $$\varepsilon > 0$$" $$\to$$ kéo theo $$f$$ là hàm hằng trên lân cận $$a$$, hoàn toàn khác với tính liên tục.
+- **$$\exists \delta > 0 \, \forall \varepsilon > 0 \dots$$:** "Tồn tại **ít nhất một** $$\delta > 0$$ dùng chung cho mọi $$\varepsilon > 0$$" *(chú ý $$\exists$$ nghĩa là "tồn tại ít nhất một", không phải "duy nhất" $$\exists!$$)* $$\to$$ kéo theo $$f$$ là hàm hằng trên lân cận $$a$$, hoàn toàn khác với tính liên tục.
 
 #### Lỗi 3: Hiểu nhầm chân lý rỗng (Vacuous Truth)
 

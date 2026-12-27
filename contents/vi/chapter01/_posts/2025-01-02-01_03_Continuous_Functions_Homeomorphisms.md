@@ -197,6 +197,10 @@ $$
 là ánh xạ liên tục. Bổ đề này cho phép ghép các ánh xạ liên tục trên các mảnh đóng lại với nhau (kết quả cũng đúng nếu $$A, B$$ đều mở).
 </div>
 
+<div class="textbook-proof" markdown="1">
+**Chứng minh Bổ đề dán:** Lấy bất kỳ tập đóng $$F \subseteq Y$$. Ta có $$h^{-1}(F) = (h^{-1}(F) \cap A) \cup (h^{-1}(F) \cap B) = f^{-1}(F) \cup g^{-1}(F)$$. Do $$f, g$$ liên tục nên $$f^{-1}(F)$$ đóng trong $$A$$ và $$g^{-1}(F)$$ đóng trong $$B$$. Vì $$A, B$$ đóng trong $$X$$ nên $$f^{-1}(F)$$ và $$g^{-1}(F)$$ đều đóng trong $$X$$, kéo theo hợp $$h^{-1}(F)$$ đóng trong $$X$$. Vậy $$h$$ liên tục. ∎
+</div>
+
 ---
 
 ### 5. Phép đồng phôi (Homeomorphisms)

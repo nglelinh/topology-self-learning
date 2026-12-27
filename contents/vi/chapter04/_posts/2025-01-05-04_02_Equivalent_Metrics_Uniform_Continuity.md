@@ -243,11 +243,13 @@ Vì sự hội tụ khác nhau nên hai metric sinh ra hai tô-pô khác nhau.
 
 <div class="textbook-definition" markdown="1">
 **Định nghĩa (Tương đương mạnh):**  
-Hai metric $$d_1, d_2$$ trên $$X$$ được gọi là **tương đương mạnh** (hay **tương đương đều**) nếu tồn tại các hằng số $$c_1, c_2 > 0$$ sao cho:
+Hai metric $$d_1, d_2$$ trên $$X$$ được gọi là **tương đương mạnh (bi-Lipschitz)** nếu tồn tại các hằng số $$c_1, c_2 > 0$$ sao cho:
 
 $$
-c_1 d_1(x,y) \leq d_2(x,y) \leq c_2 d_1(x,y) \quad \forall x,y
+c_1 d_1(x,y) \leq d_2(x,y) \leq c_2 d_1(x,y) \quad \forall x,y \in X
 $$
+
+*(Phân biệt với **tương đương đều**: ánh xạ đồng nhất $$\operatorname{id}: (X, d_1) \leftrightarrow (X, d_2)$$ liên tục đều cả hai chiều. Tương đương mạnh $$\implies$$ tương đương đều $$\implies$$ tương đương tô-pô, nhưng chiều ngược lại không đúng — ví dụ $$|x-y|$$ và $$\min(|x-y|, 1)$$ trên $$\mathbb{R}$$ tương đương đều nhưng không tương đương mạnh.)*
 </div>
 
 Ký hiệu: $$d_1 \approx d_2$$. Hai metric tương đương mạnh chỉ sai khác nhau tối đa một hệ số nhân cố định.
@@ -328,9 +330,9 @@ Hàm $$f(x) = x^2$$ liên tục nhưng không liên tục đều trên $$\mathbb
 **Chứng minh:**  
 Chọn $$\varepsilon = 1$$. Giả sử tồn tại $$\delta > 0$$ thỏa mãn định nghĩa liên tục đều. Xét $$x = 1/\delta$$ và $$x' = x + \delta/2$$. Khi đó $$|x - x'| = \delta/2 < \delta$$, nhưng:
 $$
-|f(x') - f(x)| = |(x + \delta/2)^2 - x^2| = |x\delta + (\delta/2)^2| \approx x\delta = 1/\delta \cdot \delta = 1
+|f(x') - f(x)| = |(x + \delta/2)^2 - x^2| = x\delta + \frac{\delta^2}{4} = 1 + \frac{\delta^2}{4} > 1 = \varepsilon
 $$
-Chính xác hơn, $$|f(x') - f(x)| = 1 + \delta^2/4 > 1 = \varepsilon$$, mâu thuẫn.
+Mâu thuẫn với giả thiết liên tục đều.
 </div>
 
 ---
