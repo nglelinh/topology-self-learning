@@ -25,23 +25,25 @@ Bài giảng này hệ thống hóa bốn phần chính của tư duy chứng mi
 
 ---
 
-## Kiến thức cần nhớ: Logic toán học và Kỹ thuật chứng minh đóng vai trò gì trong Tô-pô?
-
-### 1. Phép kéo theo $$P \Rightarrow Q$$ và sức mạnh của phản đảo $$\neg Q \Rightarrow \neg P$$
-
-Phần lớn định lý tô-pô có dạng *"Nếu không gian $$X$$ có tính chất $$P$$ thì nó có tính chất $$Q$$"*. Rất nhiều khi đi thẳng từ $$P$$ sang $$Q$$ rất khó, nhưng đi theo mệnh đề tương đương logic là **phản đảo** ($$\neg Q \Rightarrow \neg P$$) lại ngắn gọn bất ngờ — chẳng hạn để chứng minh tập đóng nằm trong không gian compact là compact, hay chứng minh một ánh xạ là đơn ánh.
-
-### 2. Lượng từ lồng nhau ($$\forall, \exists$$) và quy tắc phủ định cơ học
-
 #### Video ngắn: Thứ Tự Lượng Từ ∀x ∃y Khác Hoàn Toàn ∃y ∀x
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0002-logic-quantifiers.mp4"></video>
 
 Video dài khoảng 20 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): trực quan hóa trên lưới P(x, y) sự khác biệt giữa mỗi cột x tự chọn y riêng (∀x ∃y) và một hàng y duy nhất phủ mọi x (∃y ∀x).
 
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+#### 1. Phép kéo theo $$P \Rightarrow Q$$ và sức mạnh của phản đảo $$\neg Q \Rightarrow \neg P$$
+
+Phần lớn định lý tô-pô có dạng *"Nếu không gian $$X$$ có tính chất $$P$$ thì nó có tính chất $$Q$$"*. Rất nhiều khi đi thẳng từ $$P$$ sang $$Q$$ rất khó, nhưng đi theo mệnh đề tương đương logic là **phản đảo** ($$\neg Q \Rightarrow \neg P$$) lại ngắn gọn bất ngờ — chẳng hạn để chứng minh tập đóng nằm trong không gian compact là compact, hay chứng minh một ánh xạ là đơn ánh.
+
+#### 2. Lượng từ lồng nhau ($$\forall, \exists$$) và quy tắc phủ định cơ học
+
+
 Định nghĩa không gian Hausdorff (*"$$\forall x \neq y,\; \exists U, V$$ mở sao cho $$x \in U, y \in V, U \cap V = \emptyset$$"*) hay tính compact (*"$$\forall$$ phủ mở, $$\exists$$ phủ con hữu hạn"*) đều là chuỗi lượng từ lồng nhau. Nắm vững quy tắc đổi $$\neg(\forall x, P(x)) \equiv \exists x, \neg P(x)$$ và $$\neg(\exists x, P(x)) \equiv \forall x, \neg P(x)$$ giúp bạn viết ra **chính xác điều kiện để tìm phản ví dụ** mà không bao giờ đoán mò.
 
-### 3. Bốn công cụ chứng minh chủ lực
+#### 3. Bốn công cụ chứng minh chủ lực
 
 - **Chứng minh trực tiếp:** đi từ định nghĩa đến kết luận theo chuỗi suy diễn thuận.
 - **Chứng minh phản chứng:** giả sử $$P \land \neg Q$$ rồi suy ra mâu thuẫn (cực mạnh khi chứng minh tính duy nhất của giới hạn trong không gian Hausdorff hoặc tính liên thông).
@@ -49,7 +51,7 @@ Video dài khoảng 20 giây (phong cách không gian 3D phát sáng + nhạc n�
 
 ---
 
-### Giải thích: Cầm tay đảo thứ tự lượng từ và phủ định định nghĩa liên tục
+#### Giải thích: Cầm tay đảo thứ tự lượng từ và phủ định định nghĩa liên tục
 
 Hãy tự tay kiểm tra hai bài tập "nhỏ mà có võ" sau để thấy sức mạnh của lượng từ:
 
@@ -63,6 +65,9 @@ Hãy tự tay kiểm tra hai bài tập "nhỏ mà có võ" sau để thấy s�
      \exists \varepsilon_0 > 0,\; \forall \delta > 0,\; \exists x : \lvert x - x_0 \rvert < \delta \;\land\; \lvert f(x) - f(x_0) \rvert \ge \varepsilon_0.
      $$
    - **Áp dụng ngay cho hàm bước nhảy** $$f(x) = 0$$ khi $$x < 0$$ và $$f(x) = 1$$ khi $$x \ge 0$$ tại $$x_0 = 0$$: chọn $$\varepsilon_0 = \frac{1}{2}$$. Với mọi $$\delta > 0$$ bất kỳ, chọn điểm $$x = -\frac{\delta}{2}$$. Ta kiểm tra bằng tay hai điều kiện: $$\lvert x - 0 \rvert = \frac{\delta}{2} < \delta$$ (thỏa!) nhưng $$\lvert f(x) - f(0) \rvert = \lvert 0 - 1 \rvert = 1 \ge \frac{1}{2} = \varepsilon_0$$ (thỏa!). Chứng minh hoàn tất không một kẽ hở!
+
+</details>
+
 
 ---
 
@@ -128,7 +133,7 @@ Cấu trúc suy luận đơn giản này chính là khuôn mẫu cơ bản cho m
 **Ví dụ:** Mệnh đề "Nếu $$1 + 1 = 3$$ thì tôi là Napoleon" là mệnh đề ĐÚNG theo bảng chân trị vì giả thiết "$$1 + 1 = 3$$" sai.
 
 ![Logic gates visualization]({{ site.baseurl }}/public/images/diagrams/svg/00_02_quantifier_order.svg)  
-*Biểu đồ Venn cho phép tuyển (OR) - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Venn_diagram_for_OR.svg)*
+*Biểu đồ Venn cho phép tuyển (OR)*
 
 ---
 
@@ -203,6 +208,9 @@ Chính thứ tự các lượng từ xác định bản chất của tính liên
 </div>
 
 <div class="textbook-proof textbook-proof-marked" markdown="1">
+<details markdown="1">
+<summary><strong>🔍 Xem chứng minh chi tiết</strong></summary>
+
 **Chứng minh:**  
 Giả sử $$a, b$$ lẻ. Theo định nghĩa:
 - $$a = 2k + 1$$ với $$k \in \mathbb{Z}$$
@@ -214,6 +222,9 @@ a + b = (2k + 1) + (2m + 1) = 2(k + m + 1)
 $$
 
 Vì $$k + m + 1 \in \mathbb{Z}$$, nên $$a + b$$ là số chẵn. ∎
+
+</details>
+
 </div>
 
 **Khi nào dùng:** Khi có đường suy luận thẳng từ giả thiết sang kết luận.
@@ -257,6 +268,9 @@ Vì $$2k^2 + 2k \in \mathbb{Z}$$, nên $$n^2$$ lẻ. ∎
 **Mệnh đề:** $$\sqrt{2}$$ là số vô tỉ.
 </div>
 
+<details markdown="1">
+<summary><strong>🔍 Xem chứng minh chi tiết</strong></summary>
+
 **Chứng minh:**  
 Giả sử phản chứng rằng $$\sqrt{2}$$ là số hữu tỉ. Khi đó tồn tại $$p, q \in \mathbb{Z}$$ ($$q \neq 0$$) với $$\gcd(p, q) = 1$$ (phân số tối giản) sao cho:
 $$
@@ -283,6 +297,8 @@ Vậy $$\sqrt{2}$$ là số vô tỉ. ∎
 *Sơ đồ chứng minh phản chứng - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Proof_by_Contradiction_Diagram.svg)*
 
 **Khi nào dùng:** Khi khó chứng minh trực tiếp, đặc biệt với các mệnh đề khẳng định tính duy nhất hoặc sự "không tồn tại".
+
+</details>
 
 ---
 
@@ -480,10 +496,15 @@ Trong bất kỳ hệ hình thức nhất quán nào đủ mạnh để chứa s
     
     **Mệnh đề:** Tập hợp các số nguyên tố là vô hạn.
     
-    **Chứng minh:** Giả sử phản chứng chỉ có hữu hạn số nguyên tố $$p_1, p_2, \dots, p_n$$.  
+<details markdown="1">
+<summary><strong>🔍 Xem chứng minh chi tiết</strong></summary>
+
+**Chứng minh:** Giả sử phản chứng chỉ có hữu hạn số nguyên tố $$p_1, p_2, \dots, p_n$$.  
     Xét số $$N = p_1 p_2 \cdots p_n + 1$$.  
     Số $$N$$ không chia hết cho bất kỳ $$p_i$$ nào (luôn dư $1$).  
     Do đó $$N$$ hoặc là số nguyên tố mới, hoặc có một ước nguyên tố không nằm trong danh sách trên — mâu thuẫn. ∎
+
+</details>
 
 ### Nâng cao
 

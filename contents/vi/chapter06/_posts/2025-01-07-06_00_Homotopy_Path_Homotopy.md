@@ -34,29 +34,32 @@ Các bài học tiếp theo trong chương sẽ xây dựng nhóm cơ bản $$\p
 
 ---
 
-## 🗺️ Kiến thức cần nhớ: Đồng luân và Tương đương Đồng luân là gì?
-
-### 1. Đồng luân giữa hai Ánh xạ: Một "đoạn phim" liên tục $$H(x, t)$$
-
 #### Video ngắn: Đoạn Phim Đồng Luân H(x, t) Biến Hình f Sang g
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0600-homotopy-deformation.mp4"></video>
 
 Video dài khoảng 12 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): minh họa phép biến hình liên tục H(x, t) = (1-t)f(x) + tg(x) giữ cố định hai đầu mút.
+
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+#### 1. Đồng luân giữa hai Ánh xạ: Một "đoạn phim" liên tục $$H(x, t)$$
+
+
 - **Bản chất:** Hai ánh xạ liên tục $$f, g: X \to Y$$ gọi là **đồng luân** ($$f \simeq g$$) nếu tồn tại ánh xạ liên tục $$H: X \times [0, 1] \to Y$$ sao cho tại khung hình đầu $$H(x, 0) = f(x)$$ và tại khung hình cuối $$H(x, 1) = g(x)$$.
 
-### 2. Tương đương Đồng luân (Homotopy Equivalence) vs. Đồng phôi
+#### 2. Tương đương Đồng luân (Homotopy Equivalence) vs. Đồng phôi
 - **Bản chất:** Hai không gian $$X, Y$$ gọi là **tương đương đồng luân** ($$X \simeq Y$$) nếu có $$f: X \to Y$$ và $$g: Y \to X$$ sao cho $$g \circ f \simeq \operatorname{id}_X$$ và $$f \circ g \simeq \operatorname{id}_Y$$ (không cần bằng tuyệt đối như đồng phôi!).
 - **Phép co rút biến dạng (Deformation Retraction):** Công cụ mạnh nhất để kiểm chứng $$X \simeq A$$: thu gọn liên tục không gian lớn $$X$$ về không gian con $$A$$ mà vẫn giữ yên mọi điểm của $$A$$ (ví dụ: hình trụ $$S^1 \times [0,1]$$ co rút về đường tròn $$S^1$$; dải Möbius co rút về đường tròn giữa $$S^1$$; không gian $$\mathbb{R}^n$$ co rút về 1 điểm!).
 
-### 3. Đồng luân Đường đi (Path Homotopy): Hạt giống của Nhóm cơ bản $$\pi_1$$
+#### 3. Đồng luân Đường đi (Path Homotopy): Hạt giống của Nhóm cơ bản $$\pi_1$$
 - **Bản chất:** Khi xét hai đường đi $$\alpha, \beta: [0,1] \to X$$ có cùng điểm đầu $$x_0$$ và điểm cuối $$x_1$$, ta đòi hỏi phép biến dạng $$H(s, t)$$ phải **giữ chặt hai đầu mút cố định** ở mọi thời điểm $$t$$! Tập các lớp đồng luân đường đi khép kín tại $$x_0$$ chính là **nhóm cơ bản $$\pi_1(X, x_0)$$** ở bài tiếp theo!
 
 ---
 
-## 🧮 Ví dụ tính tay làm từng bước
+#### 🧮 Ví dụ tính tay làm từng bước
 
-### Ví dụ 1: Đồng luân tuyến tính trên tập lồi — Mọi ánh xạ vào $$\mathbb{R}^n$$ đều đồng luân với nhau!
+#### Ví dụ 1: Đồng luân tuyến tính trên tập lồi — Mọi ánh xạ vào $$\mathbb{R}^n$$ đều đồng luân với nhau!
 Cho $$f, g: X \to \mathbb{R}^n$$ là hai ánh xạ liên tục bất kỳ. Xây dựng tường minh:
 $$
 H(x, t) = (1 - t)f(x) + t\,g(x), \qquad t \in [0, 1].
@@ -67,7 +70,7 @@ Kiểm tra bằng tay 3 điều kiện:
 - $$H$$ liên tục vì là tổ hợp tuyến tính của hai hàm liên tục!
 Đặc biệt, lấy $$g(x) \equiv 0$$ (ánh xạ hằng) trên $$X = \mathbb{R}^n$$ và $$f = \operatorname{id}_{\mathbb{R}^n}$$: $$H(x, t) = (1-t)x$$ thu gọn toàn bộ $$\mathbb{R}^n$$ về gốc $$0 \implies \mathbb{R}^n$$ **co rút được** ($$\mathbb{R}^n \simeq \{\text{pt}\}$$)!
 
-### Ví dụ 2: Phép co rút biến dạng tường minh từ $$\mathbb{R}^n \setminus \{0\}$$ về Mặt cầu $$S^{n-1}$$
+#### Ví dụ 2: Phép co rút biến dạng tường minh từ $$\mathbb{R}^n \setminus \{0\}$$ về Mặt cầu $$S^{n-1}$$
 Xét không gian bị đục thủng gốc tọa độ $$X = \mathbb{R}^n \setminus \{0\}$$ và mặt cầu đơn vị $$S^{n-1} \subset X$$. Ta viết công thức co rút xuyên tâm:
 $$
 H(x, t) = (1 - t)x + t\,\frac{x}{\|x\|} = \left((1 - t) + \frac{t}{\|x\|}\right)x, \qquad t \in [0, 1].
@@ -80,7 +83,7 @@ Kiểm tra bằng tay 4 điều kiện:
 
 Kết luận: $$\mathbb{R}^n \setminus \{0\} \simeq S^{n-1}$$ (dù khác số chiều — $$n$$ chiều vs. $$(n-1)$$ chiều — nên chúng **không đồng phôi**, nhưng lại có **cùng kiểu đồng luân** và mọi nhóm $$\pi_k, H_k$$ hoàn toàn đẳng cấu nhau!).
 
-### Giải thích: Tại sao Tô-pô Đại số lại làm việc với "Đồng luân" thay vì chỉ "Đồng phôi"?
+#### Giải thích: Tại sao Tô-pô Đại số lại làm việc với "Đồng luân" thay vì chỉ "Đồng phôi"?
 
 #### Bước 1: Đồng phôi đôi khi quá khắt khe
 Mặt phẳng thủng 1 lỗ $$\mathbb{R}^2\setminus\{0\}$$, hình trụ $$S^1 \times \mathbb{R}$$, và đường tròn $$S^1$$ đều mang cùng một "lỗ 1 chiều" chính, nhưng chúng khác số chiều hoặc tính compact nên không đồng phôi. Đồng luân gom cả ba về chung một lớp!
@@ -103,6 +106,9 @@ $$
 \;\xrightarrow{\;\text{Vòng cố định }x_0\;}\;
 \pi_1(X, x_0).
 $$
+
+</details>
+
 
 ---
 
@@ -132,10 +138,16 @@ Về trực quan, có thể xem tham số $$t \in [0,1]$$ là "thời gian": t�
 </div>
 
 <div class="textbook-proof" markdown="1">
+<details markdown="1">
+<summary><strong>🔍 Xem chứng minh chi tiết</strong></summary>
+
 **Chứng minh:**
 - **Phản xạ:** $$F(x,t) = f(x)$$ là đồng luân từ $$f$$ đến chính nó.
 - **Đối xứng:** Nếu $$F: f \simeq g$$ thì $$G(x,t) = F(x, 1-t)$$ là đồng luân từ $$g$$ đến $$f$$.
 - **Bắc cầu:** Nếu $$F: f \simeq g$$ và $$G: g \simeq h$$, thì ánh xạ $$H(x,t) = F(x, 2t)$$ khi $$0 \le t \le 1/2$$ và $$H(x,t) = G(x, 2t-1)$$ khi $$1/2 \le t \le 1$$ liên tục (theo bổ đề dán) và là đồng luân từ $$f$$ đến $$h$$.
+
+</details>
+
 </div>
 
 ---

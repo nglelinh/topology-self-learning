@@ -21,19 +21,21 @@ description: "Tôpô Hoang dã (Wild Topology): Hawaiian Earring, Warsaw Circle,
 
 ![Khuyên tai Hawaii và Vòng tròn Warsaw]({{ site.imgurl }}/chapter_img/chapter06/06_01_wild_topology.png)
 
-## 🗺️ Kiến thức cần nhớ: Tô-pô Hoang dã nghiên cứu những gì?
-
-1. **Ranh giới giữa "Tame" (Phức CW) và "Wild":** Một không gian có tính chất tô-pô toàn cục tốt (compact, mêtric hoá được, liên thông đường) vẫn có thể có **kỳ dị địa phương (local pathology)** khiến các công cụ đại số như không gian phủ phổ dụng hoặc định lý Seifert–Van Kampen mất hiệu lực.
-2. **Điều kiện nửa đơn liên địa phương (Semilocally Simply Connected):** Để $$X$$ có không gian phủ phổ dụng, mọi điểm $$x \in X$$ phải có lân cận $$U$$ sao cho phép nhúng $$i_*: \pi_1(U, x) \to \pi_1(X, x)$$ là đồng cấu tầm thường.
-3. **Nhóm cơ bản tô-pô (Topological Fundamental Group):** Khi $$\pi_1(X, x_0)$$ quá lớn (không đếm được), ta trang bị cho nó tô-pô thương từ không gian vòng $$\Omega(X, x_0)$$ để giữ lại thông tin hội tụ của các dãy vòng nhỏ dần.
-
-## 🧮 Ví dụ tính tay làm từng bước: So sánh $$\bigvee_{n=1}^\infty S^1$$ và Khuyên tai Hawaii $$\mathbb{E}$$
-
 ### Video ngắn: Khuyên Tai Hawaii — Vô Hạn Vòng Tròn Thu Nhỏ Về Gốc O
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0605-hawaiian-earring.mp4"></video>
 
 Video dài khoảng 11 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): dựng họ đường tròn bán kính 1/n tiếp xúc tại O, minh họa tính không bán đơn liên địa phương.
+
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+1. **Ranh giới giữa "Tame" (Phức CW) và "Wild":** Một không gian có tính chất tô-pô toàn cục tốt (compact, mêtric hoá được, liên thông đường) vẫn có thể có **kỳ dị địa phương (local pathology)** khiến các công cụ đại số như không gian phủ phổ dụng hoặc định lý Seifert–Van Kampen mất hiệu lực.
+2. **Điều kiện nửa đơn liên địa phương (Semilocally Simply Connected):** Để $$X$$ có không gian phủ phổ dụng, mọi điểm $$x \in X$$ phải có lân cận $$U$$ sao cho phép nhúng $$i_*: \pi_1(U, x) \to \pi_1(X, x)$$ là đồng cấu tầm thường.
+3. **Nhóm cơ bản tô-pô (Topological Fundamental Group):** Khi $$\pi_1(X, x_0)$$ quá lớn (không đếm được), ta trang bị cho nó tô-pô thương từ không gian vòng $$\Omega(X, x_0)$$ để giữ lại thông tin hội tụ của các dãy vòng nhỏ dần.
+
+#### 🧮 Ví dụ tính tay làm từng bước: So sánh $$\bigvee_{n=1}^\infty S^1$$ và Khuyên tai Hawaii $$\mathbb{E}$$
+
 
 Xét hai không gian có cùng tập điểm nền là hợp của vô hạn đường tròn $$C_n$$ ($$n \ge 1$$) chung nhau đúng một điểm $$p$$:
 
@@ -45,6 +47,11 @@ Xét hai không gian có cùng tập điểm nền là hợp của vô hạn đ�
    - Trong tô-pô không gian con của $$\mathbb{R}^2$$, mọi quả cầu mở $$B(p, \varepsilon)$$ đều chứa trọn mọi $$C_n$$ với $$n > 2/\varepsilon$$.
    - Ta có thể dựng một vòng liên tục $$\gamma: [0,1] \to \mathbb{E}$$ đi qua vòng $$C_1$$ trên $$[0, 1/2]$$, vòng $$C_2$$ trên $$[1/2, 3/4]$$, vòng $$C_n$$ trên $$[1 - 2^{-(n-1)}, 1 - 2^{-n}]$$, và dừng tại $$p$$ ở $$t=1$$ (liên tục vì bán kính $$1/n \to 0$$).
    - Tương ứng mỗi dãy nhị phân $$(a_n) \in \{0,1\}^{\mathbb{N}}$$ với vòng đi qua $$C_n$$ nếu $$a_n = 1$$, phép chiếu rút $$r_n: \mathbb{E} \to C_n$$ chứng minh các lớp đồng luân của chúng phân biệt đôi một. Vì $$\vert\{0,1\}^{\mathbb{N}}\vert = \mathfrak{c}$$, nhóm $$\pi_1(\mathbb{E}, p)$$ **không đếm được**!
+
+</details>
+
+
+---
 
 ## 🦁 Bộ sưu tập Kinh điển từ Wild Topology Bestiary
 

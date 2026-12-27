@@ -30,29 +30,31 @@ Trong bài học này, chúng ta sẽ tìm hiểu cách xây dựng metric trên
 
 ---
 
-## 🗺️ Kiến thức cần nhớ: Không gian Tích & Không gian Hàm là gì?
-
-### 1. Metric Tích: Từ Hữu hạn đến Vô hạn Đếm được
-- **Tích hữu hạn $$X_1 \times \cdots \times X_n$$:** Ba công thức $$d_1 = \sum d_i$$, $$d_2 = \sqrt{\sum d_i^2}$$, $$d_\infty = \max d_i$$ đều tương đương mạnh và sinh đúng tô-pô tích.
-- **Tích đếm được $$\prod_{n=1}^\infty X_n$$:** Không thể cộng thẳng vô hạn số! Ta chặn mỗi thành phần về $$\le 1$$ (dùng $$\bar{d}_n = \min(d_n, 1)$$) rồi gán trọng số giảm nhanh $$2^{-n}$$: $$D(x,y) = \sum_{n=1}^\infty \frac{\bar{d}_n(x_n, y_n)}{2^n}$$ — và kỳ diệu thay, metric này sinh ra chính xác **tô-pô tích**!
-
-### 2. Không gian Hàm $$C(X, Y)$$ & Hội tụ Từng điểm vs. Hội tụ Đều
-- **Bản chất:** Khi xem mỗi hàm liên tục $$f: X \to Y$$ là một *điểm*, có hai cách đo "hai hàm gần nhau":
-  - **Hội tụ từng điểm:** $$f_n(x) \to f(x)$$ riêng lẻ tại từng $$x$$ (quá yếu — không bảo toàn tính liên tục hay tích phân!).
-  - **Metric đều (supremum metric):** $$d_\infty(f, g) = \sup_{x \in X} d_Y(f(x), g(x))$$ xác định trên không gian các hàm liên tục **bị chặn** $$C_b(X, Y)$$ (hoặc trên $$C(X, Y)$$ khi $$X$$ compact để $$\sup$$ luôn hữu hạn) — bảo toàn hoàn hảo tính liên tục, tính đầy đủ và tích phân!
-
-### 3. Định lý Arzelà–Ascoli: Tiêu chuẩn Compact trong Không gian Hàm
-- **Bản chất:** Trong $$\mathbb{R}^n$$, đóng và bị chặn là đủ để compact (Heine–Borel). Trong không gian vô hạn chiều $$C[0,1]$$, đóng và bị chặn là **chưa đủ**! Định lý **Arzelà–Ascoli** bổ sung đúng mảnh ghép còn thiếu: **tính đồng liên tục (equicontinuity)** (các hàm trong họ không được dao động ngày càng dựng đứng!).
-
----
-
-## 🧮 Ví dụ tính tay làm từng bước: Vì sao $$f_n(x) = x^n$$ hội tụ từng điểm nhưng KHÔNG hội tụ đều?
-
 ### Video ngắn: Hội Tụ Từng Điểm vs Hội Tụ Đều Với fₙ(x) = xⁿ
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0403-pointwise-vs-uniform.mp4"></video>
 
 Video dài khoảng 14 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): tăng dần n = 1 → 35 trên fₙ(x) = xⁿ để thấy giới hạn đứt gãy tại x = 1 với sai số sup không giảm.
+
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+#### 1. Metric Tích: Từ Hữu hạn đến Vô hạn Đếm được
+- **Tích hữu hạn $$X_1 \times \cdots \times X_n$$:** Ba công thức $$d_1 = \sum d_i$$, $$d_2 = \sqrt{\sum d_i^2}$$, $$d_\infty = \max d_i$$ đều tương đương mạnh và sinh đúng tô-pô tích.
+- **Tích đếm được $$\prod_{n=1}^\infty X_n$$:** Không thể cộng thẳng vô hạn số! Ta chặn mỗi thành phần về $$\le 1$$ (dùng $$\bar{d}_n = \min(d_n, 1)$$) rồi gán trọng số giảm nhanh $$2^{-n}$$: $$D(x,y) = \sum_{n=1}^\infty \frac{\bar{d}_n(x_n, y_n)}{2^n}$$ — và kỳ diệu thay, metric này sinh ra chính xác **tô-pô tích**!
+
+#### 2. Không gian Hàm $$C(X, Y)$$ & Hội tụ Từng điểm vs. Hội tụ Đều
+- **Bản chất:** Khi xem mỗi hàm liên tục $$f: X \to Y$$ là một *điểm*, có hai cách đo "hai hàm gần nhau":
+  - **Hội tụ từng điểm:** $$f_n(x) \to f(x)$$ riêng lẻ tại từng $$x$$ (quá yếu — không bảo toàn tính liên tục hay tích phân!).
+  - **Metric đều (supremum metric):** $$d_\infty(f, g) = \sup_{x \in X} d_Y(f(x), g(x))$$ xác định trên không gian các hàm liên tục **bị chặn** $$C_b(X, Y)$$ (hoặc trên $$C(X, Y)$$ khi $$X$$ compact để $$\sup$$ luôn hữu hạn) — bảo toàn hoàn hảo tính liên tục, tính đầy đủ và tích phân!
+
+#### 3. Định lý Arzelà–Ascoli: Tiêu chuẩn Compact trong Không gian Hàm
+- **Bản chất:** Trong $$\mathbb{R}^n$$, đóng và bị chặn là đủ để compact (Heine–Borel). Trong không gian vô hạn chiều $$C[0,1]$$, đóng và bị chặn là **chưa đủ**! Định lý **Arzelà–Ascoli** bổ sung đúng mảnh ghép còn thiếu: **tính đồng liên tục (equicontinuity)** (các hàm trong họ không được dao động ngày càng dựng đứng!).
+
+---
+
+#### 🧮 Ví dụ tính tay làm từng bước: Vì sao $$f_n(x) = x^n$$ hội tụ từng điểm nhưng KHÔNG hội tụ đều?
+
 
 Xét dãy hàm liên tục $$f_n(x) = x^n$$ trên đoạn đóng $$[0, 1]$$:
 1. **Hội tụ từng điểm:**
@@ -69,7 +71,7 @@ Xét dãy hàm liên tục $$f_n(x) = x^n$$ trên đoạn đóng $$[0, 1]$$:
    - Họ $$\{x^n\}$$ bị chặn đều bởi $$1$$ ($$\lvert x^n\rvert \le 1$$).
    - Nhưng tại điểm $$x = 1$$, độ dốc $$f_n'(1) = n \to +\infty$$! Họ **không đồng liên tục** tại $$1$$, nên không có dãy con nào hội tụ đều trong $$C[0, 1]$$!
 
-### Giải thích: Chuyển tư duy từ "điểm trong $$\mathbb{R}^n$$" sang "hàm là điểm"
+#### Giải thích: Chuyển tư duy từ "điểm trong $$\mathbb{R}^n$$" sang "hàm là điểm"
 
 #### Bước 1: Mỗi hàm số là một điểm trong không gian vô hạn chiều
 Tưởng tượng ống lân cận bán kính $$\varepsilon$$ quanh đồ thị hàm $$f$$: quả cầu mở $$B_{d_\infty}(f, \varepsilon)$$ trong $$C[0,1]$$ gồm toàn bộ các hàm $$g$$ có đồ thị nằm lọt thỏm bên trong dải băng $$(f(x) - \varepsilon,\; f(x) + \varepsilon)$$!
@@ -90,6 +92,9 @@ $$
 \;\xrightarrow{\;\text{Bị chặn đều + Đồng liên tục}\;}\;
 \text{Compact (Arzelà–Ascoli)}.
 $$
+
+</details>
+
 
 ---
 
@@ -267,8 +272,14 @@ $$(C([0,1]), d_\infty)$$ là không gian metric đầy đủ.
 </div>
 
 <div class="textbook-proof" markdown="1">
+<details markdown="1">
+<summary><strong>🔍 Xem chứng minh chi tiết</strong></summary>
+
 **Chứng minh:**  
 Nếu $$(f_n)$$ là dãy Cauchy theo $$d_\infty$$, thì $$(f_n)$$ là dãy Cauchy đều. Với mỗi $$x \in [0,1]$$, dãy số thực $$(f_n(x))$$ là dãy Cauchy nên tồn tại giới hạn $$f(x) = \lim_{n \to \infty} f_n(x)$$. Hơn nữa, $$f_n \to f$$ đều trên $$[0,1]$$. Theo định lý cơ bản của giải tích, giới hạn đều của dãy hàm liên tục là hàm liên tục, nên $$f \in C([0,1])$$ và $$d_\infty(f_n, f) \to 0$$.
+
+</details>
+
 </div>
 
 ---

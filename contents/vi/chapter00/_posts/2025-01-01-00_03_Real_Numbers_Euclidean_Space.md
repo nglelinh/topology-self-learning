@@ -25,29 +25,31 @@ Nhưng điều bất ngờ nhất chỉ đến ở bước cuối cùng của b�
 
 ---
 
-## Kiến thức cần nhớ: Số thực, Không gian Mê-tric và Tô-pô Mê-tric nghiên cứu những gì?
-
-### 1. Tính đầy đủ của $$\mathbb{R}$$ — "vá kín" mọi dãy Cauchy
-
-Một tập số có thể trù mật (giữa hai số hữu tỉ bất kỳ luôn có số hữu tỉ khác) mà vẫn "thủng lỗ chỗ" như $$\mathbb{Q}$$. **Tiên đề đầy đủ** (mọi tập khác rỗng bị chặn trên đều có cận trên đúng $$\sup$$, hay tương đương: mọi dãy Cauchy đều hội tụ trong $$\mathbb{R}$$) chính là thứ giúp định lý giá trị trung gian, định lý Bolzano–Weierstrass và phép tính giới hạn vận hành trơn tru.
-
-### 2. Không gian mê-tric: trừu tượng hóa khái niệm khoảng cách
-
-Maurice Fréchet (1906) nhận ra nhiều định lý giải tích không cần tọa độ hay phép cộng vector, mà chỉ cần một hàm khoảng cách $$d(x, y)$$ thỏa 3 tiên đề: không âm & xác định dương, đối xứng, và **bất đẳng thức tam giác** $$d(x, z) \le d(x, y) + d(y, z)$$. Từ đó ta có thể đo khoảng cách giữa hai hàm liên tục, hai chuỗi DNA, hay hai bức ảnh!
-
-### 3. Tô-pô mê-tric: khi "khoảng cách cụ thể" nhường chỗ cho "họ tập mở"
-
-Mỗi mê-tric $$d$$ sinh ra một họ tập mở thông qua các hình cầu mở $$B_d(x, r) = \{y : d(x, y) < r\}$$. Hai mê-tric khác nhau hoàn toàn về con số đo được vẫn có thể sinh ra **cùng một tô-pô** (cùng họ tập mở, cùng các dãy hội tụ, cùng các hàm liên tục) nếu các hình cầu của mê-tric này luôn lồng được vào trong hình cầu của mê-tric kia.
-
----
-
-### Giải thích: Cầm tay so sánh 3 thước đo $$d_1, d_2, d_\infty$$ trên mặt phẳng $$\mathbb{R}^2$$
-
 #### Video ngắn: Ba Thước Đo d₁, d₂, d∞ Trên Mặt Phẳng ℝ²
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0003-metric-balls-norms.mp4"></video>
 
 Video dài khoảng 23 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): biến hình liên tục quả cầu đơn vị từ hình thoi d₁ sang hình tròn d₂ đến hình vuông d∞ và lồng nhau chứng minh chúng sinh cùng tô-pô.
+
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+#### 1. Tính đầy đủ của $$\mathbb{R}$$ — "vá kín" mọi dãy Cauchy
+
+Một tập số có thể trù mật (giữa hai số hữu tỉ bất kỳ luôn có số hữu tỉ khác) mà vẫn "thủng lỗ chỗ" như $$\mathbb{Q}$$. **Tiên đề đầy đủ** (mọi tập khác rỗng bị chặn trên đều có cận trên đúng $$\sup$$, hay tương đương: mọi dãy Cauchy đều hội tụ trong $$\mathbb{R}$$) chính là thứ giúp định lý giá trị trung gian, định lý Bolzano–Weierstrass và phép tính giới hạn vận hành trơn tru.
+
+#### 2. Không gian mê-tric: trừu tượng hóa khái niệm khoảng cách
+
+Maurice Fréchet (1906) nhận ra nhiều định lý giải tích không cần tọa độ hay phép cộng vector, mà chỉ cần một hàm khoảng cách $$d(x, y)$$ thỏa 3 tiên đề: không âm & xác định dương, đối xứng, và **bất đẳng thức tam giác** $$d(x, z) \le d(x, y) + d(y, z)$$. Từ đó ta có thể đo khoảng cách giữa hai hàm liên tục, hai chuỗi DNA, hay hai bức ảnh!
+
+#### 3. Tô-pô mê-tric: khi "khoảng cách cụ thể" nhường chỗ cho "họ tập mở"
+
+Mỗi mê-tric $$d$$ sinh ra một họ tập mở thông qua các hình cầu mở $$B_d(x, r) = \{y : d(x, y) < r\}$$. Hai mê-tric khác nhau hoàn toàn về con số đo được vẫn có thể sinh ra **cùng một tô-pô** (cùng họ tập mở, cùng các dãy hội tụ, cùng các hàm liên tục) nếu các hình cầu của mê-tric này luôn lồng được vào trong hình cầu của mê-tric kia.
+
+---
+
+#### Giải thích: Cầm tay so sánh 3 thước đo $$d_1, d_2, d_\infty$$ trên mặt phẳng $$\mathbb{R}^2$$
+
 
 Xét gốc tọa độ $$O = (0, 0)$$ và điểm $$P = (0.6,\; 0.6) \in \mathbb{R}^2$$. Hãy tính khoảng cách từ $$O$$ tới $$P$$ theo 3 mê-tric kinh điển trên $$\mathbb{R}^2$$:
 
@@ -66,6 +68,9 @@ Xét gốc tọa độ $$O = (0, 0)$$ và điểm $$P = (0.6,\; 0.6) \in \mathbb
    $$
    Nghĩa là quanh bất kỳ điểm nào nằm trong một hình tròn mở, bạn luôn nhét gọn được một hình vuông mở nhỏ hơn và một hình thoi mở nhỏ hơn nữa — do đó một tập hợp là mở theo $$d_1$$ khi và chỉ khi nó mở theo $$d_2$$ và theo $$d_\infty$$!
 
+</details>
+
+
 ---
 
 ## 🎯 Từ trực giác đến hình thức
@@ -80,7 +85,7 @@ Ta đã quen thuộc với các tập số cơ bản:
 Tuy nhiên, $$\mathbb{Q}$$ vẫn chưa đủ vì những số như $$\sqrt{2}$$ không thuộc $$\mathbb{Q}$$. Nói một cách chính xác hơn, trục số hữu tỉ $$\mathbb{Q}$$ tồn tại các "lỗ hổng" (*gaps*). Chẳng hạn, xét tập $$A = \{x \in \mathbb{Q} : x^2 < 2\}$$: với mọi $$x \in A$$, luôn tìm được $$y \in \mathbb{Q}$$ sao cho $$x < y$$ và $$y^2 < 2$$, do đó $$A$$ không có cận trên nhỏ nhất (*supremum*) trong $$\mathbb{Q}$$. Để lấp đầy các lỗ hổng này, ta cần một hệ số đầy đủ hơn là tập số thực **$$\mathbb{R}$$**.
 
 ![Number line with gaps]({{ site.baseurl }}/public/images/diagrams/svg/00_03_dedekind_cut_sqrt2.svg)  
-*Trục số thực - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Real_number_line.svg)*
+*Trục số thực*
 
 ---
 
@@ -208,7 +213,7 @@ d(x, y) = \begin{cases} 0 & \text{if } x = y \\ 1 & \text{if } x \neq y \end{cas
 $$
 
 ![Different metrics on R2]({{ site.baseurl }}/public/images/diagrams/svg/00_03_unit_balls_r2.svg)  
-*So sánh khoảng cách Euclid và khoảng cách Manhattan - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Manhattan_distance.svg)*
+*So sánh khoảng cách Euclid và khoảng cách Manhattan*
 
 ---
 

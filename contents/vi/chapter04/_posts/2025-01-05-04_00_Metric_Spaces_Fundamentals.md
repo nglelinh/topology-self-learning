@@ -34,29 +34,32 @@ Không gian metric là nền tảng trực tiếp của giải tích thực (gi�
 
 ---
 
-## 🗺️ Kiến thức cần nhớ: Không gian Metric là gì và nghiên cứu những gì?
-
-### 1. Tiên đề hóa Khoảng cách: Từ Euclid đến Mọi Thế giới
-- **Bản chất:** Một **metric** $$d: X \times X \to [0, \infty)$$ chắt lọc đúng 3 tính chất chính của khoảng cách: xác định dương ($$d(x,y)=0 \iff x=y$$), đối xứng ($$d(x,y)=d(y,x)$$), và **bất đẳng thức tam giác** ($$d(x,z) \le d(x,y) + d(y,z)$$ — đi vòng không bao giờ ngắn hơn đi thẳng!).
-- **Lĩnh vực nghiên cứu:** Không chỉ đo điểm trong $$\mathbb{R}^n$$, metric còn đo khoảng cách giữa hai **chuỗi DNA** (khoảng cách Hamming/Levenshtein), hai **hàm số** ($$L^2, L^\infty$$), hai **xác suất** (Wasserstein) hay hai **hình dạng** (Gromov–Hausdorff).
-
-### 2. Quả cầu mở & Tô-pô sinh bởi Metric
-
 #### Video ngắn: Vì Sao Mọi Quả Cầu Mở B(x, R) Đều Là Tập Mở?
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0400-metric-open-balls.mp4"></video>
 
 Video dài khoảng 11 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): dùng bất đẳng thức tam giác đặt quả cầu con B(y, R - d(x, y)) lọt thỏm bên trong B(x, R) tại mọi điểm y.
+
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+#### 1. Tiên đề hóa Khoảng cách: Từ Euclid đến Mọi Thế giới
+- **Bản chất:** Một **metric** $$d: X \times X \to [0, \infty)$$ chắt lọc đúng 3 tính chất chính của khoảng cách: xác định dương ($$d(x,y)=0 \iff x=y$$), đối xứng ($$d(x,y)=d(y,x)$$), và **bất đẳng thức tam giác** ($$d(x,z) \le d(x,y) + d(y,z)$$ — đi vòng không bao giờ ngắn hơn đi thẳng!).
+- **Lĩnh vực nghiên cứu:** Không chỉ đo điểm trong $$\mathbb{R}^n$$, metric còn đo khoảng cách giữa hai **chuỗi DNA** (khoảng cách Hamming/Levenshtein), hai **hàm số** ($$L^2, L^\infty$$), hai **xác suất** (Wasserstein) hay hai **hình dạng** (Gromov–Hausdorff).
+
+#### 2. Quả cầu mở & Tô-pô sinh bởi Metric
+
+
 - **Bản chất:** Khi đã có thước đo $$d$$, ta lập tức định nghĩa **quả cầu mở** $$B_d(x, r) = \{y \in X : d(x, y) < r\}$$. Họ các hợp tùy ý của những quả cầu mở tạo thành **tô-pô metric** $$\tau_d$$ — tự động thỏa mãn tính chất tách rất đẹp (mọi không gian metric đều là Hausdorff, chuẩn tắc và đếm được thứ nhất!).
 
-### 3. Giới hạn dãy & Sự khác biệt với Tô-pô tổng quát
+#### 3. Giới hạn dãy & Sự khác biệt với Tô-pô tổng quát
 - **Bản chất:** Trong không gian metric, mọi khái niệm tô-pô (tập đóng, bao đóng, hàm liên tục, tính compact) đều **tương đương hoàn toàn với ngôn ngữ dãy số**! Đây là đặc ân lớn của không gian metric mà tô-pô tổng quát không luôn có.
 
 ---
 
-## 🧮 Ví dụ tính tay làm từng bước
+#### 🧮 Ví dụ tính tay làm từng bước
 
-### Ví dụ 1: Ba hình dáng khác nhau của "Hình tròn đơn vị" $$B(0, 1)$$ trong $$\mathbb{R}^2$$
+#### Ví dụ 1: Ba hình dáng khác nhau của "Hình tròn đơn vị" $$B(0, 1)$$ trong $$\mathbb{R}^2$$
 Trên $$\mathbb{R}^2$$, xét ba metric kinh điển đo khoảng cách từ điểm $$p = (x, y)$$ tới gốc $$O = (0, 0)$$:
 - **Metric Manhattan ($$d_1$$):** $$d_1(p, O) = \lvert x\rvert + \lvert y\rvert$$.
 - **Metric Euclid ($$d_2$$):** $$d_2(p, O) = \sqrt{x^2 + y^2}$$.
@@ -69,12 +72,12 @@ Hãy kiểm tra trực tiếp bằng tay xem điểm **$$p = (0.6,\; 0.6)$$** c�
 
 Dù ba quả cầu có hình dáng khác hẳn nhau (thoi, tròn, vuông), bất kỳ hình tròn nào cũng lồng được vào trong hình vuông và chứa được một hình thoi nhỏ hơn — nên cả ba metric **sinh ra cùng một tô-pô duy nhất trên $$\mathbb{R}^2$$**!
 
-### Ví dụ 2: Kiểm tra Metric rời rạc trên tập bất kỳ $$X$$
+#### Ví dụ 2: Kiểm tra Metric rời rạc trên tập bất kỳ $$X$$
 Định nghĩa $$d_{\text{rời}}(x, y) = 0$$ nếu $$x = y$$ và $$d_{\text{rời}}(x, y) = 1$$ nếu $$x \neq y$$.
 - **Bất đẳng thức tam giác:** Nếu $$x = z$$ thì vế trái $$= 0 \le$$ vế phải. Nếu $$x \neq z$$ thì vế trái $$= 1$$; với mọi $$y$$, không thể đồng thời $$x = y$$ và $$y = z$$ nên ít nhất một trong $$d(x,y), d(y,z)$$ bằng $$1$$, suy ra tổng $$\ge 1$$!
 - **Quả cầu mở bán kính $$r = \tfrac{1}{2}$$:** $$B(x, \tfrac{1}{2}) = \{x\}$$ — mọi điểm đơn lẻ đều là tập mở, sinh ra đúng **tô-pô rời rạc**!
 
-### Giải thích: Vì sao tô-pô học vẫn cần không gian Metric?
+#### Giải thích: Vì sao tô-pô học vẫn cần không gian Metric?
 
 #### Bước 1: Định lượng khái niệm "gần nhau"
 Tô-pô tập hợp chỉ nói điểm $$y$$ nằm trong lân cận $$U$$ của $$x$$. Metric cho bạn một con số cụ thể $$d(x, y) < \varepsilon$$, mở khóa các công cụ định lượng: dãy Cauchy, tính đầy đủ, liên tục đều và nguyên lý ánh xạ co.
@@ -95,6 +98,9 @@ $$
 \;\xrightarrow{\;\text{Đặc quyền dãy số}\;}\;
 \text{Liên tục, Đầy đủ \& Compact dãy}.
 $$
+
+</details>
+
 
 ---
 

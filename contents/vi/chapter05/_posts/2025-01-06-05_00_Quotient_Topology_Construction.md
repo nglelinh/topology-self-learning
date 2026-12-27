@@ -34,24 +34,6 @@ Tô-pô thương xuất hiện xuyên suốt nhiều nhánh toán học và vậ
 
 ---
 
-## 🗺️ Kiến thức cần nhớ: Tô-pô Thương là gì và nghiên cứu những gì?
-
-### 1. Phép dán Toán học: Quan hệ tương đương $$X / {\sim}$$
-- **Bản chất:** Bắt đầu từ một không gian quen thuộc $$X$$ (như đoạn thẳng $$[0,1]$$ hay hình vuông $$[0,1]^2$$), ta tuyên bố các điểm nào sẽ bị "dán dính thành một" qua một quan hệ tương đương $$\sim$$. Tập các lớp tương đương $$X/{\sim}$$ đi kèm ánh xạ chiếu tự nhiên $$q: X \to X/{\sim}$$.
-
-### 2. Định nghĩa Tô-pô Thương & Tập Bão hòa (Saturated Sets)
-- **Bản chất:** Ta muốn ánh xạ dán $$q$$ liên tục và giữ lại nhiều tập mở nhất có thể (tô-pô mịn nhất làm $$q$$ liên tục):
-  $$
-  U \subseteq X/{\sim} \text{ mở} \quad\Longleftrightarrow\quad q^{-1}(U) \text{ mở trong } X.
-  $$
-  Tập con $$A \subseteq X$$ có dạng $$q^{-1}(U)$$ (chứa trọn mọi lớp tương đương mà nó chạm vào) gọi là **tập bão hòa**.
-
-### 3. Tính chất Phổ dụng (Universal Property) — Vũ khí tối thượng
-- **Bản chất:** Muốn xây dựng một ánh xạ liên tục từ không gian thương phức tạp $$X/{\sim}$$ sang $$Y$$, bạn **không cần** làm việc trực tiếp trên các lớp tương đương rối rắm — chỉ cần xây dựng một ánh xạ liên tục $$f: X \to Y$$ nhận **cùng giá trị trên các điểm bị dán với nhau**, nó sẽ tự động "hạ xuống" thành ánh xạ liên tục duy nhất $$\bar{f}: X/{\sim} \to Y$$!
-
----
-
-
 ### Video ngắn: Tô-pô Thương 3D: Dán Hình Vuông [0, 1]^2 Thành Hình Xuyến T^2
 
 <div class="reel-video" style="text-align:center;margin:1.5rem 0;">
@@ -60,7 +42,26 @@ Tô-pô thương xuất hiện xuyên suốt nhiều nhánh toán học và vậ
 
 Video dài khoảng 26 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): uốn hình vuông phẳng trong không gian 3D thành ống trụ S¹ × [0, 1] rồi dán hai vòng biên thành hình xuyến T^2 cùng 3 đồ thị tọa độ đồng bộ.
 
-## 🧮 Ví dụ tính tay làm từng bước: Dán đoạn thẳng $$[0, 1]$$ thành Đường tròn $$S^1$$
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+#### 1. Phép dán Toán học: Quan hệ tương đương $$X / {\sim}$$
+- **Bản chất:** Bắt đầu từ một không gian quen thuộc $$X$$ (như đoạn thẳng $$[0,1]$$ hay hình vuông $$[0,1]^2$$), ta tuyên bố các điểm nào sẽ bị "dán dính thành một" qua một quan hệ tương đương $$\sim$$. Tập các lớp tương đương $$X/{\sim}$$ đi kèm ánh xạ chiếu tự nhiên $$q: X \to X/{\sim}$$.
+
+#### 2. Định nghĩa Tô-pô Thương & Tập Bão hòa (Saturated Sets)
+- **Bản chất:** Ta muốn ánh xạ dán $$q$$ liên tục và giữ lại nhiều tập mở nhất có thể (tô-pô mịn nhất làm $$q$$ liên tục):
+  $$
+  U \subseteq X/{\sim} \text{ mở} \quad\Longleftrightarrow\quad q^{-1}(U) \text{ mở trong } X.
+  $$
+  Tập con $$A \subseteq X$$ có dạng $$q^{-1}(U)$$ (chứa trọn mọi lớp tương đương mà nó chạm vào) gọi là **tập bão hòa**.
+
+#### 3. Tính chất Phổ dụng (Universal Property) — Vũ khí tối thượng
+- **Bản chất:** Muốn xây dựng một ánh xạ liên tục từ không gian thương phức tạp $$X/{\sim}$$ sang $$Y$$, bạn **không cần** làm việc trực tiếp trên các lớp tương đương rối rắm — chỉ cần xây dựng một ánh xạ liên tục $$f: X \to Y$$ nhận **cùng giá trị trên các điểm bị dán với nhau**, nó sẽ tự động "hạ xuống" thành ánh xạ liên tục duy nhất $$\bar{f}: X/{\sim} \to Y$$!
+
+---
+
+
+#### 🧮 Ví dụ tính tay làm từng bước: Dán đoạn thẳng $$[0, 1]$$ thành Đường tròn $$S^1$$
 
 Xét $$X = [0, 1]$$ với quan hệ dán hai đầu mút $$0 \sim 1$$ (mọi điểm $$x \in (0,1)$$ chỉ tương đương với chính nó), và ánh xạ chiếu $$q: [0, 1] \to X/{\sim}$$.
 
@@ -73,7 +74,7 @@ Xét $$X = [0, 1]$$ với quan hệ dán hai đầu mút $$0 \sim 1$$ (mọi đi
    - Kiểm tra điều kiện tương thích phép dán: $$f(0) = (1, 0) = f(1)$$, và trên $$(0, 1)$$ hàm $$f$$ là đơn ánh!
    - Theo Tính chất Phổ dụng, $$f$$ hạ xuống thành song ánh liên tục $$\bar{f}: [0,1]/\{0\sim 1\} \to S^1$$. Vì $$[0,1]$$ compact nên thương của nó compact, còn $$S^1$$ là Hausdorff $$\implies \bar{f}$$ tự động là một **phép đồng phôi**!
 
-### Giải thích: Quy trình 4 bước làm chủ Tô-pô Thương
+#### Giải thích: Quy trình 4 bước làm chủ Tô-pô Thương
 
 #### Bước 1: Hình dung phép dán trước khi viết công thức
 Muốn chế tạo $$S^1$$: dán 2 đầu đoạn $$[0,1]$$. Muốn chế tạo $$S^2$$: bóp toàn bộ viền tròn $$\partial D^2$$ của đĩa $$D^2$$ về đúng 1 điểm (cực Bắc)! Muốn chế tạo $$\mathbb{R}P^2$$: dán từng cặp điểm đối tâm $$x \sim -x$$ trên mặt cầu $$S^2$$!
@@ -94,6 +95,9 @@ $$
 \;\xrightarrow{\;\text{Phổ dụng + Compact}\to\text{Hausdorff}\;}\;
 S^1,\; S^n,\; T^2,\; \mathbb{R}P^n.
 $$
+
+</details>
+
 
 ---
 
@@ -325,7 +329,7 @@ Xét hình vuông $$X = [0,1] \times [0,1]$$ với hai phép dán cạnh đối 
 Kết quả thu được là hình xuyến $$T^2$$.
 
 ![Torus from square]({{ site.baseurl }}/public/images/diagrams/svg/05_00_square_gluing_surfaces.svg)  
-*Dán các cạnh hình vuông để tạo hình xuyến – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Torus_from_rectangle.gif)*
+*Dán các cạnh hình vuông để tạo hình xuyến*
 
 Hình xuyến có thể nhúng vào $$\mathbb{R}^3$$ dưới dạng mặt tròn xoay với tham số hóa ($$R > r > 0$$):
 $$\pi(s,t) = \bigl((R + r \cos(2\pi t))\cos(2\pi s),\; (R + r \cos(2\pi t))\sin(2\pi s),\; r \sin(2\pi t)\bigr)$$.
@@ -408,8 +412,14 @@ Ngay cả khi $$X$$ là không gian Hausdorff, không gian thương $$X/{\sim}$$
 </div>
 
 <div class="textbook-proof" markdown="1">
+<details markdown="1">
+<summary><strong>🔍 Xem chứng minh chi tiết</strong></summary>
+
 **Chứng minh:** Nếu $$[x] \neq [y]$$ thì $$(x,y) \notin R$$. Vì $$R$$ đóng trong $$X \times X$$, tồn tại các lân cận mở $$U$$ của $$x$$ và $$V$$ của $$y$$ sao cho $$(U \times V) \cap R = \emptyset$$. - **Trường hợp 1 ($$\pi$$ là ánh xạ mở):** $$\pi(U)$$ và $$\pi(V)$$ lập tức là hai lân cận mở rời nhau tách $$[x]$$ và $$[y]$$.
 - **Trường hợp 2 ($$X$$ compact Hausdorff và $$R$$ đóng):** Mọi lớp tương đương $$[x], [y]$$ đều đóng trong $$X$$ (là lát cắt của $$R$$), và $$\pi$$ là ánh xạ đóng (do ảnh của tập đóng $$F$$ là compact, mà bão hòa $$\pi^{-1}(\pi(F)) = p_2((F \times X) \cap R)$$ đóng nhờ phép chiếu $$p_2$$ đóng khi $$X$$ compact). Vì $$X$$ compact Hausdorff nên $$X$$ chuẩn tắc ($$T_4$$), do đó tồn tại các tập mở rời nhau $$U' \supseteq [x]$$, $$V' \supseteq [y]$$; lấy phần lõi bão hòa mở $$U_0 = X \setminus \pi^{-1}(\pi(X \setminus U'))$$ và $$V_0 = X \setminus \pi^{-1}(\pi(X \setminus V'))$$ ta thu được hai lân cận mở rời nhau $$\pi(U_0), \pi(V_0)$$ tách $$[x]$$ và $$[y]$$. ∎
+
+</details>
+
 </div>
 
 **Ví dụ:** Quan hệ đối cực trên mặt cầu compact $$S^n$$ là tập đóng trong $$S^n \times S^n$$ (và $$\pi$$ là ánh xạ mở), nên $$\mathbb{R}P^n$$ là không gian Hausdorff.

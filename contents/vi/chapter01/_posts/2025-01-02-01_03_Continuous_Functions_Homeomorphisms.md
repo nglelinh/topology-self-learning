@@ -31,23 +31,32 @@ Bài giảng này sẽ giải mã vì sao định nghĩa "đi ngược" đó kh�
 
 ---
 
-## Kiến thức cần nhớ: Ánh xạ liên tục, Phép đồng phôi và Bất biến Tô-pô nghiên cứu những gì?
+### Video ngắn: Phép Đồng Phôi: Kéo Giãn Liên Tục — Không Cắt Dán
 
-### 1. Vì sao tính liên tục được định nghĩa bằng *ảnh ngược* tập mở?
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0103-homeomorphism-morph.mp4"></video>
+</div>
+
+Video dài khoảng 16 giây (phong cách không gian 3D phát sáng + sóng tham số đồng bộ): biến hình mượt đường tròn S¹ → hình vuông → sao 3 cánh → vòng sóng 3D cùng 3 đồ thị tọa độ đồng bộ x(t), y(t), z(t) — bảo toàn toàn bộ bất biến tô-pô.
+
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+#### 1. Vì sao tính liên tục được định nghĩa bằng *ảnh ngược* tập mở?
 
 Trực giác nói: hàm liên tục không được "xé rách" các điểm gần nhau ra xa nhau. Nếu $$f(x)$$ và $$f(y)$$ tách rời nhau trong hai tập mở khác nhau ở đích $$Y$$, thì nguồn $$x$$ và $$y$$ cũng phải tách được trong hai tập mở ở $$X$$ — điều đó chính là yêu cầu $$f^{-1}(V)$$ mở! Ngược lại, điều kiện *"ảnh trực tiếp $$f(U)$$ mở"* (ánh xạ mở) lại **không** đồng nghĩa với liên tục: hàm hằng $$f(x) = 0$$ cực kỳ liên tục, nhưng ảnh của khoảng mở $$(0, 1)$$ là điểm $$\{0\}$$ lại không mở trong $$\mathbb{R}$$!
 
-### 2. Phép đồng phôi (Homeomorphism) — "đẳng cấu" của Tô-pô học
+#### 2. Phép đồng phôi (Homeomorphism) — "đẳng cấu" của Tô-pô học
 
 Hai không gian $$X$$ và $$Y$$ gọi là **đồng phôi** (ký hiệu $$X \cong Y$$) nếu tồn tại song ánh $$f: X \to Y$$ sao cho **cả $$f$$ lẫn ánh xạ ngược $$f^{-1}$$ đều liên tục**. Khi đó $$f$$ tạo ra sự tương ứng 1–1 hoàn hảo không chỉ giữa các điểm mà giữa *toàn bộ các tập mở* của $$X$$ và $$Y$$: đứng trên góc độ tô-pô, $$X$$ và $$Y$$ là một bản sao y hệt nhau.
 
-### 3. Bất biến tô-pô: vũ khí để chứng minh hai không gian *không* đồng phôi
+#### 3. Bất biến tô-pô: vũ khí để chứng minh hai không gian *không* đồng phôi
 
 Muốn chứng minh $$X \cong Y$$, ta chỉ cần chỉ ra tường minh một phép đồng phôi $$f$$. Nhưng muốn chứng minh $$X \not\cong Y$$, ta không thể thử hết vô hạn ánh xạ được! Thay vào đó, ta tìm một **bất biến tô-pô** (tính chất được bảo toàn bởi mọi phép đồng phôi, như tính liên thông, tính compact, số thành phần liên thông khi bỏ đi 1 điểm) mà $$X$$ có còn $$Y$$ thì không.
 
 ---
 
-### Giải thích: Cầm tay kiểm tra một phép đồng phôi thật và một "phép đồng phôi giả"
+#### Giải thích: Cầm tay kiểm tra một phép đồng phôi thật và một "phép đồng phôi giả"
 
 **Ví dụ 1 — Đoạn hữu hạn $$(-1, 1)$$ đồng phôi với cả trục số vô hạn $$\mathbb{R}$$:**
 Xét ánh xạ $$f: (-1, 1) \to \mathbb{R}$$ cho bởi công thức đại số cực gọn:
@@ -71,16 +80,10 @@ $$
 - **Nhưng $$g^{-1}$$ bị gián đoạn tại điểm $$P = (1, 0) = g(0)$$!** Xét tập mở $$U = [0, 1)$$ trong không gian con $$[0, 2\pi)$$. Ảnh $$(g^{-1})^{-1}(U) = g(U)$$ là cung tròn chạy từ góc $$0$$ đến góc $$1$$ radian, bao gồm điểm biên $$P = (1, 0)$$. Mọi hình cầu mở nhỏ quanh $$P$$ trên đường tròn $$S^1$$ đều chứa cả các điểm có góc sát $$2\pi$$ (như $$t = 2\pi - 0.001 \notin U$$), nên $$g(U)$$ **không mở** trong $$S^1$$!
 - Trực giác: $$g$$ đã "dán" đầu $$2\pi^-$$ sát vào $$0$$, nên ánh xạ ngược $$g^{-1}$$ buộc phải **xé rách** đường tròn tại $$(1, 0)$$!
 
+</details>
+
+
 ---
-
-
-### Video ngắn: Phép Đồng Phôi: Kéo Giãn Liên Tục — Không Cắt Dán
-
-<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0103-homeomorphism-morph.mp4"></video>
-</div>
-
-Video dài khoảng 16 giây (phong cách không gian 3D phát sáng + sóng tham số đồng bộ): biến hình mượt đường tròn S¹ → hình vuông → sao 3 cánh → vòng sóng 3D cùng 3 đồ thị tọa độ đồng bộ x(t), y(t), z(t) — bảo toàn toàn bộ bất biến tô-pô.
 
 ## 🎯 Từ trực giác đến hình thức
 
@@ -89,7 +92,7 @@ Video dài khoảng 16 giây (phong cách không gian 3D phát sáng + sóng tha
 Tô-pô học thường được ví là "hình học tấm cao su" (*rubber sheet geometry*). Nếu hình dung các vật thể làm bằng cao su đàn hồi, ta được phép kéo giãn, uốn cong hoặc vặn xoắn, nhưng **không được** xé rách, cắt đứt hay dán các điểm tách rời lại với nhau. Hai hình biến đổi được cho nhau qua những phép biến dạng liên tục hai chiều như vậy được gọi là **đồng phôi** (*homeomorphic*).
 
 ![Mug to Torus]({{ site.baseurl }}/public/images/diagrams/svg/01_03_mug_to_torus_morph.svg)  
-*Chiếc cốc có quai đồng phôi với hình xuyến (torus) - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mug_and_Torus_morph.gif)*
+*Chiếc cốc có quai đồng phôi với hình xuyến (torus)*
 
 Một số ví dụ kinh điển:
 - Chiếc cốc có quai và hình xuyến (bánh donut) đồng phôi nhau vì đều có một lỗ xuyên qua.
@@ -227,8 +230,14 @@ Ký hiệu $$X \cong Y$$ (hoặc $$X \simeq Y$$) nếu tồn tại phép đồng
 Ta có $$[0, 1] \not\cong (0, 1)$$.
 
 <div class="textbook-proof textbook-proof-marked" markdown="1">
+<details markdown="1">
+<summary><strong>🔍 Xem phác thảo chứng minh chi tiết</strong></summary>
+
 **Phác thảo chứng minh:**  
 Giả sử tồn tại phép đồng phôi $$f: [0, 1] \to (0, 1)$$. Khi bỏ đi điểm đầu mút $0$, ánh xạ thu hẹp $$f|_{(0, 1]}: (0, 1] \to (0, 1) \setminus \{f(0)\}$$ vẫn là một phép đồng phôi. Tuy nhiên, $$(0, 1]$$ là tập liên thông, trong khi bỏ bất kỳ một điểm nào khỏi khoảng mở $$(0, 1)$$ đều tách nó thành hai khoảng mở rời nhau nên không liên thông — mâu thuẫn. ∎
+
+</details>
+
 </div>
 
 **Ví dụ 3: Đường tròn và đường thẳng**  

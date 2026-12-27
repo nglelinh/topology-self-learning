@@ -36,27 +36,34 @@ Nắm vững các ví dụ chuẩn và thuật toán đồng điều tế bào g
 
 ---
 
-## 🗺️ Kiến thức cần nhớ: Tính toán Đồng điều & Lý thuyết Bậc Ánh xạ
+#### Video ngắn: Định Lý Quả Bóng Có Lông & Bậc deg(-id) Trên S^2
 
-### 1. Đồng điều Rút gọn $$\tilde{H}_n(X)$$ & Mặt cầu $$S^k$$
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0702-hairy-ball-degree.mp4"></video>
+
+Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): chải mượt trường vector trên S¹ (χ = 0) đối chiếu với điểm xoáy bắt buộc trên S^2 (χ = 2).
+
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+#### 1. Đồng điều Rút gọn $$\tilde{H}_n(X)$$ & Mặt cầu $$S^k$$
 - **Bản chất:** Đồng điều rút gọn $$\tilde{H}_n(X)$$ chỉ chỉnh nhẹ bậc $$0$$ ($$\tilde{H}_0(X) \oplus \mathbb{Z} \cong H_0(X)$$) để không gian 1 điểm có $$\tilde{H}_n(\{\text{pt}\}) = 0$$ ở **mọi** bậc $$n$$. Nhờ đó công thức mặt cầu trở nên tuyệt đẹp: $$\tilde{H}_n(S^k) \cong \mathbb{Z}$$ khi $$n = k$$ và bằng $$0$$ khi $$n \neq k$$!
 
-### 2. Bậc (Degree) của Ánh xạ $$f: S^n \to S^n$$
+#### 2. Bậc (Degree) của Ánh xạ $$f: S^n \to S^n$$
 - **Bản chất:** Vì $$H_n(S^n) \cong \mathbb{Z}$$, mọi đồng cấu nhóm $$f_*: \mathbb{Z} \to \mathbb{Z}$$ đều chỉ là phép nhân với **một số nguyên duy nhất $$d$$** — gọi là **bậc của $$f$$** ($$\deg(f) = d$$):
   - $$\deg(\operatorname{id}_{S^n}) = +1$$; $$\deg(\text{ánh xạ hằng}) = 0$$.
   - $$\deg(f \circ g) = \deg(f)\cdot\deg(g)$$ và $$f \simeq g \implies \deg(f) = \deg(g)$$.
   - Mỗi phép phản xạ qua một siêu phẳng trong $$\mathbb{R}^{n+1}$$ có bậc bằng **$$-1$$**!
 
-### 3. Bốn Hệ quả Kinh điển ở MỌI số chiều $$n$$
+#### 3. Bốn Hệ quả Kinh điển ở MỌI số chiều $$n$$
 - **Điểm bất động Brouwer tổng quát:** Mọi $$f: D^n \to D^n$$ liên tục đều có điểm bất động (dùng $$H_{n-1}(S^{n-1}) \cong \mathbb{Z}$$!).
 - **Bất biến Số chiều (Invariance of Dimension):** $$\mathbb{R}^m \cong \mathbb{R}^n \iff m = n$$ (xóa 1 điểm rồi so sánh $$H_k(\mathbb{R}^m\setminus\{0\}) \cong H_k(S^{m-1})$$!).
 - **Định lý Quả bóng có lông:** $$S^n$$ có trường vector tiếp tuyến khác không ở mọi điểm $$\iff n$$ **lẻ**!
 
 ---
 
-## 🧮 Ví dụ tính tay làm từng bước: Tính $$\deg(\text{đối tâm})$$ và Chứng minh Quả bóng có lông trong 4 dòng
+#### 🧮 Ví dụ tính tay làm từng bước: Tính $$\deg(\text{đối tâm})$$ và Chứng minh Quả bóng có lông trong 4 dòng
 
-### 1. Tính bậc của ánh xạ đối tâm $$a: S^n \to S^n,\; a(x_1, \dots, x_{n+1}) = (-x_1, \dots, -x_{n+1})$$
+#### 1. Tính bậc của ánh xạ đối tâm $$a: S^n \to S^n,\; a(x_1, \dots, x_{n+1}) = (-x_1, \dots, -x_{n+1})$$
 Viết $$a$$ thành hợp của $$n+1$$ phép phản xạ sơ cấp $$r_k$$ (chỉ đổi dấu tọa độ thứ $$k$$):
 $$
 a = r_1 \circ r_2 \circ \cdots \circ r_{n+1}.
@@ -68,13 +75,9 @@ $$
 - Trên $$S^1$$ ($$n=1$$ lẻ): $$\deg(a) = (-1)^2 = +1$$ (quay $$180^\circ$$ đồng luân với đồng nhất!).
 - Trên $$S^2$$ ($$n=2$$ chẵn): $$\deg(a) = (-1)^3 = -1$$ (không thể biến dạng liên tục phép đối tâm thành đồng nhất!).
 
-### 2. Chứng minh Định lý Quả bóng có lông cho $$S^{2k}$$ bằng tay
+#### 2. Chứng minh Định lý Quả bóng có lông cho $$S^{2k}$$ bằng tay
 
-#### Video ngắn: Định Lý Quả Bóng Có Lông & Bậc deg(-id) Trên S^2
 
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0702-hairy-ball-degree.mp4"></video>
-
-Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): chải mượt trường vector trên S¹ (χ = 0) đối chiếu với điểm xoáy bắt buộc trên S^2 (χ = 2).
 Giả sử tồn tại một trường vector tiếp tuyến liên tục $$v(x) \neq 0$$ tại mọi $$x \in S^n$$ (vuông góc với $$x$$). Chuẩn hóa $$u(x) = v(x)/\|v(x)\|$$ (nên $$\|u(x)\|=1$$ và $$x \cdot u(x) = 0$$). Xét đường đi cung tròn đẩy mỗi điểm $$x$$ dọc theo $$u(x)$$ tới đúng điểm đối tâm $$-x$$:
 $$
 H(x, t) = \cos(\pi t)\,x + \sin(\pi t)\,u(x), \qquad t \in [0, 1].
@@ -84,7 +87,7 @@ $$
 3. **So sánh bậc hai vế:** $$+1 = \deg(\operatorname{id}_{S^n}) = \deg(a) = (-1)^{n+1} \implies n + 1$$ phải **chẵn**, tức **$$n$$ bắt buộc LẺ**!
 Vậy trên $$S^2, S^4, S^6, \dots$$ **không bao giờ tồn tại** trường vector tiếp tuyến không triệt tiêu! (Còn trên $$S^{2m-1}$$, trường $$v(x_1, y_1, \dots, x_m, y_m) = (-y_1, x_1, \dots, -y_m, x_m)$$ thỏa $$v\cdot x = 0$$ và $$\|v\|=1$$ everywhere — chải mượt hoàn hảo!)
 
-### Giải thích: Chiến lược 4 bước chinh phục các bài toán tính Đồng điều
+#### Giải thích: Chiến lược 4 bước chinh phục các bài toán tính Đồng điều
 
 #### Bước 1: Dùng co rút biến dạng để đơn giản hóa không gian trước khi tính
 Thay $$\mathbb{R}^n\setminus\{0\}$$ bằng $$S^{n-1}$$; thay dải Möbius hay hình trụ bằng $$S^1$$; thay mặt cầu thủng 1 điểm bằng 1 điểm!
@@ -105,6 +108,9 @@ H_n(S^n) \cong \mathbb{Z}
 \;\xrightarrow{\;\operatorname{id} \simeq a?\;}\;
 \text{Brouwer, Bất biến chiều \& Quả bóng có lông}.
 $$
+
+</details>
+
 
 ---
 
@@ -228,7 +234,7 @@ Từ đây ta có các số Betti $$\beta_0 = 1, \beta_1 = 2, \beta_2 = 1$$ và 
 ### Cấu trúc CW
 
 ![Genus surfaces]({{ site.baseurl }}/public/images/diagrams/svg/06_02_torus_fundamental_group.svg)  
-*Hình xuyến với các chu trình cơ bản - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Torus_cycles.png)*
+*Hình xuyến với các chu trình cơ bản*
 
 Mặt đóng định hướng giống $$g$$ ($$\Sigma_g$$) có cấu trúc CW gồm:
 - 1 đỉnh ($0$-tế bào);

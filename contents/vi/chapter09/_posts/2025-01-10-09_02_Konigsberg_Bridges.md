@@ -32,21 +32,22 @@ Trong bài học này, chúng ta sẽ phân tích bài toán bảy cây cầu �
 
 ---
 
-## 🗺️ Kiến thức cần nhớ: Từ Bảy cây cầu đến Lý thuyết Đồ thị & Tô-pô 1 chiều
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
 
-### 1. Đồ thị như một Không gian Tô-pô 1 chiều (1-phức CW)
+#### 1. Đồ thị như một Không gian Tô-pô 1 chiều (1-phức CW)
 - **Bản chất:** Khi Euler co mỗi hòn đảo hay bờ sông về một **đỉnh** ($$0$$-tế bào) và biến mỗi cây cầu thành một **cạnh** ($$1$$-tế bào), ông đã thay thế hình học đo đạc (chiều dài, diện tích) bằng một **không gian tô-pô 1 chiều** chỉ lưu giữ quan hệ kết nối!
 - **Lĩnh vực nghiên cứu:** Tính liên thông, số chu trình độc lập ($$\beta_1 = E - V + c$$), đường đi Euler, chu trình Hamilton và bài toán nhúng đồ thị lên mặt phẳng hoặc mặt xuyến.
 
-### 2. Bậc đỉnh & Bổ đề Bắt tay (Handshaking Lemma)
+#### 2. Bậc đỉnh & Bổ đề Bắt tay (Handshaking Lemma)
 - **Bản chất:** Bậc $$\deg(v)$$ của đỉnh $$v$$ là số đầu mút cạnh chạm vào $$v$$. Vì mỗi cạnh có đúng 2 đầu mút, tổng bậc mọi đỉnh luôn bằng **$$2E$$** — suy ra số đỉnh bậc lẻ trong bất kỳ đồ thị nào luôn là một **số chẵn**!
 
-### 3. Ứng dụng hiện đại của Đường đi Euler
+#### 3. Ứng dụng hiện đại của Đường đi Euler
 - **Bản chất:** Bài toán giải trình tự bộ gen (DNA sequencing / lắp ráp đoạn đọc ngắn bằng đồ thị de Bruijn) chuyển bài toán sinh học khổng lồ về đúng bài toán tìm **đường đi Euler** mà Euler giải năm 1736!
 
 ---
 
-## 🧮 Ví dụ tính tay làm từng bước: Bổ đề Bắt tay & "Sửa bản đồ Königsberg"
+#### 🧮 Ví dụ tính tay làm từng bước: Bổ đề Bắt tay & "Sửa bản đồ Königsberg"
 
 Hãy kiểm tra bằng tay bài toán Königsberg với 4 đỉnh $$A, B, C, D$$ và 7 cạnh ($$V = 4,\; E = 7$$):
 
@@ -64,7 +65,7 @@ Hãy kiểm tra bằng tay bài toán Königsberg với 4 đỉnh $$A, B, C, D$$
      Chỉ còn đúng **2 đỉnh bậc lẻ** ($$A$$ và $$D$$) $$\implies$$ **Tồn tại đường đi Euler** xuất phát từ $$A$$ và kết thúc tại $$D$$ (bạn thử tự vạch bằng tay: $$A \to B \to A \to C \to A \to D \to B \to C \to D$$ — đúng 8 cầu, không lặp cầu nào!).
    - **Xây thêm 1 cây cầu thứ 9 nối $$A$$ với $$D$$:** Bậc thành $$(6, 4, 4, 4)$$ — toàn bộ chẵn $$\implies$$ tồn tại **chu trình Euler khép kín** đi qua cả 9 cầu rồi quay về đúng điểm xuất phát!
 
-### Giải thích: Bước nhảy tư duy 4 bước của Leonhard Euler (1736)
+#### Giải thích: Bước nhảy tư duy 4 bước của Leonhard Euler (1736)
 
 #### Bước 1: Trừu tượng hóa — vứt bỏ mọi thứ không liên quan
 Đảo Kneiphof rộng bao nhiêu mét hay cầu cong bao nhiêu độ không ảnh hưởng gì đến việc có đi qua hết được không. Euler nén mỗi vùng đất thành 1 đỉnh và mỗi cây cầu thành 1 cạnh.
@@ -87,6 +88,9 @@ $$
 \;\xrightarrow{\;\text{Đếm tính chẵn–lẻ }\deg(v)\;}\;
 \text{Định lý Euler (0 hoặc 2 đỉnh lẻ)}.
 $$
+
+</details>
+
 
 ---
 
@@ -234,7 +238,7 @@ Xét đồ thị bốn đỉnh dưới đây:
 ```
 
 ![Simple graph example]({{ site.baseurl }}/public/images/diagrams/svg/09_02_konigsberg_multigraph.svg)  
-*Ví dụ về một đồ thị đơn giản - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:6n-graph.svg)*
+*Ví dụ về một đồ thị đơn giản*
 
 **Bậc của từng đỉnh:**
 - **Đỉnh A:** Bậc 2 (chẵn) ✓ — nối với B và C.

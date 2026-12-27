@@ -32,31 +32,33 @@ $$
 
 ---
 
-## Kiến thức cần nhớ: Không gian Chính quy, Chuẩn tắc và Bổ đề Urysohn nghiên cứu những gì?
-
-### 1. Bộ ba $$T_3, T_{3.5}, T_4$$: tăng dần sức mạnh phân tách tập đóng
-
-- **$$T_3$$ (Chính quy + $$T_1$$):** Tách một điểm $$x$$ và một tập đóng $$F \not\ni x$$ bằng hai tập mở rời nhau.
-- **$$T_{3.5}$$ (Hoàn toàn chính quy / Tychonoff):** Tách $$x$$ và $$F \not\ni x$$ bằng một **hàm liên tục** $$f: X \to [0, 1]$$ sao cho $$f(x) = 0$$ và $$f(F) \subseteq \{1\}$$ (lớp không gian chính xác có compact hóa Stone–Čech!).
-- **$$T_4$$ (Chuẩn tắc + $$T_1$$):** Tách *hai tập đóng rời nhau bất kỳ* $$A, B$$ bằng hai tập mở rời nhau $$U \supseteq A,\; V \supseteq B$$. Mọi không gian mê-tric và mọi không gian compact Hausdorff đều là $$T_4$$!
-
-### 2. Bổ đề Urysohn: dựng hàm liên tục tách hai tập đóng
-
 #### Video ngắn: Bổ Đề Urysohn — Tạo Hàm Liên Tục Từ Hai Tập Đóng
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0301-urysohn-lemma.mp4"></video>
 
 Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): trực quan hóa các vỏ mở lồng nhau theo tỷ lệ nhị phân tạo thành hàm liên tục chuyển tiếp từ 0 trên A lên 1 trên B.
 
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+#### 1. Bộ ba $$T_3, T_{3.5}, T_4$$: tăng dần sức mạnh phân tách tập đóng
+
+- **$$T_3$$ (Chính quy + $$T_1$$):** Tách một điểm $$x$$ và một tập đóng $$F \not\ni x$$ bằng hai tập mở rời nhau.
+- **$$T_{3.5}$$ (Hoàn toàn chính quy / Tychonoff):** Tách $$x$$ và $$F \not\ni x$$ bằng một **hàm liên tục** $$f: X \to [0, 1]$$ sao cho $$f(x) = 0$$ và $$f(F) \subseteq \{1\}$$ (lớp không gian chính xác có compact hóa Stone–Čech!).
+- **$$T_4$$ (Chuẩn tắc + $$T_1$$):** Tách *hai tập đóng rời nhau bất kỳ* $$A, B$$ bằng hai tập mở rời nhau $$U \supseteq A,\; V \supseteq B$$. Mọi không gian mê-tric và mọi không gian compact Hausdorff đều là $$T_4$$!
+
+#### 2. Bổ đề Urysohn: dựng hàm liên tục tách hai tập đóng
+
+
 Trong một không gian $$T_4$$ bất kỳ, ta chưa hề có thước đo khoảng cách hay tọa độ — vậy mà Pavel Urysohn (1925) chứng minh được bằng phép xây dựng lồng tập mở theo các phân số nhị phân $$p/2^n$$ rằng: **$$X$$ chuẩn tắc $$\iff$$ mọi cặp tập đóng rời nhau $$A, B$$ đều tách được bởi một hàm liên tục $$f: X \to [0, 1]$$** ($$f\vert_A = 0, f\vert_B = 1$$)!
 
-### 3. Định lý mở rộng Tietze: kéo dài hàm liên tục từ tập đóng ra toàn không gian
+#### 3. Định lý mở rộng Tietze: kéo dài hàm liên tục từ tập đóng ra toàn không gian
 
 Nếu $$X$$ là không gian chuẩn tắc và $$A \subseteq X$$ là tập đóng, mọi hàm liên tục $$f: A \to [a, b]$$ (hoặc $$\mathbb{R}$$) đều mở rộng được thành một hàm liên tục $$\tilde{f}: X \to [a, b]$$ trên toàn không gian! Điều kiện $$A$$ **đóng** là bắt buộc: hàm $$f(x) = \frac{1}{x}$$ liên tục trên tập mở $$(0, 1)$$ không thể mở rộng liên tục lên $$[0, 1]$$!
 
 ---
 
-### Giải thích: Cầm tay xây dựng và kiểm tra hàm Urysohn trên $$\mathbb{R}$$
+#### Giải thích: Cầm tay xây dựng và kiểm tra hàm Urysohn trên $$\mathbb{R}$$
 
 Trên một không gian mê-tric $$(X, d)$$, ta không cần dùng phép xây dựng nhị phân dài dòng của Urysohn mà có ngay công thức tường minh tuyệt đẹp để tách hai tập đóng rời nhau khác rỗng $$A$$ và $$B$$:
 $$
@@ -71,6 +73,9 @@ Hãy tự tay kiểm tra công thức này trên $$\mathbb{R}$$ với $$A = (-\i
    - Tại $$x = 1$$ (trung điểm): $$d(1, A) = 1$$, $$d(1, B) = 1 \implies f(1) = \frac{1}{1 + 1} = \mathbf{0.5}$$.
    - Tại $$x = 4 \in B$$: $$d(4, A) = 4$$, $$d(4, B) = 0 \implies f(4) = \frac{4}{4 + 0} = \mathbf{1}$$.
 3. **Suy ngược ra hai tập mở tách $$A$$ và $$B$$:** Lấy $$U = f^{-1}\bigl([0, \tfrac{1}{2})\bigr) = (-\infty, 1)$$ và $$V = f^{-1}\bigl((\tfrac{1}{2}, 1]\bigr) = (1, +\infty)$$ — hiển nhiên $$U \supseteq A$$, $$V \supseteq B$$ và $$U \cap V = \emptyset$$!
+
+</details>
+
 
 ---
 
@@ -117,8 +122,14 @@ Cho $$x \notin F$$ ($$F$$ đóng khác rỗng). Đặt $$d = d(x, F) = \inf\{d(x
 </div>
 
 <div class="textbook-proof" markdown="1">
+<details markdown="1">
+<summary><strong>🔍 Xem phác thảo chứng minh chi tiết</strong></summary>
+
 **Phác thảo chứng minh:**  
 Cho $$x \notin F$$ ($$F$$ đóng, suy ra $$F$$ compact). Với mỗi $$y \in F$$, do $$X$$ Hausdorff nên có hai tập mở rời nhau $$U_y \ni x$$ và $$V_y \ni y$$. Họ $$\{V_y\}_{y \in F}$$ phủ $$F$$ nên có phủ con hữu hạn $$V_{y_1}, \dots, V_{y_n}$$. Khi đó $$U = \bigcap_{i=1}^n U_{y_i}$$ và $$V = \bigcup_{i=1}^n V_{y_i}$$ là hai tập mở rời nhau tách $$x$$ và $$F$$.
+
+</details>
+
 </div>
 
 **Phản ví dụ:** Tập không đếm được với tô-pô đồng đếm được không chính quy (thậm chí không Hausdorff): với $$x \neq y$$, tập $$F = \{y\}$$ đóng nhưng mọi cặp tập mở khác rỗng đều giao nhau.

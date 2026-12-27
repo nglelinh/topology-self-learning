@@ -44,28 +44,31 @@ Trong bài học này, ta sẽ lần lượt tìm hiểu đơn hình chuẩn $$\
 
 ---
 
-## 🗺️ Kiến thức cần nhớ: Đồng điều Kỳ dị là gì và tại sao nó là "bất biến tô-pô tự động"?
-
-### 1. Từ "Cắt không gian" sang "Dò không gian bằng ánh xạ liên tục"
-
 #### Video ngắn: Đồng Điều Kỳ Dị — Dò Không Gian Bằng Ánh Xạ σ: Δ² → X
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0701-singular-homology.mp4"></video>
 
 Video dài khoảng 10 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): ánh xạ liên tục đơn hình chuẩn Δ² lên mặt cầu để định nghĩa đồng điều bất biến đồng luân.
+
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+#### 1. Từ "Cắt không gian" sang "Dò không gian bằng ánh xạ liên tục"
+
+
 - **Bản chất:** Một **$$n$$-đơn hình kỳ dị** trong $$X$$ đơn giản là một ánh xạ liên tục bất kỳ $$\sigma: \Delta^n \to X$$ (có thể bóp méo, gấp nếp, thậm chí co cả tam giác về 1 điểm — vì thế mới gọi là *kỳ dị*!).
 - **Tự động là bất biến tô-pô:** Vì định nghĩa chỉ dùng ánh xạ liên tục mà không hề nhắc tới phép tam giác hóa nào, mọi ánh xạ liên tục $$f: X \to Y$$ lập tức đẩy đơn hình $$\sigma$$ thành $$f \circ \sigma$$, cảm sinh đồng cấu $$f_*: H_n(X) \to H_n(Y)$$!
 
-### 2. Bất biến Đồng luân & Định lý Tách Thành phần Liên thông đường
+#### 2. Bất biến Đồng luân & Định lý Tách Thành phần Liên thông đường
 - **Bản chất:** Hai ánh xạ đồng luân $$f \simeq g$$ cảm sinh **cùng một** đồng cấu $$f_* = g_*$$ trên đồng điều kỳ dị (nhờ xây dựng toán tử lăng trụ $$P: C_n(X) \to C_{n+1}(Y)$$ thỏa mãn $$\partial P + P\partial = g_\# - f_\#$$!).
 - **Bậc 0:** $$H_0(X) \cong \bigoplus_{\alpha} \mathbb{Z}$$ (số bản sao $$\mathbb{Z}$$ đúng bằng số thành phần liên thông đường của $$X$$!).
 
-### 3. Liên kết Hurewicz & Đẳng cấu với Đồng điều Đơn hình
+#### 3. Liên kết Hurewicz & Đẳng cấu với Đồng điều Đơn hình
 - **Bản chất:** Dù nhóm xích kỳ dị $$C_n(X)$$ khổng lồ vô hạn chiều, trên mọi phức đơn hình/CW, đồng điều kỳ dị **đẳng cấu hoàn toàn** với đồng điều đơn hình — vừa có tính bất biến tô-pô tuyệt đối của kỳ dị, vừa có tốc độ tính toán gọn nhẹ của đơn hình! Và ở bậc 1, $$H_1(X)$$ chính là **Abel hóa của $$\pi_1(X)$$**!
 
 ---
 
-## 🧮 Ví dụ tính tay làm từng bước: Tính trọn vẹn Đồng điều Kỳ dị của Không gian 1 điểm $$X = \{p\}$$
+#### 🧮 Ví dụ tính tay làm từng bước: Tính trọn vẹn Đồng điều Kỳ dị của Không gian 1 điểm $$X = \{p\}$$
 
 Với không gian chỉ gồm đúng 1 điểm $$X = \{p\}$$, ở mỗi bậc $$n \ge 0$$ chỉ có **duy nhất 1 ánh xạ liên tục** $$\sigma_n: \Delta^n \to \{p\}$$ (ánh xạ hằng đưa mọi điểm về $$p$$). Do đó $$C_n(\{p\}) = \mathbb{Z}\cdot \sigma_n \cong \mathbb{Z}$$ với mọi $$n \ge 0$$!
 
@@ -84,7 +87,7 @@ $$
 
 Nhờ bất biến đồng luân, kết quả này lập tức cho đồng điều của **mọi không gian co rút được** ($$\mathbb{R}^k, D^k$$): $$H_0 \cong \mathbb{Z}$$ và $$H_n = 0$$ với mọi $$n \ge 1$$!
 
-### Giải thích: Tại sao không gian xích khổng lồ $$C_n(X)$$ lại trở nên dễ chế ngự?
+#### Giải thích: Tại sao không gian xích khổng lồ $$C_n(X)$$ lại trở nên dễ chế ngự?
 
 #### Bước 1: Chấp nhận $$C_n(X)$$ vô hạn chiều để đổi lấy tính tự nhiên tuyệt đối
 Không cần chọn tam giác hóa, không cần lo tính độc lập cách chia lưới: $$H_n$$ tự động là một hàm tử từ $$\mathbf{Top}$$ sang $$\mathbf{Ab}$$ ngay từ định nghĩa!
@@ -105,6 +108,9 @@ H_n^{\text{sing}}(X)
 \;\xrightarrow{\;\text{Đồng luân + Cắt bỏ}\;}\;
 H_n^{\text{sing}}(K) \cong H_n^{\text{simp}}(K) \;\&\; H_1(X) \cong \pi_1(X)^{\text{ab}}.
 $$
+
+</details>
+
 
 ---
 
@@ -331,6 +337,9 @@ Nếu hai ánh xạ liên tục $$f, g: X \to Y$$ đồng luân với nhau thì 
 **Hệ quả:** Nếu $$X \simeq Y$$ thì $$H_n(X) \cong H_n(Y)$$.
 </div>
 
+<details markdown="1">
+<summary><strong>🔍 Xem phác thảo chứng minh chi tiết</strong></summary>
+
 **Phác thảo chứng minh:** Cho $$F: X \times [0,1] \to Y$$ là một phép đồng luân từ $$f$$ đến $$g$$. Ta xây dựng một **đồng luân xích** (chain homotopy) $$P: C_n(X) \to C_{n+1}(Y)$$ thỏa mãn:
 
 $$
@@ -340,6 +349,8 @@ $$
 Với mọi chu trình $$c \in Z_n(X)$$, ta có $$\partial c = 0$$, do đó $$g_\#(c) - f_\#(c) = \partial P(c)$$ là một biên. Khi lấy lớp đồng điều trong $$H_n(Y)$$, hiệu $$g_*[c] - f_*[c] = [\partial P(c)] = 0$$, suy ra $$f_* = g_*$$. ✓
 
 Tính chất này giúp quy bài toán tính đồng điều của nhiều không gian phức tạp về các không gian đơn giản hơn có cùng kiểu đồng luân.
+
+</details>
 
 ---
 

@@ -33,28 +33,31 @@ Tương tự phép dán $$S^1=[0,1]/\{0\sim 1\}$$, Mapper xử lý một đám m
 
 ---
 
-## 🗺️ Kiến thức cần nhớ: Mapper, Thần kinh (Nerve) và Phê bình UMAP
-
-### 1. Bổ đề Thần kinh (Nerve Lemma) & Phép lấy thương theo sợi
-
 #### Video ngắn: Thuật Toán Mapper & Đồ Thị Thần Kinh (Nerve)
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0590-mapper-nerve.mp4"></video>
 
 Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): phủ đám mây điểm vòng tròn bằng 3 dải chồng lấn, phân cụm theo sợi và nối cạnh thành đồ thị Nerve.
+
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+#### 1. Bổ đề Thần kinh (Nerve Lemma) & Phép lấy thương theo sợi
+
+
 - **Bản chất:** Phủ một không gian paracompact $$X$$ bằng một **phủ mở tốt** $$\mathcal{U} = \{U_i\}$$ (mọi giao hữu hạn khác rỗng $$U_{i_1} \cap \dots \cap U_{i_k}$$ đều **co rút được**). **Thần kinh $$N(\mathcal{U})$$** là phức đơn hình gán 1 đỉnh cho mỗi tập $$U_i$$, 1 cạnh cho mỗi cặp $$U_i \cap U_j \neq \emptyset$$, 1 tam giác cho giao 3 tập... Bổ đề Thần kinh bảo đảm $$N(\mathcal{U}) \simeq X$$!
 - **Thuật toán Mapper:** Chọn hàm lọc $$f: X \to \mathbb{R}^k$$, phủ miền giá trị bằng các khoảng chồng lấn $$\{I_j\}$$, gom cụm trên từng lát cắt $$f^{-1}(I_j)$$, rồi lấy thần kinh của hệ cụm đó — chính là phiên bản rời rạc hóa của không gian thương Reeb!
 
-### 2. Sự khác biệt chính giữa Mapper và UMAP (2025–2026)
+#### 2. Sự khác biệt chính giữa Mapper và UMAP (2025–2026)
 - **Mapper:** Xây một **đồ thị / phức CW thương** giữ nguyên cấu trúc kết nối và phân nhánh theo hàm lọc $$f$$.
 - **UMAP:** Các nghiên cứu lý thuyết năm 2026 chỉ ra UMAP về bản chất gần với **phân cụm phổ trên đồ thị láng giềng mờ** và ép nhúng vào $$\mathbb{R}^2$$ — có thể làm bẹp nhánh hoặc đánh mất cấu trúc sợi toàn cục.
 
-### 3. Độ nhạy tham số phủ & Các cải tiến 2026
+#### 3. Độ nhạy tham số phủ & Các cải tiến 2026
 - **Thách thức:** Chọn khoảng phủ quá thô sẽ gộp mất vòng lặp; chọn quá mịn sẽ vỡ vụn thành bụi. Các thuật toán 2026 (MAPLE, GK-Mapper) tự động hóa việc chọn phủ theo dữ liệu và đánh giá độ ổn định trên nhiều thang tỷ lệ.
 
 ---
 
-## 🧮 Ví dụ tính tay làm từng bước: Chạy thuật toán Mapper trên Đường tròn $$S^1$$
+#### 🧮 Ví dụ tính tay làm từng bước: Chạy thuật toán Mapper trên Đường tròn $$S^1$$
 
 Xét không gian dữ liệu là đường tròn đơn vị $$X = S^1 = \{(x,y): x^2+y^2=1\}$$ cùng hàm lọc chiều cao $$f(x, y) = y \in [-1, 1]$$. Phủ đoạn $$[-1, 1]$$ bằng đúng **3 khoảng mở chồng lấn**:
 $$
@@ -74,7 +77,7 @@ Hãy thực hiện 3 bước của Mapper hoàn toàn bằng tay:
 3. **Bước 3 — Kết quả đồ thị Mapper:** Một **hình vuông 4 đỉnh** $$v_{\text{đáy}} - v_L - v_{\text{đỉnh}} - v_R - v_{\text{đáy}}$$ — bảo toàn chính xác kiểu đồng luân của $$S^1$$ ($$\beta_1 = 1$$)!
    *(Thử đổi sang 1 khoảng phủ duy nhất $$I_1 = [-1, 1]$$: đồ thị Mapper sụp xuống thành đúng **1 điểm**, đánh mất hoàn toàn vòng tròn — minh họa trực quan tầm quan trọng của việc chọn phủ!)*
 
-### Giải thích: Vì sao Mapper gắn chặt với Tô-pô Thương Chương 05?
+#### Giải thích: Vì sao Mapper gắn chặt với Tô-pô Thương Chương 05?
 
 #### Bước 1: Định nghĩa đồ thị Reeb — phiên bản liên tục của Mapper
 Nếu ta dán tất cả các điểm thuộc *cùng một thành phần liên thông* của từng mức $$f^{-1}(c)$$ về một điểm, không gian thương $$X / {\sim_f}$$ chính là **đồ thị Reeb**!
@@ -95,6 +98,9 @@ $$
 \;\xrightarrow{\;\text{Thần kinh }N(\mathcal{U})\;}\;
 \text{Đồ thị thương Mapper}.
 $$
+
+</details>
+
 
 ---
 

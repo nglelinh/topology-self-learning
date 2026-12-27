@@ -25,23 +25,25 @@ Cả hai phép xây dựng đều có vẻ trực quan ngay lập tức — cho 
 
 ---
 
-## Kiến thức cần nhớ: Tô-pô con và Tô-pô tích hoạt động như thế nào?
-
-### 1. Tô-pô con: tính "mở" là khái niệm *tương đối*
-
-Khi xét tập con $$Y \subseteq X$$, ta định nghĩa tập mở trong $$Y$$ là mọi giao $$U \cap Y$$ với $$U$$ mở trong $$X$$. Điều quan trọng nhất cần khắc ghi: *"mở"* hay *"đóng"* không phải thuộc tính tuyệt đối của một tập hợp, mà luôn phụ thuộc vào **không gian mẹ đang xét**. Tập $$[0, 1)$$ không mở trong $$\mathbb{R}$$, nhưng lại mở trong $$[0, 2]$$ vì $$[0, 1) = (-1, 1) \cap [0, 2]$$!
-
-### 2. Tô-pô tích và Tính chất phổ dụng của các ánh xạ chiếu
-
 #### Video ngắn: Tô-pô Tích S¹ × S¹ = Mặt Xuyến T^2 Phát Sáng 3D
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0104-subspace-product-topology.mp4"></video>
 
 Video dài khoảng 15 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): hình dung không gian tích S¹ × S¹ như mặt xuyến T^2 với hai ánh xạ chiếu liên tục và mở.
 
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+#### 1. Tô-pô con: tính "mở" là khái niệm *tương đối*
+
+Khi xét tập con $$Y \subseteq X$$, ta định nghĩa tập mở trong $$Y$$ là mọi giao $$U \cap Y$$ với $$U$$ mở trong $$X$$. Điều quan trọng nhất cần khắc ghi: *"mở"* hay *"đóng"* không phải thuộc tính tuyệt đối của một tập hợp, mà luôn phụ thuộc vào **không gian mẹ đang xét**. Tập $$[0, 1)$$ không mở trong $$\mathbb{R}$$, nhưng lại mở trong $$[0, 2]$$ vì $$[0, 1) = (-1, 1) \cap [0, 2]$$!
+
+#### 2. Tô-pô tích và Tính chất phổ dụng của các ánh xạ chiếu
+
+
 Với tích $$X \times Y$$, tô-pô tích được thiết kế vừa đủ mịn để hai ánh xạ chiếu $$\pi_1(x, y) = x$$ và $$\pi_2(x, y) = y$$ liên tục — và không mịn hơn một chút nào! Nhờ đó ta có **tính chất phổ dụng** cực kỳ tiện lợi: một ánh xạ $$f: Z \to X \times Y$$ (với $$f(z) = (f_1(z), f_2(z))$$) liên tục **khi và chỉ khi** từng hàm tọa độ $$f_1, f_2$$ đều liên tục.
 
-### 3. Tích vô hạn: vì sao Tô-pô tích đánh bại Tô-pô hộp?
+#### 3. Tích vô hạn: vì sao Tô-pô tích đánh bại Tô-pô hộp?
 
 Khi nhân vô hạn không gian $$\prod_{n=1}^\infty X_n$$, ta có hai lựa chọn:
 - **Tô-pô hộp (box topology):** tập cơ sở là $$\prod_{n=1}^\infty U_n$$ với *mọi* $$U_n$$ mở tùy ý.
@@ -51,7 +53,7 @@ Tô-pô hộp quá mịn nên phá vỡ cả tính chất phổ dụng lẫn Đ�
 
 ---
 
-### Giải thích: Cầm tay kiểm chứng 2 bất ngờ của Tô-pô con và Tô-pô hộp
+#### Giải thích: Cầm tay kiểm chứng 2 bất ngờ của Tô-pô con và Tô-pô hộp
 
 **Bất ngờ 1 — Tập đóng trong $$\mathbb{R}$$ lại thành tập mở trong không gian con:**
 Xét không gian con $$Y = [0, 1] \cup [2, 3] \subset \mathbb{R}$$ và tập con $$A = [0, 1] \subseteq Y$$.
@@ -74,6 +76,9 @@ Xét $$f: \mathbb{R} \to \mathbb{R}^\omega$$ xác định bởi $$f(t) = (t, t, 
   f^{-1}(W) = \Bigl\{t \in \mathbb{R} : t \in \Bigl(-\frac{1}{n}, \frac{1}{n}\Bigr) \;\forall n \ge 1\Bigr\} = \bigcap_{n=1}^\infty \Bigl(-\frac{1}{n}, \frac{1}{n}\Bigr) = \{0\}!
   $$
   Vì $$\{0\}$$ **không mở** trong $$\mathbb{R}$$, ánh xạ $$f$$ **không liên tục** trong tô-pô hộp!
+
+</details>
+
 
 ---
 

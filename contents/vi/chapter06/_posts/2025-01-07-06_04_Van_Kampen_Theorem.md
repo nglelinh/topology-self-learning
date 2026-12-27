@@ -32,36 +32,39 @@ Trong bài học này, chúng ta sẽ nhắc lại khái niệm tích tự do v�
 
 ---
 
-## 🗺️ Kiến thức cần nhớ: Định lý Seifert–van Kampen (SVK) là gì và dùng để làm gì?
-
-### 1. Tư tưởng "Chia để trị" (Divide and Conquer) trong Tô-pô Đại số
-
 #### Video ngắn: Định Lý Seifert–van Kampen Trên Mặt Cầu S^2
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0604-van-kampen.mp4"></video>
 
 Video dài khoảng 11 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): tách S^2 thành hai nắp mở U, V đơn liên có giao U ∩ V liên thông để suy ra π₁(S^2) = 0.
+
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+#### 1. Tư tưởng "Chia để trị" (Divide and Conquer) trong Tô-pô Đại số
+
+
 - **Bản chất:** Phủ $$X = U \cup V$$ bằng hai tập mở liên thông đường sao cho phần giao $$U \cap V$$ **khác rỗng và liên thông đường**. Khi đó mọi vòng lặp phức tạp trong $$X$$ đều có thể cắt nhỏ thành tích các vòng nằm trọn trong $$U$$ hoặc trong $$V$$!
 
-### 2. Tích tự do ($$G * H$$) & Tích tự do Hợp nhất ($$G *_K H$$)
+#### 2. Tích tự do ($$G * H$$) & Tích tự do Hợp nhất ($$G *_K H$$)
 - **Tích tự do $$G * H$$:** Khi phần giao $$U \cap V$$ **đơn liên** ($$\pi_1(U \cap V) = \{1\}$$), không có quan hệ ràng buộc mới nào giữa $$U$$ và $$V$$ — ví dụ bó hai đường tròn $$S^1 \vee S^1$$ cho nhóm tự do $$\mathbb{Z} * \mathbb{Z} = F_2 = \langle a, b \rangle$$!
 - **Tích tự do hợp nhất $$G *_K H$$:** Khi phần giao có vòng sinh $$\gamma \in \pi_1(U \cap V)$$, ta thêm quan hệ đồng nhất hình ảnh của $$\gamma$$ trong $$U$$ bằng hình ảnh của nó trong $$V$$: $$i_*(\gamma) = j_*(\gamma)$$.
 
-### 3. Quy tắc Vàng khi dán thêm 2-tế bào (Phức CW)
+#### 3. Quy tắc Vàng khi dán thêm 2-tế bào (Phức CW)
 - **Ứng dụng mạnh nhất:** Nếu bạn dán một đĩa 2 chiều $$D^2$$ dọc theo vòng biên $$w$$ vào không gian $$Y$$, SVK cho thấy tác động lên nhóm cơ bản cực kỳ đơn giản: **chỉ việc thêm đúng một quan hệ $$w = 1$$** vào biểu diễn nhóm của $$\pi_1(Y)$$!
 
 ---
 
-## 🧮 Ví dụ tính tay làm từng bước: Áp dụng SVK tính $$\pi_1(S^2)$$ và $$\pi_1(T^2)$$
+#### 🧮 Ví dụ tính tay làm từng bước: Áp dụng SVK tính $$\pi_1(S^2)$$ và $$\pi_1(T^2)$$
 
-### Ví dụ 1: Tính $$\pi_1(S^2) = 0$$ (và cảnh báo vì sao KHÔNG áp dụng được cho $$S^1$$!)
+#### Ví dụ 1: Tính $$\pi_1(S^2) = 0$$ (và cảnh báo vì sao KHÔNG áp dụng được cho $$S^1$$!)
 Phủ mặt cầu $$S^2$$ bằng hai tập mở: $$U = S^2 \setminus \{N\} \cong \mathbb{R}^2$$ và $$V = S^2 \setminus \{S\} \cong \mathbb{R}^2$$.
 - $$\pi_1(U) = 0,\; \pi_1(V) = 0$$.
 - Phần giao $$U \cap V = S^2 \setminus \{N, S\} \cong S^1 \times \mathbb{R}$$ là một hình trụ mở — **liên thông đường**! ✓
 - Áp dụng SVK: $$\pi_1(S^2) \cong 0 *_{\mathbb{Z}} 0 = \{1\}$$!
 - **Cảnh báo quan trọng:** Nếu thử làm hệt như vậy trên đường tròn $$S^1$$ với $$U = S^1 \setminus \{N\}$$ và $$V = S^1 \setminus \{S\}$$, thì phần giao $$U \cap V = S^1 \setminus \{N, S\}$$ vỡ thành **2 cung mở rời nhau** (KHÔNG liên thông đường!) — giả thiết SVK bị vi phạm nên không thể kết luận $$\pi_1(S^1) = 0$$!
 
-### Ví dụ 2: Tính $$\pi_1(T^2) \cong \mathbb{Z}^2$$ bằng cách khoét 1 điểm trên Hình xuyến
+#### Ví dụ 2: Tính $$\pi_1(T^2) \cong \mathbb{Z}^2$$ bằng cách khoét 1 điểm trên Hình xuyến
 Gọi $$p$$ là một điểm nằm giữa lòng hình vuông dán cạnh $$aba^{-1}b^{-1}$$ của hình xuyến $$T^2$$. Phủ $$T^2 = U \cup V$$:
 - $$U = T^2 \setminus \{p\}$$: co rút biến dạng hướng tâm từ lỗ thủng $$p$$ ra khung biên hình vuông $$\implies U \simeq S^1 \vee S^1$$, nên $$\pi_1(U) = \langle a, b \rangle$$ (nhóm tự do 2 sinh).
 - $$V$$: đĩa mở nhỏ quanh $$p$$ (co rút được $$\implies \pi_1(V) = \{1\}$$).
@@ -71,7 +74,7 @@ Gọi $$p$$ là một điểm nằm giữa lòng hình vuông dán cạnh $$aba^
   \pi_1(T^2) = \langle a, b \mid a b a^{-1} b^{-1} = 1 \rangle = \langle a, b \mid ab = ba \rangle \cong \mathbb{Z} \times \mathbb{Z}!
   $$
 
-### Giải thích: Quy trình 4 bước tính $$\pi_1(X)$$ bằng Seifert–van Kampen
+#### Giải thích: Quy trình 4 bước tính $$\pi_1(X)$$ bằng Seifert–van Kampen
 
 #### Bước 1: Chọn hai tập mở $$U, V$$ sao cho $$U \cup V = X$$ và $$U \cap V$$ liên thông đường
 Mẹo thực chiến: với mọi phức CW 2 chiều (như mặt đóng $$\Sigma_g$$, chai Klein, $$\mathbb{R}P^2$$), luôn lấy $$U = X \setminus \{p\}$$ (co rút về 1-khung bó đường tròn!) và $$V$$ là một đĩa mở nhỏ quanh điểm $$p$$!
@@ -90,6 +93,9 @@ X = U \cup V \;(U \cap V \text{ liên thông đường})
 \;\xrightarrow{\;\text{Seifert–van Kampen}\;}\;
 \pi_1(X) \cong \pi_1(U) *_{\pi_1(U\cap V)} \pi_1(V).
 $$
+
+</details>
+
 
 ---
 

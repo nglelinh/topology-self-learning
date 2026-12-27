@@ -21,7 +21,14 @@ description: "Tôpô Tổ hợp ứng dụng trong Tính toán Phân tán: Phứ
 
 ![Bổ đề Sperner và Chia nhỏ sắc tố chuẩn]({{ site.imgurl }}/chapter_img/chapter07/07_05_sperner_chromatic.png)
 
-## 🗺️ Kiến thức cần nhớ: Ba phần chính của Tô-pô Tổ hợp Phân tán
+### Video ngắn: Bổ Đề Sperner & Bất Khả Đồng Thuận Bất Đồng Bộ
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0705-sperner-distributed.mp4"></video>
+
+Video dài khoảng 10 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): tô màu Sperner luôn tạo ra số lẻ tam giác con đủ 3 màu, chặn đứng giao thức đồng thuận liên tục.
+
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
 
 1. **Mô hình hoá Hệ phân tán bằng Phức Đơn hình Sắc tố $$(K, \chi)$$:**
    Mỗi đỉnh $$v = (p_i, \mathrm{state}_i)$$ biểu diễn trạng thái cục bộ của tiến trình $$p_i$$ (màu sắc $$\chi(v) = i$$); mỗi $$k$$-đơn hình biểu diễn một lần thực thi khả dĩ mà $$k+1$$ tiến trình cùng nhìn thấy trạng thái của nhau.
@@ -30,13 +37,8 @@ description: "Tôpô Tổ hợp ứng dụng trong Tính toán Phân tán: Phứ
 3. **Bổ đề Sperner & Định lý Khả tính Bất đồng bộ (ACT):**
    Một bài toán quyết định $$(I, O, \Delta)$$ giải được bằng giao thức bất đồng bộ wait-free khi và chỉ khi tồn tại phép chia nhỏ sắc tố $$\operatorname{Div}(I)$$ và ánh xạ đơn hình bảo toàn màu $$\mu: \operatorname{Div}(I) \to O$$ được mang bởi $$\Delta$$.
 
-## 🧮 Ví dụ tính tay làm từng bước: Bổ đề Sperner chứng minh Không thể Đồng thuận 2 tiến trình
+#### 🧮 Ví dụ tính tay làm từng bước: Bổ đề Sperner chứng minh Không thể Đồng thuận 2 tiến trình
 
-### Video ngắn: Bổ Đề Sperner & Bất Khả Đồng Thuận Bất Đồng Bộ
-
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0705-sperner-distributed.mp4"></video>
-
-Video dài khoảng 10 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): tô màu Sperner luôn tạo ra số lẻ tam giác con đủ 3 màu, chặn đứng giao thức đồng thuận liên tục.
 
 Xét 2 tiến trình $$P_0$$ (màu đỏ) và $$P_1$$ (màu xanh) với đầu vào nhị phân $$\{0, 1\}$$:
 1. **Phức đầu vào $$I$$ và Phức đầu ra $$O$$:**
@@ -47,6 +49,11 @@ Xét 2 tiến trình $$P_0$$ (màu đỏ) và $$P_1$$ (màu xanh) với đầu v
    - Quy nạp sau $$N$$ vòng, phức giao thức $$\operatorname{Ch}^N(\Delta^1)$$ luôn là một đường liên thông nối trạng thái "chỉ có $0$" (buộc chọn $0$) tới trạng thái "chỉ có $1$" (buộc chọn $1$).
 3. **Áp dụng Bổ đề Sperner (chiều 1):**
    - Bất kỳ ánh xạ đơn hình $$\mu: \operatorname{Ch}^N(\Delta^1) \to O$$ nào gán nhãn hai đầu mút là $0$ và $1$ đều phải tồn tại ít nhất **một cạnh** (số lẻ) có một đầu nhãn $0$ và một đầu nhãn $1$ — nghĩa là hai tiến trình **quyết định khác nhau**, vi phạm đồng thuận!
+
+</details>
+
+
+---
 
 ## 🏛️ Định lý Khả tính Bất đồng bộ (Asynchronous Computability Theorem)
 

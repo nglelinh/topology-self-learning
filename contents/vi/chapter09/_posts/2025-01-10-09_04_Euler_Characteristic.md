@@ -38,19 +38,20 @@ Trong bài học này, chúng ta sẽ tìm hiểu định nghĩa công thức $$
 
 ---
 
-## 🗺️ Kiến thức cần nhớ: Đặc trưng Euler là gì và nối những lĩnh vực nào?
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
 
-### 1. Tô-pô Tổ hợp: Đếm đỉnh–cạnh–mặt mà không phụ thuộc cách chia lưới
+#### 1. Tô-pô Tổ hợp: Đếm đỉnh–cạnh–mặt mà không phụ thuộc cách chia lưới
 - **Bản chất:** Chia một mặt thành lưới đa giác (hay tổng quát hơn là một phức CW chiều $$n$$) rồi tính tổng đan dấu $$\chi(X) = \sum_{k=0}^n (-1)^k c_k$$ (số tế bào chiều chẵn trừ số tế bào chiều lẻ). Điều kỳ diệu là dù bạn thay đổi cách chia lưới tùy ý, tổng đan dấu này **không hề đổi**!
 
-### 2. Tô-pô Đại số: Công thức Euler–Poincaré qua các số Betti
+#### 2. Tô-pô Đại số: Công thức Euler–Poincaré qua các số Betti
 - **Bản chất:** Đặc trưng Euler trùng khít với tổng đan dấu của các **số Betti** (hạng các nhóm đồng điều $$H_k$$):
   $$
   \chi(X) = \beta_0 - \beta_1 + \beta_2 - \cdots
   $$
   Với mặt đóng định hướng được có $$g$$ lỗ ($$\beta_0 = 1,\; \beta_1 = 2g,\; \beta_2 = 1$$), công thức lập tức cho **$$\chi(\Sigma_g) = 2 - 2g$$**!
 
-### 3. Hình học Vi phân: Định lý Gauss–Bonnet
+#### 3. Hình học Vi phân: Định lý Gauss–Bonnet
 - **Bản chất:** Một trong những đỉnh cao đẹp nhất của toán học: tích phân toàn bộ độ cong Gauss $$K$$ trên một mặt đóng trơn $$M$$ luôn bằng đúng $$2\pi \chi(M)$$!
   $$
   \iint_M K\,dA = 2\pi \chi(M).
@@ -59,9 +60,9 @@ Trong bài học này, chúng ta sẽ tìm hiểu định nghĩa công thức $$
 
 ---
 
-## 🧮 Ví dụ tính tay làm từng bước
+#### 🧮 Ví dụ tính tay làm từng bước
 
-### Ví dụ 1: Chứng minh bằng tay vì sao CHỈ CÓ ĐÚNG 5 khối đa diện đều Platonic
+#### Ví dụ 1: Chứng minh bằng tay vì sao CHỈ CÓ ĐÚNG 5 khối đa diện đều Platonic
 Giả sử một khối đa diện đều lồi có mọi mặt là đa giác đều $$p$$ cạnh ($$p \ge 3$$) và tại mọi đỉnh có đúng $$q$$ mặt gặp nhau ($$q \ge 3$$).
 1. Mỗi mặt có $$p$$ cạnh và mỗi cạnh kẹp giữa 2 mặt $$\implies pF = 2E \implies F = \frac{2E}{p}$$.
 2. Mỗi đỉnh có $$q$$ cạnh tỏa ra và mỗi cạnh nối 2 đỉnh $$\implies qV = 2E \implies V = \frac{2E}{q}$$.
@@ -79,14 +80,14 @@ Giả sử một khối đa diện đều lồi có mọi mặt là đa giác đ
 
 Chỉ trong 4 bước đại số sơ cấp từ $$V - E + F = 2$$, ta đã chứng minh chặt chẽ rằng trong vũ trụ 3D **chỉ tồn tại đúng 5 khối đa diện đều**!
 
-### Ví dụ 2: Kiểm tra quả bóng đá cổ điển (Nhị thập diện cụt)
+#### Ví dụ 2: Kiểm tra quả bóng đá cổ điển (Nhị thập diện cụt)
 Một quả bóng đá chuẩn gồm $$12$$ miếng ngũ giác đen và $$20$$ miếng lục giác trắng:
 - Tổng số mặt: $$F = 12 + 20 = 32$$.
 - Tổng số cạnh (mỗi cạnh thuộc chung 2 miếng da): $$E = \frac{12\cdot 5 + 20\cdot 6}{2} = \frac{60 + 120}{2} = 90$$.
 - Tổng số đỉnh (tại mỗi mũi khâu có đúng 3 đường chỉ gặp nhau): $$V = \frac{2E}{3} = \frac{180}{3} = 60$$.
 - Kiểm tra công thức Euler: $$V - E + F = 60 - 90 + 32 = 2$$! (Và cũng là lý do bạn **không bao giờ** may được một quả bóng chỉ toàn miếng lục giác: nếu toàn lục giác thì $$\chi = 0$$ — đó phải là một chiếc bánh donut chứ không phải quả cầu!)
 
-### Giải thích: Tại sao chia nhỏ lưới thế nào thì $$V - E + F$$ vẫn không đổi?
+#### Giải thích: Tại sao chia nhỏ lưới thế nào thì $$V - E + F$$ vẫn không đổi?
 
 #### Bước 1: Thêm 1 đường chéo chia đôi một mặt
 Kẻ thêm 1 cạnh nối hai đỉnh có sẵn của một mặt đa giác: $$V$$ giữ nguyên, $$E \to E+1$$, $$F \to F+1$$. Tổng $$V - (E+1) + (F+1) = V - E + F$$ **bất biến**!
@@ -109,6 +110,9 @@ V - E + F
 \;\xlongequal{\;\text{Gauss–Bonnet}\;}\;
 \frac{1}{2\pi}\iint_{\Sigma_g} K\,dA.
 $$
+
+</details>
+
 
 ---
 
@@ -144,7 +148,7 @@ $$
 $$
 
 ![Tetrahedron]({{ site.baseurl }}/public/images/diagrams/svg/09_04_platonic_euler_formula.svg)  
-*Hình tứ diện với 4 đỉnh, 6 cạnh, 4 mặt - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Regular_tetrahedron.svg)*
+*Hình tứ diện với 4 đỉnh, 6 cạnh, 4 mặt*
 
 ### Định lý Euler cho đa diện lồi
 

@@ -32,29 +32,31 @@ Câu trả lời nằm ở bốn **tiên đề đếm được (countability axi
 
 ---
 
-## Kiến thức cần nhớ: Các Tiên đề Đếm được nghiên cứu những gì?
-
-### 1. Đếm được thứ nhất ($$C_1$$): ranh giới để dãy số còn đủ sức đặc trưng tô-pô
-
 #### Video ngắn: Tiên Đề Đếm Được C₁ (Tại Điểm) vs C₂ (Toàn Không Gian)
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0302-countability-axioms.mp4"></video>
 
 Video dài khoảng 16 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): đối chiếu họ lân cận đồng tâm đếm được B(x, 1/n) tại một điểm (C₁) với cơ sở hữu tỉ phủ toàn không gian (C₂).
 
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+#### 1. Đếm được thứ nhất ($$C_1$$): ranh giới để dãy số còn đủ sức đặc trưng tô-pô
+
+
 Mọi không gian mê-tric đều đếm được thứ nhất vì quanh mỗi điểm $$x$$ có họ đếm được các hình cầu mở $$B(x, 1/n)$$ ($$n \in \mathbb{N}^*$$). Trong mọi không gian $$C_1$$, ta được phép dùng dãy như trong giải tích: $$x \in \operatorname{cl}(A) \iff$$ tồn tại dãy $$(x_n) \subset A$$ hội tụ về $$x$$, và $$f$$ liên tục $$\iff f$$ bảo toàn giới hạn dãy!
 
-### 2. Đếm được thứ hai ($$C_2$$): điều kiện mạnh nhất kéo theo cả ba điều kiện còn lại
+#### 2. Đếm được thứ hai ($$C_2$$): điều kiện mạnh nhất kéo theo cả ba điều kiện còn lại
 
 Nếu toàn bộ tô-pô sinh bởi chỉ một cơ sở đếm được $$\mathcal{B} = \{B_1, B_2, \dots\}$$, thì không gian tự động vừa đếm được thứ nhất, vừa **khả ly** (chọn mỗi $$B_n \neq \emptyset$$ một điểm là được tập trù mật đếm được!), vừa **Lindelöf**. Hơn nữa, $$C_2$$ kết hợp với $$T_3$$ chính là giả thiết của Định lý mê-tric hóa Urysohn!
 
-### 3. Trong không gian mê-tric, ba khái niệm $$C_2$$, Khả ly và Lindelöf nhập làm một!
+#### 3. Trong không gian mê-tric, ba khái niệm $$C_2$$, Khả ly và Lindelöf nhập làm một!
 
 Trên không gian tô-pô tổng quát, $$C_2 \implies \text{Khả ly}$$ và $$C_2 \implies \text{Lindelöf}$$ nhưng chiều ngược lại đều **sai** (như đường thẳng Sorgenfrey dưới đây!). Tuy nhiên, riêng trên **không gian mê-tric**, cả ba tính chất này hoàn toàn **tương đương nhau**!
 
 ---
 
-### Giải thích: Cầm tay kiểm chứng $$\mathbb{R}$$ là $$C_2$$ còn đường thẳng Sorgenfrey $$\mathbb{R}_l$$ thì KHÔNG
+#### Giải thích: Cầm tay kiểm chứng $$\mathbb{R}$$ là $$C_2$$ còn đường thẳng Sorgenfrey $$\mathbb{R}_l$$ thì KHÔNG
 
 **Ví dụ 1 — Vì sao $$\mathbb{R}$$ (tô-pô Euclid) đếm được thứ hai ($$C_2$$)?**
 Xét họ các khoảng mở có **hai đầu mút hữu tỉ**:
@@ -71,6 +73,9 @@ $$
   x \in B_x \subseteq [x, x + 1).
   $$
   Từ đây suy ra phần tử nhỏ nhất của $$B_x$$ chính là $$\min B_x = x$$! Vậy nếu $$x \neq y$$ thì $$\min B_x = x \neq y = \min B_y \implies B_x \neq B_y$$! Điều đó buộc $$\mathcal{B}$$ phải có ít nhất $$\lvert \mathbb{R} \rvert = \mathfrak{c}$$ phần tử (**không đếm được**) → $$\mathbb{R}_l$$ **không $$C_2$$**!
+
+</details>
+
 
 ---
 
@@ -112,8 +117,14 @@ Tại mỗi $$x \in X$$, họ $$\{B(x, 1/n)\}_{n=1}^{\infty}$$ là một cơ s�
 **Phản ví dụ — Tô-pô đồng đếm được trên tập không đếm được:**
 
 <div class="textbook-proof" markdown="1">
+<details markdown="1">
+<summary><strong>🔍 Xem chứng minh chi tiết</strong></summary>
+
 **Chứng minh:**  
 Giả sử $$\{B_n\}$$ là cơ sở lân cận mở đếm được tại $$x$$. Khi đó mỗi phần bù $$C_n = X \setminus B_n$$ đều đếm được, nên $$C = \bigcup_n C_n$$ cũng đếm được và $$C \not\ni x$$. Vì $$X$$ không đếm được, chọn $$y \in X \setminus (C \cup \{x\})$$ và xét lân cận mở $$N = X \setminus \{y\}$$ của $$x$$ (hoặc đặt trực tiếp $$C' = C \cup \{y\}$$). Khi đó $$y \in B_n$$ với mọi $$n$$, nên không có $$B_n$$ nào nằm trong $$N$$ — mâu thuẫn.
+
+</details>
+
 </div>
 
 ---
@@ -124,9 +135,15 @@ Trong không gian đếm được thứ nhất, $$\overline{A} = \{x \in X : \ex
 </div>
 
 <div class="textbook-proof" markdown="1">
+<details markdown="1">
+<summary><strong>🔍 Xem chứng minh chi tiết</strong></summary>
+
 **Chứng minh:**  
 - **($$\supseteq$$):** Luôn đúng trong mọi không gian tô-pô.
 - **($$\subseteq$$):** Cho $$x \in \overline{A}$$ và $$\{B_n\}$$ là cơ sở lân cận đếm được tại $$x$$. Đặt $$V_n = B_1 \cap \dots \cap B_n$$ (dãy lân cận giảm dần). Vì $$x \in \overline{A}$$ nên $$V_n \cap A \neq \emptyset$$; chọn $$x_n \in V_n \cap A$$ ta được dãy $$(x_n)$$ trong $$A$$ hội tụ về $$x$$.
+
+</details>
+
 </div>
 
 Nhờ tính chất này, trong không gian đếm được thứ nhất ta có thể dùng dãy thay cho lưới (*nets*) để khảo sát bao đóng và tính liên tục.
@@ -229,8 +246,14 @@ Mọi không gian đếm được thứ hai đều là không gian Lindelöf.
 </div>
 
 <div class="textbook-proof" markdown="1">
+<details markdown="1">
+<summary><strong>🔍 Xem chứng minh chi tiết</strong></summary>
+
 **Chứng minh:**  
 Cho $$\{B_n\}$$ là cơ sở đếm được và $$\{U_\alpha\}$$ là một phủ mở của $$X$$. Với mỗi $$x \in X$$, chọn $$U_{\alpha(x)} \ni x$$ và chọn phần tử cơ sở $$B_{n(x)}$$ sao cho $$x \in B_{n(x)} \subseteq U_{\alpha(x)}$$. Tập các $$B_{n(x)}$$ thu được chỉ có tối đa đếm được phần tử; ứng với mỗi phần tử đó, chọn một $$U_\alpha$$ chứa nó ta được một phủ con đếm được của $$X$$.
+
+</details>
+
 </div>
 
 Do đó $$\mathbb{R}$$ và $$\mathbb{R}^n$$ đều là không gian Lindelöf. Ngược lại, tập không đếm được với tô-pô rời rạc không phải Lindelöf (phủ mở $$\{\{x\} : x \in X\}$$ không có phủ con đếm được).

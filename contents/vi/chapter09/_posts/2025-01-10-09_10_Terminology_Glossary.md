@@ -31,31 +31,33 @@ Mỗi bảng gồm bốn cột:
 
 ---
 
-## 🗺️ Kiến thức cần nhớ: Kiến trúc 3 tầng của hệ thuật ngữ Tô-pô toàn khóa
-
-Toàn bộ các bảng thuật ngữ bên dưới được tổ chức theo đúng 3 tầng xây dựng của tô-pô học hiện đại:
-
-### 1. Tầng 1 — Tô-pô Tập hợp (Chương 00–04): Ngôn ngữ của Lân cận và Hội tụ
-- **Khái niệm chính:** Tập mở $$\tau$$, tập đóng, phần trong, bao đóng, hàm liên tục, phép đồng phôi, tô-pô tích, tô-pô thương, các tiên đề tách ($$T_0 \dots T_4$$, Hausdorff), tính liên thông và tính compact.
-- **Vai trò:** Thiết lập cơ sở chặt chẽ để nói về "gần nhau" và "biến dạng liên tục" mà không cần đến khoảng cách Euclid.
-
-### 2. Tầng 2 — Tô-pô Đại số (Chương 05–08): Dịch Hình học sang Đại số
-- **Khái niệm chính:** Đồng luân, nhóm cơ bản $$\pi_1(X)$$, không gian phủ, phức CW, nhóm đồng điều $$H_n(X)$$, đối đồng điều $$H^n(X)$$ với tích cup $$\cup$$, và nhóm đồng luân bậc cao $$\pi_n(X)$$.
-- **Vai trò:** Biến bài toán khó "hai không gian có đồng phôi không?" thành bài toán đại số kiểm tra được "hai nhóm/vành có đẳng cấu không?".
-
-### 3. Tầng 3 — Tô-pô Hình học & Vi phân (Chương 08–09): Đa tạp, Bó thớ, Morse và Nút
-- **Khái niệm chính:** Đa tạp tô-pô/trơn, tập bản đồ (atlas), bó thớ, bó vector, lớp đặc trưng, hàm Morse, lý thuyết nút và đặc trưng Euler $$\chi$$.
-- **Vai trò:** Kết nối trực tiếp tô-pô với hình học vi phân, vật lý lý thuyết, sinh học DNA và khoa học dữ liệu (TDA/TDL).
-
----
-
-## 🧮 Ví dụ tính tay làm từng bước: "Khám sức khỏe" toàn bộ 3 tầng thuật ngữ trên Hình xuyến $$T^2 = S^1 \times S^1$$
-
 ### Video ngắn: Khám Sức Khỏe 3 Tầng Thuật Ngữ Trên Hình Xuyến T^2
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0910-three-layers-torus.mp4"></video>
 
 Video dài khoảng 12 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): tổng hợp trên T^2 cả 3 tầng: Tập hợp (Hausdorff, Compact), Đại số (π₁=ℤ², H₁=ℤ²) và Đa tạp (χ=0).
+
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+Toàn bộ các bảng thuật ngữ bên dưới được tổ chức theo đúng 3 tầng xây dựng của tô-pô học hiện đại:
+
+#### 1. Tầng 1 — Tô-pô Tập hợp (Chương 00–04): Ngôn ngữ của Lân cận và Hội tụ
+- **Khái niệm chính:** Tập mở $$\tau$$, tập đóng, phần trong, bao đóng, hàm liên tục, phép đồng phôi, tô-pô tích, tô-pô thương, các tiên đề tách ($$T_0 \dots T_4$$, Hausdorff), tính liên thông và tính compact.
+- **Vai trò:** Thiết lập cơ sở chặt chẽ để nói về "gần nhau" và "biến dạng liên tục" mà không cần đến khoảng cách Euclid.
+
+#### 2. Tầng 2 — Tô-pô Đại số (Chương 05–08): Dịch Hình học sang Đại số
+- **Khái niệm chính:** Đồng luân, nhóm cơ bản $$\pi_1(X)$$, không gian phủ, phức CW, nhóm đồng điều $$H_n(X)$$, đối đồng điều $$H^n(X)$$ với tích cup $$\cup$$, và nhóm đồng luân bậc cao $$\pi_n(X)$$.
+- **Vai trò:** Biến bài toán khó "hai không gian có đồng phôi không?" thành bài toán đại số kiểm tra được "hai nhóm/vành có đẳng cấu không?".
+
+#### 3. Tầng 3 — Tô-pô Hình học & Vi phân (Chương 08–09): Đa tạp, Bó thớ, Morse và Nút
+- **Khái niệm chính:** Đa tạp tô-pô/trơn, tập bản đồ (atlas), bó thớ, bó vector, lớp đặc trưng, hàm Morse, lý thuyết nút và đặc trưng Euler $$\chi$$.
+- **Vai trò:** Kết nối trực tiếp tô-pô với hình học vi phân, vật lý lý thuyết, sinh học DNA và khoa học dữ liệu (TDA/TDL).
+
+---
+
+#### 🧮 Ví dụ tính tay làm từng bước: "Khám sức khỏe" toàn bộ 3 tầng thuật ngữ trên Hình xuyến $$T^2 = S^1 \times S^1$$
+
 
 Để thực hành tra cứu từ điển hiệu quả nhất, hãy chọn đúng **một** không gian quen thuộc là **hình xuyến $$T^2 = S^1 \times S^1$$** và tự kiểm chứng 6 nhãn thuật ngữ đại diện cho cả 3 tầng:
 
@@ -66,7 +68,7 @@ Video dài khoảng 12 giây (phong cách không gian 3D phát sáng + nhạc n�
 5. **Đối đồng điều & Tích cup (Chương 07.04):** Hai phần tử sinh $$\alpha, \beta \in H^1(T^2)$$ có $$\alpha \cup \beta \neq 0 \in H^2(T^2)$$ — chứng minh ngay $$T^2 \not\simeq S^1 \vee S^1 \vee S^2$$ dù có cùng mọi nhóm đồng điều!
 6. **Đa tạp & Morse (Chương 08):** $$T^2$$ là **đa tạp trơn 2 chiều đóng định hướng được**; hàm chiều cao chuẩn có đúng 4 điểm tới hạn chỉ số $$(0, 1, 1, 2)$$ khớp tuyệt đối các số Betti!
 
-### Giải thích: Cách dùng từ điển thuật ngữ để tự học hiệu quả
+#### Giải thích: Cách dùng từ điển thuật ngữ để tự học hiệu quả
 
 #### Bước 1: Luôn đọc thuật ngữ theo cặp song ngữ Việt – Anh
 Phần lớn tài liệu nghiên cứu và sách kinh điển (Munkres, Hatcher, Lee, Milnor) viết bằng tiếng Anh; ghi nhớ song song (ví dụ *homeomorphism* = đồng phôi, *homotopy* = đồng luân, *covering space* = không gian phủ) giúp bạn đọc thẳng giáo trình gốc không bị vấp.
@@ -79,6 +81,9 @@ Kiểm tra kỹ các cặp kinh điển trong bảng: *tập mở* vs. *tập đ
 
 #### Bước 4: Tra ngược về bài học gốc qua cột "Chương"
 Cột ngoài cùng bên phải của mỗi bảng chỉ chính xác số bài học nơi khái niệm ra đời — hãy dùng nó như mục lục ngược mỗi khi gặp lại một ký hiệu lạ!
+
+</details>
+
 
 ---
 

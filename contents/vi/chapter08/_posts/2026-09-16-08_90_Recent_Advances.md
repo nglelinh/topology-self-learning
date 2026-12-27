@@ -36,30 +36,32 @@ Một mạng nơ-ron đồ thị (GNN) chỉ trao đổi thông tin dọc theo c
 
 ---
 
-## 🗺️ Kiến thức cần nhớ: Học sâu Tô-pô (TDL) và Morse rời rạc là gì?
+### Video ngắn: Hodge Laplacian L₁ Phân Biệt Tam Giác Rỗng Và Mặt Đặc
 
-### 1. Từ Đồ thị (1 chiều) lên Phức đơn hình & Phức tế bào (Đa chiều)
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0890-hodge-laplacian.mp4"></video>
+
+Video dài khoảng 12 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): dòng xoáy điều hòa ứng với λ = 0 trên tam giác rỗng biến mất ngay khi lấp đầy mặt 2-đơn hình.
+
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+#### 1. Từ Đồ thị (1 chiều) lên Phức đơn hình & Phức tế bào (Đa chiều)
 - **Bản chất:** Đồ thị chỉ gồm $$0$$-tế bào (đỉnh) và $$1$$-tế bào (cạnh). Phức đơn hình và phức tế bào bổ sung $$2$$-tế bào (tam giác, đa giác vòng thơm trong hóa học) và $$k$$-tế bào bậc cao, cho phép mạng nơ-ron truyền thông điệp qua cả biên dưới (cạnh $$\leftrightarrow$$ đỉnh) lẫn biên trên (cạnh $$\leftrightarrow$$ tam giác).
 
-### 2. Toán tử Hodge Laplacian bậc $$k$$: Tổng quát hóa Laplacian đồ thị
+#### 2. Toán tử Hodge Laplacian bậc $$k$$: Tổng quát hóa Laplacian đồ thị
 - **Bản chất:** Trên đồ thị, Laplacian chuẩn là $$L_0 = B_1 B_1^\top$$. Trên phức đơn hình, **Hodge Laplacian bậc $$k$$** có dạng:
   $$
   L_k = B_k^\top B_k + B_{k+1} B_{k+1}^\top,
   $$
   trong đó $$B_k$$ là ma trận toán tử biên $$\partial_k$$. Kỳ diệu thay, định lý Hodge rời rạc khẳng định **$$\ker(L_k) \cong H_k(X; \mathbb{R})$$** — không gian hạch của $$L_k$$ chính là các dòng chảy điều hòa đại diện cho các lỗ bậc $$k$$!
 
-### 3. Lý thuyết Morse rời rạc (Discrete Morse Theory)
+#### 3. Lý thuyết Morse rời rạc (Discrete Morse Theory)
 - **Bản chất:** Phiên bản tổ hợp của lý thuyết Morse (bài 08.02) do Robin Forman phát triển: ghép cặp các đơn hình kề chiều ($$\sigma^{(k)} \to \tau^{(k+1)}$$) thành trường vector gradient rời rạc để "xẹp" hàng triệu đơn hình thừa mà vẫn giữ nguyên 100% nhóm đồng điều bền vững!
 
 ---
 
-## 🧮 Ví dụ tính tay làm từng bước: Hodge Laplacian $$L_1$$ phân biệt Tam giác rỗng vs. Tam giác đặc
+#### 🧮 Ví dụ tính tay làm từng bước: Hodge Laplacian $$L_1$$ phân biệt Tam giác rỗng vs. Tam giác đặc
 
-### Video ngắn: Hodge Laplacian L₁ Phân Biệt Tam Giác Rỗng Và Mặt Đặc
-
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0890-hodge-laplacian.mp4"></video>
-
-Video dài khoảng 12 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): dòng xoáy điều hòa ứng với λ = 0 trên tam giác rỗng biến mất ngay khi lấp đầy mặt 2-đơn hình.
 
 Xét 3 đỉnh $$v_1, v_2, v_3$$ và 3 cạnh có hướng $$e_1 = [v_1, v_2],\; e_2 = [v_2, v_3],\; e_3 = [v_3, v_1]$$. Ma trận biên $$B_1$$ (cỡ $$3\times 3$$, hàng là đỉnh, cột là cạnh) là:
 $$
@@ -79,7 +81,7 @@ Bây giờ so sánh hai trường hợp:
    $$
    Lập tức $$\ker(L_1) = \{\mathbf{0}\}$$ ($$H_1 = 0$$)! Chỉ nhờ thêm một cột $$B_2$$, mạng nơ-ron đơn hình phân biệt rành mạch giữa **3 cặp tương tác rời rạc** và **1 tương tác nhóm 3 bên**!
 
-### Giải thích: TDL biến lý thuyết Chương 08 thành mạng học sâu như thế nào?
+#### Giải thích: TDL biến lý thuyết Chương 08 thành mạng học sâu như thế nào?
 
 #### Bước 1: "Nâng" (Lift) dữ liệu từ đồ thị lên phức tô-pô
 Từ đồ thị ban đầu (phân tử, mạng protein), ta xây dựng phức đơn hình hoặc phức tế bào bằng cách gắn thêm các $$2$$-tế bào (vòng phân tử, cụm 3 điểm).
@@ -100,6 +102,9 @@ $$
 \;\xrightarrow{\;\text{TDL \& Morse rời rạc}\;}\;
 \text{Học biểu diễn bậc cao}.
 $$
+
+</details>
+
 
 ---
 

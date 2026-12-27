@@ -36,28 +36,31 @@ Trong bài học này, chúng ta sẽ tìm hiểu định nghĩa tác động nh
 
 ---
 
-## 🗺️ Kiến thức cần nhớ: Tác động Nhóm & Không gian Quỹ đạo là gì?
-
-### 1. Tác động Liên tục của Nhóm $$G$$ lên Không gian $$X$$
-- **Bản chất:** Một tác động trái $$G \times X \to X,\; (g, x) \mapsto g\cdot x$$ gán cho mỗi phần tử $$g \in G$$ một phép đồng phôi của $$X$$ tuân theo luật kết hợp $$(gh)\cdot x = g\cdot(h\cdot x)$$ và $$e\cdot x = x$$.
-
-### 2. Quỹ đạo (Orbit) & Nhóm Ổn định hóa (Stabilizer)
-
 #### Video ngắn: Quỹ Đạo G·x Và Nhóm Ổn Định Hóa Stab(x) Dưới Tác Động SO(2)
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0503-group-actions-orbits.mp4"></video>
 
 Video dài khoảng 12 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): đối chiếu điểm x ≠ 0 có quỹ đạo tròn S¹ (Stab={e}) với gốc O đứng yên (Stab=SO(2)).
+
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+#### 1. Tác động Liên tục của Nhóm $$G$$ lên Không gian $$X$$
+- **Bản chất:** Một tác động trái $$G \times X \to X,\; (g, x) \mapsto g\cdot x$$ gán cho mỗi phần tử $$g \in G$$ một phép đồng phôi của $$X$$ tuân theo luật kết hợp $$(gh)\cdot x = g\cdot(h\cdot x)$$ và $$e\cdot x = x$$.
+
+#### 2. Quỹ đạo (Orbit) & Nhóm Ổn định hóa (Stabilizer)
+
+
 - **Quỹ đạo $$G\cdot x = \{g\cdot x : g \in G\}$$:** Tập tất cả các vị trí mà điểm $$x$$ có thể bị đẩy tới dưới tác động của nhóm $$G$$.
 - **Nhóm ổn định hóa $$G_x = \{g \in G : g\cdot x = x\}$$:** Tập các phép đối xứng giữ nguyên điểm $$x$$. (Liên hệ đại số kinh điển: $$G/G_x \leftrightarrow G\cdot x$$!)
 - **Tác động tự do (Free action):** Mọi điểm đều có $$G_x = \{e\}$$ (không có điểm bất động nào ngoài phần tử đơn vị).
 
-### 3. Không gian Quỹ đạo $$X/G$$ & Tác động Dừng Đúng (Properly Discontinuous)
+#### 3. Không gian Quỹ đạo $$X/G$$ & Tác động Dừng Đúng (Properly Discontinuous)
 - **Bản chất:** Dán mọi điểm trong cùng một quỹ đạo thành một điểm tạo ra không gian thương $$X/G$$. Đặc biệt, khi tác động rời rạc là **tự do và dừng đúng** (mỗi điểm có lân cận $$U$$ sao cho $$gU \cap U = \emptyset$$ với mọi $$g \neq e$$), ánh xạ chiếu $$X \to X/G$$ trở thành một **ánh xạ phủ** tuyệt đẹp (cửa ngõ sang Chương 06!).
 
 ---
 
-## 🧮 Ví dụ tính tay làm từng bước: So sánh Quỹ đạo & Stabilizer trên 3 tác động kinh điển
+#### 🧮 Ví dụ tính tay làm từng bước: So sánh Quỹ đạo & Stabilizer trên 3 tác động kinh điển
 
 1. **Nhóm $$G = \mathbb{Z}$$ tịnh tiến trên $$X = \mathbb{R}$$ bởi $$n \cdot x = x + n$$:**
    - **Quỹ đạo của $$x = 0.3$$:** $$\{\dots, -1.7, -0.7, 0.3, 1.3, 2.3, \dots\}$$.
@@ -75,7 +78,7 @@ Video dài khoảng 12 giây (phong cách không gian 3D phát sáng + nhạc n�
    - **Cực Bắc $$(0,0,1)$$ và Cực Nam $$(0,0,-1)$$:** Bị giữ bất động bởi mọi phép quay! Quỹ đạo chỉ có 1 điểm; stabilizer là **toàn bộ $$SO(2)$$** (tác động **không tự do**!).
    - **Không gian quỹ đạo:** Mỗi vĩ tuyến (và hai cực) được xác định duy nhất bởi cao độ $$z \in [-1, 1] \implies S^2 / SO(2) \cong [-1, 1]$$ (xuất hiện 2 điểm biên tương ứng với 2 điểm bất động!).
 
-### Giải thích: Quy trình 4 bước phân tích một không gian quỹ đạo $$X/G$$
+#### Giải thích: Quy trình 4 bước phân tích một không gian quỹ đạo $$X/G$$
 
 #### Bước 1: Tìm một "miền cơ bản" (Fundamental Domain)
 Chọn một mảnh con $$D \subseteq X$$ chứa ít nhất một đại diện của mỗi quỹ đạo (ví dụ $$[0,1]$$ cho $$\mathbb{R}/\mathbb{Z}$$, hay bán cầu Bắc cho $$S^2/(\mathbb{Z}/2\mathbb{Z})$$).
@@ -96,6 +99,9 @@ $$
 \;\xrightarrow{\;\text{Tự do + Dừng đúng}\;}\;
 \pi_1(X/G) \cong G.
 $$
+
+</details>
+
 
 ---
 

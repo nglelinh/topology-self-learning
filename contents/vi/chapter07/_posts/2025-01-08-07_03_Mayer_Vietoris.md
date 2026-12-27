@@ -34,27 +34,30 @@ Trong bài học này, ta sẽ ôn lại khái niệm dãy khớp, phát biểu 
 
 ---
 
-## 🗺️ Kiến thức cần nhớ: Dãy khớp & Định lý Mayer–Vietoris là gì?
-
-### 1. Dãy khớp (Exact Sequence): Ngôn ngữ "ống dẫn" của Đại số Đồng điều
-- **Bản chất:** Một dãy các nhóm Abel và đồng cấu $$\cdots \to A \xrightarrow{f} B \xrightarrow{g} C \to \cdots$$ gọi là **khớp tại $$B$$** nếu $$\operatorname{im}(f) = \ker(g)$$.
-- **Hai trường hợp vàng gặp mọi lúc:**
-  - $$0 \to A \xrightarrow{f} B \to 0$$ khớp $$\iff f$$ là **đẳng cấu**!
-  - $$0 \to A \xrightarrow{f} B \xrightarrow{g} C \to 0$$ khớp (dãy khớp ngắn) $$\iff f$$ đơn ánh, $$g$$ toàn ánh và $$C \cong B/f(A)$$!
-
-### 2. Dãy khớp dài Mayer–Vietoris (Phiên bản Đồng điều của Nguyên lý Bù–Trừ)
-
 #### Video ngắn: Dãy Khớp Dài Mayer–Vietoris Tính H₂(S^2) ≅ H₁(S¹) ≅ ℤ
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0703-mayer-vietoris.mp4"></video>
 
 Video dài khoảng 10 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): tách S^2 = U ∪ V giao nhau ở vành xích đạo S¹ để thấy đồng cấu nối ∂ biến lỗ 2D thành chu trình 1D.
+
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+#### 1. Dãy khớp (Exact Sequence): Ngôn ngữ "ống dẫn" của Đại số Đồng điều
+- **Bản chất:** Một dãy các nhóm Abel và đồng cấu $$\cdots \to A \xrightarrow{f} B \xrightarrow{g} C \to \cdots$$ gọi là **khớp tại $$B$$** nếu $$\operatorname{im}(f) = \ker(g)$$.
+- **Hai trường hợp vàng gặp mọi lúc:**
+  - $$0 \to A \xrightarrow{f} B \to 0$$ khớp $$\iff f$$ là **đẳng cấu**!
+  - $$0 \to A \xrightarrow{f} B \xrightarrow{g} C \to 0$$ khớp (dãy khớp ngắn) $$\iff f$$ đơn ánh, $$g$$ toàn ánh và $$C \cong B/f(A)$$!
+
+#### 2. Dãy khớp dài Mayer–Vietoris (Phiên bản Đồng điều của Nguyên lý Bù–Trừ)
+
+
 - **Bản chất:** Khi $$X = \operatorname{int}(A) \cup \operatorname{int}(B)$$, ta muốn đếm số lỗ của $$A \cup B$$ bằng cách cộng lỗ của $$A$$ với lỗ của $$B$$ rồi trừ phần bị đếm lặp trong $$A \cap B$$ — cộng thêm hiệu ứng tinh tế: **hai đường mở hở trong $$A$$ và $$B$$ nối chung biên trong $$A \cap B$$ có thể khép lại thành một lỗ MỚI ở bậc cao hơn** (chính là ánh xạ biên nối $$\partial_*: H_n(X) \to H_{n-1}(A \cap B)$$!):
   $$
   \cdots \to H_n(A \cap B) \xrightarrow{\Phi} H_n(A) \oplus H_n(B) \xrightarrow{\Psi} H_n(X) \xrightarrow{\partial_*} H_{n-1}(A \cap B) \to \cdots
   $$
 
-### 3. Quy nạp theo Số chiều & Tính Cộng của Đặc trưng Euler
+#### 3. Quy nạp theo Số chiều & Tính Cộng của Đặc trưng Euler
 - **Bản chất:** Mayer–Vietoris cho ngay quy nạp $$\tilde{H}_k(S^n) \cong \tilde{H}_{k-1}(S^{n-1})$$ trong 3 dòng, đồng thời suy ra công thức bù–trừ huyền thoại cho đặc trưng Euler:
   $$
   \chi(A \cup B) = \chi(A) + \chi(B) - \chi(A \cap B)!
@@ -62,7 +65,7 @@ Video dài khoảng 10 giây (phong cách không gian 3D phát sáng + nhạc n�
 
 ---
 
-## 🧮 Ví dụ tính tay làm từng bước: Quy nạp tính $$\tilde{H}_k(S^n)$$ trong 4 dòng bằng Mayer–Vietoris
+#### 🧮 Ví dụ tính tay làm từng bước: Quy nạp tính $$\tilde{H}_k(S^n)$$ trong 4 dòng bằng Mayer–Vietoris
 
 Hãy phủ mặt cầu $$S^n$$ ($$n \ge 1$$) bởi hai chỏm cầu mở lớn:
 - $$U = S^n \setminus \{N\} \cong \mathbb{R}^n$$ (co rút được $$\implies \tilde{H}_k(U) = 0$$ với **mọi** $$k$$!).
@@ -89,7 +92,7 @@ $$
 $$
 *(Hãy chiêm ngưỡng vẻ đẹp của bước $$n=1$$: với $$S^1$$, $$U \cap V \simeq S^0$$ KHÔNG liên thông đường nên Seifert–van Kampen bó tay, nhưng Mayer–Vietoris rút gọn lại dùng chính $$\tilde{H}_0(S^0) \cong \mathbb{Z}$$ để đẩy lên $$H_1(S^1) \cong \mathbb{Z}$$ gọn gàng trong đúng 1 dòng!)*
 
-### Giải thích: Quy trình 4 bước "đuổi biểu đồ" với Mayer–Vietoris
+#### Giải thích: Quy trình 4 bước "đuổi biểu đồ" với Mayer–Vietoris
 
 #### Bước 1: Chọn hai mảnh $$A, B$$ có phần trong phủ kín $$X$$ và dễ tính đồng điều nhất
 Lý tưởng nhất là chọn $$A, B$$ co rút được (như hai bán cầu mở của $$S^n$$) hoặc co rút về vòng tròn/hình số 8 (như cắt hình xuyến $$T^2$$ thành hai hình trụ mở $$A, B \simeq S^1$$ giao nhau trên hai vòng tròn rời $$A \cap B \simeq S^1 \sqcup S^1$$!).
@@ -108,6 +111,9 @@ X = \operatorname{int}(A) \cup \operatorname{int}(B)
 \;\xrightarrow{\;\text{Mayer–Vietoris}\;}\;
 \cdots \to H_n(A\cap B) \to H_n(A)\oplus H_n(B) \to H_n(X) \xrightarrow{\partial_*} H_{n-1}(A\cap B) \to \cdots
 $$
+
+</details>
+
 
 ---
 

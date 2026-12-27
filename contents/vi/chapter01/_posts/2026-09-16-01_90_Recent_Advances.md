@@ -29,29 +29,31 @@ Một tô-pô trên $$X$$ mô tả cấu trúc lân cận mà không cần cố 
 
 ---
 
-## Kiến thức cần nhớ: Tô-pô của Dữ liệu và Phân cụm Tô-pô nghiên cứu những gì?
-
-### 1. Phân cụm liên kết đơn (Single-Linkage) chính là $$H_0$$ bền vững
-
 #### Video ngắn: Phân Cụm Liên Kết Đơn = Homology Bền Vững H₀
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0190-tda-clustering-h0.mp4"></video>
 
 Video dài khoảng 17 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): theo dõi số thành phần liên thông β₀ giảm dần từ 5 → 2 → 1 khi tăng ngưỡng ε, làm nổi bật cấu trúc 2 cụm bền vững.
 
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+#### 1. Phân cụm liên kết đơn (Single-Linkage) chính là $$H_0$$ bền vững
+
+
 Nếu ta nối cạnh giữa hai điểm dữ liệu bất kỳ cách nhau $$\le r$$ rồi cho $$r$$ tăng dần từ $$0 \to \infty$$, số thành phần liên thông giảm dần từ $$N$$ xuống $$1$$. Mỗi lần hai cụm nhập làm một, cụm "non hơn" kết thúc vòng đời. Tập hợp các khoảng sống $$[0, r_{\text{death}})$$ chính là **biểu đồ bền vững bậc 0** — giúp nhận ra số cụm tự nhiên mà không cần đoán trước $$K$$ như K-means!
 
-### 2. Phân cụm theo mật độ (ToMATo) và tính ổn định trước nhiễu
+#### 2. Phân cụm theo mật độ (ToMATo) và tính ổn định trước nhiễu
 
 Liên kết đơn dễ bị "hiệu ứng cầu nối" (chỉ vài điểm nhiễu nằm giữa hai cụm cũng nối chúng thành một). Các thuật toán tô-pô hiện đại như **ToMATo** khắc phục bằng cách lọc theo **hàm ước lượng mật độ $$\hat{f}(x)$$** (siêu mức $$\{x : \hat{f}(x) \ge \lambda\}$$) rồi chỉ giữ lại những "đỉnh mật độ" có độ bền (prominence) vượt ngưỡng — vừa giữ cấu trúc tô-pô vừa miễn nhiễm với nhiễu thưa.
 
-### 3. Giảm chiều (UMAP / t-SNE) theo cách nhìn ánh xạ liên tục và phép đồng phôi
+#### 3. Giảm chiều (UMAP / t-SNE) theo cách nhìn ánh xạ liên tục và phép đồng phôi
 
 Các phương pháp trực quan hóa dữ liệu nhiều chiều xuống 2D thực chất đang cố tìm một ánh xạ $$f: X \subset \mathbb{R}^D \to \mathbb{R}^2$$ bảo toàn lân cận cục bộ tốt nhất có thể — tức mô phỏng một phép nhúng tô-pô. Hiểu rõ ánh xạ liên tục và phép đồng phôi ở Chương 01 giúp ta nhận biết khi nào hình vẽ 2D đã **xé rách** hoặc **dán nhầm** các cụm trong dữ liệu gốc.
 
 ---
 
-### Giải thích: Cầm tay chạy phân cụm đa tỷ lệ $$H_0$$ trên 4 điểm trục số
+#### Giải thích: Cầm tay chạy phân cụm đa tỷ lệ $$H_0$$ trên 4 điểm trục số
 
 Xét 4 điểm dữ liệu nằm trên đường thẳng thực:
 $$
@@ -66,6 +68,9 @@ Khoảng cách giữa các cặp điểm kề nhau lần lượt là $$d(x_1, x_
 5. **Tại $$r = 4$$:** Cạnh nối $$(x_2, x_3)$$ xuất hiện → mọi điểm hợp thành **1 cụm duy nhất** (thanh sống dài thứ hai chết tại $$r = 4$$; thanh cuối cùng sống tới $$\infty$$).
 
 **Kết luận đọc từ mã vạch:** Bốn khoảng đời của $$H_0$$ là $$[0, 1),\; [0, 1.5),\; [0, 4),\; [0, \infty)$$. Khoảng nhảy lớn giữa $$1.5$$ và $$4$$ là dấu hiệu toán học định lượng khẳng định dữ liệu này tự nhiên chia thành **2 cụm**!
+
+</details>
+
 
 ---
 

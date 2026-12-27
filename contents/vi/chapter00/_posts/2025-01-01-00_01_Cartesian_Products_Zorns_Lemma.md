@@ -25,29 +25,31 @@ Trong bài này, ta đi từ phép xây dựng quen thuộc nhất — **tích �
 
 ---
 
-## Kiến thức cần nhớ: Tích vô hạn, Tiên đề Lựa chọn và Bổ đề Zorn nghiên cứu những gì?
-
-### 1. Tích Đề-các vô hạn như một không gian hàm số
-
-Với hai tập $$A, B$$, phần tử của $$A \times B$$ là cặp $$(a, b)$$. Nhưng với một họ vô hạn tùy ý $$\{X_\alpha\}_{\alpha \in I}$$, ta không thể viết thành bộ hữu hạn; thay vào đó, mỗi phần tử của $$\prod_{\alpha \in I} X_\alpha$$ được định nghĩa là một **hàm lựa chọn** $$f: I \to \bigcup_{\alpha \in I} X_\alpha$$ sao cho $$f(\alpha) \in X_\alpha$$ với mọi $$\alpha \in I$$. Cách nhìn này biến không gian dãy số $$\mathbb{R}^\mathbb{N}$$ hay không gian hàm số $$\mathbb{R}^{[0,1]}$$ thành những tích Đề-các đích thực.
-
-### 2. Tiên đề Lựa chọn (AC) và ranh giới giữa xây dựng được và tồn tại thuần túy
-
-Tiên đề Lựa chọn khẳng định tích Đề-các của mọi họ tập khác rỗng đều khác rỗng. AC không cho ta công thức cụ thể để chọn, mà chỉ bảo đảm sự **tồn tại**. Dù từng gây tranh cãi (vì nó kéo theo nghịch lý Banach–Tarski), ngày nay AC là phần chính không thể thiếu trong giải tích hàm (Định lý Hahn–Banach) và tô-pô đại cương (Định lý Tychonoff).
-
-### 3. Bổ đề Zorn và nghệ thuật tìm "đối tượng cực đại"
-
 #### Video ngắn: Bổ Đề Zorn — Xích Tăng Dần Và Phần Tử Cực Đại
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0001-cartesian-products-zorn.mp4"></video>
 
 Video dài khoảng 15 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): minh họa biểu đồ Hasse của tập sắp thứ tự bộ phận, nơi các xích có chặn trên đều dẫn tới phần tử cực đại.
 
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+#### 1. Tích Đề-các vô hạn như một không gian hàm số
+
+Với hai tập $$A, B$$, phần tử của $$A \times B$$ là cặp $$(a, b)$$. Nhưng với một họ vô hạn tùy ý $$\{X_\alpha\}_{\alpha \in I}$$, ta không thể viết thành bộ hữu hạn; thay vào đó, mỗi phần tử của $$\prod_{\alpha \in I} X_\alpha$$ được định nghĩa là một **hàm lựa chọn** $$f: I \to \bigcup_{\alpha \in I} X_\alpha$$ sao cho $$f(\alpha) \in X_\alpha$$ với mọi $$\alpha \in I$$. Cách nhìn này biến không gian dãy số $$\mathbb{R}^\mathbb{N}$$ hay không gian hàm số $$\mathbb{R}^{[0,1]}$$ thành những tích Đề-các đích thực.
+
+#### 2. Tiên đề Lựa chọn (AC) và ranh giới giữa xây dựng được và tồn tại thuần túy
+
+Tiên đề Lựa chọn khẳng định tích Đề-các của mọi họ tập khác rỗng đều khác rỗng. AC không cho ta công thức cụ thể để chọn, mà chỉ bảo đảm sự **tồn tại**. Dù từng gây tranh cãi (vì nó kéo theo nghịch lý Banach–Tarski), ngày nay AC là phần chính không thể thiếu trong giải tích hàm (Định lý Hahn–Banach) và tô-pô đại cương (Định lý Tychonoff).
+
+#### 3. Bổ đề Zorn và nghệ thuật tìm "đối tượng cực đại"
+
+
 Trong thực hành chứng minh, các nhà toán học hiếm khi dùng AC trực tiếp mà dùng dạng tương đương tiện lợi hơn là **Bổ đề Zorn**: *nếu trong một tập sắp thứ tự bộ phận (poset), mọi xích (tập con sắp thứ tự toàn phần) đều có chặn trên, thì tập đó có ít nhất một phần tử cực đại.* Nhờ Bổ đề Zorn, ta chứng minh gọn gàng sự tồn tại của cơ sở Hamel cho mọi không gian vector, i-đê-an cực đại trong đại số, và **siêu lọc (ultrafilter)** trong tô-pô.
 
 ---
 
-### Giải thích: Cầm tay kiểm tra xích, chặn trên và phần tử cực đại trên một Poset hữu hạn
+#### Giải thích: Cầm tay kiểm tra xích, chặn trên và phần tử cực đại trên một Poset hữu hạn
 
 Để không bao giờ nhầm giữa **phần tử cực đại (maximal element)** và **phần tử lớn nhất (maximum)** khi áp dụng Bổ đề Zorn, hãy tự tay kiểm tra trên tập sắp thứ tự bộ phận gồm 5 tập con của $$\{1, 2, 3\}$$:
 $$
@@ -63,6 +65,9 @@ với quan hệ thứ tự là phép bao hàm $$\subseteq$$:
    - Có phần tử nào trong $$P$$ lớn hơn hẳn $$\{1, 2\}$$ không? **Không** (vì $$\{1,2,3\} \notin P$$) → $$\{1, 2\}$$ là **phần tử cực đại**.
    - Có phần tử nào trong $$P$$ lớn hơn hẳn $$\{1, 3\}$$ không? **Không** → $$\{1, 3\}$$ cũng là **phần tử cực đại**!
 3. **Kiểm tra phần tử lớn nhất:** Không có phần tử nào chứa đồng thời cả $$\{1, 2\}$$ và $$\{1, 3\}$$, nên $$P$$ **không có phần tử lớn nhất**, dù có tới **hai phần tử cực đại**! Bổ đề Zorn chỉ bảo đảm tồn tại *ít nhất một* phần tử cực đại (chứ không duy nhất và không phải lớn nhất) — đó là lý do một không gian vector có vô số cơ sở Hamel khác nhau.
+
+</details>
+
 
 ---
 
@@ -208,7 +213,7 @@ $$
 $$
 
 ![Zorn's Lemma visualization]({{ site.baseurl }}/public/images/diagrams/svg/00_01_zorn_poset_chain.svg)  
-*Biểu đồ Hasse minh họa phần tử cực đại - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hasse_diagram_of_powerset_of_3.svg)*
+*Biểu đồ Hasse minh họa phần tử cực đại*
 
 **Trực giác:** Nếu dọc theo mọi con đường đi lên (xích) trong $$A$$ ta luôn tìm được một điểm chặn ở phía trên trong $$A$$, thì phải tồn tại ít nhất một "đỉnh" mà từ đó không thể đi cao hơn nữa.
 
@@ -247,7 +252,13 @@ Mọi họ tập con $$\mathcal{F}_0$$ của $$X$$ có tính chất giao hữu h
 </div>
 
 <div class="textbook-proof" markdown="1">
+<details markdown="1">
+<summary><strong>🔍 Xem phác thảo chứng minh chi tiết</strong></summary>
+
 **Phác thảo chứng minh:** Xét poset gồm tất cả các họ tập con của $$X$$ chứa $$\mathcal{F}_0$$ và có tính chất giao hữu hạn, sắp thứ tự theo quan hệ bao hàm $$\subseteq$$. Hợp của một xích bất kỳ các họ như vậy vẫn có tính chất giao hữu hạn nên là một cận trên của xích. Theo Bổ đề Zorn, tồn tại một họ cực đại $$\mathcal{F}$$.
+
+</details>
+
 </div>
 
 *(Lưu ý: Bản thân một không gian tô-pô $$(X, \tau)$$ luôn hiển nhiên có một cơ sở là chính $$\tau$$ mà không cần dùng Bổ đề Zorn; ngược lại, việc chứng minh mọi không gian vector vô hạn chiều có cơ sở Hamel hay sự tồn tại của siêu lọc mới thực sự cần Bổ đề Zorn.)*

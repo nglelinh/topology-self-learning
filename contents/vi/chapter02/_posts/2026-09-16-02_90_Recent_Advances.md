@@ -29,29 +29,31 @@ Hai tính chất trọng tâm của Chương 02 — **tính liên thông** (khô
 
 ---
 
-## Kiến thức cần nhớ: Tính Liên thông và Compact xuất hiện ở đâu trong Học máy 2022–2026?
-
-### 1. Homology bền vững $$H_0$$ — lý thuyết thành phần liên thông đa tỷ lệ
-
-Thay vì hỏi dữ liệu có liên thông tại một ngưỡng cố định hay không, $$H_0$$ theo dõi cách các thành phần liên thông hợp nhất dọc theo toàn bộ thang tỷ lệ, liên kết chặt chẽ với cây phân cấp (dendrogram) và phân cụm mật độ.
-
-### 2. Tính liên thông chế độ (Mode Connectivity & LMC)
-
 #### Video ngắn: Mode Connectivity Trong Cảnh Quan Hàm Mất Mát
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0290-mode-connectivity.mp4"></video>
 
 Video dài khoảng 17 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): so sánh đường thẳng nối w₁ → w₂ vướng đỉnh loss cao với đường cong thung lũng giữ loss thấp đều.
 
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+#### 1. Homology bền vững $$H_0$$ — lý thuyết thành phần liên thông đa tỷ lệ
+
+Thay vì hỏi dữ liệu có liên thông tại một ngưỡng cố định hay không, $$H_0$$ theo dõi cách các thành phần liên thông hợp nhất dọc theo toàn bộ thang tỷ lệ, liên kết chặt chẽ với cây phân cấp (dendrogram) và phân cụm mật độ.
+
+#### 2. Tính liên thông chế độ (Mode Connectivity & LMC)
+
+
 Trong không gian tham số $$\mathbb{R}^P$$ của mạng nơ-ron, tập siêu mức dưới $$S_\varepsilon = \{w \in \mathbb{R}^P : L(w) \le \varepsilon\}$$ là một không gian con. **Mode Connectivity** nói rằng các nghiệm tối ưu nằm trong cùng một **thành phần liên thông đường** của $$S_\varepsilon$$. Thậm chí **Linear Mode Connectivity** (sau khi căn chỉnh đối xứng hoán vị nơ-ron, như thuật toán Git Re-Basin năm 2022–2023) cho thấy ngay cả *đoạn thẳng* nối hai mô hình cũng giữ nguyên mức mất mát thấp — mở đường cho kỹ thuật **trộn mô hình (model merging)**!
 
-### 3. Tính compact đảm bảo định lý tồn tại và ổn định trong TDA
+#### 3. Tính compact đảm bảo định lý tồn tại và ổn định trong TDA
 
 Khi dữ liệu nằm trong một miền compact của $$\mathbb{R}^d$$, các phủ mở và tập đồng mức của hàm khoảng cách đều kiểm soát được bằng hữu hạn bước — nhờ đó ta chứng minh được các định lý ổn định (nhiễu nhỏ trong dữ liệu kéo theo dịch chuyển nhỏ trong mã vạch).
 
 ---
 
-### Giải thích: Cầm tay kiểm chứng Mode Connectivity trên hàm mất mát 2 tham số
+#### Giải thích: Cầm tay kiểm chứng Mode Connectivity trên hàm mất mát 2 tham số
 
 Để thấy trực tiếp sự khác biệt giữa **nội suy thẳng** (gặp núi cao) và **liên thông đường** (đi men theo thung lũng mất mát 0), hãy xét hàm mất mát đơn giản trên mặt phẳng tham số $$(w_1, w_2) \in \mathbb{R}^2$$:
 $$
@@ -74,6 +76,9 @@ Tập các cực tiểu toàn cục ($$L = 0$$) chính là đường tròn đơn
    L(\gamma(t)) = \left(\cos^2\frac{\pi t}{2} + \sin^2\frac{\pi t}{2} - 1\right)^2 = (1 - 1)^2 = \mathbf{0} \quad \forall t \in [0, 1]!
    $$
    Hai cực tiểu $$A$$ và $$B$$ hoàn toàn **liên thông đường** ở mức mất mát 0 — minh họa thu nhỏ cực kỳ trong sáng cho hiện tượng Mode Connectivity trong không gian hàng tỉ tham số của mạng nơ-ron!
+
+</details>
+
 
 ---
 

@@ -32,30 +32,33 @@ Trong bài học này, chúng ta sẽ tìm hiểu phát biểu chính xác của
 
 ---
 
-## 🗺️ Kiến thức cần nhớ: Ba phần chính đứng sau Giả thuyết Poincaré
-
-### 1. Tô-pô Đa tạp 3 chiều & Nhóm cơ bản $$\pi_1(M)$$
-- **Bản chất:** Điều kiện "mọi vòng lặp đều co rút được về một điểm" có tên toán học chính xác là **đơn liên** ($$\pi_1(M) = \{1\}$$). Trên mặt 2 chiều đóng, chỉ có đúng mặt cầu $$S^2$$ là đơn liên; Poincaré đặt câu hỏi liệu điều đó có còn đúng trên đa tạp 3 chiều đóng hay không.
-
-### 2. Chương trình Hình học hóa của Thurston (Geometrization)
-- **Bản chất:** Thay vì chỉ nhận diện riêng $$S^3$$, William Thurston đề xuất một bức tranh vĩ đại hơn nhiều: *mọi đa tạp 3 chiều đóng đều có thể cắt dọc theo các mặt cầu và hình xuyến thành những mảnh cơ bản, mỗi mảnh mang đúng một trong **8 hình học chuẩn** (cầu, Euclid, hyperbolic...)* — trong đó trường hợp đơn liên ép toàn bộ phải là hình học cầu $$S^3$$!
-
-### 3. Giải tích Hình học & Dòng Ricci có Phẫu thuật (Hamilton–Perelman)
-
 #### Video ngắn: Giả Thuyết Poincaré & Dòng Ricci Làm Tròn Đa Tạp S³
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0908-poincare-ricci-flow.mp4"></video>
 
 Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): trực quan hóa dòng Ricci thắt cổ chai và làm tròn mượt mà đa tạp 3D đơn liên về mặt cầu S³.
+
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+#### 1. Tô-pô Đa tạp 3 chiều & Nhóm cơ bản $$\pi_1(M)$$
+- **Bản chất:** Điều kiện "mọi vòng lặp đều co rút được về một điểm" có tên toán học chính xác là **đơn liên** ($$\pi_1(M) = \{1\}$$). Trên mặt 2 chiều đóng, chỉ có đúng mặt cầu $$S^2$$ là đơn liên; Poincaré đặt câu hỏi liệu điều đó có còn đúng trên đa tạp 3 chiều đóng hay không.
+
+#### 2. Chương trình Hình học hóa của Thurston (Geometrization)
+- **Bản chất:** Thay vì chỉ nhận diện riêng $$S^3$$, William Thurston đề xuất một bức tranh vĩ đại hơn nhiều: *mọi đa tạp 3 chiều đóng đều có thể cắt dọc theo các mặt cầu và hình xuyến thành những mảnh cơ bản, mỗi mảnh mang đúng một trong **8 hình học chuẩn** (cầu, Euclid, hyperbolic...)* — trong đó trường hợp đơn liên ép toàn bộ phải là hình học cầu $$S^3$$!
+
+#### 3. Giải tích Hình học & Dòng Ricci có Phẫu thuật (Hamilton–Perelman)
+
+
 - **Bản chất:** Ý tưởng táo bạo của Richard Hamilton (1982) là biến bài toán tô-pô thuần túy thành một phương trình đạo hàm riêng tiến hóa metric: **$$\frac{\partial g}{\partial t} = -2\operatorname{Ric}(g)$$** (làm phẳng các nếp nhăn độ cong giống như phương trình truyền nhiệt làm đều nhiệt độ!). Grigori Perelman (2002–2003) đã phát minh **phiếm hàm entropy $$\mathcal{W}$$** để phân loại mọi kỳ dị và hoàn tất **phẫu thuật dòng Ricci**.
 
 ---
 
-## 🧮 Ví dụ tính tay làm từng bước: Giải phương trình Dòng Ricci trên $$S^3$$ và cổ hẹp $$S^2 \times \mathbb{R}$$
+#### 🧮 Ví dụ tính tay làm từng bước: Giải phương trình Dòng Ricci trên $$S^3$$ và cổ hẹp $$S^2 \times \mathbb{R}$$
 
 Hãy tự tay giải phương trình Dòng Ricci $$\frac{\partial g}{\partial t} = -2\operatorname{Ric}(g)$$ trên hai không gian mẫu quan trọng nhất của chứng minh Perelman!
 
-### 1. Mặt cầu 3 chiều bán kính $$r(t)$$ ($$S^3(r)$$)
+#### 1. Mặt cầu 3 chiều bán kính $$r(t)$$ ($$S^3(r)$$)
 Trên mặt cầu tròn 3 chiều bán kính $$r$$, metric là $$g(t) = r(t)^2 g_{\text{đơn vị}}$$, và tensor độ cong Ricci tỷ lệ thuận với chính metric: $$\operatorname{Ric}(g) = 2 g_{\text{đơn vị}}$$ (không phụ thuộc vào $$r$$!). Thay trực tiếp vào phương trình Dòng Ricci:
 $$
 \frac{d(r^2)}{dt}\, g_{\text{đơn vị}} = -2\,(2 g_{\text{đơn vị}})
@@ -66,13 +69,13 @@ r(t) = \sqrt{r_0^2 - 4t}!
 $$
 Mặt cầu $$S^3$$ co tròn đều đặn và biến mất êm ái về một điểm đúng tại thời gian hữu hạn $$T = \frac{r_0^2}{4}$$!
 
-### 2. Cổ hẹp hình trụ $$S^2(r) \times \mathbb{R}$$ (kỳ dị thắt cổ chai!)
+#### 2. Cổ hẹp hình trụ $$S^2(r) \times \mathbb{R}$$ (kỳ dị thắt cổ chai!)
 Xét một chiếc cổ hẹp giống quả tạ: theo chiều dọc trục $$\mathbb{R}$$ nó phẳng ($$\operatorname{Ric}_{zz} = 0$$), còn trên mặt cắt $$S^2(r)$$ nó có độ cong $$\operatorname{Ric}_{S^2} = 1 \cdot g_{S^2,\text{đơn vị}}$$. Thay vào Dòng Ricci:
 - Chiều dài trục $$\mathbb{R}$$ giữ nguyên không đổi!
 - Bán kính cổ $$r(t)$$ thỏa $$\frac{d(r^2)}{dt} = -2 \implies r(t) = \sqrt{r_0^2 - 2t}$$!
 Tại thời điểm $$t = \frac{r_0^2}{2}$$, **cổ hẹp thắt lại thành điểm kỳ dị (neckpinch)** trong khi hai đầu quả tạ vẫn còn to! Đó chính là lúc Perelman tạm dừng đồng hồ ngay trước khi đứt cổ, **cắt bỏ cổ hẹp, dán 2 nắp cầu tròn vào hai đầu**, rồi tiếp tục cho dòng Ricci chạy!
 
-### Giải thích: Mạch chứng minh 4 bước của Grigori Perelman
+#### Giải thích: Mạch chứng minh 4 bước của Grigori Perelman
 
 #### Bước 1: Cho metric tiến hóa theo Dòng Ricci
 Đặt một metric Riemann bất kỳ lên đa tạp 3 chiều đóng đơn liên $$M^3$$ và cho nó chạy theo $$\partial_t g = -2\operatorname{Ric}$$. Độ cong dương đẩy vùng đó co lại; độ cong âm làm vùng đó nở ra.
@@ -93,6 +96,9 @@ $$
 \;\xrightarrow{\;\text{Triệt tiêu hữu hạn}\;}\;
 M^3 \cong S^3.
 $$
+
+</details>
+
 
 ---
 

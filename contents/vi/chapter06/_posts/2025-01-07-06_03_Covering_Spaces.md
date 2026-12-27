@@ -30,28 +30,31 @@ Lý thuyết này là công cụ quan trọng để tính nhóm cơ bản, nghi�
 
 ---
 
-## 🗺️ Kiến thức cần nhớ: Lý thuyết Không gian Phủ là gì và nghiên cứu những gì?
-
-### 1. Ánh xạ Phủ (Covering Map) & Lân cận Được phủ đều
-
 #### Video ngắn: Ánh Xạ Phủ 3 Lá p₃(z) = z³ : S¹ → S¹
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0603-covering-spaces.mp4"></video>
 
 Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): cho thấy 1 cung mở dưới đáy S¹ được phủ đều bởi 3 lá đồng phôi quay đồng bộ 1:3 phía trên.
+
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+#### 1. Ánh xạ Phủ (Covering Map) & Lân cận Được phủ đều
+
+
 - **Bản chất:** Ánh xạ toàn ánh liên tục $$p: \tilde{X} \to X$$ gọi là **ánh xạ phủ** nếu quanh mọi điểm $$x \in X$$ đều có lân cận mở $$U$$ sao cho nghịch ảnh $$p^{-1}(U)$$ tách thành một chồng các "tờ bánh kếp" mở rời nhau $$\bigsqcup V_\alpha$$, mỗi tờ đồng phôi hoàn hảo với $$U$$ qua $$p$$! Số lượng tờ gọi là **số lá (bậc)** của phủ.
 
-### 2. Hai Tính chất Nâng (Lifting Properties) & Tiêu chuẩn Nâng
+#### 2. Hai Tính chất Nâng (Lifting Properties) & Tiêu chuẩn Nâng
 - **Nâng đường đi & đồng luân:** Mọi đường đi trên $$X$$ đều nâng lên duy nhất một đường đi trên $$\tilde{X}$$ khi chọn trước điểm xuất phát.
 - **Tiêu chuẩn nâng tổng quát:** Ánh xạ $$f: (Y, y_0) \to (X, x_0)$$ nâng lên được thành $$\tilde{f}: (Y, y_0) \to (\tilde{X}, \tilde{x}_0)$$ khi và chỉ khi $$f_*(\pi_1(Y, y_0)) \subseteq p_*(\pi_1(\tilde{X}, \tilde{x}_0))$$!
 
-### 3. Tương ứng Galois của Không gian Phủ & Nhóm Biến đổi Phủ (Deck Transformations)
+#### 3. Tương ứng Galois của Không gian Phủ & Nhóm Biến đổi Phủ (Deck Transformations)
 - **Định lý Phân loại:** Mọi phủ liên thông của $$X$$ (liên thông đường, liên thông đường địa phương và bán đơn liên địa phương) tương ứng 1–1 với các lớp liên hợp của nhóm con $$H \le \pi_1(X)$$, với số lá đúng bằng chỉ số $$[\pi_1(X) : H]$$!
 - **Phủ chuẩn tắc (Regular covering):** Khi $$H \trianglelefteq \pi_1(X)$$ là nhóm con chuẩn tắc, nhóm các phép tự đồng phôi bảo toàn thớ (**Deck transformations**) thỏa mãn $$\operatorname{Deck}(\tilde{X}/X) \cong \pi_1(X)/H$$!
 
 ---
 
-## 🧮 Ví dụ tính tay làm từng bước: Khảo sát trọn vẹn Phủ 3 lá $$p_3(z) = z^3: S^1 \to S^1$$
+#### 🧮 Ví dụ tính tay làm từng bước: Khảo sát trọn vẹn Phủ 3 lá $$p_3(z) = z^3: S^1 \to S^1$$
 
 Xem đường tròn là $$S^1 = \{z \in \mathbb{C} : \lvert z\rvert = 1\}$$ và xét ánh xạ $$p_3: S^1 \to S^1,\; p_3(z) = z^3$$:
 
@@ -72,7 +75,7 @@ Xem đường tròn là $$S^1 = \{z \in \mathbb{C} : \lvert z\rvert = 1\}$$ và 
    $$
    Nhóm này đẳng cấu với **$$\mathbb{Z}/3\mathbb{Z} \cong \mathbb{Z}/3\mathbb{Z} = \pi_1(S^1)/H$$** — xác nhận hoàn hảo Tương ứng Galois!
 
-### Giải thích: Đọc bản đồ Tương ứng Galois của Không gian Phủ
+#### Giải thích: Đọc bản đồ Tương ứng Galois của Không gian Phủ
 
 #### Bước 1: Hình dung "tháp các không gian phủ" của $$X$$
 Đứng trên đỉnh cao nhất là **phủ phổ dụng $$\tilde{X}$$** (đơn liên, ứng với nhóm con nhỏ nhất $$\{1\}$$); nằm dưới đáy là chính $$X$$ (ứng với toàn bộ $$\pi_1(X)$$); ở giữa là mọi phủ trung gian ứng với từng nhóm con $$H \le \pi_1(X)$$.
@@ -94,6 +97,9 @@ $$
 \text{số lá} = [\pi_1(X) : H].
 $$
 
+</details>
+
+
 ---
 
 ## 🎯 Định nghĩa không gian phủ
@@ -114,7 +120,7 @@ là hợp rời khác rỗng của các tập mở $$V_\alpha \subseteq \tilde{X
 **Thuật ngữ:** $$\tilde{X}$$ là không gian phủ (không gian toàn phần), $$X$$ là không gian đáy (base space), $$p$$ là ánh xạ phủ, và các tập $$V_\alpha$$ là các **lá** (sheets) phía trên $$U$$.
 
 ![Evenly covered neighborhood]({{ site.baseurl }}/public/images/diagrams/svg/06_03_covering_helix_r_s1.svg)  
-*Minh họa lân cận phủ đều – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Covering_map.svg)*
+*Minh họa lân cận phủ đều*
 
 ---
 
@@ -192,10 +198,15 @@ Phủ phổ dụng của hình số $8$ là **cây vô hạn bậc $4$** (đồ 
 Cho ánh xạ phủ $$p: \tilde{X} \to X$$, một đường đi $$\gamma: [0,1] \to X$$ và một điểm $$\tilde{x}_0 \in p^{-1}(\gamma(0))$$. Khi đó tồn tại duy nhất một đường nâng liên tục $$\tilde{\gamma}: [0,1] \to \tilde{X}$$ sao cho $$p \circ \tilde{\gamma} = \gamma$$ và $$\tilde{\gamma}(0) = \tilde{x}_0$$.
 </div>
 
+<details markdown="1">
+<summary><strong>🔍 Xem phác thảo chứng minh chi tiết</strong></summary>
+
 **Phác thảo chứng minh:** Bằng bổ đề số Lebesgue, chia $$[0,1]$$ thành hữu hạn đoạn nhỏ sao cho ảnh của mỗi đoạn nằm trong một lân cận phủ đều; nâng duy nhất từng đoạn qua nghịch đảo địa phương của $$p$$ và dán liên tiếp. Tính duy nhất trên toàn $$[0,1]$$ suy từ tính liên thông của $$[0,1]$$.
 
 ![Path lifting]({{ site.baseurl }}/public/images/diagrams/covering_space_path_lifting.png)  
 *Minh họa nâng đường đi duy nhất lên không gian phủ*
+
+</details>
 
 ---
 

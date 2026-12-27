@@ -34,30 +34,32 @@ Bài giảng này khai mở ba nấc thang đầu tiên — **$$T_0$$ (Kolmogoro
 
 ---
 
-## Kiến thức cần nhớ: Các Tiên đề tách $$T_0, T_1, T_2$$ đo lường điều gì?
-
-### 1. $$T_0$$ (Kolmogorov) và $$T_1$$ (Fréchet): phân biệt một chiều vs. hai chiều
-
-- **$$T_0$$:** Với mọi $$x \neq y$$, có *ít nhất một* tập mở chứa điểm này mà không chứa điểm kia (phân biệt một chiều — hai điểm không thể có hệ lân cận giống hệt nhau).
-- **$$T_1$$:** Với mọi $$x \neq y$$, có tập mở chứa $$x$$ không chứa $$y$$ **VÀ** có tập mở chứa $$y$$ không chứa $$x$$. Đặc trưng tương đương cực gọn: **$$X$$ là $$T_1 \iff$$ mọi tập đơn điểm $$\{x\}$$ đều là tập đóng!**
-
-### 2. $$T_2$$ (Hausdorff): hai "bong bóng mở" không chạm nhau
-
 #### Video ngắn: Không Gian Hausdorff (T₂) vs Đường Thẳng Hai Gốc
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0300-separation-axioms.mp4"></video>
 
 Video dài khoảng 15 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): minh họa hai lân cận mở tách rời trong không gian Hausdorff T₂ và phản ví dụ đường thẳng hai gốc (T₁ nhưng không T₂).
 
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+#### 1. $$T_0$$ (Kolmogorov) và $$T_1$$ (Fréchet): phân biệt một chiều vs. hai chiều
+
+- **$$T_0$$:** Với mọi $$x \neq y$$, có *ít nhất một* tập mở chứa điểm này mà không chứa điểm kia (phân biệt một chiều — hai điểm không thể có hệ lân cận giống hệt nhau).
+- **$$T_1$$:** Với mọi $$x \neq y$$, có tập mở chứa $$x$$ không chứa $$y$$ **VÀ** có tập mở chứa $$y$$ không chứa $$x$$. Đặc trưng tương đương cực gọn: **$$X$$ là $$T_1 \iff$$ mọi tập đơn điểm $$\{x\}$$ đều là tập đóng!**
+
+#### 2. $$T_2$$ (Hausdorff): hai "bong bóng mở" không chạm nhau
+
+
 Một không gian $$T_1$$ vẫn có thể rất kỳ dị (như đường thẳng có hai gốc tọa độ, hoặc tô-pô đồng hữu hạn). **Tiên đề Hausdorff ($$T_2$$)** đòi hỏi mạnh hơn hẳn: với mọi $$x \neq y$$, hai lân cận mở $$U \ni x$$ và $$V \ni y$$ phải **rời nhau hoàn toàn** ($$U \cap V = \emptyset$$).
 
-### 3. Vì sao hầu hết hình học và giải tích đều giả thiết không gian là Hausdorff?
+#### 3. Vì sao hầu hết hình học và giải tích đều giả thiết không gian là Hausdorff?
 
 Nhờ hai bong bóng rời nhau $$U \cap V = \emptyset$$, ta lập tức khôi phục hai tính chất quan trọng của giải tích: (1) **giới hạn của mọi dãy (hoặc lưới) nếu có là duy nhất**, và (2) **mọi tập con compact của không gian Hausdorff đều đóng**.
 
 ---
 
-### Giải thích: Cầm tay kiểm chứng ranh giới chặt $$T_2 \subsetneq T_1 \subsetneq T_0$$ trên 3 không gian mẫu
+#### Giải thích: Cầm tay kiểm chứng ranh giới chặt $$T_2 \subsetneq T_1 \subsetneq T_0$$ trên 3 không gian mẫu
 
 Hãy tự tay kiểm tra ba không gian cụ thể để thấy rõ mỗi nấc thang thực sự loại bỏ được những "quái vật" nào:
 
@@ -75,6 +77,9 @@ Hãy tự tay kiểm tra ba không gian cụ thể để thấy rõ mỗi nấc 
      vì $$\mathbb{R}$$ vô hạn còn $$F_1 \cup F_2$$ hữu hạn! Không bao giờ tìm được hai tập mở rời nhau → **KHÔNG đạt $$T_2$$!** (Và mọi dãy gồm các phần tử phân biệt như $$x_n = n$$ đều hội tụ tới *mọi* số thực trên $$\mathbb{R}$$!)
 3. **Ví dụ đạt $$T_2$$ — $$\mathbb{R}$$ với tô-pô Euclid:**
    Với $$x \neq y$$, đặt $$r = \frac{\lvert x - y \rvert}{2} > 0$$. Hai khoảng mở $$(x - r, x + r)$$ và $$(y - r, y + r)$$ rời nhau hoàn toàn → **Đạt $$T_2$$!**
+
+</details>
+
 
 ---
 
@@ -202,8 +207,14 @@ Trong không gian Hausdorff, nếu một dãy hội tụ thì giới hạn của
 </div>
 
 <div class="textbook-proof textbook-proof-marked" markdown="1">
+<details markdown="1">
+<summary><strong>🔍 Xem chứng minh chi tiết</strong></summary>
+
 **Chứng minh:**  
 Giả sử $$x_n \to x$$ và $$x_n \to y$$ với $$x \neq y$$. Do $$X$$ Hausdorff, tồn tại hai tập mở rời nhau $$U \ni x$$ và $$V \ni y$$. Theo định nghĩa hội tụ, tồn tại $$N_1, N_2$$ sao cho $$x_n \in U$$ với mọi $$n \ge N_1$$ và $$x_n \in V$$ với mọi $$n \ge N_2$$. Với $$n \ge \max\{N_1, N_2\}$$, ta có $$x_n \in U \cap V = \emptyset$$ — mâu thuẫn. ∎
+
+</details>
+
 </div>
 
 <div class="textbook-theorem" markdown="1">
@@ -212,8 +223,14 @@ Trong không gian Hausdorff, mọi tập con compact đều là tập đóng.
 </div>
 
 <div class="textbook-proof" markdown="1">
+<details markdown="1">
+<summary><strong>🔍 Xem chứng minh chi tiết</strong></summary>
+
 **Chứng minh:**  
 Nếu $$K = \emptyset$$ thì $$K$$ đóng tầm thường. Với $$K \neq \emptyset$$, lấy $$x \in X \setminus K$$. Với mỗi $$y \in K$$, chọn hai tập mở rời nhau $$U_y \ni x$$ và $$V_y \ni y$$. Vì $$\{V_y\}_{y \in K}$$ phủ $$K$$ nên có phủ con hữu hạn $$V_{y_1}, \dots, V_{y_n}$$. Khi đó $$U = U_{y_1} \cap \dots \cap U_{y_n}$$ là tập mở chứa $$x$$ và rời với $$K$$, chứng tỏ $$X \setminus K$$ mở.
+
+</details>
+
 </div>
 
 <div class="textbook-theorem" markdown="1">

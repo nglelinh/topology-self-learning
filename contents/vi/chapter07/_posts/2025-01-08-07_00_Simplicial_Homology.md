@@ -40,27 +40,30 @@ Trong bài học này, ta sẽ xây dựng đồng điều đơn hình theo trì
 
 ---
 
-## 🗺️ Kiến thức cần nhớ: Đồng điều Đơn hình là gì và tính toán như thế nào?
-
-### 1. Phức Đơn hình & Nhóm Xích $$C_n(K)$$
-- **Bản chất:** Một **$$n$$-đơn hình** là bao lồi của $$n+1$$ điểm độc lập ($$0$$-đơn hình là đỉnh, $$1$$-đơn hình là cạnh, $$2$$-đơn hình là tam giác đặc, $$3$$-đơn hình là tứ diện đặc). **Nhóm xích $$C_n(K)$$** là nhóm Abel tự do sinh bởi tất cả các $$n$$-đơn hình có hướng của phức $$K$$.
-
-### 2. Toán tử Biên $$\partial_n$$ & Quy luật Vàng $$\partial_{n-1} \circ \partial_n = 0$$
-- **Bản chất:** Toán tử biên lấy mặt ngoài có dấu của mỗi đơn hình: $$\partial [v_0, \dots, v_n] = \sum_{i=0}^n (-1)^i [v_0, \dots, \hat{v}_i, \dots, v_n]$$.
-- **Định luật chính ("Biên của một biên luôn bằng 0"):** $$\partial^2 = 0$$ bảo đảm mọi **biên** ($$B_n = \operatorname{im}\partial_{n+1}$$) đều tự động là một **chu trình** ($$Z_n = \ker\partial_n$$), tức $$B_n \subseteq Z_n$$!
-
-### 3. Nhóm Đồng điều $$H_n(K) = Z_n / B_n$$ & Số Betti $$\beta_n$$
-
 #### Video ngắn: Đồng Điều Đơn Hình Hₙ = Zₙ / Bₙ Trên Tam Giác Rỗng vs Đặc
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0700-simplicial-homology.mp4"></video>
 
 Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): đối chiếu chu trình trên tam giác rỗng (β₁ = 1) với tam giác đặc được mặt 2-đơn hình lấp kín (β₁ = 0).
+
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+#### 1. Phức Đơn hình & Nhóm Xích $$C_n(K)$$
+- **Bản chất:** Một **$$n$$-đơn hình** là bao lồi của $$n+1$$ điểm độc lập ($$0$$-đơn hình là đỉnh, $$1$$-đơn hình là cạnh, $$2$$-đơn hình là tam giác đặc, $$3$$-đơn hình là tứ diện đặc). **Nhóm xích $$C_n(K)$$** là nhóm Abel tự do sinh bởi tất cả các $$n$$-đơn hình có hướng của phức $$K$$.
+
+#### 2. Toán tử Biên $$\partial_n$$ & Quy luật Vàng $$\partial_{n-1} \circ \partial_n = 0$$
+- **Bản chất:** Toán tử biên lấy mặt ngoài có dấu của mỗi đơn hình: $$\partial [v_0, \dots, v_n] = \sum_{i=0}^n (-1)^i [v_0, \dots, \hat{v}_i, \dots, v_n]$$.
+- **Định luật chính ("Biên của một biên luôn bằng 0"):** $$\partial^2 = 0$$ bảo đảm mọi **biên** ($$B_n = \operatorname{im}\partial_{n+1}$$) đều tự động là một **chu trình** ($$Z_n = \ker\partial_n$$), tức $$B_n \subseteq Z_n$$!
+
+#### 3. Nhóm Đồng điều $$H_n(K) = Z_n / B_n$$ & Số Betti $$\beta_n$$
+
+
 - **Bản chất:** Một chu trình $$n$$ chiều (không có biên, như một vòng khép kín hay vỏ cầu rỗng) nhưng **không phải là biên của bất kỳ khối $$(n+1)$$ chiều nào** chính là một **lỗ $$n$$ chiều thực sự**! Thương $$H_n(K) = \ker\partial_n / \operatorname{im}\partial_{n+1}$$ đo chính xác số lượng (số Betti $$\beta_n$$) và độ xoắn của các lỗ đó!
 
 ---
 
-## 🧮 Ví dụ tính tay làm từng bước: Tam giác Rỗng $$K$$ vs. Tam giác Đặc $$\overline{K}$$
+#### 🧮 Ví dụ tính tay làm từng bước: Tam giác Rỗng $$K$$ vs. Tam giác Đặc $$\overline{K}$$
 
 Xét 3 đỉnh $$v_0, v_1, v_2$$ và 3 cạnh có hướng $$e_0 = [v_0, v_1],\; e_1 = [v_1, v_2],\; e_2 = [v_2, v_0]$$.
 
@@ -88,7 +91,7 @@ Xét 3 đỉnh $$v_0, v_1, v_2$$ và 3 cạnh có hướng $$e_0 = [v_0, v_1],\;
      H_1(\overline{K}) = \frac{Z_1(\overline{K})}{B_1(\overline{K})} = \frac{\mathbb{Z}}{\mathbb{Z}} = 0 \quad (\beta_1 = 0: \text{ lỗ đã bị lấp kín!}).
      $$
 
-### Giải thích: Quy trình 4 bước tính Đồng điều Đơn hình bằng tay
+#### Giải thích: Quy trình 4 bước tính Đồng điều Đơn hình bằng tay
 
 #### Bước 1: Liệt kê các đơn hình có hướng theo từng bậc $$0, 1, 2, \dots$$
 Viết rõ cơ sở cho từng nhóm xích $$C_0, C_1, C_2, \dots$$ (mỗi $$C_n \cong \mathbb{Z}^{c_n}$$).
@@ -109,6 +112,9 @@ Z_n = \ker\partial_n,\; B_n = \operatorname{im}\partial_{n+1}
 \;\xrightarrow{\;Z_n/B_n\;}\;
 H_n(K) \;\&\; \chi(K) = \sum (-1)^n \beta_n.
 $$
+
+</details>
+
 
 ---
 

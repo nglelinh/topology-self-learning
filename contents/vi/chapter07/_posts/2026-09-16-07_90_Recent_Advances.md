@@ -36,28 +36,31 @@ Khi tham số $$\varepsilon$$ nhỏ, phức chỉ là tập các điểm rời n
 
 ---
 
-## 🗺️ Kiến thức cần nhớ: Đồng điều bền vững là gì và nghiên cứu những gì?
-
-### 1. Phức Vietoris–Rips & Phép lọc (Filtration)
-- **Bản chất:** Cho một tập hữu hạn điểm $$X$$ với khoảng cách giữa từng cặp điểm, tại mỗi bán kính $$\varepsilon \ge 0$$ ta nối hai điểm bằng một cạnh nếu khoảng cách $$\le \varepsilon$$, lấp tam giác nếu cả 3 cạnh $$\le \varepsilon$$, v.v. Kết quả là một **dãy phức đơn hình lồng nhau** $$\mathrm{VR}_{\varepsilon_1}(X) \subseteq \mathrm{VR}_{\varepsilon_2}(X) \subseteq \cdots$$.
-- **Lĩnh vực nghiên cứu:** Theo dõi cách ánh xạ bao hàm $$\iota: \mathrm{VR}_{\varepsilon_1} \hookrightarrow \mathrm{VR}_{\varepsilon_2}$$ cảm sinh đồng cấu giữa các nhóm đồng điều $$H_n(\mathrm{VR}_{\varepsilon_1}) \to H_n(\mathrm{VR}_{\varepsilon_2})$$.
-
-### 2. Barcode & Biểu đồ bền vững (Persistence Diagram)
-
 #### Video ngắn: Biểu Đồ Bền Vững (Birth, Death) — Tách Tín Hiệu Khỏi Nhiễu
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0790-persistence-diagram.mp4"></video>
 
 Video dài khoảng 10 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): ánh xạ các thanh Barcode lên mặt phẳng (Birth, Death) để phân biệt tín hiệu bền vững xa đường chéo.
+
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+#### 1. Phức Vietoris–Rips & Phép lọc (Filtration)
+- **Bản chất:** Cho một tập hữu hạn điểm $$X$$ với khoảng cách giữa từng cặp điểm, tại mỗi bán kính $$\varepsilon \ge 0$$ ta nối hai điểm bằng một cạnh nếu khoảng cách $$\le \varepsilon$$, lấp tam giác nếu cả 3 cạnh $$\le \varepsilon$$, v.v. Kết quả là một **dãy phức đơn hình lồng nhau** $$\mathrm{VR}_{\varepsilon_1}(X) \subseteq \mathrm{VR}_{\varepsilon_2}(X) \subseteq \cdots$$.
+- **Lĩnh vực nghiên cứu:** Theo dõi cách ánh xạ bao hàm $$\iota: \mathrm{VR}_{\varepsilon_1} \hookrightarrow \mathrm{VR}_{\varepsilon_2}$$ cảm sinh đồng cấu giữa các nhóm đồng điều $$H_n(\mathrm{VR}_{\varepsilon_1}) \to H_n(\mathrm{VR}_{\varepsilon_2})$$.
+
+#### 2. Barcode & Biểu đồ bền vững (Persistence Diagram)
+
+
 - **Bản chất:** Mỗi lỗ (thành phần liên thông $$H_0$$, vòng khép kín $$H_1$$, khoang rỗng $$H_2$$) ra đời tại một ngưỡng $$\varepsilon_{\text{birth}}$$ và bị lấp kín tại ngưỡng $$\varepsilon_{\text{death}}$$. Tập các khoảng $$[\varepsilon_{\text{birth}}, \varepsilon_{\text{death}})$$ tạo thành **barcode**.
 - **Định lý Ổn định (Stability Theorem):** Với lọc mức dưới của hàm nhiễu bởi $$\|f - g\|_\infty \le \eta$$, khoảng cách bottleneck thỏa $$d_B(\operatorname{Dgm}(f), \operatorname{Dgm}(g)) \le \eta$$; còn với lọc **Vietoris–Rips** của hai đám mây điểm, định lý ổn định cho $$d_B(\operatorname{Dgm}(X), \operatorname{Dgm}(Y)) \le 2\,d_{GH}(X, Y)$$ — bảo chứng toán học khiến TDA chống nhiễu cực tốt!
 
-### 3. Thuật toán tăng tốc & Vector hóa cho Học máy (2021–2026)
+#### 3. Thuật toán tăng tốc & Vector hóa cho Học máy (2021–2026)
 - **Bản chất:** Số lượng đơn hình trong phức Vietoris–Rips bùng nổ theo tổ hợp $$\binom{N}{k+1}$$. Các công cụ hiện đại như **Ripser** (dùng đối đồng điều ẩn), **Discrete Morse Sandwich** (rút gọn phức bằng lý thuyết Morse rời rạc) và các phương pháp **vector hóa** biến barcode thành đặc trưng khả vi đưa thẳng vào mạng nơ-ron.
 
 ---
 
-## 🧮 Ví dụ tính tay làm từng bước: Barcode của 4 đỉnh hình vuông đơn vị
+#### 🧮 Ví dụ tính tay làm từng bước: Barcode của 4 đỉnh hình vuông đơn vị
 
 Lấy 4 điểm nằm ở 4 góc của hình vuông cạnh $$1$$ trong $$\mathbb{R}^2$$:
 $$
@@ -82,7 +85,7 @@ Khoảng cách giữa các cặp điểm chỉ có hai giá trị: **4 cạnh d�
 - $$H_0$$: $$[0, 1),\; [0, 1),\; [0, 1),\; [0, \infty)$$.
 - $$H_1$$: duy nhất một thanh $$[1, \sqrt{2})$$ với độ bền (persistence) bằng $$\sqrt{2} - 1 \approx 0.414$$!
 
-### Giải thích: Từ lý thuyết đồng điều Chương 07 đến phần mềm Ripser
+#### Giải thích: Từ lý thuyết đồng điều Chương 07 đến phần mềm Ripser
 
 #### Bước 1: Thay không gian tĩnh bằng một "bộ phim" không gian lồng nhau
 Thay vì hỏi "hình này có bao nhiêu lỗ?", ta hỏi "khi phóng to dần bán kính nối điểm $$\varepsilon$$, những lỗ nào xuất hiện và tồn tại đủ lâu?". Lỗ có khoảng $$\varepsilon_{\text{death}} - \varepsilon_{\text{birth}}$$ lớn là cấu trúc hình học thật; khoảng ngắn sát đường chéo là nhiễu.
@@ -105,6 +108,9 @@ $$
 \;\xrightarrow{\;\text{Vectơ hóa ổn định}\;}\;
 \text{Đặc trưng cho AI / Khoa học dữ liệu}.
 $$
+
+</details>
+
 
 ---
 
