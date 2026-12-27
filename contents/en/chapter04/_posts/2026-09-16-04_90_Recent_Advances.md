@@ -32,8 +32,8 @@ Chapter 04 teaches that a metric $$d(x,y)$$ frees geometry from Cartesian coordi
 
 A metric on $$X$$ measures pairs of points. Modern data science needs a second layer: measuring pairs of **spaces**. Gromov–Hausdorff, bottleneck, Wasserstein on diagrams, and interleaving on persistence modules are these “space-level” metrics — and they exploded in 2023–2026.
 
-![Hausdorff distance](https://upload.wikimedia.org/wikipedia/commons/2/21/Hausdorff_distance_sample.svg)
-*Hausdorff distance between two sets in one ambient space — the step before Gromov–Hausdorff. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hausdorff_distance_sample.svg)*
+![Hausdorff distance]({{ site.baseurl }}/public/images/diagrams/svg/03_90_hausdorff_distance.svg)
+*Hausdorff distance between two sets in one ambient space — the step before Gromov–Hausdorff.*
 
 ---
 

@@ -11,7 +11,7 @@ description: "Không gian liên thông, path-connectedness, và connected compon
 order: 0
 ---
 
-**Không gian Liên thông**
+Không gian Liên thông**
 
 ---
 
@@ -24,7 +24,7 @@ Bạn có thể kéo giãn một đoạn dây thun $$[0, 1]$$ thành dài gấp 
 ![Connected vs Disconnected]({{ site.baseurl }}/public/images/diagrams/connected_and_disconnected_spaces.png)  
 *Không gian liên thông (trái) và không liên thông (phải) - Nguồn minh họa khái niệm*
 
-**Mạch bài học:** Kiến thức cần nhớ (liên thông qua tập vừa đóng vừa mở, liên thông đường vs. liên thông thường & bất biến "bỏ 1 điểm") → Giải thích: cầm tay chứng minh đoạn $$[0, 1]$$ không đồng phôi với đường tròn $$S^1$$ bằng kỹ thuật bỏ 1 điểm → Trực giác & Định nghĩa hình thức → Định lý Giá trị Trung gian & Thành phần liên thông → Bài tập & Tóm tắt.
+Mạch bài học:** Kiến thức cần nhớ (liên thông qua tập vừa đóng vừa mở, liên thông đường vs. liên thông thường & bất biến "bỏ 1 điểm") → Giải thích: cầm tay chứng minh đoạn $$[0, 1]$$ không đồng phôi với đường tròn $$S^1$$ bằng kỹ thuật bỏ 1 điểm → Trực giác & Định nghĩa hình thức → Định lý Giá trị Trung gian & Thành phần liên thông → Bài tập & Tóm tắt.
 
 ---
 
@@ -94,7 +94,7 @@ Nếu tồn tại một cặp $$(U, V)$$ như vậy thì $$X$$ **không liên th
 ### 1. Không gian liên thông (Connected Spaces)
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Không liên thông — Disconnected):**  
+Định nghĩa (Không liên thông — Disconnected):**  
 Không gian tô-pô $$X$$ là **không liên thông** nếu tồn tại hai tập mở $$U, V \in \tau$$ sao cho:
 1. $$U \neq \emptyset$$ và $$V \neq \emptyset$$;
 2. $$U \cap V = \emptyset$$;
@@ -104,17 +104,17 @@ Không gian tô-pô $$X$$ là **không liên thông** nếu tồn tại hai tậ
 Khi đó cặp $$\{U, V\}$$ được gọi là một **phép phân ly** (*separation*) của $$X$$.
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Liên thông — Connected):**  
+Định nghĩa (Liên thông — Connected):**  
 Không gian $$X$$ là **liên thông** nếu nó không tồn tại bất kỳ phép phân ly nào.
 </div>
 
-**Ví dụ 1: Đoạn $$[0, 1]$$ liên thông trong $$\mathbb{R}$$**
+Ví dụ 1: Đoạn $$[0, 1]$$ liên thông trong $$\mathbb{R}$$**
 
 <div class="textbook-proof textbook-proof-marked" markdown="1">
 <details markdown="1">
 <summary><strong>🔍 Xem phác thảo chứng minh chi tiết</strong></summary>
 
-**Phác thảo chứng minh:** Giả sử phản chứng tồn tại phép phân ly $$\{U, V\}$$ của $$[0, 1]$$. Không mất tính tổng quát, giả sử $$0 \in U$$. Vì $$V \neq \emptyset$$, chọn một điểm $$b \in V$$ ($$0 < b \le 1$$) và đặt $$s = \sup(U \cap [0, b]) \in [0, b]$$.
+Phác thảo chứng minh:** Giả sử phản chứng tồn tại phép phân ly $$\{U, V\}$$ của $$[0, 1]$$. Không mất tính tổng quát, giả sử $$0 \in U$$. Vì $$V \neq \emptyset$$, chọn một điểm $$b \in V$$ ($$0 < b \le 1$$) và đặt $$s = \sup(U \cap [0, b]) \in [0, b]$$.
 - Nếu $$s \in U$$, thì $$s < b$$ (vì $$b \in V$$ rời với $$U$$). Do $$U$$ mở trong $$[0, 1]$$, tồn tại $$\varepsilon > 0$$ sao cho $$[s, s + \varepsilon) \subseteq U \cap [0, b]$$, mâu thuẫn với định nghĩa $$s = \sup(U \cap [0, b])$$.
 - Nếu $$s \in V$$, thì $$s > 0$$ (vì $$0 \in U$$). Do $$V$$ mở trong $$[0, 1]$$, tồn tại $$\varepsilon > 0$$ sao cho $$(s - \varepsilon, s] \subseteq V$$, suy ra $$U \cap [0, b]$$ không chứa điểm nào trong $$(s - \varepsilon, s]$$, mâu thuẫn với $$s = \sup(U \cap [0, b])$$.
 - Nếu $$s \notin U \cup V$$, mâu thuẫn với $$U \cup V = [0, 1]$$. ∎
@@ -123,25 +123,25 @@ Không gian $$X$$ là **liên thông** nếu nó không tồn tại bất kỳ p
 
 </div>
 
-**Ví dụ 2: Tập số hữu tỉ $$\mathbb{Q}$$ không liên thông trong $$\mathbb{R}$$**
+Ví dụ 2: Tập số hữu tỉ $$\mathbb{Q}$$ không liên thông trong $$\mathbb{R}$$**
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:**  
+Chứng minh:**  
 Hai tập $$U = \mathbb{Q} \cap (-\infty, \sqrt{2})$$ và $$V = \mathbb{Q} \cap (\sqrt{2}, \infty)$$ đều mở trong tô-pô con của $$\mathbb{Q}$$, khác rỗng, rời nhau và có hợp bằng $$\mathbb{Q}$$, nên $$\{U, V\}$$ là một phép phân ly của $$\mathbb{Q}$$.
 </div>
 
-**Ví dụ 3: Tô-pô rời rạc**  
+Ví dụ 3: Tô-pô rời rạc**  
 Mọi không gian có nhiều hơn $1$ điểm với tô-pô rời rạc đều không liên thông.
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:** Chọn $$x \in X$$; khi đó $$U = \{x\}$$ và $$V = X \setminus \{x\}$$ tạo thành một phép phân ly của $$X$$.
+Chứng minh:** Chọn $$x \in X$$; khi đó $$U = \{x\}$$ và $$V = X \setminus \{x\}$$ tạo thành một phép phân ly của $$X$$.
 </div>
 
-**Ví dụ 4: Tô-pô tầm thường**  
+Ví dụ 4: Tô-pô tầm thường**  
 Mọi không gian với tô-pô tầm thường đều liên thông.
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:** Vì chỉ có $$\emptyset$$ và $$X$$ là tập mở nên không thể tồn tại hai tập mở khác rỗng rời nhau.
+Chứng minh:** Vì chỉ có $$\emptyset$$ và $$X$$ là tập mở nên không thể tồn tại hai tập mở khác rỗng rời nhau.
 </div>
 
 ---
@@ -149,17 +149,17 @@ Mọi không gian với tô-pô tầm thường đều liên thông.
 ### 2. Các đặc trưng tương đương
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Các đặc trưng tương đương của tính liên thông):**  
+Định lý (Các đặc trưng tương đương của tính liên thông):**  
 Với không gian tô-pô $$X$$, bốn mệnh đề sau **tương đương**:
 </div>
 
-**(1)** $$X$$ liên thông.
+(1)** $$X$$ liên thông.
 
-**(2)** Chỉ có $$\emptyset$$ và $$X$$ là các tập vừa mở vừa đóng (*clopen*) trong $$X$$.
+(2)** Chỉ có $$\emptyset$$ và $$X$$ là các tập vừa mở vừa đóng (*clopen*) trong $$X$$.
 
-**(3)** Không tồn tại toàn ánh liên tục $$f: X \to \{0, 1\}$$ (với $$\{0, 1\}$$ mang tô-pô rời rạc).
+(3)** Không tồn tại toàn ánh liên tục $$f: X \to \{0, 1\}$$ (với $$\{0, 1\}$$ mang tô-pô rời rạc).
 
-**(4)** Mọi ánh xạ liên tục $$f: X \to \{0, 1\}$$ đều là ánh xạ hằng.
+(4)** Mọi ánh xạ liên tục $$f: X \to \{0, 1\}$$ đều là ánh xạ hằng.
 
 - **(1 $$\Rightarrow$$ 2):** Nếu tồn tại tập vừa mở vừa đóng $$A \subseteq X$$ với $$A \neq \emptyset, X$$, thì $$U = A$$ và $$V = X \setminus A$$ tạo thành một phép phân ly của $$X$$, mâu thuẫn với (1).
 - **(2 $$\Rightarrow$$ 3):** Nếu có toàn ánh liên tục $$f: X \to \{0, 1\}$$, thì $$f^{-1}(\{0\})$$ vừa mở vừa đóng (vì $$\{0\}$$ vừa mở vừa đóng trong $$\{0, 1\}$$) và khác $$\emptyset, X$$ (vì $$f$$ toàn ánh), mâu thuẫn với (2).
@@ -171,23 +171,23 @@ Với không gian tô-pô $$X$$, bốn mệnh đề sau **tương đương**:
 ### 3. Các tính chất của không gian liên thông
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Ảnh liên tục của không gian liên thông):**  
+Định lý (Ảnh liên tục của không gian liên thông):**  
 Nếu $$f: X \to Y$$ liên tục và $$X$$ liên thông, thì ảnh $$f(X)$$ liên thông.
 </div>
 
 <div class="textbook-proof textbook-proof-marked" markdown="1">
-**Chứng minh:**  
+Chứng minh:**  
 Giả sử phản chứng $$f(X)$$ có phép phân ly $$\{U, V\}$$ (mở trong $$f(X)$$). Khi đó $$f^{-1}(U)$$ và $$f^{-1}(V)$$ là hai tập mở trong $$X$$, rời nhau, khác rỗng (do $$U, V \subseteq f(X)$$ khác rỗng) và có hợp bằng $$X$$, tạo thành phép phân ly của $$X$$ — mâu thuẫn. ∎
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Hệ quả:** Tính liên thông là một **tính chất tô-pô** (bất biến qua phép đồng phôi).
+Hệ quả:** Tính liên thông là một **tính chất tô-pô** (bất biến qua phép đồng phôi).
 </div>
 
 ---
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Hợp của các không gian con liên thông):**  
+Định lý (Hợp của các không gian con liên thông):**  
 Cho $$\{A_\alpha\}_{\alpha \in I}$$ là một họ các không gian con liên thông của $$X$$. Nếu $$\bigcap_{\alpha \in I} A_\alpha \neq \emptyset$$, thì hợp $$\bigcup_{\alpha \in I} A_\alpha$$ là không gian liên thông.
 </div>
 
@@ -198,7 +198,7 @@ Cho $$\{A_\alpha\}_{\alpha \in I}$$ là một họ các không gian con liên th
 <details markdown="1">
 <summary><strong>🔍 Xem chứng minh chi tiết</strong></summary>
 
-**Chứng minh:**  
+Chứng minh:**  
 Đặt $$A = \bigcup_\alpha A_\alpha$$ và chọn $$x_0 \in \bigcap_\alpha A_\alpha$$. Xét ánh xạ liên tục bất kỳ $$f: A \to \{0, 1\}$$, giả sử $$f(x_0) = 0$$. Với mỗi $$\alpha$$, ánh xạ thu hẹp $$f|_{A_\alpha}$$ liên tục trên không gian liên thông $$A_\alpha$$ nên là ánh xạ hằng, do đó $$f|_{A_\alpha} \equiv f(x_0) = 0$$. Suy ra $$f \equiv 0$$ trên toàn bộ $$A$$, nên $$A$$ liên thông. ∎
 
 </details>
@@ -206,7 +206,7 @@ Cho $$\{A_\alpha\}_{\alpha \in I}$$ là một họ các không gian con liên th
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Hệ quả:**  
+Hệ quả:**  
 Nếu $$A$$ liên thông và $$A \subseteq B \subseteq \text{cl}(A)$$, thì $$B$$ cũng liên thông. Đặc biệt, bao đóng $$\text{cl}(A)$$ của một tập liên thông là liên thông.
 </div>
 
@@ -214,7 +214,7 @@ Nếu $$A$$ liên thông và $$A \subseteq B \subseteq \text{cl}(A)$$, thì $$B$
 <details markdown="1">
 <summary><strong>🔍 Xem chứng minh chi tiết</strong></summary>
 
-**Chứng minh:** Giả sử $$B = U \cup V$$ là một phép phân ly của $$B$$ (với $$U, V$$ mở trong $$B$$). Vì $$A \subseteq B$$ liên thông nên $$A$$ nằm trọn trong $$U$$ hoặc $$V$$; giả sử $$A \subseteq U$$. Khi đó $$V$$ là tập mở trong $$B$$ rời với $$A$$, nên không điểm nào của $$V$$ thuộc $$\text{cl}_B(A) = \text{cl}(A) \cap B = B$$, suy ra $$V = \emptyset$$ — mâu thuẫn. ∎
+Chứng minh:** Giả sử $$B = U \cup V$$ là một phép phân ly của $$B$$ (với $$U, V$$ mở trong $$B$$). Vì $$A \subseteq B$$ liên thông nên $$A$$ nằm trọn trong $$U$$ hoặc $$V$$; giả sử $$A \subseteq U$$. Khi đó $$V$$ là tập mở trong $$B$$ rời với $$A$$, nên không điểm nào của $$V$$ thuộc $$\text{cl}_B(A) = \text{cl}(A) \cap B = B$$, suy ra $$V = \emptyset$$ — mâu thuẫn. ∎
 
 </details>
 
@@ -223,7 +223,7 @@ Nếu $$A$$ liên thông và $$A \subseteq B \subseteq \text{cl}(A)$$, thì $$B$
 ---
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Tích của các không gian liên thông):**  
+Định lý (Tích của các không gian liên thông):**  
 Nếu $$X$$ và $$Y$$ đều liên thông, thì không gian tích $$X \times Y$$ (với tô-pô tích) cũng liên thông.
 </div>
 
@@ -231,7 +231,7 @@ Nếu $$X$$ và $$Y$$ đều liên thông, thì không gian tích $$X \times Y$$
 <details markdown="1">
 <summary><strong>🔍 Xem phác thảo chứng minh chi tiết</strong></summary>
 
-**Phác thảo chứng minh:**  
+Phác thảo chứng minh:**  
 Nếu $$X = \emptyset$$ hoặc $$Y = \emptyset$$ thì $$X \times Y = \emptyset$$ liên thông tầm thường. Với $$X, Y \neq \emptyset$$, cố định $$x_0 \in X$$. Các lát cắt $$\{x_0\} \times Y \cong Y$$ và $$X \times \{y\} \cong X$$ (với mọi $$y \in Y$$) đều liên thông. Với mỗi $$y \in Y$$, tập $$T_y = (\{x_0\} \times Y) \cup (X \times \{y\})$$ liên thông vì hai mảnh giao nhau tại $$(x_0, y)$$. Hơn nữa mọi $$T_y$$ đều chứa $$\{x_0\} \times Y$$, nên hợp $$\bigcup_{y \in Y} T_y = X \times Y$$ là tập liên thông.
 
 </details>
@@ -243,19 +243,19 @@ Nếu $$X = \emptyset$$ hoặc $$Y = \emptyset$$ thì $$X \times Y = \emptyset$$
 ### 4. Các không gian con liên thông của $$\mathbb{R}$$
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Đặc trưng tập liên thông trong $$\mathbb{R}$$):**  
+Định lý (Đặc trưng tập liên thông trong $$\mathbb{R}$$):**  
 Một tập con $$A \subseteq \mathbb{R}$$ là liên thông khi và chỉ khi $$A$$ là một **khoảng** (bao gồm khoảng bị chặn, không bị chặn, điểm đơn hoặc tập rỗng).
 </div>
 
 Các dạng khoảng có ít nhất hai điểm gồm $$[a, b], (a, b), [a, b), (a, b], [a, \infty), (a, \infty), (-\infty, b], (-\infty, b)$$ và $$\mathbb{R}$$.
 
 <div class="textbook-proof" markdown="1">
-**Phác thảo chứng minh ($$\Leftarrow$$):**  
+Phác thảo chứng minh ($$\Leftarrow$$):**  
 Tương tự chứng minh cho $$[0, 1]$$ bằng tính đầy đủ của $$\mathbb{R}$$ (hoặc dùng thực tế mọi khoảng không suy biến đều là hợp tăng dần các đoạn đóng $$[a_n, b_n]$$ giao nhau).
 </div>
 
 <div class="textbook-proof textbook-proof-marked" markdown="1">
-**Chứng minh ($$\Rightarrow$$):**  
+Chứng minh ($$\Rightarrow$$):**  
 Giả sử $$A$$ không phải là khoảng; khi đó tồn tại $$a < c < b$$ với $$a, b \in A$$ nhưng $$c \notin A$$. Hai tập $$U = A \cap (-\infty, c)$$ và $$V = A \cap (c, \infty)$$ tạo thành một phép phân ly của $$A$$, mâu thuẫn với tính liên thông của $$A$$. ∎
 </div>
 
@@ -264,7 +264,7 @@ Giả sử $$A$$ không phải là khoảng; khi đó tồn tại $$a < c < b$$ 
 ### 5. Định lý Giá trị Trung gian (Intermediate Value Theorem)
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Định lý Giá trị Trung gian — IVT):**  
+Định lý (Định lý Giá trị Trung gian — IVT):**  
 Cho $$X$$ là không gian liên thông và $$f: X \to \mathbb{R}$$ liên tục. Nếu $$x, y \in X$$ thỏa $$f(x) < f(y)$$, thì:
 
 $$
@@ -273,21 +273,21 @@ $$
 </div>
 
 <div class="textbook-proof textbook-proof-marked" markdown="1">
-**Chứng minh:**  
+Chứng minh:**  
 Vì $$X$$ liên thông và $$f$$ liên tục nên $$f(X) \subseteq \mathbb{R}$$ là một tập liên thông, do đó là một khoảng. Vì $$f(x), f(y) \in f(X)$$, toàn bộ khoảng $$(f(x), f(y))$$ phải nằm trong $$f(X)$$, suy ra với mọi $$r \in (f(x), f(y))$$ tồn tại $$z \in X$$ sao cho $$f(z) = r$$. ∎
 </div>
 
-![Intermediate Value Theorem]({{ site.baseurl }}/public/images/diagrams/intermediate_value_theorem.png)  
-*Minh họa Định lý Giá trị Trung gian - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Intermediate_value_theorem.svg)*
+![Intermediate Value Theorem]({{ site.baseurl }}/public/images/diagrams/svg/02_00_intermediate_value_theorem.svg)  
+*Minh họa Định lý Giá trị Trung gian*
 
-**Ví dụ áp dụng:** Phương trình $$f(x) = x^3 - x + 1 = 0$$ có nghiệm trong $$(-2, 0)$$ vì $$f$$ liên tục trên $$[-2, 0]$$, $$f(-2) = -5 < 0$$ và $$f(0) = 1 > 0$$.
+Ví dụ áp dụng:** Phương trình $$f(x) = x^3 - x + 1 = 0$$ có nghiệm trong $$(-2, 0)$$ vì $$f$$ liên tục trên $$[-2, 0]$$, $$f(-2) = -5 < 0$$ và $$f(0) = 1 > 0$$.
 
 ---
 
 ### 6. Liên thông đường (Path-Connectedness)
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Đường đi — Path):**  
+Định nghĩa (Đường đi — Path):**  
 Một **đường đi** (*path*) trong $$X$$ từ $$x$$ đến $$y$$ là một ánh xạ liên tục:
 
 $$
@@ -296,28 +296,28 @@ $$
 </div>
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Liên thông đường — Path-Connected):**  
+Định nghĩa (Liên thông đường — Path-Connected):**  
 Không gian $$X$$ là **liên thông đường** nếu giữa hai điểm bất kỳ $$x, y \in X$$ luôn tồn tại một đường đi nối $$x$$ với $$y$$.
 </div>
 
 ![Path connected space]({{ site.baseurl }}/public/images/diagrams/path_connectedness.png)  
 *Không gian liên thông đường - Nguồn minh họa khái niệm*
 
-**Ví dụ:** $$\mathbb{R}^n$$ liên thông đường qua đoạn thẳng $$\gamma(t) = (1 - t)x + ty$$; đường tròn $$S^1$$ liên thông đường qua các cung tròn; còn $$[0, 1] \cup [2, 3]$$ không liên thông đường.
+Ví dụ:** $$\mathbb{R}^n$$ liên thông đường qua đoạn thẳng $$\gamma(t) = (1 - t)x + ty$$; đường tròn $$S^1$$ liên thông đường qua các cung tròn; còn $$[0, 1] \cup [2, 3]$$ không liên thông đường.
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Liên thông đường $$\Rightarrow$$ Liên thông):**  
+Định lý (Liên thông đường $$\Rightarrow$$ Liên thông):**  
 Mọi không gian liên thông đường đều liên thông.
 </div>
 
 <div class="textbook-proof textbook-proof-marked" markdown="1">
-**Chứng minh:**  
+Chứng minh:**  
 Cố định $$x_0 \in X$$. Với mỗi $$x \in X$$, chọn một đường đi $$\gamma_x: [0, 1] \to X$$ từ $$x_0$$ đến $$x$$. Ảnh $$\gamma_x([0, 1])$$ là tập liên thông chứa $$x_0$$. Vì mọi tập $$\gamma_x([0, 1])$$ đều có điểm chung $$x_0$$, hợp của chúng $$\bigcup_{x \in X} \gamma_x([0, 1]) = X$$ là tập liên thông. ∎
 </div>
 
-**Chiều ngược lại không đúng:**
+Chiều ngược lại không đúng:**
 
-**Phản ví dụ (Đường cong sin của nhà tô-pô — Topologist's Sine Curve):**
+Phản ví dụ (Đường cong sin của nhà tô-pô — Topologist's Sine Curve):**
 
 $$
 \overline{S} = \{(x, \sin(1/x)) : 0 < x \leq 1\} \cup (\{0\} \times [-1, 1]) \subseteq \mathbb{R}^2
@@ -333,8 +333,8 @@ $$
 ### 7. Thành phần liên thông (Connected Components)
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Thành phần liên thông):**  
-**Thành phần liên thông** chứa điểm $$x \in X$$ là hợp của tất cả các không gian con liên thông của $$X$$ chứa $$x$$:
+Định nghĩa (Thành phần liên thông):**  
+Thành phần liên thông** chứa điểm $$x \in X$$ là hợp của tất cả các không gian con liên thông của $$X$$ chứa $$x$$:
 
 $$
 C_x = \bigcup \{A \subseteq X : x \in A, A \text{ connected}\}
@@ -342,14 +342,14 @@ $$
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Tính chất của thành phần liên thông):**
+Định lý (Tính chất của thành phần liên thông):**
 1. $$C_x$$ là tập con liên thông cực đại chứa $$x$$.
 2. $$C_x$$ luôn là tập đóng trong $$X$$.
 3. Nếu $$C_x \cap C_y \neq \emptyset$$ thì $$C_x = C_y$$.
 4. Các thành phần liên thông tạo thành một phân hoạch của $$X$$.
 </div>
 
-**Ví dụ:** Không gian $$[0, 1] \cup [2, 3]$$ có hai thành phần liên thông là $$[0, 1]$$ và $$[2, 3]$$. Ngược lại, trong $$\mathbb{Q}$$, mỗi thành phần liên thông chỉ là một tập đơn điểm $$\{x\}$$ (gọi là không gian *hoàn toàn không liên thông*, *totally disconnected*).
+Ví dụ:** Không gian $$[0, 1] \cup [2, 3]$$ có hai thành phần liên thông là $$[0, 1]$$ và $$[2, 3]$$. Ngược lại, trong $$\mathbb{Q}$$, mỗi thành phần liên thông chỉ là một tập đơn điểm $$\{x\}$$ (gọi là không gian *hoàn toàn không liên thông*, *totally disconnected*).
 
 ---
 
@@ -477,7 +477,7 @@ Khái niệm thành phần liên thông được dùng để mô tả tính kế
 ✅ **Liên thông đường:** Điều kiện mạnh hơn tính liên thông (chiều đảo không đúng, phản ví dụ là đường cong sin của nhà tô-pô).  
 ✅ **Thành phần liên thông:** Các không gian con liên thông cực đại phân hoạch $$X$$ và luôn đóng.
 
-**Tiếp theo:** Bài 02.01 sẽ nghiên cứu **Không gian Compact** — tính chất bất biến tô-pô chính thứ hai của Chương 02.
+Tiếp theo:** Bài 02.01 sẽ nghiên cứu **Không gian Compact** — tính chất bất biến tô-pô chính thứ hai của Chương 02.
 
 ---
 
@@ -487,5 +487,5 @@ Khái niệm thành phần liên thông được dùng để mô tả tính kế
 
 ---
 
-**Bài trước:** [Chapter 01: Topological Spaces](/contents/vi/topology-chapter01/)  
-**Bài tiếp theo:** [Bài 02.01: Không gian Compact](/contents/vi/topology-chapter02/02_01_Compact_Spaces/)
+Bài trước:** [Chapter 01: Topological Spaces](/contents/vi/topology-chapter01/)  
+Bài tiếp theo:** [Bài 02.01: Không gian Compact](/contents/vi/topology-chapter02/02_01_Compact_Spaces/)

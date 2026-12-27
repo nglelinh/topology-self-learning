@@ -11,7 +11,7 @@ description: "Không gian compact, Heine-Borel theorem, và các characterizatio
 order: 1
 ---
 
-**Không gian Compact**
+Không gian Compact**
 
 ---
 
@@ -26,7 +26,7 @@ Trong $$\mathbb{R}^n$$, Định lý Heine–Borel cho ta cách nhận diện nha
 ![Open cover illustration]({{ site.baseurl }}/public/images/diagrams/svg/02_01_compact_vs_noncompact.svg)  
 *Không gian compact: mọi phủ mở đều trích ra được phủ con hữu hạn - Nguồn minh họa khái niệm*
 
-**Mạch bài học:** Kiến thức cần nhớ (trực giác "phủ mở – phủ con hữu hạn", Heine–Borel vs. không gian vô hạn chiều & bộ ba định lý vàng của compact) → Giải thích: cầm tay dựng phủ mở cụ thể chứng minh $$(0, 1]$$ và $$\mathbb{R}$$ không compact → Trực giác & Định nghĩa hình thức → Compact dãy, số Lebesgue & Tychonoff → Bài tập & Tóm tắt.
+Mạch bài học:** Kiến thức cần nhớ (trực giác "phủ mở – phủ con hữu hạn", Heine–Borel vs. không gian vô hạn chiều & bộ ba định lý vàng của compact) → Giải thích: cầm tay dựng phủ mở cụ thể chứng minh $$(0, 1]$$ và $$\mathbb{R}$$ không compact → Trực giác & Định nghĩa hình thức → Compact dãy, số Lebesgue & Tychonoff → Bài tập & Tóm tắt.
 
 ---
 
@@ -103,7 +103,7 @@ Trước khi bước vào loạt định lý dưới đây, hãy thử kiểm tr
 ### 1. Không gian compact (Compact Spaces)
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Phủ mở — Open Cover):**  
+Định nghĩa (Phủ mở — Open Cover):**  
 Họ các tập mở $$\{U_\alpha\}_{\alpha \in I} \subseteq \tau$$ là một **phủ mở** của $$X$$ nếu:
 
 $$
@@ -112,7 +112,7 @@ $$
 </div>
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Phủ con — Subcover):**  
+Định nghĩa (Phủ con — Subcover):**  
 Họ con $$\{U_\beta\}_{\beta \in J}$$ (với $$J \subseteq I$$) là một **phủ con** nếu nó vẫn phủ toàn bộ $$X$$:
 
 $$
@@ -121,7 +121,7 @@ $$
 </div>
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Không gian compact — Compact Space):**  
+Định nghĩa (Không gian compact — Compact Space):**  
 Không gian $$X$$ là **compact** nếu mọi phủ mở của $$X$$ đều có ít nhất một **phủ con hữu hạn**:
 
 $$
@@ -129,7 +129,7 @@ $$
 $$
 </div>
 
-**Các ví dụ cơ bản:**
+Các ví dụ cơ bản:**
 1. **Không gian hữu hạn:** Mọi không gian hữu hạn với tô-pô bất kỳ đều compact vì chỉ có hữu hạn tập con (nên mọi phủ mở đều hữu hạn).
 2. **Đoạn $$[0, 1]$$:** Compact theo Định lý Heine–Borel (chứng minh ở mục 3).
 3. **$$\mathbb{N}$$ với tô-pô rời rạc:** Không compact, vì phủ mở $$\{\{n\} : n \in \mathbb{N}\}$$ không có phủ con hữu hạn.
@@ -140,7 +140,7 @@ $$
 ### 2. Các tính chất của không gian compact
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Tập con compact trong không gian Hausdorff):**  
+Định lý (Tập con compact trong không gian Hausdorff):**  
 Nếu $$K \subseteq X$$ compact và $$X$$ là không gian Hausdorff, thì $$K$$ là **tập đóng** trong $$X$$.
 </div>
 
@@ -148,7 +148,7 @@ Nếu $$K \subseteq X$$ compact và $$X$$ là không gian Hausdorff, thì $$K$$ 
 <details markdown="1">
 <summary><strong>🔍 Xem phác thảo chứng minh chi tiết</strong></summary>
 
-**Phác thảo chứng minh:**  
+Phác thảo chứng minh:**  
 Nếu $$K = \emptyset$$ thì $$K$$ đóng tầm thường. Với $$K \neq \emptyset$$, lấy điểm bất kỳ $$x \notin K$$. Với mỗi $$y \in K$$, do $$X$$ Hausdorff nên tồn tại hai tập mở rời nhau $$U_y \ni x$$ và $$V_y \ni y$$. Họ $$\{V_y\}_{y \in K}$$ là phủ mở của $$K$$ nên trích ra được phủ con hữu hạn $$V_{y_1}, \dots, V_{y_n}$$. Khi đó $$U = U_{y_1} \cap \dots \cap U_{y_n}$$ là một tập mở chứa $$x$$ và rời với $$K$$. Do đó $$X \setminus K$$ mở, tức $$K$$ đóng. ∎
 
 </details>
@@ -160,39 +160,39 @@ Nếu $$K = \emptyset$$ thì $$K$$ đóng tầm thường. Với $$K \neq \empty
 ---
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Tập con đóng của không gian compact):**  
+Định lý (Tập con đóng của không gian compact):**  
 Nếu $$X$$ compact và $$F \subseteq X$$ đóng, thì $$F$$ (với tô-pô con) là **compact**.
 </div>
 
 <div class="textbook-proof textbook-proof-marked" markdown="1">
-**Chứng minh:**  
+Chứng minh:**  
 Cho $$\{U_\alpha\}$$ là một phủ của $$F$$ bởi các tập mở trong $$X$$. Bổ sung thêm tập mở $$X \setminus F$$, ta thu được phủ mở $$\{U_\alpha\} \cup \{X \setminus F\}$$ của $$X$$. Vì $$X$$ compact nên tồn tại phủ con hữu hạn; bỏ $$X \setminus F$$ (nếu có mặt) ta còn lại phủ con hữu hạn của $$F$$. ∎
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Nhận xét:** Trong không gian Hausdorff $$X$$, mọi tập con compact đều đóng; nếu $$X$$ là không gian mê-tric thì mọi tập con compact đều đóng và bị chặn (chiều đảo chỉ đúng trong những không gian đặc biệt như $$\mathbb{R}^n$$, theo Định lý Heine–Borel).
+Nhận xét:** Trong không gian Hausdorff $$X$$, mọi tập con compact đều đóng; nếu $$X$$ là không gian mê-tric thì mọi tập con compact đều đóng và bị chặn (chiều đảo chỉ đúng trong những không gian đặc biệt như $$\mathbb{R}^n$$, theo Định lý Heine–Borel).
 </div>
 
 ---
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Ảnh liên tục của không gian compact):**  
+Định lý (Ảnh liên tục của không gian compact):**  
 Nếu $$f: X \to Y$$ liên tục và $$X$$ compact, thì ảnh **$$f(X)$$ compact**.
 </div>
 
 <div class="textbook-proof textbook-proof-marked" markdown="1">
-**Chứng minh:**  
+Chứng minh:**  
 Cho $$\{V_\alpha\}$$ là một phủ của $$f(X)$$ bởi các tập mở trong $$Y$$. Do $$f$$ liên tục, $$\{f^{-1}(V_\alpha)\}$$ là phủ mở của $$X$$, nên có phủ con hữu hạn $$f^{-1}(V_{\alpha_1}), \dots, f^{-1}(V_{\alpha_n})$$. Suy ra $$f(X) \subseteq V_{\alpha_1} \cup \dots \cup V_{\alpha_n}$$. ∎
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Hệ quả:** Tính compact là một **bất biến tô-pô**.
+Hệ quả:** Tính compact là một **bất biến tô-pô**.
 </div>
 
 ---
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Định lý Giá trị Cực trị — Extreme Value Theorem, EVT):**  
+Định lý (Định lý Giá trị Cực trị — Extreme Value Theorem, EVT):**  
 Nếu $$X$$ compact khác rỗng và $$f: X \to \mathbb{R}$$ liên tục, thì $$f$$ đạt **giá trị lớn nhất và giá trị nhỏ nhất** trên $$X$$:
 
 $$
@@ -204,36 +204,36 @@ $$
 <details markdown="1">
 <summary><strong>🔍 Xem chứng minh chi tiết</strong></summary>
 
-**Chứng minh:**  
+Chứng minh:**  
 Vì $$X$$ compact và $$f$$ liên tục nên $$f(X) \subseteq \mathbb{R}$$ compact. Do $$\mathbb{R}$$ Hausdorff nên $$f(X)$$ **đóng** (Định lý ở trên); đồng thời phủ mở $$\{(-n, n)\}_{n=1}^\infty$$ của $$f(X)$$ có phủ con hữu hạn nên $$f(X)$$ **bị chặn** *(không cần trích trước Định lý Heine–Borel ở Mục 3)*. Do bị chặn và khác rỗng nên $$\sup f(X)$$ và $$\inf f(X)$$ tồn tại hữu hạn; do $$f(X)$$ đóng nên hai giá trị này thuộc $$f(X)$$.
 
 </details>
 
 </div>
 
-![Extreme Value Theorem]({{ site.baseurl }}/public/images/diagrams/extreme_value_theorem.png)  
-*Định lý Giá trị Cực trị: hàm liên tục trên không gian compact đạt cực đại và cực tiểu - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Extreme_value_theorem.svg)*
+![Extreme Value Theorem]({{ site.baseurl }}/public/images/diagrams/svg/02_01_extreme_value_theorem.svg)  
+*Định lý Giá trị Cực trị: hàm liên tục trên không gian compact đạt cực đại và cực tiểu*
 
 ---
 
 ### 3. Định lý Heine–Borel
 
 <div class="textbook-theorem" markdown="1">
-**Định lý Heine–Borel:**  
+Định lý Heine–Borel:**  
 Trong **$$\mathbb{R}^n$$** với tô-pô Euclid, một tập con $$K \subseteq \mathbb{R}^n$$ là compact khi và chỉ khi $$K$$ **đóng và bị chặn**.
 </div>
 
-**Chiều thuận ($$\Rightarrow$$):** Nếu $$K$$ compact, thì vì $$\mathbb{R}$$ Hausdorff nên $$K$$ đóng. Hơn nữa họ $$\{(-n, n)\}_{n \in \mathbb{N}}$$ là phủ mở của $$K$$, nên tồn tại phủ con hữu hạn và do đó $$K \subseteq (-N, N)$$ (bị chặn).
+Chiều thuận ($$\Rightarrow$$):** Nếu $$K$$ compact, thì vì $$\mathbb{R}$$ Hausdorff nên $$K$$ đóng. Hơn nữa họ $$\{(-n, n)\}_{n \in \mathbb{N}}$$ là phủ mở của $$K$$, nên tồn tại phủ con hữu hạn và do đó $$K \subseteq (-N, N)$$ (bị chặn).
 
-**Chiều đảo ($$\Leftarrow$$):** Nếu $$K$$ đóng và bị chặn, thì $$K$$ là tập con đóng của một đoạn đóng $$[a, b]$$ nào đó; do đó chỉ cần chứng minh $$[a, b]$$ compact.  
+Chiều đảo ($$\Leftarrow$$):** Nếu $$K$$ đóng và bị chặn, thì $$K$$ là tập con đóng của một đoạn đóng $$[a, b]$$ nào đó; do đó chỉ cần chứng minh $$[a, b]$$ compact.  
 Giả sử phản chứng $$[a, b]$$ có phủ mở $$\{U_\alpha\}$$ không có phủ con hữu hạn. Chia đôi $$[a, b]$$ thành $$[a, m]$$ và $$[m, b]$$ với $$m = (a + b)/2$$: ít nhất một nửa cũng không có phủ con hữu hạn, gọi là $$[a_1, b_1]$$. Lặp lại quy trình chia đôi, ta thu được dãy đoạn lồng nhau $$[a, b] \supseteq [a_1, b_1] \supseteq [a_2, b_2] \supseteq \dots$$ với độ dài $$b_n - a_n = (b - a)/2^n \to 0$$. Theo tính đầy đủ của $$\mathbb{R}$$, tồn tại điểm chung $$x \in \bigcap_n [a_n, b_n]$$. Vì $$x \in [a, b]$$, có một tập mở $$U_{\alpha_0}$$ chứa $$x$$, nên tồn tại $$\varepsilon > 0$$ sao cho $$(x - \varepsilon, x + \varepsilon) \subseteq U_{\alpha_0}$$. Chọn $$n$$ đủ lớn để $$b_n - a_n < \varepsilon$$, khi đó $$[a_n, b_n] \subseteq U_{\alpha_0}$$, mâu thuẫn với việc $$[a_n, b_n]$$ không có phủ con hữu hạn. ∎
 
 <div class="textbook-theorem" markdown="1">
-**Mở rộng lên $$\mathbb{R}^n$$:** Theo Định lý Tychonoff hữu hạn (tích hữu hạn các không gian compact là compact), mọi hình hộp đóng $$\prod_{i=1}^n [a_i, b_i] \subset \mathbb{R}^n$$ đều compact; do đó mọi tập con đóng và bị chặn $$K \subset \mathbb{R}^n$$ (là tập con đóng của một hình hộp đóng đủ lớn) đều compact.
+Mở rộng lên $$\mathbb{R}^n$$:** Theo Định lý Tychonoff hữu hạn (tích hữu hạn các không gian compact là compact), mọi hình hộp đóng $$\prod_{i=1}^n [a_i, b_i] \subset \mathbb{R}^n$$ đều compact; do đó mọi tập con đóng và bị chặn $$K \subset \mathbb{R}^n$$ (là tập con đóng của một hình hộp đóng đủ lớn) đều compact.
 
-**Hệ quả:** Các đoạn đóng $$[a, b]$$ trong $$\mathbb{R}$$ và các hình cầu đóng trong $$\mathbb{R}^n$$ đều compact.
+Hệ quả:** Các đoạn đóng $$[a, b]$$ trong $$\mathbb{R}$$ và các hình cầu đóng trong $$\mathbb{R}^n$$ đều compact.
 
-**Định lý (Song ánh liên tục từ Compact sang Hausdorff):** Nếu $$f: X \to Y$$ là song ánh liên tục với $$X$$ compact và $$Y$$ Hausdorff, thì $$f$$ là một phép đồng phôi. *(Chứng minh: mọi tập đóng $$F \subseteq X$$ đều compact $$\implies f(F)$$ compact trong Hausdorff $$Y \implies f(F)$$ đóng trong $$Y$$, suy ra $$f^{-1}$$ liên tục. ∎)*
+Định lý (Song ánh liên tục từ Compact sang Hausdorff):** Nếu $$f: X \to Y$$ là song ánh liên tục với $$X$$ compact và $$Y$$ Hausdorff, thì $$f$$ là một phép đồng phôi. *(Chứng minh: mọi tập đóng $$F \subseteq X$$ đều compact $$\implies f(F)$$ compact trong Hausdorff $$Y \implies f(F)$$ đóng trong $$Y$$, suy ra $$f^{-1}$$ liên tục. ∎)*
 </div>
 
 Ngược lại, các tập $$(a, b)$$, $$[a, b)$$, $$(a, b]$$, $$\mathbb{R}$$ và $$\mathbb{N}$$ đều không compact (vì không đóng hoặc không bị chặn).
@@ -245,7 +245,7 @@ Ngược lại, các tập $$(a, b)$$, $$[a, b)$$, $$(a, b]$$, $$\mathbb{R}$$ v�
 Trong không gian mê-tric, tính compact có thêm các đặc trưng tương đương qua dãy và điểm tụ.
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Compact dãy — Sequentially Compact):**  
+Định nghĩa (Compact dãy — Sequentially Compact):**  
 Không gian $$X$$ là **compact dãy** nếu mọi dãy trong $$X$$ đều chứa một **dãy con hội tụ** trong $$X$$:
 
 $$
@@ -254,7 +254,7 @@ $$
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Trong không gian mê-tric):**  
+Định lý (Trong không gian mê-tric):**  
 Đối với một không gian mê-tric $$(X, d)$$, ba tính chất sau **tương đương**:
 1. Compact (theo phủ mở).
 2. Compact dãy.
@@ -262,7 +262,7 @@ $$
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Ghi chú chứng minh:** Chứng minh đầy đủ sử dụng bổ đề số Lebesgue và tính hoàn toàn bị chặn.
+Ghi chú chứng minh:** Chứng minh đầy đủ sử dụng bổ đề số Lebesgue và tính hoàn toàn bị chặn.
 </div>
 
 Trường hợp riêng cho đoạn $$[0, 1]$$ chính là Định lý Bolzano–Weierstrass. Lưu ý rằng trong không gian tô-pô tổng quát (không mê-tric), ba tính chất này không còn tương đương.
@@ -272,14 +272,14 @@ Trường hợp riêng cho đoạn $$[0, 1]$$ chính là Định lý Bolzano–W
 ### 5. Không gian compact địa phương (Locally Compact Spaces)
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Compact địa phương):**  
+Định nghĩa (Compact địa phương):**  
 Không gian $$X$$ là **compact địa phương** (*locally compact*) nếu mỗi điểm $$x \in X$$ đều có ít nhất một lân cận compact.
 </div>
 
 Ví dụ: $$\mathbb{R}^n$$ là không gian compact địa phương (vì quanh mỗi $$x$$ có khối hộp đóng $$[x - 1, x + 1]^n$$ compact). Ngược lại, không gian Hilbert vô hạn chiều và tập số hữu tỉ $$\mathbb{Q}$$ không compact địa phương.
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:**  
+Định lý:**  
 Mọi không gian Hausdorff compact địa phương (không compact) đều có một **compact hóa một điểm** (*one-point compactification*), chẳng hạn $$\mathbb{R}^n \cup \{\infty\} \cong S^n$$.
 </div>
 
@@ -288,19 +288,19 @@ Mọi không gian Hausdorff compact địa phương (không compact) đều có 
 ### 6. Không gian mê-tric compact
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:**  
+Định lý:**  
 Không gian mê-tric $$(X, d)$$ là compact khi và chỉ khi nó **đầy đủ và hoàn toàn bị chặn**.
 </div>
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Hoàn toàn bị chặn — Totally Bounded):**  
+Định nghĩa (Hoàn toàn bị chặn — Totally Bounded):**  
 Với mọi $$\varepsilon > 0$$, không gian $$X$$ có thể phủ được bởi hữu hạn hình cầu mở bán kính $$\varepsilon$$.
 </div>
 
 Chẳng hạn, $$[0, 1]$$ đầy đủ và hoàn toàn bị chặn nên compact; $$\mathbb{R}$$ đầy đủ nhưng không hoàn toàn bị chặn; còn $$(0, 1)$$ hoàn toàn bị chặn nhưng không đầy đủ.
 
 <div class="textbook-theorem" markdown="1">
-**Bổ đề số Lebesgue (Lebesgue Number Lemma):**  
+Bổ đề số Lebesgue (Lebesgue Number Lemma):**  
 Nếu $$(X, d)$$ là không gian mê-tric compact và $$\{U_\alpha\}$$ là một phủ mở của $$X$$, thì tồn tại số $$\delta > 0$$ (gọi là *số Lebesgue* của phủ mở) sao cho mọi tập con có đường kính nhỏ hơn $$\delta$$ đều nằm trọn trong ít nhất một tập của phủ mở:
 
 $$
@@ -313,7 +313,7 @@ $$
 ### 7. Định lý Tychonoff (Phát biểu)
 
 <div class="textbook-theorem" markdown="1">
-**Định lý Tychonoff:**
+Định lý Tychonoff:**
 
 > **Tích tùy ý của các không gian compact là compact** (đối với tô-pô tích).
 </div>
@@ -325,7 +325,7 @@ $$
 Định lý Tychonoff tương đương với Tiên đề Lựa chọn trong ZF và không còn đúng đối với tô-pô hộp. Chẳng hạn, khối lập phương Hilbert $$[0, 1]^{\mathbb{N}}$$ là compact. Định lý này là nền tảng cho định lý Banach–Alaoglu trong giải tích hàm và lý thuyết compact hóa.
 
 <div class="textbook-proof" markdown="1">
-**Ghi chú chứng minh:** Chứng minh thường dùng định lý tiền cơ sở Alexander hoặc bổ đề siêu lọc.
+Ghi chú chứng minh:** Chứng minh thường dùng định lý tiền cơ sở Alexander hoặc bổ đề siêu lọc.
 </div>
 
 ---
@@ -491,7 +491,7 @@ Hình cầu đơn vị đóng trong không gian đối ngẫu của một không
 ✅ **Không gian mê-tric:** Compact $$\iff$$ compact dãy $$\iff$$ đầy đủ và hoàn toàn bị chặn.  
 ✅ **Định lý Tychonoff:** Tích tùy ý các không gian compact là compact trong tô-pô tích.
 
-**Tiếp theo:** Bài 02.02 sẽ trình bày chi tiết về **Tính compact địa phương và Phép compact hóa** (*Local Compactness and Compactification*).
+Tiếp theo:** Bài 02.02 sẽ trình bày chi tiết về **Tính compact địa phương và Phép compact hóa** (*Local Compactness and Compactification*).
 
 ---
 
@@ -501,5 +501,5 @@ Hình cầu đơn vị đóng trong không gian đối ngẫu của một không
 
 ---
 
-**Bài trước:** [Lecture 02.00: Connected Spaces](/contents/vi/topology-chapter02/02_00_Connected_Spaces/)  
-**Bài tiếp theo:** [Bài 02.02: Compact Địa phương và Compact hóa](/contents/vi/topology-chapter02/02_02_Local_Compactness_Compactification/)
+Bài trước:** [Lecture 02.00: Connected Spaces](/contents/vi/topology-chapter02/02_00_Connected_Spaces/)  
+Bài tiếp theo:** [Bài 02.02: Compact Địa phương và Compact hóa](/contents/vi/topology-chapter02/02_02_Local_Compactness_Compactification/)

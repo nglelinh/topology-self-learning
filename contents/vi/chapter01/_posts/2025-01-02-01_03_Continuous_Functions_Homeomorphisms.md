@@ -11,7 +11,7 @@ description: "Hàm liên tục trong topology, các đặc trưng tương đươ
 order: 3
 ---
 
-**Ánh xạ liên tục và Phép đồng phôi**
+Ánh xạ liên tục và Phép đồng phôi**
 
 ---
 
@@ -27,7 +27,7 @@ $$
 
 Bài giảng này sẽ giải mã vì sao định nghĩa "đi ngược" đó khớp hoàn toàn với $$\varepsilon$$–$$\delta$$ trên không gian mê-tric, cách nhận diện các **bất biến tô-pô**, và bóc tách một cái bẫy kinh điển: *song ánh liên tục vẫn có thể KHÔNG phải phép đồng phôi!*
 
-**Mạch bài học:** Kiến thức cần nhớ (tính liên tục qua ảnh ngược, phép đồng phôi & bất biến tô-pô) → Giải thích: cầm tay kiểm tra hai ví dụ đối lập — đoạn $$(-1,1)$$ đồng phôi với $$\mathbb{R}$$, nhưng $$[0, 2\pi) \to S^1$$ không đồng phôi → Trực giác & Định nghĩa hình thức → Bài tập & Tóm tắt.
+Mạch bài học:** Kiến thức cần nhớ (tính liên tục qua ảnh ngược, phép đồng phôi & bất biến tô-pô) → Giải thích: cầm tay kiểm tra hai ví dụ đối lập — đoạn $$(-1,1)$$ đồng phôi với $$\mathbb{R}$$, nhưng $$[0, 2\pi) \to S^1$$ không đồng phôi → Trực giác & Định nghĩa hình thức → Bài tập & Tóm tắt.
 
 ---
 
@@ -58,7 +58,7 @@ Muốn chứng minh $$X \cong Y$$, ta chỉ cần chỉ ra tường minh một p
 
 #### Giải thích: Cầm tay kiểm tra một phép đồng phôi thật và một "phép đồng phôi giả"
 
-**Ví dụ 1 — Đoạn hữu hạn $$(-1, 1)$$ đồng phôi với cả trục số vô hạn $$\mathbb{R}$$:**
+Ví dụ 1 — Đoạn hữu hạn $$(-1, 1)$$ đồng phôi với cả trục số vô hạn $$\mathbb{R}$$:**
 Xét ánh xạ $$f: (-1, 1) \to \mathbb{R}$$ cho bởi công thức đại số cực gọn:
 $$
 f(x) = \frac{x}{1 - \lvert x \rvert}.
@@ -71,7 +71,7 @@ $$
 - **Kiểm tra liên tục hai chiều:** Mẫu số $$1 - \lvert x \rvert > 0$$ trên $$(-1, 1)$$ và $$1 + \lvert y \rvert \ge 1 > 0$$ trên $$\mathbb{R}$$, nên cả $$f$$ và $$f^{-1}$$ đều liên tục!
 - **Bài học:** Độ dài và tính bị chặn **không phải** bất biến tô-pô!
 
-**Ví dụ 2 — Cạm bẫy kinh điển: song ánh liên tục nhưng KHÔNG đồng phôi:**
+Ví dụ 2 — Cạm bẫy kinh điển: song ánh liên tục nhưng KHÔNG đồng phôi:**
 Xét ánh xạ quấn nửa đoạn $$[0, 2\pi)$$ lên đường tròn đơn vị $$S^1 \subset \mathbb{R}^2$$:
 $$
 g: [0, 2\pi) \to S^1, \qquad g(t) = (\cos t,\; \sin t).
@@ -109,7 +109,7 @@ Công cụ hình thức hóa trực giác này chính là **phép đồng phôi*
 ### 1. Ánh xạ liên tục (Continuous Functions)
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Tính liên tục qua tập mở):**  
+Định nghĩa (Tính liên tục qua tập mở):**  
 Cho $$(X, \tau_X)$$ và $$(Y, \tau_Y)$$ là hai không gian tô-pô. Ánh xạ $$f: X \to Y$$ được gọi là **liên tục** (*continuous*) nếu nghịch ảnh của mọi tập mở trong $$Y$$ là tập mở trong $$X$$:
 
 $$
@@ -119,7 +119,7 @@ $$
 
 Lưu ý rằng $$f^{-1}(V) = \{x \in X : f(x) \in V\}$$ là **nghịch ảnh** (*preimage*) của tập $$V$$, luôn xác định ngay cả khi $$f$$ không có ánh xạ ngược.
 
-**Ví dụ cơ bản:**
+Ví dụ cơ bản:**
 1. **Ánh xạ đồng nhất:** $$f: \mathbb{R} \to \mathbb{R}$$, $$f(x) = x$$ (với cùng tô-pô Euclid) liên tục vì $$f^{-1}(V) = V$$.
 2. **Ánh xạ hằng:** $$f: X \to Y$$, $$f(x) = y_0$$ luôn liên tục với mọi tô-pô trên $$X$$ và $$Y$$, vì $$f^{-1}(V)$$ bằng $$X$$ (nếu $$y_0 \in V$$) hoặc $$\emptyset$$ (nếu $$y_0 \notin V$$), và cả hai đều mở trong $$X$$.
 3. **Ánh xạ bao hàm:** Với $$A \subseteq X$$ mang tô-pô con, ánh xạ $$i: A \to X$$, $$i(a) = a$$ liên tục vì $$i^{-1}(V) = V \cap A \in \tau_A$$.
@@ -130,7 +130,7 @@ Lưu ý rằng $$f^{-1}(V) = \{x \in X : f(x) \in V\}$$ là **nghịch ảnh** (
 ### 2. Các đặc trưng tương đương của tính liên tục
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Các đặc trưng tương đương):**  
+Định lý (Các đặc trưng tương đương):**  
 Với ánh xạ $$f: X \to Y$$, năm mệnh đề sau **tương đương**:
 
 1. $$f$$ liên tục (nghịch ảnh của mọi tập mở là tập mở).
@@ -152,7 +152,7 @@ Trong thực hành, tiêu chuẩn (5) rất tiện lợi: để kiểm tra $$f: 
 ### 3. Tính liên tục tại một điểm
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Liên tục tại điểm $$x_0$$):**  
+Định nghĩa (Liên tục tại điểm $$x_0$$):**  
 Ánh xạ $$f: X \to Y$$ **liên tục tại $$x_0 \in X$$** nếu với mọi tập mở $$V$$ chứa $$f(x_0)$$, tồn tại tập mở $$U$$ chứa $$x_0$$ sao cho $$f(U) \subseteq V$$:
 
 $$
@@ -161,7 +161,7 @@ $$
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:**  
+Định lý:**  
 Ánh xạ $$f: X \to Y$$ liên tục trên $$X$$ khi và chỉ khi $$f$$ liên tục tại mọi điểm $$x \in X$$.
 </div>
 
@@ -172,26 +172,26 @@ Trong hai không gian mê-tric $$(X, d_X)$$ và $$(Y, d_Y)$$, điều kiện tr�
 ### 4. Các tính chất của ánh xạ liên tục
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Hợp thành):**  
+Định lý (Hợp thành):**  
 Nếu $$f: X \to Y$$ và $$g: Y \to Z$$ đều liên tục, thì ánh xạ hợp $$g \circ f: X \to Z$$ cũng liên tục.
 </div>
 
 <div class="textbook-proof textbook-proof-marked" markdown="1">
-**Chứng minh:**  
+Chứng minh:**  
 Với mọi tập mở $$W \in \tau_Z$$, ta có $$(g \circ f)^{-1}(W) = f^{-1}(g^{-1}(W))$$. Vì $$g$$ liên tục nên $$g^{-1}(W) \in \tau_Y$$, và vì $$f$$ liên tục nên $$f^{-1}(g^{-1}(W)) \in \tau_X$$. ∎
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Thu hẹp):**  
+Định lý (Thu hẹp):**  
 Nếu $$f: X \to Y$$ liên tục và $$A \subseteq X$$ mang tô-pô con, thì ánh xạ thu hẹp $$f|_A: A \to Y$$ cũng liên tục.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:** Dành làm bài tập (sử dụng $$f|_A = f \circ i$$).
+Chứng minh:** Dành làm bài tập (sử dụng $$f|_A = f \circ i$$).
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Bổ đề dán — Pasting Lemma):**  
+Định lý (Bổ đề dán — Pasting Lemma):**  
 Cho $$X = A \cup B$$ với $$A, B$$ đều là các tập đóng trong $$X$$. Nếu $$f: A \to Y$$ và $$g: B \to Y$$ đều liên tục và trùng nhau trên giao ($$f|_{A \cap B} = g|_{A \cap B}$$), thì ánh xạ:
 
 $$
@@ -203,7 +203,7 @@ là ánh xạ liên tục. Bổ đề này cho phép ghép các ánh xạ liên 
 <div class="textbook-proof" markdown="1">
 ![Bổ đề Dán]({{ site.baseurl }}/public/images/diagrams/svg/01_03_pasting_lemma.svg)
 
-**Chứng minh Bổ đề dán:** Lấy bất kỳ tập đóng $$F \subseteq Y$$. Ta có $$h^{-1}(F) = (h^{-1}(F) \cap A) \cup (h^{-1}(F) \cap B) = f^{-1}(F) \cup g^{-1}(F)$$. Do $$f, g$$ liên tục nên $$f^{-1}(F)$$ đóng trong $$A$$ và $$g^{-1}(F)$$ đóng trong $$B$$. Vì $$A, B$$ đóng trong $$X$$ nên $$f^{-1}(F)$$ và $$g^{-1}(F)$$ đều đóng trong $$X$$, kéo theo hợp $$h^{-1}(F)$$ đóng trong $$X$$. Vậy $$h$$ liên tục. ∎
+Chứng minh Bổ đề dán:** Lấy bất kỳ tập đóng $$F \subseteq Y$$. Ta có $$h^{-1}(F) = (h^{-1}(F) \cap A) \cup (h^{-1}(F) \cap B) = f^{-1}(F) \cup g^{-1}(F)$$. Do $$f, g$$ liên tục nên $$f^{-1}(F)$$ đóng trong $$A$$ và $$g^{-1}(F)$$ đóng trong $$B$$. Vì $$A, B$$ đóng trong $$X$$ nên $$f^{-1}(F)$$ và $$g^{-1}(F)$$ đều đóng trong $$X$$, kéo theo hợp $$h^{-1}(F)$$ đóng trong $$X$$. Vậy $$h$$ liên tục. ∎
 </div>
 
 ---
@@ -211,7 +211,7 @@ là ánh xạ liên tục. Bổ đề này cho phép ghép các ánh xạ liên 
 ### 5. Phép đồng phôi (Homeomorphisms)
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Phép đồng phôi):**  
+Định nghĩa (Phép đồng phôi):**  
 Ánh xạ $$f: X \to Y$$ là một **phép đồng phôi** (*homeomorphism*) nếu:
 1. $$f$$ là song ánh;
 2. $$f$$ liên tục;
@@ -220,30 +220,30 @@ là ánh xạ liên tục. Bổ đề này cho phép ghép các ánh xạ liên 
 
 Ký hiệu $$X \cong Y$$ (hoặc $$X \simeq Y$$) nếu tồn tại phép đồng phôi giữa $$X$$ và $$Y$$. Phép đồng phôi đóng vai trò như đẳng cấu trong tô-pô: hai không gian đồng phôi có cùng hoàn toàn cấu trúc tập mở.
 
-![Homeomorphism examples]({{ site.baseurl }}/public/images/diagrams/homeomorphism_cont_bis.png)  
-*Minh họa phép đồng phôi giữa các khoảng - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Homeomorphism-cont-bis.svg)*
+![Homeomorphism examples]({{ site.baseurl }}/public/images/diagrams/svg/01_03_homeomorphism_intervals.svg)  
+*Minh họa phép đồng phôi giữa các khoảng*
 
-**Ví dụ 1: Phép co giãn tuyến tính**  
+Ví dụ 1: Phép co giãn tuyến tính**  
 Ánh xạ $$f: [0, 1] \to [2, 5]$$, $$f(x) = 3x + 2$$ là song ánh liên tục có ánh xạ ngược $$f^{-1}(y) = (y - 2)/3$$ cũng liên tục, nên $$[0, 1] \cong [2, 5]$$.
 
-**Ví dụ 2: Đoạn đóng và khoảng mở không đồng phôi**  
+Ví dụ 2: Đoạn đóng và khoảng mở không đồng phôi**  
 Ta có $$[0, 1] \not\cong (0, 1)$$.
 
 <div class="textbook-proof textbook-proof-marked" markdown="1">
 <details markdown="1">
 <summary><strong>🔍 Xem phác thảo chứng minh chi tiết</strong></summary>
 
-**Phác thảo chứng minh:**  
+Phác thảo chứng minh:**  
 Giả sử tồn tại phép đồng phôi $$f: [0, 1] \to (0, 1)$$. Khi bỏ đi điểm đầu mút $0$, ánh xạ thu hẹp $$f|_{(0, 1]}: (0, 1] \to (0, 1) \setminus \{f(0)\}$$ vẫn là một phép đồng phôi. Tuy nhiên, $$(0, 1]$$ là tập liên thông, trong khi bỏ bất kỳ một điểm nào khỏi khoảng mở $$(0, 1)$$ đều tách nó thành hai khoảng mở rời nhau nên không liên thông — mâu thuẫn. ∎
 
 </details>
 
 </div>
 
-**Ví dụ 3: Đường tròn và đường thẳng**  
+Ví dụ 3: Đường tròn và đường thẳng**  
 $$S^1 \not\cong \mathbb{R}$$, vì $$S^1$$ compact còn $$\mathbb{R}$$ không compact.
 
-**Ví dụ 4: Phép chiếu nổi (Stereographic Projection)**  
+Ví dụ 4: Phép chiếu nổi (Stereographic Projection)**  
 Phép chiếu từ cực Bắc $$N \in S^2$$ xuống mặt phẳng xích đạo tạo nên một phép đồng phôi $$f: S^2 \setminus \{N\} \to \mathbb{R}^2$$.
 
 ---
@@ -251,7 +251,7 @@ Phép chiếu từ cực Bắc $$N \in S^2$$ xuống mặt phẳng xích đạo 
 ### 6. Tính chất tô-pô (Topological Properties)
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Tính chất tô-pô / Bất biến tô-pô):**  
+Định nghĩa (Tính chất tô-pô / Bất biến tô-pô):**  
 Một tính chất $$P$$ được gọi là **tính chất tô-pô** (*topological property* hay *topological invariant*) nếu nó được bảo toàn qua phép đồng phôi:
 
 $$
@@ -259,9 +259,9 @@ X \text{ has } P \land (X \cong Y) \implies Y \text{ has } P
 $$
 </div>
 
-**Ví dụ các tính chất tô-pô:** Tính compact, tính liên thông, tính Hausdorff và lực lượng tập hợp.
+Ví dụ các tính chất tô-pô:** Tính compact, tính liên thông, tính Hausdorff và lực lượng tập hợp.
 
-**Ví dụ các tính chất KHÔNG phải tính chất tô-pô:**
+Ví dụ các tính chất KHÔNG phải tính chất tô-pô:**
 - **Tính bị chặn** (theo mê-tric): $$(0, 1)$$ bị chặn, nhưng $$(0, 1) \cong \mathbb{R}$$ không bị chặn thông qua phép đồng phôi $$f(x) = \tan(\pi x - \pi/2)$$.
 - **Tính đầy đủ mê-tric:** $$\mathbb{R}$$ đầy đủ, còn $$(0, 1)$$ không đầy đủ với mê-tric Euclid, dù hai không gian này đồng phôi với nhau.
 
@@ -272,14 +272,14 @@ $$
 ### 7. Phép nhúng và ánh xạ thương
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Phép nhúng — Embedding):**  
+Định nghĩa (Phép nhúng — Embedding):**  
 Ánh xạ $$f: X \to Y$$ là một **phép nhúng** nếu $$f$$ là một phép đồng phôi từ $$X$$ lên ảnh $$f(X)$$ (trang bị tô-pô con cảm sinh từ $$Y$$).
 </div>
 
 Ví dụ: ánh xạ bao hàm $$(0, 1) \hookrightarrow \mathbb{R}$$, đường tròn $$S^1 \hookrightarrow \mathbb{R}^2$$, và đồ thị $$\text{Graph}(f) = \{(x, f(x))\} \hookrightarrow \mathbb{R}^2$$ của một hàm liên tục $$f: \mathbb{R} \to \mathbb{R}$$.
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Ánh xạ thương — Quotient Map, gợi mở):**  
+Định nghĩa (Ánh xạ thương — Quotient Map, gợi mở):**  
 Ánh xạ $$p: X \to Y$$ là một **ánh xạ thương** nếu:
 1. $$p$$ toàn ánh;
 2. $$U \subseteq Y$$ mở trong $$Y \iff p^{-1}(U)$$ mở trong $$X$$.
@@ -464,7 +464,7 @@ Trong bài giảng này, ta đã học về các ánh xạ bảo toàn cấu tr�
 ✅ **Phép đồng phôi:** Song ánh liên tục có ánh xạ ngược liên tục.  
 ✅ **Tính chất tô-pô:** Bất biến qua phép đồng phôi, dùng để phân biệt các không gian không đồng phôi.
 
-**Tiếp theo:** Trong Bài 01.04, ta sẽ tìm hiểu **Tô-pô con và Tô-pô tích** — hai phương pháp chính để xây dựng không gian tô-pô mới từ các không gian đã biết.
+Tiếp theo:** Trong Bài 01.04, ta sẽ tìm hiểu **Tô-pô con và Tô-pô tích** — hai phương pháp chính để xây dựng không gian tô-pô mới từ các không gian đã biết.
 
 ---
 
@@ -474,5 +474,5 @@ Trong bài giảng này, ta đã học về các ánh xạ bảo toàn cấu tr�
 
 ---
 
-**Bài trước:** [Lecture 01.02: Closed Sets, Closure, and Interior](/contents/vi/topology-chapter01/01_02_Closed_Sets_Closure_Interior/)  
-**Bài tiếp theo:** [Lecture 01.04: Subspace and Product Topology](/contents/vi/topology-chapter01/01_04_Subspace_Product_Topology/)
+Bài trước:** [Lecture 01.02: Closed Sets, Closure, and Interior](/contents/vi/topology-chapter01/01_02_Closed_Sets_Closure_Interior/)  
+Bài tiếp theo:** [Lecture 01.04: Subspace and Product Topology](/contents/vi/topology-chapter01/01_04_Subspace_Product_Topology/)

@@ -32,8 +32,8 @@ Two central properties from Chapter 02—**connectedness** and **compactness**�
 
 The two “most important” point-set properties — **cannot be split** and **every open cover has a finite subcover** — are the language of two modern questions: (1) how many pieces does the data have? (2) can a family of models walk from one minimum to another without climbing a loss wall?
 
-![Mug and torus](https://upload.wikimedia.org/wikipedia/commons/2/26/Mug_and_Torus_morph.gif)
-*Path-connectedness in shape space: a continuous path of homeomorphisms. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mug_and_Torus_morph.gif)*
+![Mug and torus]({{ site.baseurl }}/public/images/diagrams/svg/01_03_mug_to_torus_morph.svg)
+*Path-connectedness in shape space: a continuous path of homeomorphisms.*
 
 ---
 

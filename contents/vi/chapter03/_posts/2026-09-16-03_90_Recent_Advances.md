@@ -12,7 +12,7 @@ tags: [optional, recent-advances, hausdorff, embedding, stability]
 description: "Bài tùy chọn: tiên đề tách và metrization gặp ổn định TDA và phê bình UMAP. Không viết lại lý thuyết."
 ---
 
-**Bài tùy chọn.** Các tiên đề tách $$T_0$$–$$T_4$$, Bổ đề Urysohn và định lý mê-tric hóa của Chương 03 vẫn giữ nguyên. Bài này đặt câu hỏi: trong khoa học dữ liệu hiện đại, các dữ liệu và bất biến TDA "tách điểm" theo nghĩa nào?
+Bài tùy chọn.** Các tiên đề tách $$T_0$$–$$T_4$$, Bổ đề Urysohn và định lý mê-tric hóa của Chương 03 vẫn giữ nguyên. Bài này đặt câu hỏi: trong khoa học dữ liệu hiện đại, các dữ liệu và bất biến TDA "tách điểm" theo nghĩa nào?
 
 ---
 
@@ -25,9 +25,9 @@ Khi mở một biểu đồ UMAP hay t-SNE 2 chiều của hàng chục nghìn b
 Ngược lại, tính chất **Hausdorff** và **mê-tric hóa** của Chương 03 lại đóng vai trò cơ sở cho **không gian các biểu đồ bền vững** trong TDA, nơi ta đo khoảng cách giữa hai "hình dạng dữ liệu" một cách chặt chẽ và có định lý ổn định Lipschitz bảo chứng.
 
 ![Khoảng cách Hausdorff]({{ site.baseurl }}/public/images/diagrams/svg/03_90_hausdorff_distance.svg)
-*Khoảng cách Hausdorff giữa hai tập hợp: phiên bản định lượng gắn với tư duy tách điểm. Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hausdorff_distance_sample.svg)*
+*Khoảng cách Hausdorff giữa hai tập hợp: phiên bản định lượng gắn với tư duy tách điểm.*
 
-**Mạch bài học:** Kiến thức cần nhớ (khoảng cách Hausdorff & nút cổ chai trên biểu đồ bền vững, phê bình phép nhúng UMAP & điều kiện Lipschitz) → Giải thích: cầm tay tính khoảng cách Hausdorff $$d_H(A, B)$$ trên hai tập điểm hữu hạn để thấy độ nhạy với điểm nhiễu → Trực giác & 4 tiến bộ 2022–2026 → Bài tập.
+Mạch bài học:** Kiến thức cần nhớ (khoảng cách Hausdorff & nút cổ chai trên biểu đồ bền vững, phê bình phép nhúng UMAP & điều kiện Lipschitz) → Giải thích: cầm tay tính khoảng cách Hausdorff $$d_H(A, B)$$ trên hai tập điểm hữu hạn để thấy độ nhạy với điểm nhiễu → Trực giác & 4 tiến bộ 2022–2026 → Bài tập.
 
 ---
 
@@ -76,7 +76,7 @@ $$
 3. **Lấy cực đại hai chiều:** $$d_H(A, B) = \max(1, 3) = \mathbf{3}$$!
 
 <div class="textbook-statement" markdown="1">
-**Bài học trực quan cho khoa học dữ liệu:** Hai tập $$A = \{0, 2\}$$ và $$\{0, 1\}$$ ban đầu chỉ cách nhau $$1$$, nhưng chỉ cần **một điểm nhiễu ngoại lai duy nhất** là $$5$$ lọt vào $$B$$ đã kéo vọt khoảng cách Hausdorff lên $$3$$! Chính vì thế, các bài toán dữ liệu thực tế năm 2022–2026 thường kết hợp khoảng cách Hausdorff với khoảng cách Wasserstein hoặc lọc theo mật độ để chống ngoại lai.
+Bài học trực quan cho khoa học dữ liệu:** Hai tập $$A = \{0, 2\}$$ và $$\{0, 1\}$$ ban đầu chỉ cách nhau $$1$$, nhưng chỉ cần **một điểm nhiễu ngoại lai duy nhất** là $$5$$ lọt vào $$B$$ đã kéo vọt khoảng cách Hausdorff lên $$3$$! Chính vì thế, các bài toán dữ liệu thực tế năm 2022–2026 thường kết hợp khoảng cách Hausdorff với khoảng cách Wasserstein hoặc lọc theo mật độ để chống ngoại lai.
 </div>
 
 </details>

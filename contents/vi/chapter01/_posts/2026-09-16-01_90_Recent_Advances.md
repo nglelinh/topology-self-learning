@@ -12,7 +12,7 @@ tags: [optional, recent-advances, clustering, topology-of-data, tda]
 description: "Bài tùy chọn: point-set topology gặp clustering và TDA (2022–2026). Không viết lại lý thuyết."
 ---
 
-**Bài tùy chọn.** Các định nghĩa về tập mở, cơ sở, bao đóng và ánh xạ liên tục của Chương 01 vẫn giữ nguyên. Bài này chỉ trình bày cách các khái niệm đó xuất hiện trong bài toán phân cụm và phân tích dữ liệu khi $$X$$ là một đám mây điểm.
+Bài tùy chọn.** Các định nghĩa về tập mở, cơ sở, bao đóng và ánh xạ liên tục của Chương 01 vẫn giữ nguyên. Bài này chỉ trình bày cách các khái niệm đó xuất hiện trong bài toán phân cụm và phân tích dữ liệu khi $$X$$ là một đám mây điểm.
 
 ---
 
@@ -25,9 +25,9 @@ Khi một nhà khoa học dữ liệu chạy thuật toán phân cụm trên t�
 Một tô-pô trên $$X$$ mô tả cấu trúc lân cận mà không cần cố định mê-tric; tương tự, giai đoạn 2022–2026 chứng kiến sự trưởng thành mạnh mẽ của **phân cụm tô-pô đa tỷ lệ** (như ToMATo và phân cụm dựa trên homology bền vững $$H_0$$), nơi các thuật toán đi kèm định lý ổn định toán học chặt chẽ.
 
 ![Phân cụm]({{ site.baseurl }}/public/images/diagrams/svg/01_90_mapper_clustering.svg)
-*Hai cụm trong mặt phẳng: phiên bản rời rạc của tính không liên thông. Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cluster-2.svg)*
+*Hai cụm trong mặt phẳng: phiên bản rời rạc của tính không liên thông.*
 
-**Mạch bài học:** Kiến thức cần nhớ (phân cụm liên kết đơn & $$H_0$$ persistence, lọc theo mật độ ToMATo & giảm chiều bảo toàn lân cận) → Giải thích: cầm tay chạy phân cụm đa tỷ lệ trên 4 điểm trên trục số và đọc số cụm thật → Trực giác & 4 tiến bộ 2022–2026 → Bài tập.
+Mạch bài học:** Kiến thức cần nhớ (phân cụm liên kết đơn & $$H_0$$ persistence, lọc theo mật độ ToMATo & giảm chiều bảo toàn lân cận) → Giải thích: cầm tay chạy phân cụm đa tỷ lệ trên 4 điểm trên trục số và đọc số cụm thật → Trực giác & 4 tiến bộ 2022–2026 → Bài tập.
 
 ---
 
@@ -69,7 +69,7 @@ Khoảng cách giữa các cặp điểm kề nhau lần lượt là $$d(x_1, x_
 4. **Trong cả dải dài $$1.5 \le r < 4$$:** Cấu trúc **2 cụm đứng yên bất biến** suốt độ dài $$\Delta r = 4 - 1.5 = 2.5$$!
 5. **Tại $$r = 4$$:** Cạnh nối $$(x_2, x_3)$$ xuất hiện → mọi điểm hợp thành **1 cụm duy nhất** (thanh sống dài thứ hai chết tại $$r = 4$$; thanh cuối cùng sống tới $$\infty$$).
 
-**Kết luận đọc từ mã vạch:** Bốn khoảng đời của $$H_0$$ là $$[0, 1),\; [0, 1.5),\; [0, 4),\; [0, \infty)$$. Khoảng nhảy lớn giữa $$1.5$$ và $$4$$ là dấu hiệu toán học định lượng khẳng định dữ liệu này tự nhiên chia thành **2 cụm**!
+Kết luận đọc từ mã vạch:** Bốn khoảng đời của $$H_0$$ là $$[0, 1),\; [0, 1.5),\; [0, 4),\; [0, \infty)$$. Khoảng nhảy lớn giữa $$1.5$$ và $$4$$ là dấu hiệu toán học định lượng khẳng định dữ liệu này tự nhiên chia thành **2 cụm**!
 
 </details>
 
@@ -109,7 +109,7 @@ Ballester, Casacuberta và Escalera (2023) khảo sát việc ứng dụng TDA �
 
 - Rubén Ballester, Carles Casacuberta, Sergio Escalera, *Topological Data Analysis for Neural Network Analysis: A Comprehensive Survey*, arXiv:2312.05840 (2023).
 
-**Nhắc lại định nghĩa:** Nếu $$f: X \to Y$$ liên tục và $$U \subset Y$$ mở thì $$f^{-1}(U)$$ mở trong $$X$$. Trong một bộ mã hóa (*encoder*), tập mở thường được xấp xỉ bởi các hình cầu trong không gian tiềm ẩn; khi bộ mã hóa vi phạm tính liên tục theo nghĩa này, các cụm dữ liệu có thể bị xé rách.
+Nhắc lại định nghĩa:** Nếu $$f: X \to Y$$ liên tục và $$U \subset Y$$ mở thì $$f^{-1}(U)$$ mở trong $$X$$. Trong một bộ mã hóa (*encoder*), tập mở thường được xấp xỉ bởi các hình cầu trong không gian tiềm ẩn; khi bộ mã hóa vi phạm tính liên tục theo nghĩa này, các cụm dữ liệu có thể bị xé rách.
 
 ---
 

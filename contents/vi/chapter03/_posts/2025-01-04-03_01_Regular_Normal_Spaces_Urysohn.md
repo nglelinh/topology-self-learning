@@ -11,7 +11,7 @@ description: "T₃ (Regular) và T₄ (Normal) spaces, Urysohn's Lemma, Tietze E
 order: 1
 ---
 
-**Không gian Chính quy, Chuẩn tắc và Bổ đề Urysohn**
+Không gian Chính quy, Chuẩn tắc và Bổ đề Urysohn**
 
 ---
 
@@ -28,7 +28,7 @@ $$
 ![Regular and Normal spaces]({{ site.baseurl }}/public/images/diagrams/normal_space.png)  
 *Không gian chuẩn tắc: hai tập đóng rời nhau có hai lân cận mở rời nhau - Nguồn minh họa khái niệm*
 
-**Mạch bài học:** Kiến thức cần nhớ (từ tách điểm sang tách tập đóng $$T_3, T_{3.5}, T_4$$, ý nghĩa của Bổ đề Urysohn & Định lý mở rộng Tietze) → Giải thích: cầm tay dựng hàm Urysohn tường minh trên $$\mathbb{R}$$ tách $$(-\infty, 0]$$ và $$[2, +\infty)$$ → Định nghĩa hình thức & Chứng minh → Bài tập & Tóm tắt.
+Mạch bài học:** Kiến thức cần nhớ (từ tách điểm sang tách tập đóng $$T_3, T_{3.5}, T_4$$, ý nghĩa của Bổ đề Urysohn & Định lý mở rộng Tietze) → Giải thích: cầm tay dựng hàm Urysohn tường minh trên $$\mathbb{R}$$ tách $$(-\infty, 0]$$ và $$[2, +\infty)$$ → Định nghĩa hình thức & Chứng minh → Bài tập & Tóm tắt.
 
 ---
 
@@ -93,7 +93,7 @@ Hãy tự tay kiểm tra công thức này trên $$\mathbb{R}$$ với $$A = (-\i
 ### 1. Không gian $$T_3$$ (Chính quy — Regular)
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Không gian chính quy — Regular Space):**  
+Định nghĩa (Không gian chính quy — Regular Space):**  
 Không gian $$X$$ là **chính quy** (*regular*) nếu với mọi điểm $$x \in X$$ và mọi tập đóng $$F$$ không chứa $$x$$, tồn tại hai tập mở rời nhau tách $$x$$ và $$F$$:
 
 $$
@@ -102,53 +102,53 @@ $$
 </div>
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Không gian $$T_3$$):**  
+Định nghĩa (Không gian $$T_3$$):**  
 Theo quy ước phổ biến trong giáo trình (như Munkres), $$X$$ là **$$T_3$$** nếu $$X$$ vừa **chính quy** vừa **$$T_1$$**.
 </div>
 
 ![Regular space illustration]({{ site.baseurl }}/public/images/diagrams/svg/03_01_regular_normal_hierarchy.svg)  
 *Không gian chính quy: tách điểm và tập đóng bằng hai tập mở rời nhau - Nguồn minh họa khái niệm*
 
-**Ví dụ 1: Không gian mê-tric**
+Ví dụ 1: Không gian mê-tric**
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:** Mọi không gian mê-tric đều là không gian chính quy (và do đó $$T_3$$).
+Định lý:** Mọi không gian mê-tric đều là không gian chính quy (và do đó $$T_3$$).
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:**  
+Chứng minh:**  
 Cho $$x \notin F$$ ($$F$$ đóng khác rỗng). Đặt $$d = d(x, F) = \inf\{d(x, y) : y \in F\} > 0$$ (vì $$F$$ đóng và $$x \notin F$$). Khi đó $$U = B(x, d/2)$$ và $$V = \bigcup_{y \in F} B(y, d/2)$$ là hai tập mở rời nhau (theo bất đẳng thức tam giác) tách $$x$$ và $$F$$.
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Hệ quả:** $$\mathbb{R}^n$$ với tô-pô Euclid là không gian $$T_3$$.
+Hệ quả:** $$\mathbb{R}^n$$ với tô-pô Euclid là không gian $$T_3$$.
 </div>
 
-**Ví dụ 2: Không gian compact Hausdorff**
+Ví dụ 2: Không gian compact Hausdorff**
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:** Mọi không gian compact Hausdorff đều là không gian chính quy.
+Định lý:** Mọi không gian compact Hausdorff đều là không gian chính quy.
 </div>
 
 <div class="textbook-proof" markdown="1">
 <details markdown="1">
 <summary><strong>🔍 Xem phác thảo chứng minh chi tiết</strong></summary>
 
-**Phác thảo chứng minh:**  
+Phác thảo chứng minh:**  
 Cho $$x \notin F$$ ($$F$$ đóng, suy ra $$F$$ compact). Với mỗi $$y \in F$$, do $$X$$ Hausdorff nên có hai tập mở rời nhau $$U_y \ni x$$ và $$V_y \ni y$$. Họ $$\{V_y\}_{y \in F}$$ phủ $$F$$ nên có phủ con hữu hạn $$V_{y_1}, \dots, V_{y_n}$$. Khi đó $$U = \bigcap_{i=1}^n U_{y_i}$$ và $$V = \bigcup_{i=1}^n V_{y_i}$$ là hai tập mở rời nhau tách $$x$$ và $$F$$.
 
 </details>
 
 </div>
 
-**Phản ví dụ:** Tập không đếm được với tô-pô đồng đếm được không chính quy (thậm chí không Hausdorff): với $$x \neq y$$, tập $$F = \{y\}$$ đóng nhưng mọi cặp tập mở khác rỗng đều giao nhau.
+Phản ví dụ:** Tập không đếm được với tô-pô đồng đếm được không chính quy (thậm chí không Hausdorff): với $$x \neq y$$, tập $$F = \{y\}$$ đóng nhưng mọi cặp tập mở khác rỗng đều giao nhau.
 
 ---
 
 ### 2. Không gian $$T_4$$ (Chuẩn tắc — Normal)
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Không gian chuẩn tắc — Normal Space):**  
+Định nghĩa (Không gian chuẩn tắc — Normal Space):**  
 Không gian $$X$$ là **chuẩn tắc** (*normal*) nếu với mọi hai tập đóng rời nhau $$A, B$$, tồn tại hai tập mở rời nhau $$U, V$$ chứa chúng:
 
 $$
@@ -157,38 +157,38 @@ $$
 </div>
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Không gian $$T_4$$):**  
+Định nghĩa (Không gian $$T_4$$):**  
 $$X$$ là **$$T_4$$** nếu $$X$$ vừa **chuẩn tắc** vừa **$$T_1$$**.
 </div>
 
 ![Normal space illustration]({{ site.baseurl }}/public/images/diagrams/t4_space.png)  
 *Không gian chuẩn tắc: hai tập đóng rời nhau có hai lân cận mở rời nhau - Nguồn minh họa khái niệm*
 
-**Ví dụ 1: Không gian mê-tric**
+Ví dụ 1: Không gian mê-tric**
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:** Mọi không gian mê-tric đều là không gian chuẩn tắc (và do đó $$T_4$$).
+Định lý:** Mọi không gian mê-tric đều là không gian chuẩn tắc (và do đó $$T_4$$).
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:**  
+Chứng minh:**  
 Cho $$A, B$$ là hai tập đóng rời nhau khác rỗng. Đặt $$d_A(x) = \inf\{d(x, a) : a \in A\}$$ và $$d_B(x) = \inf\{d(x, b) : b \in B\}$$ (hai hàm liên tục). Hai tập $$U = \{x : d_A(x) < d_B(x)\}$$ và $$V = \{x : d_B(x) < d_A(x)\}$$ đều mở, rời nhau và thỏa $$A \subseteq U, B \subseteq V$$.
 </div>
 
-**Ví dụ 2: Không gian compact Hausdorff**
+Ví dụ 2: Không gian compact Hausdorff**
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:** Mọi không gian compact Hausdorff đều là không gian chuẩn tắc.
+Định lý:** Mọi không gian compact Hausdorff đều là không gian chuẩn tắc.
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:** Tương tự trường hợp chính quy: trước hết tách từng điểm $$a \in A$$ với tập đóng $$B$$ (nhờ tính chính quy), rồi dùng tính compact của $$A$$ để trích ra hữu hạn tập mở.
+Chứng minh:** Tương tự trường hợp chính quy: trước hết tách từng điểm $$a \in A$$ với tập đóng $$B$$ (nhờ tính chính quy), rồi dùng tính compact của $$A$$ để trích ra hữu hạn tập mở.
 </div>
 
-**Phản ví dụ — Mặt phẳng Sorgenfrey:** Đường thẳng Sorgenfrey $$\mathbb{R}_\ell$$ (tô-pô giới hạn dưới với cơ sở $$\{[a, b)\}$$) là không gian chuẩn tắc, nhưng tích của nó — **mặt phẳng Sorgenfrey** $$\mathbb{R}_\ell \times \mathbb{R}_\ell$$ — **không chuẩn tắc**. Điều này cho thấy tính chuẩn tắc không được bảo toàn qua phép lấy tích Đề-các (kể cả tích hữu hạn).
+Phản ví dụ — Mặt phẳng Sorgenfrey:** Đường thẳng Sorgenfrey $$\mathbb{R}_\ell$$ (tô-pô giới hạn dưới với cơ sở $$\{[a, b)\}$$) là không gian chuẩn tắc, nhưng tích của nó — **mặt phẳng Sorgenfrey** $$\mathbb{R}_\ell \times \mathbb{R}_\ell$$ — **không chuẩn tắc**. Điều này cho thấy tính chuẩn tắc không được bảo toàn qua phép lấy tích Đề-các (kể cả tích hữu hạn).
 
 <div class="textbook-proof" markdown="1">
-**Ghi chú:** Phản ví dụ này dùng tính không đếm được của đường chéo phụ $$y = -x$$ kết hợp với tính khả ly của $$\mathbb{R}_\ell \times \mathbb{R}_\ell$$.
+Ghi chú:** Phản ví dụ này dùng tính không đếm được của đường chéo phụ $$y = -x$$ kết hợp với tính khả ly của $$\mathbb{R}_\ell \times \mathbb{R}_\ell$$.
 </div>
 
 ---
@@ -196,7 +196,7 @@ Cho $$A, B$$ là hai tập đóng rời nhau khác rỗng. Đặt $$d_A(x) = \in
 ### 3. Bổ đề Urysohn (Urysohn's Lemma)
 
 <div class="textbook-theorem" markdown="1">
-**Bổ đề Urysohn:**
+Bổ đề Urysohn:**
 
 > **Nếu $$X$$ là không gian chuẩn tắc và $$A, B \subseteq X$$ là hai tập đóng rời nhau, thì tồn tại hàm liên tục $$f: X \to [0, 1]$$ sao cho:**
 > $$f(A) = \{0\}, \quad f(B) = \{1\}$$
@@ -209,11 +209,11 @@ Bổ đề Urysohn chuyển một tính chất thuần túy tập hợp (tách h
 
 Nhắc lại đặc trưng tương đương của tính chuẩn tắc: với mọi tập đóng $$C$$ và tập mở $$W \supseteq C$$, tồn tại tập mở $$U$$ sao cho $$C \subseteq U \subseteq \text{cl}(U) \subseteq W$$.
 
-**Bước 1:** Đặt $$U_1 = X \setminus B$$ (tập mở chứa $$A$$). Áp dụng liên tiếp tính chuẩn tắc theo các số hữu tỉ nhị phân (hoặc toàn bộ $$\mathbb{Q} \cap [0, 1]$$), ta xây dựng họ tập mở $$\{U_r\}_{r \in \mathbb{Q} \cap [0, 1]}$$ sao cho:
+Bước 1:** Đặt $$U_1 = X \setminus B$$ (tập mở chứa $$A$$). Áp dụng liên tiếp tính chuẩn tắc theo các số hữu tỉ nhị phân (hoặc toàn bộ $$\mathbb{Q} \cap [0, 1]$$), ta xây dựng họ tập mở $$\{U_r\}_{r \in \mathbb{Q} \cap [0, 1]}$$ sao cho:
 - $$A \subseteq U_0 \subseteq \text{cl}(U_0) \subseteq U_1 = X \setminus B$$;
 - Với mọi $$r < s$$ trong $$\mathbb{Q} \cap [0, 1]$$, ta có $$\text{cl}(U_r) \subseteq U_s$$ (chẳng hạn chọn $$U_{1/2}$$ sao cho $$\text{cl}(U_0) \subseteq U_{1/2} \subseteq \text{cl}(U_{1/2}) \subseteq U_1$$, rồi tiếp tục chia đôi).
 
-**Bước 2:** Định nghĩa hàm $$f: X \to [0, 1]$$:
+Bước 2:** Định nghĩa hàm $$f: X \to [0, 1]$$:
 $$
 f(x) = \begin{cases}
 \inf\{r \in \mathbb{Q} \cap [0,1] : x \in U_r\} & \text{if } x \in U_1 \\
@@ -221,7 +221,7 @@ f(x) = \begin{cases}
 \end{cases}
 $$
 
-**Bước 3:** Kiểm tra:
+Bước 3:** Kiểm tra:
 - Với mọi $$x \in A$$, $$x \in U_r$$ với mọi $$r \ge 0$$, nên $$f(x) = 0$$.
 - Với mọi $$x \in B$$, $$x \notin U_1$$, nên $$f(x) = 1$$.
 - Tính liên tục suy từ các đẳng thức $$f^{-1}([0, a)) = \bigcup_{r < a} U_r$$ (mở) và $$f^{-1}((a, 1]) = \bigcup_{s > a} (X \setminus \text{cl}(U_s))$$ (mở).
@@ -231,7 +231,7 @@ $$
 ### 4. Định lý mở rộng Tietze (Tietze Extension Theorem)
 
 <div class="textbook-theorem" markdown="1">
-**Định lý mở rộng Tietze:**
+Định lý mở rộng Tietze:**
 
 > **Nếu $$X$$ là không gian chuẩn tắc, $$A \subseteq X$$ là tập con đóng và $$f: A \to [a, b]$$ là hàm liên tục, thì tồn tại hàm liên tục mở rộng $$F: X \to [a, b]$$ sao cho $$F\vert_A = f$$.**
 </div>
@@ -257,12 +257,12 @@ Không mất tính tổng quát, co giãn miền giá trị về $$[-1, 1]$$, t�
 ### 5. Không gian $$T_{3.5}$$ (Hoàn toàn chính quy / Tychonoff)
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Hoàn toàn chính quy — Completely Regular):**  
+Định nghĩa (Hoàn toàn chính quy — Completely Regular):**  
 Không gian $$X$$ là **hoàn toàn chính quy** nếu với mọi $$x \in X$$ và mọi tập đóng $$F$$ không chứa $$x$$ ($$x \notin F$$), tồn tại hàm liên tục $$f: X \to [0, 1]$$ sao cho $$f(x) = 0$$ và $$f(F) = \{1\}$$.
 </div>
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Không gian $$T_{3.5}$$ / Tychonoff):**  
+Định nghĩa (Không gian $$T_{3.5}$$ / Tychonoff):**  
 $$X$$ là **không gian Tychonoff** ($$T_{3.5}$$) nếu $$X$$ vừa hoàn toàn chính quy vừa $$T_1$$.
 </div>
 
@@ -274,12 +274,12 @@ $$
 Mọi không gian mê-tric, mọi không gian compact Hausdorff và mọi không gian con của không gian Tychonoff đều là không gian Tychonoff.
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Định lý nhúng Tychonoff):**  
+Định lý (Định lý nhúng Tychonoff):**  
 $$X$$ là không gian Tychonoff $$\iff X$$ đồng phôi với một không gian con của tích $$[0, 1]^I$$ (với một tập chỉ số $$I$$ thích hợp).
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Ghi chú:** Phép nhúng được cho bởi ánh xạ đánh giá $$x \mapsto (f(x))_{f \in C(X, [0, 1])}$$ (cơ sở xây dựng compact hóa Stone–Čech).
+Ghi chú:** Phép nhúng được cho bởi ánh xạ đánh giá $$x \mapsto (f(x))_{f \in C(X, [0, 1])}$$ (cơ sở xây dựng compact hóa Stone–Čech).
 </div>
 
 ---
@@ -301,7 +301,7 @@ $$X$$ là không gian Tychonoff $$\iff X$$ đồng phôi với một không gian
 ```
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Tính bảo toàn):**
+Định lý (Tính bảo toàn):**
 - Không gian con của không gian $$T_3$$ là $$T_3$$.
 - Không gian con của không gian Tychonoff là Tychonoff.
 - Tích tùy ý các không gian Tychonoff là Tychonoff.
@@ -415,7 +415,7 @@ $$X$$ là không gian Tychonoff $$\iff X$$ đồng phôi với một không gian
 ✅ **Định lý mở rộng Tietze:** Mọi hàm liên tục từ tập con đóng của không gian chuẩn tắc vào $$[a, b]$$ (hoặc $$\mathbb{R}$$) đều mở rộng liên tục được ra toàn không gian.  
 ✅ **$$T_{3.5}$$ (Tychonoff):** Tách điểm và tập đóng bằng hàm liên tục; tương đương với việc nhúng được vào $$[0, 1]^I$$.
 
-**Tiếp theo:** Bài 03.02 sẽ trình bày **Các tiên đề đếm được** (*Countability Axioms*) — đếm được thứ nhất, đếm được thứ hai, khả ly và Lindelöf.
+Tiếp theo:** Bài 03.02 sẽ trình bày **Các tiên đề đếm được** (*Countability Axioms*) — đếm được thứ nhất, đếm được thứ hai, khả ly và Lindelöf.
 
 ---
 
@@ -425,5 +425,5 @@ $$X$$ là không gian Tychonoff $$\iff X$$ đồng phôi với một không gian
 
 ---
 
-**Bài trước:** [Lecture 03.00: T₀, T₁, T₂ Spaces](/contents/vi/topology-chapter03/03_00_Separation_Axioms_T0_T1_T2/)  
-**Bài tiếp theo:** [Lecture 03.02: Countability Axioms](/contents/vi/topology-chapter03/03_02_Countability_Axioms/)
+Bài trước:** [Lecture 03.00: T₀, T₁, T₂ Spaces](/contents/vi/topology-chapter03/03_00_Separation_Axioms_T0_T1_T2/)  
+Bài tiếp theo:** [Lecture 03.02: Countability Axioms](/contents/vi/topology-chapter03/03_02_Countability_Axioms/)

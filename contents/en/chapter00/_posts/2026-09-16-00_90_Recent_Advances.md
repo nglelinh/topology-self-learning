@@ -34,8 +34,8 @@ Chapter 00 starts every space from a **set** $$X$$ and a family of subsets. In m
 
 That is the bridge from set theory to **Topological Data Analysis (TDA)**. The four advances below turn Chapter 00 language into algorithms.
 
-![Point cloud on a torus](https://upload.wikimedia.org/wikipedia/commons/4/4c/Point_cloud_torus.gif)
-*A torus sampled by finitely many points — the native object of TDA. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Point_cloud_torus.gif)*
+![Point cloud on a torus]({{ site.baseurl }}/public/images/diagrams/svg/00_90_point_cloud_torus_tda.svg)
+*A torus sampled by finitely many points — the native object of TDA.*
 
 ---
 

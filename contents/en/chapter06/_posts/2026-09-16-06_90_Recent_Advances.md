@@ -32,11 +32,11 @@ Three core ideas from algebraic topology's Chapter 06 explain surprising empiric
 
 A homotopy is a continuous deformation of maps. In deep learning two weights $$w_0,w_1$$ lie in the “same mode” when a path $$\gamma$$ keeps $$L(\gamma(t))$$ under a barrier — a path-homotopy in a sublevel set. The Ballester–Casacuberta–Escalera survey (2023) and 2025–2026 mode-connectivity papers turn Chapter 06 into a reading tool for empirical work.
 
-![Neural network](https://upload.wikimedia.org/wikipedia/commons/4/46/Colored_neural_network.svg)
-*A feedforward net is a composite map $$f:X\to Y$$ — an object of homotopy. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Colored_neural_network.svg)*
+![Neural network]({{ site.baseurl }}/public/images/diagrams/svg/06_90_neural_topology_untangle.svg)
+*A feedforward net is a composite map $$f:X\to Y$$ — an object of homotopy.*
 
-![Covering of the circle](https://upload.wikimedia.org/wikipedia/commons/5/54/Covering_map.png)
-*The covering $$\mathbb{R}\to S^1$$: many preimages, one loop. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Covering_map.png)*
+![Covering of the circle]({{ site.baseurl }}/public/images/diagrams/svg/06_03_covering_helix_r_s1.svg)
+*The covering $$\mathbb{R}\to S^1$$: many preimages, one loop.*
 
 ---
 

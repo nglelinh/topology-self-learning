@@ -11,7 +11,7 @@ description: "Tập đóng, closure operator, interior, boundary, và limit poin
 order: 2
 ---
 
-**Tập đóng, Bao đóng và Phần trong**
+Tập đóng, Bao đóng và Phần trong**
 
 ---
 
@@ -21,7 +21,7 @@ Hãy nghĩ về đường biên giới của một quốc gia trên bản đồ.
 
 Điều kỳ thú trong Tô-pô học là trực giác bản đồ đó vẫn đúng một cách đáng kinh ngạc — nhưng đồng thời cũng ẩn chứa những cú sốc thú vị: trên trục số thực $$\mathbb{R}$$, tập số hữu tỉ $$\mathbb{Q}$$ có **phần trong rỗng tuếch** (không chứa nổi một khoảng mở bé xíu nào) nhưng **biên của nó lại là toàn bộ trục số $$\mathbb{R}$$**! Bài giảng này xây dựng trọn vẹn hệ sinh thái đối ngẫu giữa tập mở và tập đóng, cùng ba toán tử nền tảng $$\operatorname{int}$$, $$\operatorname{cl}$$, $$\partial$$, điểm tụ và tính trù mật.
 
-**Mạch bài học:** Kiến thức cần nhớ (đối ngẫu mở–đóng & tiên đề Kuratowski, phân loại điểm & tính trù mật) → Giải thích: cầm tay tính trọn bộ $$\operatorname{int}, \operatorname{cl}, \partial, A'$$ cho 3 tập mẫu kinh điển trên $$\mathbb{R}$$ → Trực giác & Định nghĩa hình thức → Bài tập & Tóm tắt.
+Mạch bài học:** Kiến thức cần nhớ (đối ngẫu mở–đóng & tiên đề Kuratowski, phân loại điểm & tính trù mật) → Giải thích: cầm tay tính trọn bộ $$\operatorname{int}, \operatorname{cl}, \partial, A'$$ cho 3 tập mẫu kinh điển trên $$\mathbb{R}$$ → Trực giác & Định nghĩa hình thức → Bài tập & Tóm tắt.
 
 ---
 
@@ -62,7 +62,7 @@ Hãy tự tay tính đủ 4 đại lượng cho ba tập con của $$\mathbb{R}$
 | $$A_2 = \mathbb{Q}$$ | $$\emptyset$$ | $$\mathbb{R}$$ | $$\mathbb{R}$$ | $$\mathbb{R}$$ |
 | $$A_3 = \bigl\{\tfrac{1}{n} : n \in \mathbb{N}^*\bigr\}$$ | $$\emptyset$$ | $$\{0\}$$ | $$A_3 \cup \{0\}$$ | $$A_3 \cup \{0\}$$ |
 
-**Kiểm tra từng chi tiết thú vị:**
+Kiểm tra từng chi tiết thú vị:**
 1. Với $$A_1 = [0, 1) \cup \{2\}$$: điểm $$2$$ thuộc $$A_1$$ nhưng không thuộc $$A_1'$$ (vì khoảng mở $$(1.5, 2.5)$$ chỉ cắt $$A_1$$ tại đúng $$2$$) → $$2$$ là **điểm cô lập**, đồng thời là điểm biên vì mọi khoảng quanh $$2$$ đều cắt cả $$A_1$$ (tại $$2$$) lẫn $$\mathbb{R}\setminus A_1$$. Còn điểm $$1 \notin A_1$$ nhưng là điểm tụ nên bị hút vào bao đóng!
 2. Với $$A_2 = \mathbb{Q}$$: mọi khoảng mở $$(a, b)$$ đều chứa cả số hữu tỉ lẫn số vô tỉ, nên không có khoảng nào nằm trọn trong $$\mathbb{Q}$$ ($$\operatorname{int}(\mathbb{Q}) = \emptyset$$), trong khi mọi số thực đều là giới hạn của dãy số hữu tỉ ($$\operatorname{cl}(\mathbb{Q}) = \mathbb{R}$$). Do đó **biên của $$\mathbb{Q}$$ là toàn bộ $$\mathbb{R}$$**!
 3. Với $$A_3 = \{1, 1/2, 1/3, \dots\}$$: mọi điểm $$1/n$$ đều cô lập, nhưng dãy $$1/n \to 0$$ làm cho $$0$$ trở thành điểm tụ duy nhất — chứng tỏ $$A_3$$ **không đóng** vì thiếu mất điểm tụ $$0$$!
@@ -85,7 +85,7 @@ Hãy hình dung một vùng đất $$A$$ trên bản đồ. Mọi điểm trên 
 ![Interior, Boundary, Exterior]({{ site.baseurl }}/public/images/diagrams/svg/01_02_interior_closure_boundary.svg)  
 *Phần trong (xanh), Biên (đỏ), Phần ngoài (trắng)*
 
-**Ví dụ cụ thể trong $$\mathbb{R}$$:** Xét nửa khoảng $$A = [0, 1)$$.
+Ví dụ cụ thể trong $$\mathbb{R}$$:** Xét nửa khoảng $$A = [0, 1)$$.
 - **Phần trong:** $$\text{int}(A) = (0, 1)$$, vì mọi điểm trong $$(0, 1)$$ đều có một khoảng mở nhỏ nằm trọn trong $$A$$, còn điểm $0$ thì không (mọi khoảng mở chứa $0$ đều chứa số âm không thuộc $$A$$).
 - **Biên:** $$\partial A = \{0, 1\}$$, vì mọi lân cận của $0$ hoặc $1$ đều giao với cả $$A$$ lẫn $$\mathbb{R} \setminus A$$.
 - **Bao đóng:** $$\text{cl}(A) = [0, 1]$$, thu được bằng cách bổ sung điểm biên $1$ vào $$A$$.
@@ -102,7 +102,7 @@ Ta luôn có chuỗi bao hàm $$\text{int}(A) \subseteq A \subseteq \text{cl}(A)
 ### 1. Tập đóng (Closed Sets)
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Tập đóng):**  
+Định nghĩa (Tập đóng):**  
 Trong không gian tô-pô $$(X, \tau)$$, tập con $$F \subseteq X$$ là **tập đóng** (*closed*) nếu phần bù của nó là tập mở:
 
 $$
@@ -110,33 +110,33 @@ F \text{ closed} \iff X \setminus F \in \tau
 $$
 </div>
 
-**Ví dụ trong $$\mathbb{R}$$ (tô-pô Euclid):** Các đoạn $$[a, b]$$, tập đơn điểm $$\{x\}$$, tập số tự nhiên $$\mathbb{N}$$ và tập Cantor đều là các tập đóng.
+Ví dụ trong $$\mathbb{R}$$ (tô-pô Euclid):** Các đoạn $$[a, b]$$, tập đơn điểm $$\{x\}$$, tập số tự nhiên $$\mathbb{N}$$ và tập Cantor đều là các tập đóng.
 
-**Hệ tiên đề đối ngẫu cho tập đóng:**
+Hệ tiên đề đối ngẫu cho tập đóng:**
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:** Họ tất cả các tập đóng trong $$(X, \tau)$$ thỏa mãn:
+Định lý:** Họ tất cả các tập đóng trong $$(X, \tau)$$ thỏa mãn:
 </div>
 
-**(C1)** $$\emptyset$$ và $$X$$ là các tập đóng.
+(C1)** $$\emptyset$$ và $$X$$ là các tập đóng.
 
-**(C2)** **Giao tùy ý** của các tập đóng là tập đóng:
+(C2)** **Giao tùy ý** của các tập đóng là tập đóng:
 $$
 \{F_\alpha\}_{\alpha \in I} \text{ closed} \implies \bigcap_{\alpha \in I} F_\alpha \text{ closed}
 $$
 
-**(C3)** **Hợp hữu hạn** của các tập đóng là tập đóng:
+(C3)** **Hợp hữu hạn** của các tập đóng là tập đóng:
 $$
 F_1, \ldots, F_n \text{ closed} \implies F_1 \cup \cdots \cup F_n \text{ closed}
 $$
 
 <div class="textbook-proof textbook-proof-marked" markdown="1">
-**Chứng minh:** Sử dụng công thức De Morgan:
+Chứng minh:** Sử dụng công thức De Morgan:
 - $$X \setminus \left(\bigcap F_\alpha\right) = \bigcup (X \setminus F_\alpha) \in \tau$$ (hợp tùy ý các tập mở là tập mở).
 - $$X \setminus (F_1 \cup \cdots \cup F_n) = (X \setminus F_1) \cap \cdots \cap (X \setminus F_n) \in \tau$$ (giao hữu hạn các tập mở là tập mở). ∎
 </div>
 
-**So sánh đối ngẫu giữa tập mở và tập đóng:**
+So sánh đối ngẫu giữa tập mở và tập đóng:**
 
 | Tập mở | Tập đóng |
 |-----------|-------------|
@@ -144,14 +144,14 @@ $$
 | Đóng với hợp tùy ý | Đóng với **giao tùy ý** |
 | Đóng với giao hữu hạn | Đóng với **hợp hữu hạn** |
 
-**Lưu ý:** "Không mở" không đồng nghĩa với "đóng", và "không đóng" không đồng nghĩa với "mở". Một tập có thể vừa mở vừa đóng (gọi là tập *vừa đóng vừa mở*, tiếng Anh: *clopen*), hoặc không mở cũng không đóng (như $$[0, 1)$$ trong $$\mathbb{R}$$).
+Lưu ý:** "Không mở" không đồng nghĩa với "đóng", và "không đóng" không đồng nghĩa với "mở". Một tập có thể vừa mở vừa đóng (gọi là tập *vừa đóng vừa mở*, tiếng Anh: *clopen*), hoặc không mở cũng không đóng (như $$[0, 1)$$ trong $$\mathbb{R}$$).
 
 ---
 
 ### 2. Toán tử bao đóng (Closure Operator)
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Bao đóng):**  
+Định nghĩa (Bao đóng):**  
 Cho $$A \subseteq X$$. **Bao đóng** (*closure*) của $$A$$ là giao của tất cả các tập đóng chứa $$A$$:
 
 $$
@@ -161,30 +161,30 @@ $$
 
 Về trực giác, $$\text{cl}(A)$$ là **tập đóng nhỏ nhất** chứa $$A$$.
 
-**Ví dụ trong $$\mathbb{R}$$:** $$\text{cl}((0, 1)) = [0, 1]$$; $$\text{cl}([0, 1]) = [0, 1]$$; $$\text{cl}(\mathbb{Q}) = \mathbb{R}$$; và $$\text{cl}(\{1/n : n \in \mathbb{N}^*\}) = \{1/n : n \in \mathbb{N}^*\} \cup \{0\}$$.
+Ví dụ trong $$\mathbb{R}$$:** $$\text{cl}((0, 1)) = [0, 1]$$; $$\text{cl}([0, 1]) = [0, 1]$$; $$\text{cl}(\mathbb{Q}) = \mathbb{R}$$; và $$\text{cl}(\{1/n : n \in \mathbb{N}^*\}) = \{1/n : n \in \mathbb{N}^*\} \cup \{0\}$$.
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Các tính chất của bao đóng):**
+Định lý (Các tính chất của bao đóng):**
 
 Toán tử bao đóng thỏa mãn bốn **tiên đề bao đóng Kuratowski**:
 </div>
 
-**(K1) Tính mở rộng (Extensivity):**
+(K1) Tính mở rộng (Extensivity):**
 $$
 A \subseteq \overline{A}
 $$
 
-**(K2) Tính lũy đẳng (Idempotence):**
+(K2) Tính lũy đẳng (Idempotence):**
 $$
 \overline{\overline{A}} = \overline{A}
 $$
 
-**(K3) Bảo toàn phép hợp hữu hạn:**
+(K3) Bảo toàn phép hợp hữu hạn:**
 $$
 \overline{A \cup B} = \overline{A} \cup \overline{B}
 $$
 
-**(K4) Bảo toàn tập rỗng:**
+(K4) Bảo toàn tập rỗng:**
 $$
 \overline{\emptyset} = \emptyset
 $$
@@ -194,14 +194,14 @@ $$
 - **(K3):** Vì $$\text{cl}(A) \cup \text{cl}(B)$$ là tập đóng chứa $$A \cup B$$, ta có $$\text{cl}(A \cup B) \subseteq \text{cl}(A) \cup \text{cl}(B)$$. Ngược lại, từ $$A \subseteq A \cup B$$ và $$B \subseteq A \cup B$$ suy ra $$\text{cl}(A) \subseteq \text{cl}(A \cup B)$$ và $$\text{cl}(B) \subseteq \text{cl}(A \cup B)$$, dẫn đến $$\text{cl}(A) \cup \text{cl}(B) \subseteq \text{cl}(A \cup B)$$.
 - **(K4):** Vì $$\emptyset$$ đóng nên $$\text{cl}(\emptyset) = \emptyset$$.
 
-**Kết quả của Kuratowski:** Ngược lại, bất kỳ toán tử $$\text{cl}: \mathcal{P}(X) \to \mathcal{P}(X)$$ nào thỏa mãn (K1)–(K4) đều xác định duy nhất một tô-pô trên $$X$$ bằng quy tắc: $$F$$ đóng $$\iff F = \text{cl}(F)$$.
+Kết quả của Kuratowski:** Ngược lại, bất kỳ toán tử $$\text{cl}: \mathcal{P}(X) \to \mathcal{P}(X)$$ nào thỏa mãn (K1)–(K4) đều xác định duy nhất một tô-pô trên $$X$$ bằng quy tắc: $$F$$ đóng $$\iff F = \text{cl}(F)$$.
 
 ---
 
 ### 3. Điểm tụ (Limit Points)
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Điểm tụ):**  
+Định nghĩa (Điểm tụ):**  
 Điểm $$x \in X$$ là **điểm tụ** (*limit point* hay *accumulation point*) của $$A \subseteq X$$ nếu:
 
 $$
@@ -211,7 +211,7 @@ $$
 
 Nói bằng lời, mọi lân cận mở của $$x$$ đều chứa ít nhất một điểm của $$A$$ **khác $$x$$**.
 
-**Ví dụ trong $$\mathbb{R}$$:**
+Ví dụ trong $$\mathbb{R}$$:**
 1. Với $$A = (0, 1)$$, mọi điểm $$x \in [0, 1]$$ đều là điểm tụ của $$A$$ (kể cả $0$ và $1$, vì mọi khoảng mở quanh $0$ đều chứa điểm thuộc $$(0, 1)$$); các điểm ngoài $$[0, 1]$$ không phải điểm tụ.
 2. Với $$A = \{1/n : n \in \mathbb{N}^*\}$$, $0$ là điểm tụ duy nhất của $$A$$; mọi điểm $$1/n$$ đều không phải điểm tụ vì đều có khoảng mở đủ nhỏ chỉ chứa duy nhất điểm đó của $$A$$.
 
@@ -219,7 +219,7 @@ Nói bằng lời, mọi lân cận mở của $$x$$ đều chứa ít nhất m�
 *Điểm tụ của một tập hợp - Nguồn minh họa khái niệm*
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Điểm cô lập — Isolated Point):**  
+Định nghĩa (Điểm cô lập — Isolated Point):**  
 Điểm $$x \in A$$ là **điểm cô lập** nếu $$x$$ không phải là điểm tụ của $$A$$, tức tồn tại lân cận mở $$U$$ của $$x$$ sao cho $$U \cap A = \{x\}$$.
 </div>
 
@@ -228,7 +228,7 @@ Chẳng hạn, trong $$A = \{1/n : n \in \mathbb{N}^*\}$$ mọi phần tử đ�
 Ký hiệu $$A'$$ là tập tất cả các điểm tụ của $$A$$ (gọi là *tập dẫn xuất*, *derived set*).
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Biểu diễn bao đóng qua điểm tụ):**
+Định lý (Biểu diễn bao đóng qua điểm tụ):**
 $$
 \overline{A} = A \cup A'
 $$
@@ -242,8 +242,8 @@ $$
 ### 4. Toán tử phần trong (Interior Operator)
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Phần trong):**  
-**Phần trong** (*interior*) của $$A$$ là hợp của tất cả các tập mở chứa trong $$A$$:
+Định nghĩa (Phần trong):**  
+Phần trong** (*interior*) của $$A$$ là hợp của tất cả các tập mở chứa trong $$A$$:
 
 $$
 A° = \text{int}(A) = \bigcup \{U \in \tau : U \subseteq A\}
@@ -252,30 +252,30 @@ $$
 
 Về trực giác, $$\text{int}(A)$$ là **tập mở lớn nhất** nằm trong $$A$$. Trong $$\mathbb{R}$$, ta có $$\text{int}([0, 1]) = (0, 1)$$, $$\text{int}((0, 1)) = (0, 1)$$, $$\text{int}(\mathbb{Q}) = \emptyset$$ và $$\text{int}(\{x\}) = \emptyset$$.
 
-**(I1) Tính thu hẹp:**
+(I1) Tính thu hẹp:**
 $$
 \text{int}(A) \subseteq A
 $$
 
-**(I2) Tính lũy đẳng:**
+(I2) Tính lũy đẳng:**
 $$
 \text{int}(\text{int}(A)) = \text{int}(A)
 $$
 
-**(I3) Bảo toàn phép giao hữu hạn:**
+(I3) Bảo toàn phép giao hữu hạn:**
 $$
 \text{int}(A \cap B) = \text{int}(A) \cap \text{int}(B)
 $$
 
-**(I4) Bảo toàn không gian:**
+(I4) Bảo toàn không gian:**
 $$
 \text{int}(X) = X
 $$
 
-**Quan hệ đối ngẫu với bao đóng:**
+Quan hệ đối ngẫu với bao đóng:**
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:**
+Định lý:**
 $$
 \text{int}(A) = X \setminus \overline{X \setminus A}
 $$
@@ -286,7 +286,7 @@ $$
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:**  
+Chứng minh:**  
 $$\text{int}(A)$$ là tập mở lớn nhất chứa trong $$A$$, nên phần bù của nó là tập đóng nhỏ nhất chứa $$X \setminus A$$, tức $$\overline{X \setminus A}$$. Do đó $$\text{int}(A) = X \setminus \overline{X \setminus A}$$. Thay $$A$$ bằng $$X \setminus A$$ ta thu được đẳng thức thứ hai.
 </div>
 
@@ -295,15 +295,15 @@ $$\text{int}(A)$$ là tập mở lớn nhất chứa trong $$A$$, nên phần b�
 ### 5. Biên (Boundary)
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Biên):**  
-**Biên** (*boundary* hay *frontier*) của $$A$$ là:
+Định nghĩa (Biên):**  
+Biên** (*boundary* hay *frontier*) của $$A$$ là:
 
 $$
 \partial A = \overline{A} \setminus \text{int}(A)
 $$
 </div>
 
-**Biểu diễn tương đương:**
+Biểu diễn tương đương:**
 $$
 \partial A = \overline{A} \cap \overline{X \setminus A}
 $$
@@ -311,7 +311,7 @@ $$
 Như vậy, $$x \in \partial A$$ khi và chỉ khi mọi lân cận của $$x$$ đều giao với cả $$A$$ lẫn $$X \setminus A$$. Trong $$\mathbb{R}$$, ta có $$\partial([0, 1]) = \partial((0, 1)) = \{0, 1\}$$, $$\partial(\mathbb{Q}) = \mathbb{R}$$ và $$\partial(\emptyset) = \emptyset$$.
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Phân hoạch không gian):**  
+Định lý (Phân hoạch không gian):**  
 Với mọi $$A \subseteq X$$, không gian $$X$$ được phân hoạch thành ba tập rời nhau:
 $$
 X = \text{int}(A) \sqcup \partial A \sqcup \text{int}(X \setminus A)
@@ -319,11 +319,11 @@ $$
 </div>
 
 <div class="textbook-proof" markdown="1">
-**Chứng minh:** Suy trực tiếp từ các định nghĩa (dành làm bài tập).
+Chứng minh:** Suy trực tiếp từ các định nghĩa (dành làm bài tập).
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Định lý (Các tính chất của biên):**
+Định lý (Các tính chất của biên):**
 1. $$\partial A = \partial(X \setminus A)$$ (tính đối xứng).
 2. $$\partial A = \emptyset \iff A$$ vừa mở vừa đóng (*clopen*).
 3. $$A$$ đóng $$\iff \partial A \subseteq A$$.
@@ -335,7 +335,7 @@ $$
 ### 6. Tập trù mật (Dense Sets)
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Tập trù mật):**  
+Định nghĩa (Tập trù mật):**  
 Tập con $$A \subseteq X$$ được gọi là **trù mật** (*dense*) trong $$X$$ nếu:
 
 $$
@@ -345,24 +345,24 @@ $$
 
 Điều này tương đương với việc mọi tập mở khác rỗng trong $$X$$ đều giao với $$A$$, hoặc mọi điểm của $$X$$ hoặc thuộc $$A$$ hoặc là điểm tụ của $$A$$.
 
-**Ví dụ:** Trong $$\mathbb{R}$$, cả $$\mathbb{Q}$$ và tập số vô tỉ $$\mathbb{R} \setminus \mathbb{Q}$$ đều trù mật; $$(0, 1)$$ trù mật trong $$[0, 1]$$; còn $$\{0, 1\}$$ không trù mật trong $$\mathbb{R}$$ vì $$\text{cl}(\{0, 1\}) = \{0, 1\} \neq \mathbb{R}$$.
+Ví dụ:** Trong $$\mathbb{R}$$, cả $$\mathbb{Q}$$ và tập số vô tỉ $$\mathbb{R} \setminus \mathbb{Q}$$ đều trù mật; $$(0, 1)$$ trù mật trong $$[0, 1]$$; còn $$\{0, 1\}$$ không trù mật trong $$\mathbb{R}$$ vì $$\text{cl}(\{0, 1\}) = \{0, 1\} \neq \mathbb{R}$$.
 
 ![Dense set illustration]({{ site.baseurl }}/public/images/diagrams/svg/01_02_dense_set_rationals.svg)  
 *Tập số hữu tỉ $$\mathbb{Q}$$ trù mật trong $$\mathbb{R}$$ - Nguồn minh họa khái niệm*
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (Tập không đâu trù mật — Nowhere Dense):**  
+Định nghĩa (Tập không đâu trù mật — Nowhere Dense):**  
 Tập $$A$$ được gọi là **không đâu trù mật** nếu $$\text{int}(\text{cl}(A)) = \emptyset$$.
 </div>
 
 Về trực giác, $$A$$ "mỏng" đến mức ngay cả bao đóng của nó cũng không chứa bất kỳ tập mở khác rỗng nào. Ví dụ trong $$\mathbb{R}$$ gồm $$\mathbb{N}$$, tập Cantor và $$\{1/n : n \in \mathbb{N}^*\}$$.
 
 <div class="textbook-theorem" markdown="1">
-**Định lý phạm trù Baire (gợi mở):** Trong một không gian mê-tric đầy đủ, hợp đếm được các tập không đâu trù mật luôn có phần trong rỗng.
+Định lý phạm trù Baire (gợi mở):** Trong một không gian mê-tric đầy đủ, hợp đếm được các tập không đâu trù mật luôn có phần trong rỗng.
 </div>
 
 <div class="textbook-theorem" markdown="1">
-**Hệ quả:** $$\mathbb{R}$$ không thể biểu diễn thành hợp đếm được của các tập không đâu trù mật.
+Hệ quả:** $$\mathbb{R}$$ không thể biểu diễn thành hợp đếm được của các tập không đâu trù mật.
 </div>
 
 ---
@@ -370,7 +370,7 @@ Về trực giác, $$A$$ "mỏng" đến mức ngay cả bao đóng của nó c�
 ### 7. Các đặc trưng tương đương của bao đóng
 
 <div class="textbook-theorem" markdown="1">
-**Định lý:**  
+Định lý:**  
 Với $$A \subseteq X$$ và $$x \in X$$, bốn mệnh đề sau **tương đương**:
 
 1. $$x \in \text{cl}(A)$$.
@@ -588,7 +588,7 @@ Trong bài giảng này, ta đã xây dựng hệ thống các khái niệm và 
 ✅ **Biên $$\partial A$$:** Tập $$\text{cl}(A) \setminus \text{int}(A)$$, phân hoạch $$X = \text{int}(A) \sqcup \partial A \sqcup \text{int}(X \setminus A)$$.  
 ✅ **Tập trù mật và không đâu trù mật:** $$\text{cl}(A) = X$$ và $$\text{int}(\text{cl}(A)) = \emptyset$$.
 
-**Tiếp theo:** Trong Bài 01.03, ta sẽ tìm hiểu **Ánh xạ liên tục và Phép đồng phôi** — công cụ so sánh các không gian tô-pô và định nghĩa sự tương đương tô-pô.
+Tiếp theo:** Trong Bài 01.03, ta sẽ tìm hiểu **Ánh xạ liên tục và Phép đồng phôi** — công cụ so sánh các không gian tô-pô và định nghĩa sự tương đương tô-pô.
 
 ---
 
@@ -598,5 +598,5 @@ Trong bài giảng này, ta đã xây dựng hệ thống các khái niệm và 
 
 ---
 
-**Bài trước:** [Lecture 01.01: Basis and Subbasis](/contents/vi/topology-chapter01/01_01_Basis_Subbasis/)  
-**Bài tiếp theo:** [Lecture 01.03: Continuous Functions and Homeomorphisms](/contents/vi/topology-chapter01/01_03_Continuous_Functions_Homeomorphisms/)
+Bài trước:** [Lecture 01.01: Basis and Subbasis](/contents/vi/topology-chapter01/01_01_Basis_Subbasis/)  
+Bài tiếp theo:** [Lecture 01.03: Continuous Functions and Homeomorphisms](/contents/vi/topology-chapter01/01_03_Continuous_Functions_Homeomorphisms/)

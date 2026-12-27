@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 290" width="700" height="290" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <pattern id="dotgrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#e2e8f0"/>
+    </pattern>
+    <pattern id="h-blue" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#bfdbfe" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-teal" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#99f6e4" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-violet" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#ddd6fe" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-rose" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#fecdd3" stroke-width="2"/>
+    </pattern>
+    <pattern id="h-amber" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#fde68a" stroke-width="2"/>
+    </pattern>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="context-stroke"/>
+    </marker>
+  </defs>
+  <rect width="700" height="290" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect width="700" height="290" rx="12" fill="url(#dotgrid)"/>
+  <text x="350.0" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">Cây nhị phân vô hạn biểu diễn tích {0, 1}^ℕ</text>
+  <line x1="36" y1="46" x2="664" y2="46" stroke="#e2e8f0" stroke-width="1.2"/>
+  <line x1="350" y1="84" x2="200" y2="118" stroke="#2563eb" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="350" y1="84" x2="500" y2="118" stroke="#2563eb" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="200" y1="142" x2="125" y2="178" stroke="#0d9488" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="200" y1="142" x2="275" y2="178" stroke="#0d9488" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="500" y1="142" x2="425" y2="178" stroke="#0d9488" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="500" y1="142" x2="575" y2="178" stroke="#0d9488" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="125" y1="202" x2="88" y2="234" stroke="#7c3aed" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="125" y1="202" x2="162" y2="234" stroke="#7c3aed" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="275" y1="202" x2="238" y2="234" stroke="#7c3aed" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="275" y1="202" x2="312" y2="234" stroke="#7c3aed" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="425" y1="202" x2="388" y2="234" stroke="#7c3aed" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="425" y1="202" x2="462" y2="234" stroke="#7c3aed" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="575" y1="202" x2="538" y2="234" stroke="#7c3aed" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="575" y1="202" x2="612" y2="234" stroke="#7c3aed" stroke-width="1.4" stroke-linecap="round"/>
+  <rect x="328" y="60" width="44" height="24" rx="8" fill="#ffffff" stroke="#1e293b" stroke-width="2.0"/>
+  <text x="350" y="76" text-anchor="middle" font-size="11" font-weight="700" fill="#1e293b">∅</text>
+  <rect x="178" y="118" width="44" height="24" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="2.0"/>
+  <text x="200" y="134" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">0</text>
+  <rect x="478" y="118" width="44" height="24" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="2.0"/>
+  <text x="500" y="134" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">1</text>
+  <rect x="103" y="178" width="44" height="24" rx="8" fill="#ffffff" stroke="#0d9488" stroke-width="2.0"/>
+  <text x="125" y="194" text-anchor="middle" font-size="11" font-weight="700" fill="#0d9488">00</text>
+  <rect x="253" y="178" width="44" height="24" rx="8" fill="#ffffff" stroke="#0d9488" stroke-width="2.0"/>
+  <text x="275" y="194" text-anchor="middle" font-size="11" font-weight="700" fill="#0d9488">01</text>
+  <rect x="403" y="178" width="44" height="24" rx="8" fill="#ffffff" stroke="#0d9488" stroke-width="2.0"/>
+  <text x="425" y="194" text-anchor="middle" font-size="11" font-weight="700" fill="#0d9488">10</text>
+  <rect x="553" y="178" width="44" height="24" rx="8" fill="#ffffff" stroke="#0d9488" stroke-width="2.0"/>
+  <text x="575" y="194" text-anchor="middle" font-size="11" font-weight="700" fill="#0d9488">11</text>
+  <rect x="66" y="234" width="44" height="24" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="2.0"/>
+  <text x="88" y="250" text-anchor="middle" font-size="11" font-weight="700" fill="#7c3aed">000</text>
+  <rect x="140" y="234" width="44" height="24" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="2.0"/>
+  <text x="162" y="250" text-anchor="middle" font-size="11" font-weight="700" fill="#7c3aed">001</text>
+  <rect x="216" y="234" width="44" height="24" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="2.0"/>
+  <text x="238" y="250" text-anchor="middle" font-size="11" font-weight="700" fill="#7c3aed">010</text>
+  <rect x="290" y="234" width="44" height="24" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="2.0"/>
+  <text x="312" y="250" text-anchor="middle" font-size="11" font-weight="700" fill="#7c3aed">011</text>
+  <rect x="366" y="234" width="44" height="24" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="2.0"/>
+  <text x="388" y="250" text-anchor="middle" font-size="11" font-weight="700" fill="#7c3aed">100</text>
+  <rect x="440" y="234" width="44" height="24" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="2.0"/>
+  <text x="462" y="250" text-anchor="middle" font-size="11" font-weight="700" fill="#7c3aed">101</text>
+  <rect x="516" y="234" width="44" height="24" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="2.0"/>
+  <text x="538" y="250" text-anchor="middle" font-size="11" font-weight="700" fill="#7c3aed">110</text>
+  <rect x="590" y="234" width="44" height="24" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="2.0"/>
+  <text x="612" y="250" text-anchor="middle" font-size="11" font-weight="700" fill="#7c3aed">111</text>
+  <text x="350" y="275" text-anchor="middle" font-size="12" font-weight="600" fill="#64748b">Mỗi nhánh vô hạn tương ứng 1–1 với một dãy trong {0, 1}^ℕ (lực lượng 2^ℵ₀)</text>
+</svg>
