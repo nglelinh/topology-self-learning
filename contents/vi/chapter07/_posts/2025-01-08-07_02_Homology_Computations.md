@@ -227,7 +227,7 @@ Từ đây ta có các số Betti $$\beta_0 = 1, \beta_1 = 2, \beta_2 = 1$$ và 
 
 ### Cấu trúc CW
 
-![Genus surfaces]({{ site.baseurl }}/public/images/diagrams/torus_cycles.png)  
+![Genus surfaces]({{ site.baseurl }}/public/images/diagrams/svg/06_02_torus_fundamental_group.svg)  
 *Hình xuyến với các chu trình cơ bản - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Torus_cycles.png)*
 
 Mặt đóng định hướng giống $$g$$ ($$\Sigma_g$$) có cấu trúc CW gồm:

@@ -22,10 +22,10 @@ description: "Bài tùy chọn: topology đại chúng gặp ứng dụng TDA 20
 
 Trong khi các bài trước của Chương 09 dùng hình ảnh trực quan (lỗ, nút, đồ thị, bề mặt) để giải thích tô-pô, nhiều nhóm nghiên cứu giai đoạn 2022–2026 đi theo chiều ngược lại: dùng chính những đặc trưng tô-pô đó để đo đạc và phân tích vật liệu xốp, mạng nơ-ron sinh học, đồ thị xã hội và dữ liệu ngôn ngữ. Bài viết này đóng vai trò bản đồ dẫn đọc các công trình tiêu biểu, không nhằm thay thế giáo trình vật lý hay sinh học chuyên sâu.
 
-![Mạng não](https://upload.wikimedia.org/wikipedia/commons/0/0e/Brain_network.png)
+![Mạng não]({{ site.baseurl }}/public/images/diagrams/svg/09_90_brain_clique_complex.svg)
 *Một mạng não: cấu trúc đồ thị mà phân tích dữ liệu tô-pô (TDA) khai thác để đo lỗ và cấu trúc đa tỷ lệ. Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Brain_network.png)*
 
-![Đồ thị](https://upload.wikimedia.org/wikipedia/commons/3/3d/Undirected_graph.svg)
+![Đồ thị]({{ site.baseurl }}/public/images/diagrams/svg/07_90_simplicial_complex_betti.svg)
 *Đồ thị vô hướng: mô hình kế thừa trực tiếp từ bài toán bảy cây cầu ở Königsberg. Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Undirected_graph.svg)*
 
 ---

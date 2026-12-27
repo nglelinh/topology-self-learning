@@ -22,10 +22,10 @@ description: "Bài tùy chọn: homology gặp persistent homology, Ripser, giot
 
 Đồng điều đếm các lỗ của một không gian cố định, còn **đồng điều bền vững** (persistent homology — PH) theo dõi sự xuất hiện và biến mất của các lỗ dọc theo **một họ không gian lồng nhau**. Về bản chất, đó vẫn là công thức $$H_n=\ker\partial_n/\operatorname{im}\partial_{n+1}$$ được tính lặp lại trên từng mức $$X_{\varepsilon}$$. Ba phần chính thực hành giai đoạn 2021–2026 gồm: thuật toán Ripser (cùng các biến thể cho phức hình hộp và tính toán phân tán), thư viện giotto-tda, và các phương pháp vector hóa (vectorization) ổn định để đưa biểu đồ vạch (barcode) vào mô hình học máy. Các bài khảo sát năm 2025 cũng đặt PH vào bối cảnh rộng hơn: phân tích dữ liệu tô-pô (TDA) hiện nay không còn chỉ đồng nhất với việc tính $$H_n$$.
 
-![Phức simplicial](https://upload.wikimedia.org/wikipedia/commons/5/50/Simplicial_complex_example.svg)
+![Phức simplicial]({{ site.baseurl }}/public/images/diagrams/svg/07_90_simplicial_complex_betti.svg)
 *Phức đơn hình: đối tượng tính $$H_n$$, đồng thời là $$X_{\varepsilon}$$ trong một phép lọc Vietoris–Rips. Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Simplicial_complex_example.svg)*
 
-![Torus lấy mẫu](https://upload.wikimedia.org/wikipedia/commons/4/4c/Point_cloud_torus.gif)
+![Torus lấy mẫu]({{ site.baseurl }}/public/images/diagrams/svg/00_90_point_cloud_torus_tda.svg)
 *Một hình xuyến rời rạc: các lớp $$H_1$$ thật cần tồn tại lâu hơn nhiễu. Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Point_cloud_torus.gif)*
 
 ---

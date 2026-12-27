@@ -27,7 +27,7 @@ Bài toán được Francis Guthrie nêu ra năm 1852 nhưng phải đến năm 
 
 Trong bài học này, chúng ta sẽ tìm hiểu phát biểu chính xác của định lý Bốn màu, lịch sử chứng minh, mối liên hệ với tô-pô đồ thị phẳng và các ứng dụng thực tế của bài toán tô màu đồ thị.
 
-![Four color map]({{ site.baseurl }}/public/images/diagrams/4_colour_problem.png)  
+![Four color map]({{ site.baseurl }}/public/images/diagrams/svg/09_05_four_color_k4_dual.svg)  
 *Bản đồ được tô bằng bốn màu - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:4-colour_problem.png)*
 
 **Vì sao kiến thức này quan trọng?** Định lý Bốn màu gắn kết chặt chẽ tô-pô của mặt phẳng với lý thuyết đồ thị, đồng thời mở ra hướng ứng dụng rộng rãi của bài toán tô màu đồ thị trong lập lịch, phân bổ tài nguyên và thiết kế trình biên dịch.

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 278" width="700" height="278" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <pattern id="dotgrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1.1" fill="#E2E8F0"/>
+    </pattern>
+    <pattern id="h-blue" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#DBEAFE" fill-opacity="0.55"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#2563EB" stroke-opacity="0.28" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="h-teal" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="8" height="8" fill="#CCFBF1" fill-opacity="0.55"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#0D9488" stroke-opacity="0.28" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="h-amber" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#FEF3C7" fill-opacity="0.6"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#D97706" stroke-opacity="0.3" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="h-rose" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="8" height="8" fill="#FFE4E6" fill-opacity="0.55"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#E11D48" stroke-opacity="0.3" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="h-violet" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#EDE9FE" fill-opacity="0.55"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#7C3AED" stroke-opacity="0.28" stroke-width="1.5"/>
+    </pattern>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#1E293B"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arr-rose" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#E11D48"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0D9488"/>
+    </marker>
+  </defs>
+  <rect width="700" height="278" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="6" y="6" width="688" height="266" rx="8" fill="url(#dotgrid)"/>
+  <text x="350.0" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1E293B">Các Khối Đa diện Đều và Công thức Euler V − E + F = 2</text>
+  
+  <polygon points="150,90 80,205 220,205" fill="url(#h-blue)" stroke="#2563EB" stroke-width="2.4"/>
+<line x1="150" y1="90" x2="155" y2="165" stroke="#2563EB" stroke-width="2" stroke-dasharray="4,3"/>
+<line x1="80" y1="205" x2="155" y2="165" stroke="#2563EB" stroke-width="2" stroke-dasharray="4,3"/>
+<line x1="220" y1="205" x2="155" y2="165" stroke="#2563EB" stroke-width="2" stroke-dasharray="4,3"/>
+<text x="150" y="236" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2563EB">Tứ diện đều: V=4, E=6, F=4</text>
+<rect x="305" y="120" width="85" height="85" fill="url(#h-teal)" stroke="#0D9488" stroke-width="2.2"/>
+<rect x="335" y="92" width="85" height="85" fill="none" stroke="#0D9488" stroke-width="2" stroke-dasharray="4,3"/>
+<line x1="305" y1="120" x2="335" y2="92" stroke="#0D9488" stroke-width="2"/>
+<line x1="390" y1="120" x2="420" y2="92" stroke="#0D9488" stroke-width="2"/>
+<line x1="305" y1="205" x2="335" y2="177" stroke="#0D9488" stroke-width="2"/>
+<line x1="390" y1="205" x2="420" y2="177" stroke="#0D9488" stroke-width="2"/>
+<text x="362" y="236" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0D9488">Lập phương: V=8, E=12, F=6</text>
+<polygon points="560,88 495,155 560,212 625,155" fill="url(#h-violet)" stroke="#7C3AED" stroke-width="2.4"/>
+<line x1="495" y1="155" x2="625" y2="155" stroke="#7C3AED" stroke-width="2"/>
+<line x1="560" y1="88" x2="560" y2="212" stroke="#7C3AED" stroke-width="1.8" stroke-dasharray="4,3"/>
+<text x="560" y="236" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7C3AED">Bát diện đều: V=6, E=12, F=8</text>
+<text x="350" y="262" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1E293B">Tất cả đều đồng phôi với S² ⇒ Đặc trưng Euler V − E + F = 2</text>
+</svg>

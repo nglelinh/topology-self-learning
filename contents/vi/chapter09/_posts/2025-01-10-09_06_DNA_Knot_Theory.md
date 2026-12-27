@@ -23,7 +23,7 @@ DNA — phân tử mang thông tin di truyền của sinh vật — không chỉ
 
 Lý thuyết nút nghiên cứu các đường cong khép kín nhúng trong không gian ba chiều. Trong bài học này, chúng ta sẽ tìm hiểu cấu trúc xoắn kép và siêu xoắn của DNA, cách DNA tạo nút thắt, cơ chế tháo gỡ nút của enzyme topoisomerase, công thức số liên kết ($$Lk = Tw + Wr$$) và ứng dụng trong y học cũng như công nghệ sinh học.
 
-![DNA double helix](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/DNA_Structure%2BKey%2BLabelled.pn_NoBB.png/500px-DNA_Structure%2BKey%2BLabelled.pn_NoBB.png)  
+![DNA double helix]({{ site.baseurl }}/public/images/diagrams/svg/09_06_dna_linking_twist_writhe.svg)  
 *Cấu trúc xoắn kép của DNA - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DNA_Structure%2BKey%2BLabelled.pn_NoBB.png)*
 
 **Vì sao kiến thức này quan trọng?** Việc kiểm soát trạng thái xoắn và nút thắt của DNA là điều kiện quan trọng cho quá trình sao chép và phiên mã. Hiểu rõ tô-pô của DNA giúp phát triển nhiều nhóm thuốc điều trị ung thư, giải thích một số rối loạn di truyền và thúc đẩy các kỹ thuật công nghệ sinh học mới.
@@ -128,7 +128,7 @@ Trong tô-pô, một **nút** (knot) là một phép nhúng **hiền (tame: trơ
 - **Nút ba lá (trefoil knot):** Nút không tầm thường đơn giản nhất, có số giao điểm tối thiểu bằng 3.
 - **Nút số tám (figure-eight knot):** Nút có số giao điểm tối thiểu bằng 4.
 
-![Mathematical knots]({{ site.baseurl }}/public/images/diagrams/knot_table.png)  
+![Mathematical knots]({{ site.baseurl }}/public/images/diagrams/svg/08_04_knot_table_gallery.svg)  
 *Các loại nút toán học cơ bản - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Knot_table.svg)*
 
 ### Sự hình thành nút thắt trên DNA

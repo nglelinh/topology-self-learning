@@ -233,7 +233,7 @@ Xét đồ thị bốn đỉnh dưới đây:
     D
 ```
 
-![Simple graph example]({{ site.baseurl }}/public/images/diagrams/6n_graph.png)  
+![Simple graph example]({{ site.baseurl }}/public/images/diagrams/svg/09_02_konigsberg_multigraph.svg)  
 *Ví dụ về một đồ thị đơn giản - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:6n-graph.svg)*
 
 **Bậc của từng đỉnh:**
