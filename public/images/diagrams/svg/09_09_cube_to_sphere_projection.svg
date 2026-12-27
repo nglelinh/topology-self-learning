@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 270" width="700" height="270" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <pattern id="dotgrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1.1" fill="#E2E8F0"/>
+    </pattern>
+    <pattern id="h-blue" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#DBEAFE" fill-opacity="0.55"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#2563EB" stroke-opacity="0.28" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="h-teal" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="8" height="8" fill="#CCFBF1" fill-opacity="0.55"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#0D9488" stroke-opacity="0.28" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="h-amber" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#FEF3C7" fill-opacity="0.6"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#D97706" stroke-opacity="0.3" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="h-rose" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="8" height="8" fill="#FFE4E6" fill-opacity="0.55"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#E11D48" stroke-opacity="0.3" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="h-violet" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#EDE9FE" fill-opacity="0.55"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#7C3AED" stroke-opacity="0.28" stroke-width="1.5"/>
+    </pattern>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#1E293B"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arr-rose" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#E11D48"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0D9488"/>
+    </marker>
+  </defs>
+  <rect width="700" height="270" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="6" y="6" width="688" height="258" rx="8" fill="url(#dotgrid)"/>
+  <text x="350.0" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1E293B">Hình học vs Tô-pô: Hình Lập phương Đồng phôi Mặt cầu S²</text>
+  
+  <rect x="105" y="125" width="95" height="95" fill="url(#h-blue)" stroke="#2563EB" stroke-width="2.4"/>
+<rect x="140" y="92" width="95" height="95" fill="none" stroke="#2563EB" stroke-width="2" stroke-dasharray="4,3"/>
+<line x1="105" y1="125" x2="140" y2="92" stroke="#2563EB" stroke-width="2"/>
+<line x1="200" y1="125" x2="235" y2="92" stroke="#2563EB" stroke-width="2"/>
+<line x1="105" y1="220" x2="140" y2="187" stroke="#2563EB" stroke-width="2"/>
+<line x1="200" y1="220" x2="235" y2="187" stroke="#2563EB" stroke-width="2"/>
+<text x="170" y="248" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2563EB">Hình lập phương (8 góc sắc)</text>
+<line x1="275" y1="158" x2="415" y2="158" stroke="#1E293B" stroke-width="2.4" marker-end="url(#arr)"/>
+<text x="345" y="144" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7C3AED">x ↦ x / ‖x‖</text>
+<text x="345" y="178" text-anchor="middle" font-size="11.5" fill="#64748B">Chiếu xuyên tâm</text>
+<circle cx="530" cy="158" r="64" fill="url(#h-teal)" stroke="#0D9488" stroke-width="2.4"/>
+<ellipse cx="530" cy="158" rx="64" ry="20" fill="none" stroke="#0D9488" stroke-width="1.6" stroke-dasharray="4,3"/>
+<text x="530" y="248" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0D9488">Mặt cầu S² (trơn đều)</text>
+</svg>

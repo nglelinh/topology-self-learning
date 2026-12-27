@@ -22,10 +22,10 @@ description: "Bài tùy chọn: π_n, bundle, Morse, manifold gặp TDL và Mors
 
 **Học sâu tô-pô** (Topological Deep Learning — TDL) xử lý dữ liệu xác định trên phức đơn hình, phức tế bào và siêu đồ thị — chính những miền tô-pô đã giới thiệu ở Chương 08. Hajij và cộng sự (2022/23) đặt khung khái niệm ban đầu; Papillon và cộng sự (2023/24) phân loại các kiến trúc truyền thông điệp (message-passing); Papamarkou và cộng sự (bài quan điểm tại ICML 2024) định vị TDL như một hướng mở rộng của học biểu diễn quan hệ. Song song đó, lý thuyết Morse rời rạc trở thành công cụ thực tế để tính đồng điều bền vững trên các tập dữ liệu kích thước lớn.
 
-![Phức simplicial](https://upload.wikimedia.org/wikipedia/commons/5/50/Simplicial_complex_example.svg)
+![Phức simplicial]({{ site.baseurl }}/public/images/diagrams/svg/08_90_hodge_laplacian_triangles.svg)
 *Miền dữ liệu của TDL: không chỉ dừng ở đồ thị mà mở rộng sang các đơn hình ở mọi chiều. Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Simplicial_complex_example.svg)*
 
-![Klein bottle](https://upload.wikimedia.org/wikipedia/commons/4/46/KleinBottle-01.png)
+![Klein bottle]({{ site.baseurl }}/public/images/diagrams/svg/05_00_square_gluing_surfaces.svg)
 *Một đa tạp không nhúng được vào $$\mathbb{R}^3$$: minh họa rằng khái niệm đa tạp ở Chương 08 rộng hơn các mặt thông thường trong không gian Euclid. Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:KleinBottle-01.png)*
 
 ---

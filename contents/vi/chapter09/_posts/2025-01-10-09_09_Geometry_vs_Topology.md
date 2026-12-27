@@ -15,7 +15,7 @@ description: "Hình học đo độ dài và góc; tô-pô giữ những gì cò
 
 **Hình học** đo các đại lượng như độ dài, góc, diện tích và độ cong. **Tô-pô** nghiên cứu những tính chất vẫn được bảo toàn khi ta kéo giãn, nén hay uốn cong liên tục mà không cắt rời hay dán dính. Chẳng hạn, một chiếc ly có quai và một mặt xuyến (torus) khác nhau về mặt hình học nhưng lại đồng phôi về mặt tô-pô (xem [Bài 09.01]({{ site.baseurl }}/contents/vi/chapter09/09_01_Coffee_Donut/) và định nghĩa đồng phôi tại [Bài 01.03]({{ site.baseurl }}/contents/vi/chapter01/01_03_Continuous_Functions_Homeomorphisms/)).
 
-![Ly biến thành torus](https://upload.wikimedia.org/wikipedia/commons/2/26/Mug_and_Torus_morph.gif)
+![Ly biến thành torus]({{ site.baseurl }}/public/images/diagrams/svg/01_03_mug_to_torus_morph.svg)
 
 *Ly có quai biến dạng liên tục thành mặt xuyến (torus). Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mug_and_Torus_morph.gif).*
 
@@ -98,7 +98,7 @@ Video dài khoảng 12 giây (phong cách không gian 3D phát sáng + nhạc n�
 
 Hai hình vuông đặc có cạnh 5 cm và 10 cm **khác nhau** về hình học (khác chu vi và diện tích), nhưng **đồng phôi** về tô-pô vì cả hai đều có cùng kiểu đĩa đóng hai chiều. Tương tự, hai mặt cầu có bán kính khác nhau khác nhau về hình học nhưng đồng phôi về tô-pô.
 
-![Hình lập phương](https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Cube.svg/500px-Cube.svg.png)
+![Hình lập phương]({{ site.baseurl }}/public/images/diagrams/svg/09_09_cube_to_sphere_projection.svg)
 
 *Bề mặt hình lập phương: các góc cạnh và chiều dài cạnh thuộc về hình học, còn tính đồng phôi với mặt cầu thuộc về tô-pô. Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cube.svg).*
 

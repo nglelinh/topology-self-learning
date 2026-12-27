@@ -134,7 +134,7 @@ $$(f + g)(t_1, t_2, \ldots, t_n) = \begin{cases} f(2t_1, t_2, \ldots, t_n) & \te
 
 Tại siêu phẳng chung $$t_1 = 1/2$$, cả hai vế đều nhận giá trị $$x_0$$ nên $$f + g$$ liên tục. Phép toán $$[f] + [g] = [f + g]$$ xác định tốt trên các lớp đồng luân và thỏa mãn các tiên đề nhóm:
 
-![Group operation]({{ site.baseurl }}/public/images/diagrams/sum_in_homotopy_groups.png)  
+![Group operation]({{ site.baseurl }}/public/images/diagrams/svg/08_00_eckmann_hilton_abelian.svg)  
 *Phép cộng trong $$\pi_n$$ xây dựng bằng cách chia miền thành hai phần cho $$f$$ và $$g$$ - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sum_in_homotopy_groups.svg)*
 
 - **Phần tử đơn vị:** Lớp $$[c]$$ của ánh xạ hằng $$c(I^n) = \{x_0\}$$. Trong $$f + c$$, ta có thể co giãn liên tục miền của $$f$$ ra toàn bộ $$[0,1]$$ nên $$[f] + [c] = [f]$$.

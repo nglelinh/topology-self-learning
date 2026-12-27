@@ -143,7 +143,7 @@ $$
 \chi = V - E + F = 4 - 6 + 4 = 2
 $$
 
-![Tetrahedron]({{ site.baseurl }}/public/images/diagrams/regular_tetrahedron.png)  
+![Tetrahedron]({{ site.baseurl }}/public/images/diagrams/svg/09_04_platonic_euler_formula.svg)  
 *Hình tứ diện với 4 đỉnh, 6 cạnh, 4 mặt - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Regular_tetrahedron.svg)*
 
 ### Định lý Euler cho đa diện lồi
