@@ -533,6 +533,13 @@ Giống $$g$$ và đặc trưng Euler $$\chi$$ là các thông số cơ bản đ
 
 ---
 
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Để nhận diện một mặt đóng từ đa giác dán cạnh: (1) tính đặc trưng Euler $$\chi = V - E + F$$ (đếm kỹ số đỉnh **sau khi dán**!), (2) kiểm tra xem có cặp cạnh cùng chiều kiểu $$a \dots a$$ (không định hướng được) hay không, rồi tra công thức $$\chi = 2 - 2g$$ hoặc $$\chi = 2 - k$$.
+
+</details>
+
 ## 📚 Đọc thêm
 
 - **Hatcher, Algebraic Topology:** §2.2 (Phân loại mặt)

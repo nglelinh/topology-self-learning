@@ -437,6 +437,14 @@ Khi phóng to hay thu nhỏ bản đồ GPS, tỷ lệ khoảng cách thay đổ
 
 ---
 
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Để kiểm tra $$\mathcal{T}$$ là một tô-pô trên $$X$$: kiểm tra đúng 3 tiên đề (chứa $$\emptyset, X$$; đóng với hợp tùy ý; đóng với giao **hữu hạn**). Để chứng minh *không* phải tô-pô, hãy tìm một giao hai tập hoặc một hợp vô hạn bị trượt ra ngoài $$\mathcal{T}$$.
+- Khi so sánh hai tô-pô $$\mathcal{T}_1 \subseteq \mathcal{T}_2$$: nhớ rằng tô-pô *mịn hơn* có nhiều tập mở hơn (nhưng lại khó liên tục hơn ở miền đích).
+
+</details>
+
 ## 📚 Đọc thêm
 
 - **Munkres, Topology:** §12–13 (Topological Spaces, Basis)

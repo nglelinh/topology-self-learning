@@ -569,6 +569,14 @@ Các phân thớ chính và không gian cấu hình vật lý xuất hiện dư�
 
 ---
 
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Vũ khí số 1 cho tô-pô thương là **Tính chất phổ dụng**: muốn dựng ánh xạ liên tục $$\bar{f}: X/\!\sim \to Y$$, chỉ cần dựng $$f: X \to Y$$ liên tục và hằng trên mỗi lớp tương đương!
+- Muốn chứng minh $$\bar{f}$$ là đồng phôi (như $$[0,1]/\{0,1\} \cong S^1$$): kiểm tra $$X/\!\sim$$ compact và $$Y$$ Hausdorff.
+
+</details>
+
 ## 📚 Đọc thêm
 
 - **Munkres, Topology:** §22 (Quotient Topology)

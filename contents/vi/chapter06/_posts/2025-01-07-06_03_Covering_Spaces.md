@@ -486,6 +486,14 @@ Phân thớ $$U(1)$$ và các phân loại cấu hình tô-pô trong lý thuyế
 
 ---
 
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Với không gian phủ $$p: \tilde{X} \to X$$: nhớ hai định lý nâng cơ bản — nâng đường đi duy nhất (khi cố định điểm đầu) và **Tiêu chuẩn nâng ánh xạ** ($$f: Y \to X$$ nâng được khi và chỉ khi $$f_*(\pi_1(Y)) \subseteq p_*(\pi_1(\tilde{X}))$$).
+- Trong tương ứng Galois: các lớp liên hợp của nhóm con của $$\pi_1(X)$$ tương ứng 1–1 với các không gian phủ liên thông của $$X$$; nhóm con chuẩn tắc ứng với phủ đều (normal covering).
+
+</details>
+
 ## 📚 Đọc thêm
 
 - **Hatcher, §1.3**

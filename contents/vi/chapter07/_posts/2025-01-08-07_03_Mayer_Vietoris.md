@@ -403,6 +403,13 @@ Kết hợp dãy khớp dài của $$0 \to C_\bullet(A\cap B) \to C_\bullet(A) \
 
 ---
 
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Khi dùng **dãy khớp dài Mayer–Vietoris**: chọn $$A, B$$ sao cho $$A, B$$ dễ tính (thường co rút được!) và $$A \cap B$$ quen thuộc (như $$S^{n-1}$$). Sau đó dùng tính khớp tại từng mắt xích: nếu hai đầu là $$0$$ thì mũi tên ở giữa là đẳng cấu!
+
+</details>
+
 ## 📚 Đọc thêm
 
 - **Hatcher, §2.2:** Trình bày hiện đại cùng nhiều ví dụ chi tiết.

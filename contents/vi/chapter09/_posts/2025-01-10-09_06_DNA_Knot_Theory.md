@@ -260,6 +260,13 @@ Các đột biến ở gen mã hóa topoisomerase hoặc sai lỗi trong cơ ch�
 
 ---
 
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Áp dụng công thức **White–Fuller** $$\operatorname{Lk} = \operatorname{Tw} + \operatorname{Wr}$$: khi enzyme topoisomerase cắt và nối lại mạch DNA khép kín, $$\operatorname{Lk}$$ thay đổi theo bội số nguyên, làm giảm ứng suất siêu xoắn $$\operatorname{Wr}$$.
+
+</details>
+
 ## 📚 Tóm tắt
 
 Trong bài học này, chúng ta đã tìm hiểu:

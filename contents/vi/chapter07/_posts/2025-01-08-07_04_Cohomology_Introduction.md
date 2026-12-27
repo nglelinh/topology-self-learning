@@ -572,6 +572,14 @@ Trên đa tạp trơn $$M$$, định lý de Rham cho đẳng cấu $$H^n_{\text{
 
 ---
 
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Để chuyển nhanh từ đồng điều sang đối đồng điều: dùng **Định lý Hệ số Phổ dụng (UCT)** — phần tự do giữ nguyên bậc, còn phần xoắn của $$H_{k-1}$$ nhảy lên bậc $$k$$ trong $$H^k$$!
+- Để phân biệt hai không gian có cùng nhóm đồng điều (như $$\mathbb{C}P^2$$ và $$S^2 \vee S^4$$): tính **tích cup** $$\alpha \smile \alpha$$ trên đối đồng điều.
+
+</details>
+
 ## 📚 Đọc thêm
 
 - **Hatcher, §3:** Trình bày đầy đủ về lý thuyết đối đồng điều.

@@ -498,6 +498,14 @@ Kiểu tích $$A \times B$$ trong các ngôn ngữ lập trình đi kèm hai ph�
 
 ---
 
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Với tô-pô con $$A \subseteq X$$: một tập mở trong $$A$$ có dạng $$U \cap A$$ ($$U$$ mở trong $$X$$) — lưu ý tập mở trong $$A$$ *không nhất thiết* mở trong $$X$$ (ví dụ $$[0, 1/2)$$ mở trong $$[0,1]$$ nhưng không mở trong $$\mathbb{R}$$).
+- Với tô-pô tích: một ánh xạ $$f: Z \to \prod X_\alpha$$ liên tục khi và chỉ khi mọi ánh xạ tọa độ $$\pi_\alpha \circ f$$ liên tục.
+
+</details>
+
 ## 📚 Đọc thêm
 
 - **Munkres, Topology:** §16 (Subspace), §19 (Product), §37 (Tychonoff)

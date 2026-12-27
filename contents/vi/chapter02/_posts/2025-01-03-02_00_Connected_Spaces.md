@@ -453,6 +453,14 @@ Khái niệm thành phần liên thông được dùng để mô tả tính kế
 
 ---
 
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Để chứng minh $$X$$ liên thông: thử viết $$X$$ là hợp của các tập con liên thông có điểm chung, hoặc là ảnh liên tục của một khoảng $$I \subseteq \mathbb{R}$$.
+- Để chứng minh hai không gian *không đồng phôi* (như $$[0,1]$$ và $$(0,1)$$ hoặc $$S^1$$): dùng thủ thuật **xóa 1 điểm** và đếm số thành phần liên thông còn lại!
+
+</details>
+
 ## 📚 Đọc thêm
 
 - **Munkres, Topology:** §23–25 (Connected Spaces, Components)

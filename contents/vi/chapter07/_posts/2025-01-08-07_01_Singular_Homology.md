@@ -489,6 +489,13 @@ $$H_0(S^1) = \mathbb{Z}$$ (liên thông), $$H_1(S^1) = \mathbb{Z}$$ (sinh bởi 
 
 ---
 
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Nhớ liên hệ nền tảng: $$H_0(X) \cong \mathbb{Z}^{\oplus \pi_0(X)}$$ (đếm thành phần liên thông đường) và $$H_1(X) \cong \pi_1(X)^{\text{ab}}$$ (giao hoán hóa nhóm cơ bản — Định lý Hurewicz bậc 1).
+
+</details>
+
 ## 📚 Đọc thêm
 
 - **Hatcher, §2:** Trình bày toàn diện về đồng điều kỳ dị.

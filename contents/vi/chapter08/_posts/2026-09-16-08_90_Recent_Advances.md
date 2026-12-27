@@ -161,3 +161,11 @@ Trong bài toán dự đoán tính chất polymer khi các đơn vị lặp nằ
 1. Hãy nêu một ví dụ về quan hệ 3 điểm mà mạng GNN thông thường không nắm bắt được nhưng mạng đơn hình có thể biểu diễn.
 2. Liên hệ giữa chỉ số Morse (Morse index) và thời điểm "sinh/tử" của một vạch trong biểu đồ barcode.
 3. Đọc phần tóm tắt (abstract) của bài báo Papamarkou et al. (2024) và liệt kê hai khoảng trống của TDL mà các tác giả nêu ra.
+
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Nhớ trực giác cốt lõi của Hodge–Laplacian: $$\ker L_k$$ (các dạng điều hòa bậc $$k$$) có số chiều đúng bằng số Betti $$\beta_k$$ — tức là đếm lỗ chiều $$k$$ bằng đại số tuyến tính!
+
+</details>
+

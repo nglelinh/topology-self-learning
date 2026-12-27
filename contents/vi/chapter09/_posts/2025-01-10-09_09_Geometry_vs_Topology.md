@@ -142,3 +142,11 @@ Ngoài ra, **tương đương đồng luân** là quan hệ yếu hơn đồng p
 ::: {style="margin-top: 20px; padding: 10px; background-color: #f8f9fa; border-left: 4px solid #007bff;"}
 [← Quay lại đầu chương]({{ site.baseurl }}/contents/vi/chapter09/){style="text-decoration: none; color: #007bff; font-weight: bold;"}
 :::
+
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Gặp một tính chất bất kỳ (độ dài, góc, diện tích, độ cong, số lỗ, tính liên thông, tính compact): tự hỏi *"Nếu vẽ trên màng cao su rồi kéo giãn không rách, tính chất này có đổi không?"* — đổi là Hình học, bất biến là Tô-pô.
+
+</details>
+

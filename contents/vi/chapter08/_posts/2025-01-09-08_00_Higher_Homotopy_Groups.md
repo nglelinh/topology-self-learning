@@ -462,6 +462,13 @@ Trong không gian cấu hình, $$\pi_n$$ phát hiện các chướng ngại tô-
 
 ---
 
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Với nhóm đồng luân bậc cao $$\pi_n(X)$$ ($$n \ge 2$$): luôn nhớ $$\pi_n$$ là **nhóm giao hoán** (Eckmann–Hilton), và nếu $$p: \tilde{X} \to X$$ là không gian phủ thì $$p_*: \pi_n(\tilde{X}) \xrightarrow{\sim} \pi_n(X)$$ với mọi $$n \ge 2$$ (ví dụ $$\pi_n(S^1) = 0$$ với $$n \ge 2$$ vì phủ phổ dụng là $$\mathbb{R}$$ co rút được!).
+
+</details>
+
 ## 📚 Đọc thêm
 
 - **Hatcher, §4:** Nhóm đồng luân bậc cao và phân thớ.

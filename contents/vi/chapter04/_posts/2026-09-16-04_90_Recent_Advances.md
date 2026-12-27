@@ -161,3 +161,11 @@ Việc so sánh hai cấu trúc protein không nằm trong cùng một hệ quy 
 1. Tính $$d_H$$ giữa $$\{0,1\}$$ và $$\{0,1,2\}$$ trong $$\mathbb{R}$$.
 2. Giải thích bằng lời sự khác nhau giữa $$d_H$$ và $$d_{GH}$$ cho hai tam giác đều cạnh $1$ nằm trong hai mặt phẳng khác nhau.
 3. Vì sao định nghĩa $$d_I$$ cần dùng $$\inf$$ thay vì $$\min$$? Liên hệ với tính đầy đủ.
+
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Khi ước lượng khoảng cách Gromov–Hausdorff $$d_{GH}(X, Y)$$: dựng một tương ứng (correspondence) $$R \subseteq X \times Y$$ và tính độ méo $$\frac{1}{2}\operatorname{dis}(R)$$ để lấy chặn trên.
+
+</details>
+

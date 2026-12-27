@@ -560,6 +560,14 @@ Nghịch lý đường bờ biển cho thấy đường biên giữa đất li�
 
 ---
 
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Nhớ bộ ba đối ngẫu vàng: $$\operatorname{int}(A) = X \setminus \overline{X \setminus A}$$, $$\overline{A} = A \cup A'$$, và $$\partial A = \overline{A} \cap \overline{X \setminus A}$$.
+- Khi tìm bao đóng, phần trong, biên của tập như $$\mathbb{Q}$$ hay $$(0,1]$$: hãy kiểm tra trực tiếp xem mọi lân cận mở của điểm $$x$$ có cắt cả $$A$$ lẫn $$X \setminus A$$ không.
+
+</details>
+
 ## 📚 Đọc thêm
 
 - **Munkres, Topology:** §17 (Closed Sets and Limit Points), §18 (Continuous Functions)

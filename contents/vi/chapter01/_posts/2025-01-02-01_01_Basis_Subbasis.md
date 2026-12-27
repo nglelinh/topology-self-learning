@@ -436,6 +436,14 @@ Trong cơ học cổ điển, các vùng nhỏ trong không gian vị trí–đ�
 
 ---
 
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Muốn kiểm tra $$\mathcal{B}$$ là một cơ sở: kiểm tra (1) mọi $$x \in X$$ thuộc ít nhất một $$B \in \mathcal{B}$$, và (2) với $$x \in B_1 \cap B_2$$, tồn tại $$B_3 \in \mathcal{B}$$ sao cho $$x \in B_3 \subseteq B_1 \cap B_2$$.
+- Muốn so sánh hai cơ sở $$\mathcal{B}, \mathcal{B}'$$: dùng tiêu chuẩn lồng nhau — với mọi $$x \in B \in \mathcal{B}$$, tìm $$B' \in \mathcal{B}'$$ sao cho $$x \in B' \subseteq B$$.
+
+</details>
+
 ## 📚 Đọc thêm
 
 - **Munkres, Topology:** §13 (Basis for a Topology), §15 (Product Topology)

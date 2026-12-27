@@ -590,6 +590,14 @@ Nếu $$A$$ là tập compact trong một không gian metric thì $$A$$ bị ch�
 
 ---
 
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Để kiểm tra $$d$$ là một mê-tric: phần khó nhất gần như luôn là **bất đẳng thức tam giác** — thường dùng bất đẳng thức Minkowski, Cauchy–Schwarz hoặc hàm lồi $$t \mapsto \frac{t}{1+t}$$.
+- Khi so sánh hình dạng quả cầu mở $$B_d(x, r)$$ với các mê-tric $$d_1, d_2, d_\infty$$ trên $$\mathbb{R}^2$$: vẽ hình thoi ($$d_1$$), hình tròn ($$d_2$$) và hình vuông ($$d_\infty$$).
+
+</details>
+
 ## 📚 Đọc thêm
 
 - **Munkres, Topology:** §20 (Metric Topology)

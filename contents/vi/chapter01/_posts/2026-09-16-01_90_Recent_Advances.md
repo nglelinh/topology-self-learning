@@ -134,3 +134,11 @@ Phân nhóm dữ liệu tế bào đơn (*single-cell*) thường kết hợp gi
 1. Xây dựng hai tô-pô trên cùng một tập gồm $5$ điểm: một tô-pô tách tập thành $2$ cụm mở rời nhau, tô-pô kia giữ cả $5$ điểm liên thông thành $1$ cụm. Trong hai tô-pô đó, tô-pô nào mịn hơn?
 2. Giải thích vì sao việc tăng tham số $$k$$ trong đồ thị $$k$$-láng giềng gần nhất ($$k$$-NN) có tác dụng tương tự việc chuyển sang một cấu trúc thô hơn.
 3. Xét một hàm mật độ $$\rho$$ trên $$\mathbb{R}^2$$ có hai đỉnh cực đại khác độ cao. Phác họa sự thay đổi của các tập siêu mức $$\{\rho > \lambda\}$$ khi $$\lambda$$ giảm dần.
+
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Với không gian tô-pô hữu hạn (như tập 5 điểm): nhớ sự tương ứng 1–1 giữa tô-pô $$T_0$$ hữu hạn và quan hệ thứ tự bộ phận (poset) qua lân cận mở nhỏ nhất $$U_x$$ của mỗi điểm.
+
+</details>
+

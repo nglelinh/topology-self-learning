@@ -279,6 +279,14 @@ Cách xây dựng này mang tính phi xây dựng (dựa trên Định lý Tycho
 
 ---
 
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Khi kiểm tra compact hóa một điểm $$X^* = X \cup \{\infty\}$$: nhớ hai loại tập mở trong $$X^*$$ là (1) tập mở của $$X$$ và (2) $$X^* \setminus K$$ với $$K \subseteq X$$ compact đóng.
+- Muốn biết $$X^*$$ có Hausdorff không: kiểm tra xem $$X$$ có **compact địa phương và Hausdorff** không.
+
+</details>
+
 ## 📚 Đọc thêm
 
 - **Munkres, Topology:** §29 (Local Compactness), §38 (Stone–Čech)

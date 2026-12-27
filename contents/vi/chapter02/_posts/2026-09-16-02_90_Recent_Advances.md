@@ -153,3 +153,11 @@ Khi hai điểm kiểm tra (*checkpoint*) của cùng một mô hình ngôn ng�
 1. Phác họa tập dưới mức $$S_c$$ cho hàm $$L(x, y) = (x^2 - 1)^2 + y^2$$. Với những giá trị nào của $$c$$ thì $$S_c$$ liên thông?
 2. Thảo luận sự khác biệt giữa liên thông và liên thông đường khi quan sát một đám mây điểm hữu hạn lấy mẫu từ đường cong sin của nhà tô-pô.
 3. Giải thích trực quan vì sao tập các barcode có vô hạn vạch dài không mang tính "hữu hạn ẩn" như tập compact trong Định lý Heine–Borel.
+
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Khi liên hệ với tối ưu hóa hoặc mạng nơ-ron: tập trung kiểm tra tính liên thông của tập mức dưới $$\{x : L(x) \le c\}$$ và tính compact của miền tham số bị chặn đóng.
+
+</details>
+

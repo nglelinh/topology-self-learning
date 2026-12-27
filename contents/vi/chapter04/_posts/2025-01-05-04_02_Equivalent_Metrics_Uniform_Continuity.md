@@ -629,6 +629,14 @@ Sai số giảm theo cấp số nhân theo số bước lặp $$n$$.
 
 ---
 
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Phân biệt rõ 3 mức tương đương: *Tương đương tô-pô* (cùng tập mở) $$\Leftarrow$$ *Tương đương đều* (ánh xạ đồng nhất liên tục đều 2 chiều) $$\Leftarrow$$ *Tương đương Lipschitz* ($$c d_1 \le d_2 \le C d_1$$).
+- Để chứng minh $$f$$ *không* liên tục đều: tìm hai dãy $$(x_n), (y_n)$$ có $$d(x_n, y_n) \to 0$$ nhưng $$d'(f(x_n), f(y_n)) \ge \varepsilon_0 > 0$$.
+
+</details>
+
 ## 📚 Đọc thêm
 
 - **Munkres, Topology:** §20, §43

@@ -493,6 +493,13 @@ Hệ Hamilton sử dụng phép lấy thương theo nhóm đối xứng (rút g�
 
 ---
 
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Với tác động nhóm $$G \curvearrowright X$$: tìm quỹ đạo $$G \cdot x$$, nhóm ổn định $$G_x$$, và kiểm tra tác động có *tự do* và *chính quy thực sự* (properly discontinuous) không để biết phép chiếu $$X \to X/G$$ có là ánh xạ phủ không.
+
+</details>
+
 ## 📚 Đọc thêm
 
 - **Lee, Smooth Manifolds:** Chapter 21 (Tác động nhóm Lie)

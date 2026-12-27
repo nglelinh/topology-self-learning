@@ -212,6 +212,13 @@ Vì nhiễu cục bộ không thể làm thay đổi cấu trúc bện tô-pô, 
 
 ---
 
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Trong chất cách điện tô-pô: bất biến tô-pô (số Chern $$C \in \mathbb{Z}$$) là số nguyên nên không thể thay đổi liên tục dưới nhiễu nhỏ miễn là khe năng lượng (band gap) không đóng lại.
+
+</details>
+
 ## 📚 Tóm tắt
 
 Trong bài học này, chúng ta đã tìm hiểu:

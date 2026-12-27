@@ -17,6 +17,10 @@ order: 1
 
 ## 📖 Tổng quan
 
+> 🧭 **Gợi ý chia 2 buổi học cho bài này (tránh quá tải):**
+> - **Buổi 1:** Học từ đầu đến hết *Phép đầy đủ hóa* và *Nguyên lý Ánh xạ co Banach* (tập trung hiểu dãy Cauchy không có "lỗ thủng" như $$\sqrt{2} \notin \mathbb{Q}$$).
+> - **Buổi 2:** Học tiếp phần *Tập không đâu trù mật* và *Định lý Phạm trù Baire* (xem Baire như thước đo "độ lớn tô-pô" để chứng minh tồn tại nghiệm/hàm bệnh lý).
+
 > **Câu chuyện mở đầu:** Hãy tưởng tượng bạn đang tiến dần từng bước theo một chuỗi chỉ dẫn cực kỳ chính xác về một kho báu: $$1,\; 1.4,\; 1.41,\; 1.414,\; 1.4142\dots$$ Các bước chân của bạn ngày càng sát nhau đến mức sai số nhỏ hơn $$10^{-100}$$ — đó là một **dãy Cauchy**. Thế nhưng nếu bản đồ của bạn chỉ gồm các **số hữu tỉ $$\mathbb{Q}$$**, thì đúng tại vị trí kho báu $$\sqrt{2}$$ lại là một **cái hố trống rỗng** không tồn tại trong bản đồ! **Tính đầy đủ (Completeness)** chính là lời cam kết rằng không gian của bạn **không có bất kỳ lỗ thủng vi mô nào** — và từ đó nảy sinh hai định lý quyền lực bậc nhất của giải tích hiện đại: **Điểm bất động Banach** và **Định lý Phạm trù Baire**!
 
 Tính đầy đủ (completeness) là một trong những khái niệm trung tâm của giải tích và tô-pô. Về mặt trực quan, một không gian metric là đầy đủ nếu nó không có "điểm khuyết": mọi dãy Cauchy (dãy có các phần tử tiến gần nhau tùy ý khi chỉ số tăng) đều hội tụ đến một điểm nằm ngay trong không gian đó.
@@ -519,6 +523,15 @@ Một họ các toán tử tuyến tính liên tục $$\{T_\alpha\}$$ từ khôn
     Làm thế nào để dung hòa trực giác giữa việc $$\mathbb{Q}$$ trù mật trong $$\mathbb{R}$$ nhưng lại là tập "nhỏ" (tập gầy), trong khi $$\mathbb{R} \setminus \mathbb{Q}$$ là tập "lớn" (tập phần dư)?
 
 ---
+
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Để chứng minh không gian mê-tric đầy đủ: lấy dãy Cauchy bất kỳ $$(x_n)$$, tìm ứng viên giới hạn $$x$$ (thường từng tọa độ hoặc từng điểm), rồi chứng minh $$x$$ thuộc không gian và $$d(x_n, x) \to 0$$.
+- Để áp dụng **Định lý điểm bất động Banach**: chỉ cần kiểm tra không gian đầy đủ và tìm hằng số co $$k < 1$$ (thường dùng Định lý giá trị trung bình $$|f'(x)| \le k < 1$$).
+- Để áp dụng **Định lý Phạm trù Baire**: viết không gian (hoặc tập con) thành hợp đếm được các tập đóng không đâu trù mật để suy ra mâu thuẫn.
+
+</details>
 
 ## 📚 Đọc thêm
 

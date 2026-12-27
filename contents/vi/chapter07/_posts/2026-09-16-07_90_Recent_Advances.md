@@ -172,3 +172,11 @@ Một lời gọi `VietorisRipsPersistence` trong giotto-tda trên đám mây đ
 1. Với 4 đỉnh của hình vuông đơn vị, hãy ước lượng giá trị $$\varepsilon$$ tại thời điểm lớp $$H_1$$ sinh ra và biến mất trong phức Vietoris–Rips.
 2. Phân biệt barcode và số Betti tĩnh: đối tượng nào thể hiện tính hàm tử theo tham số $$\varepsilon$$?
 3. Vì sao phương pháp Discrete Morse Sandwich giúp tính $$H_n$$ trên ảnh 3D kích thước lớn hiệu quả hơn so với Ripser thuần túy?
+
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Khi đọc biểu đồ bền vững (Persistence Diagram): các điểm nằm xa đường chéo $$y = x$$ là đặc trưng tô-pô thực sự của dữ liệu, còn các điểm sát đường chéo là nhiễu.
+
+</details>
+

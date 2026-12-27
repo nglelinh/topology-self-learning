@@ -360,6 +360,14 @@ $$X$$ là không gian Hausdorff $$\iff$$ đường chéo $$\Delta = \{(x, x) : x
 
 ---
 
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Thang bậc cần nhớ: $$T_2 \implies T_1 \implies T_0$$. Trong không gian $$T_1$$, mọi tập một điểm $$\{x\}$$ đều **đóng**.
+- Để chứng minh $$X$$ là Hausdorff ($$T_2$$): cách nhanh và đẹp là chứng minh đường chéo $$\Delta = \{(x,x)\}$$ đóng trong $$X \times X$$.
+
+</details>
+
 ## 📚 Đọc thêm
 
 - **Munkres, Topology:** §31–32 (Separation Axioms)

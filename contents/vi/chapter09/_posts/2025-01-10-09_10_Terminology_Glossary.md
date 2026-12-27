@@ -609,6 +609,13 @@ Cột ngoài cùng bên phải của mỗi bảng chỉ chính xác số bài h�
 
 ---
 
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Cách học bảng thuật ngữ hiệu quả nhất không phải học thuộc lòng từng mục, mà là nhóm theo **cặp đối lập** (mở–đóng, liên thông–rời rạc, đồng luân–đồng điều) và gắn mỗi thuật ngữ với **1 ví dụ chuẩn + 1 phản ví dụ**.
+
+</details>
+
 ## 📚 Tóm tắt
 
 Từ điển thuật ngữ này tổng hợp có hệ thống các khái niệm, ký hiệu và vị trí bài học tương ứng từ Chương 00 đến Chương 09, giúp bạn tra cứu nhanh và duy trì sự nhất quán thuật ngữ trong suốt quá trình tự học tô-pô.

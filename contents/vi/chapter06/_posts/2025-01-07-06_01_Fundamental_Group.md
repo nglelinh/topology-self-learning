@@ -509,6 +509,14 @@ $$\pi_1$$ của không gian cấu hình mô tả các lớp đường đi không
 
 ---
 
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Để chứng minh hai không gian không tương đương đồng luân: tính và so sánh $$\pi_1$$ (nhớ $$\pi_1$$ là bất biến đồng luân, và $$\pi_1(X \times Y) \cong \pi_1(X) \times \pi_1(Y)$$).
+- Với tính độc lập điểm gốc: nếu $$\gamma$$ là đường nối $$x_0$$ tới $$x_1$$, đẳng cấu chuyển đổi là $$[\alpha] \mapsto [\bar{\gamma} * \alpha * \gamma]$$.
+
+</details>
+
 ## 📚 Đọc thêm
 
 - **Hatcher, Algebraic Topology:** §1.1

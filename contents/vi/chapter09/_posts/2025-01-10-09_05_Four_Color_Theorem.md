@@ -287,6 +287,13 @@ Với mọi đồ thị phẳng liên thông, công thức Euler $$V - E + F = 2
 
 ---
 
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Chuyển bản đồ thành đồ thị phẳng đối ngẫu (mỗi quốc gia = 1 đỉnh, chung đường biên = 1 cạnh). Nhớ dùng công thức Euler $$E \le 3V - 6$$ để chứng minh mọi đồ thị phẳng luôn có ít nhất một đỉnh bậc $$\le 5$$ (chìa khóa chứng minh Định lý 5 màu).
+
+</details>
+
 ## 📚 Tóm tắt
 
 Trong bài học này, chúng ta đã tìm hiểu:

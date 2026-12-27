@@ -397,6 +397,14 @@ Mọi xích trong một poset đều có thể mở rộng thành một xích c�
 
 ---
 
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Khi áp dụng **Bổ đề Zorn**: xác định rõ tập sắp thứ tự bộ phận $$(\mathcal{P}, \subseteq)$$ khác rỗng, lấy một xích $$\mathcal{C}$$ bất kỳ và kiểm tra xem hợp $$\bigcup \mathcal{C}$$ có còn nằm trong $$\mathcal{P}$$ không (nếu có, nó là chặn trên của xích!).
+- Khi làm việc với tích Descartes vô hạn $$\prod_{\alpha} X_\alpha$$: nhớ rằng mỗi phần tử là một *hàm chọn* $$x: I \to \bigcup X_\alpha$$ với $$x(\alpha) \in X_\alpha$$.
+
+</details>
+
 ## 📚 Đọc thêm
 
 - **Munkres, Topology:** §9 (Infinite Sets and AC)

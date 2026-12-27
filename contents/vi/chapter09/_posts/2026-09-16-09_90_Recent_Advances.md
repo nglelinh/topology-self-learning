@@ -159,3 +159,11 @@ Trong nghiên cứu vật liệu xốp, thay vì ước lượng độ cứng m�
 1. Giải thích ngắn gọn trong một câu vì sao phân tích mạng kết nối não (connectome) cần đến thông tin đồng điều $$H_1$$ (chu trình, vòng lặp) chứ không chỉ dừng ở số đỉnh và số cạnh như trong bài toán Königsberg.
 2. Lấy một câu tiếng Việt gồm 6 từ, dựng đồ thị đồng xuất hiện đơn giản giữa các từ liền kề và dự đoán bậc của $$H_0$$ (số thành phần liên thông).
 3. Chọn một ví dụ ứng dụng TDA trên cấu trúc protein trong tổng quan của Wee–Jiang (2025) và diễn giải lại ý tưởng chính bằng ngôn ngữ trực quan "lỗ và bề mặt" của Chương 09.
+
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Khi mô hình hóa mạng thần kinh bằng phức Clique: mỗi nhóm $$k+1$$ nơ-ron kết nối đôi một tạo thành một $$k$$-đơn hình, từ đó số Betti $$\beta_k$$ đo các "hốc thông tin" bậc cao trong mạng.
+
+</details>
+

@@ -407,6 +407,13 @@ Với một nút $$K \subseteq S^3$$, nhóm nút $$\pi_1(S^3 \setminus K)$$ là 
 
 ---
 
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Với bài toán tính $$\pi_1(S^1)$$ hoặc ứng dụng (Brouwer, Định lý cơ bản của Đại số, Borsuk–Ulam): chìa khóa là giả sử tồn tại co rút $$r: D^2 \to S^1$$ rồi tác động hàm tử $$\pi_1$$ để suy ra mâu thuẫn $$\mathbb{Z} \to 0 \to \mathbb{Z}$$.
+
+</details>
+
 ## 📚 Đọc thêm
 
 - **Hatcher, §1.1**
