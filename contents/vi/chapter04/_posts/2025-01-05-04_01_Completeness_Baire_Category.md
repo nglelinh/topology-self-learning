@@ -65,7 +65,7 @@ Tính tay 4 số hạng đầu tiên:
 - $$x_2 = \frac{1}{2}\left(\frac{3}{2} + \frac{4}{3}\right) = \frac{17}{12} \approx 1.41667$$.
 - $$x_3 = \frac{1}{2}\left(\frac{17}{12} + \frac{24}{17}\right) = \frac{577}{408} \approx 1.4142157$$.
 
-Mọi $$x_n$$ đều là **phân số hữu tỉ**, sai số giảm bình phương cực nhanh ($$\lvert x_3 - x_2\rvert < 0.0025$$) nên $$(x_n)$$ là một **dãy Cauchy trong $$\mathbb{Q}$$**. Nhưng nếu giới hạn $$L$$ tồn tại thì $$L = \frac{1}{2}(L + 2/L) \implies L^2 = 2 \implies L = \sqrt{2} \notin \mathbb{Q}$$! Do đó $$\mathbb{Q}$$ **không đầy đủ** — và $$\mathbb{R}$$ chính là **sự làm đầy đủ** (completion) của $$\mathbb{Q}$$!
+Mọi $$x_n$$ đều là **phân số hữu tỉ**. Bằng bất đẳng thức AM–GM, $$x_n \ge \sqrt{2}$$ với mọi $$n \ge 1$$ và $$x_{n+1} - x_n = \frac{2 - x_n^2}{2x_n} \le 0$$, tức $$(x_n)_{n\ge 1}$$ giảm và bị chặn dưới bởi $$\sqrt{2}$$, nên hội tụ trong $$\mathbb{R}$$ và do đó là một **dãy Cauchy trong $$\mathbb{Q}$$** (chẳng hạn $$\lvert x_3 - x_2\rvert < 0{,}0025$$). Nếu giới hạn $$L \in \mathbb{Q}$$ tồn tại (với $$L \ge \sqrt{2} > 0$$) thì $$L = \frac{1}{2}(L + 2/L) \implies L^2 = 2 \implies L = \sqrt{2} \notin \mathbb{Q}$$! Do đó $$\mathbb{Q}$$ **không đầy đủ** — và $$\mathbb{R}$$ chính là **sự làm đầy đủ** (completion) của $$\mathbb{Q}$$!
 
 ### Ví dụ 2: Chứng minh $$\mathbb{R}$$ không đếm được trong 3 dòng bằng Định lý Baire
 Giả sử phản chứng $$\mathbb{R}$$ đếm được, tức viết được dưới dạng hợp đếm được của từng điểm đơn lẻ:

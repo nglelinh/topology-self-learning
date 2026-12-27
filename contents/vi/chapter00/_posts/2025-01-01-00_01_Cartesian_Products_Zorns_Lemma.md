@@ -157,7 +157,7 @@ $$
 
 <div class="textbook-theorem" markdown="1">
 **Định lý:**  
-Mệnh đề "Với mọi họ khác rỗng $$\{A_i\}_{i \in I}$$ gồm các tập khác rỗng ($$A_i \neq \emptyset$$ với mọi $$i \in I$$), tích $$\prod_{i \in I} A_i$$ khác rỗng" tương đương với Tiên đề Lựa chọn:
+Mệnh đề "Với mọi họ $$\{A_i\}_{i \in I}$$ gồm các tập khác rỗng ($$A_i \neq \emptyset$$ với mọi $$i \in I$$), tích $$\prod_{i \in I} A_i$$ khác rỗng" *(kể cả khi $$I = \emptyset$$ vì $$\prod_{i \in \emptyset} A_i = \{\emptyset\} \neq \emptyset$$)* tương đương với Tiên đề Lựa chọn:
 
 $$
 \prod_{i \in I} A_i \neq \emptyset \iff \text{Axiom of Choice}
@@ -200,7 +200,7 @@ Phần tử $$m \in A$$ là **phần tử cực đại** (*maximal element*) n�
 <div class="textbook-theorem" markdown="1">
 **Bổ đề Zorn (Zorn's Lemma):**
 
-> **Nếu mọi xích trong poset $$(A, \le)$$ đều có ít nhất một cận trên trong $$A$$, thì $$A$$ có ít nhất một phần tử cực đại.**
+> **Cho tập sắp thứ tự bộ phận khác rỗng $$(A, \le)$$ ($$A \neq \emptyset$$). Nếu mọi xích trong $$A$$ đều có ít nhất một cận trên trong $$A$$, thì $$A$$ có ít nhất một phần tử cực đại.** *(Lưu ý: điều kiện $$A \neq \emptyset$$ được tự động kéo theo nếu xét cả xích rỗng $$\emptyset \subseteq A$$.)*
 </div>
 
 $$

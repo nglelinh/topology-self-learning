@@ -142,10 +142,11 @@ Một **hàm số** (hay **ánh xạ**) từ tập $$A$$ đến tập $$B$$ là 
 </div>
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa hình thức:** Một hàm $$f: A \to B$$ là một tập con của $$A \times B$$ sao cho:
+**Định nghĩa hình thức:** Một hàm $$f: A \to B$$ là một bộ ba $$(A, B, G_f)$$ gồm miền xác định $$A$$, miền đích $$B$$ và đồ thị $$G_f \subseteq A \times B$$ thỏa mãn:
 $$
-\forall a \in A: \exists! b \in B: (a, b) \in f
+\forall a \in A:\; \exists! b \in B:\; (a, b) \in G_f
 $$
+*(Việc ghi rõ miền đích $$B$$ là thiết yếu để tính toàn ánh được xác định duy nhất — chẳng hạn $$x \mapsto x^2$$ từ $$\mathbb{R} \to \mathbb{R}$$ không toàn ánh nhưng từ $$\mathbb{R} \to [0, \infty)$$ lại toàn ánh dù có cùng đồ thị.)*
 </div>
 
 **Ý nghĩa của định nghĩa hình thức:** Cách định nghĩa này quy khái niệm hàm số về một tập hợp các cặp có thứ tự thỏa mãn điều kiện chặt chẽ: mỗi phần tử trong $$A$$ xuất hiện đúng một lần ở tọa độ thứ nhất. Điều này bảo đảm tính xác định — mỗi đầu vào tương ứng với đúng một đầu ra. Ngược lại, điều kiện này không đối xứng: nhiều đầu vào khác nhau có thể cùng ánh xạ đến một đầu ra (ví dụ $$f(2) = f(-2) = 4$$ với $$f(x) = x^2$$), nhưng một đầu vào không thể có nhiều đầu ra.
@@ -242,7 +243,7 @@ Một tập $$A$$ là **vô hạn đếm được** (thường gọi gọn là *
 **Ví dụ về tập đếm được:** Tập số nguyên $$\mathbb{Z} = \{\dots, -2, -1, 0, 1, 2, \dots\}$$ là tập đếm được dù về trực giác có vẻ "lớn hơn" $$\mathbb{N}$$. Với quy ước $$\mathbb{N} = \{0, 1, 2, \dots\}$$, ta có thể xây dựng một song ánh tường minh $$f: \mathbb{N} \to \mathbb{Z}$$ bởi $$f(n) = n/2$$ nếu $$n$$ chẵn, và $$f(n) = -(n+1)/2$$ nếu $$n$$ lẻ. Ánh xạ này cho $$0 \mapsto 0, 1 \mapsto -1, 2 \mapsto 1, 3 \mapsto -2, 4 \mapsto 2, \dots$$, phủ toàn bộ $$\mathbb{Z}$$. Đáng chú ý hơn, tập số hữu tỉ $$\mathbb{Q}$$ cũng đếm được: Cantor đã chứng minh bằng cách sắp xếp các phân số theo bảng hai chiều rồi đếm lần lượt theo đường chéo ziczac. Kết quả này đi ngược trực giác thông thường vì $$\mathbb{Q}$$ trù mật (*dense*) trong $$\mathbb{R}$$ (giữa hai số hữu tỉ bất kỳ luôn có vô số số hữu tỉ khác), nhưng lực lượng của nó vẫn chỉ bằng $$\vert\mathbb{N}\vert$$.
 
 ![Cantor's diagonal argument for rationals](https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Diagonal_argument.svg/500px-Diagonal_argument.svg.png)  
-*Chứng minh $$\mathbb{Q}$$ đếm được - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Diagonal_argument.svg)*
+*Lưu ý sư phạm: Phép lập luận đường chéo Cantor (hình trên) dùng để chứng minh $$[0,1]$$ và $$\mathbb{R}$$ **không đếm được** (mục kế tiếp), còn tính đếm được của $$\mathbb{Q}$$ dùng phép đếm zíc-zắc trên lưới $$\mathbb{N} \times \mathbb{N}^*$$.*
 
 **Không đếm được (Uncountable):**  
 Một tập hợp là **không đếm được** nếu nó vô hạn và không tồn tại song ánh với $$\mathbb{N}$$.
@@ -307,10 +308,10 @@ Như vậy, tồn tại nhiều mức độ vô hạn khác nhau.
 **Lý thuyết tính toán được (Computability Theory):** Turing đã chỉ ra rằng tập các hàm tính toán được là đếm được, trong khi tập tất cả các hàm $$\mathbb{N} \to \mathbb{N}$$ là không đếm được. Vì vậy, phần lớn các hàm không thể tính được bằng thuật toán.
 
 ### Khoa học dữ liệu
-**Phân tích mạng lưới:** Lý thuyết đồ thị dùng quan hệ tương đương (chẳng hạn "có đường đi nối giữa hai đỉnh") để phân chia đồ thị thành các thành phần liên thông (*connected components*), tương ứng với các lớp tương đương.
+**Phân tích mạng lưới:** Trong **đồ thị vô hướng**, quan hệ "có đường đi nối giữa hai đỉnh" là một quan hệ tương đương, phân hoạch đồ thị thành các thành phần liên thông (*connected components*). *(Lưu ý: trên đồ thị có hướng, tính đối xứng bị phá vỡ trừ khi yêu cầu có đường đi hai chiều — thành phần liên thông mạnh.)*
 
 ### Ví dụ thực tế
-**Định vị GPS:** Khi tìm đường đi giữa các vị trí trên bản đồ giao thông, quan hệ "có thể đi tới nhau" là một quan hệ tương đương; mỗi lớp tương đương xác định một vùng mạng lưới có thể tiếp cận được từ một điểm xuất phát cho trước.
+**Định vị GPS:** Trên một **mạng lưới đường hai chiều** (lý tưởng hóa không có đường một chiều), quan hệ "có thể đi tới nhau" là một quan hệ tương đương; mỗi lớp tương đương xác định một vùng mạng lưới có thể tiếp cận qua lại lẫn nhau.
 
 ---
 

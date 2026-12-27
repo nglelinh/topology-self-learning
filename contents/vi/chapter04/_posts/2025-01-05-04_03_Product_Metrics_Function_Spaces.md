@@ -39,7 +39,7 @@ Trong bài học này, chúng ta sẽ tìm hiểu cách xây dựng metric trên
 ### 2. Không gian Hàm $$C(X, Y)$$ & Hội tụ Từng điểm vs. Hội tụ Đều
 - **Bản chất:** Khi xem mỗi hàm liên tục $$f: X \to Y$$ là một *điểm*, có hai cách đo "hai hàm gần nhau":
   - **Hội tụ từng điểm:** $$f_n(x) \to f(x)$$ riêng lẻ tại từng $$x$$ (quá yếu — không bảo toàn tính liên tục hay tích phân!).
-  - **Metric đều (supremum metric):** $$d_\infty(f, g) = \sup_{x \in X} d_Y(f(x), g(x))$$ (đo khe hở lớn nhất trên toàn miền — bảo toàn hoàn hảo tính liên tục, tính đầy đủ và tích phân!).
+  - **Metric đều (supremum metric):** $$d_\infty(f, g) = \sup_{x \in X} d_Y(f(x), g(x))$$ xác định trên không gian các hàm liên tục **bị chặn** $$C_b(X, Y)$$ (hoặc trên $$C(X, Y)$$ khi $$X$$ compact để $$\sup$$ luôn hữu hạn) — bảo toàn hoàn hảo tính liên tục, tính đầy đủ và tích phân!
 
 ### 3. Định lý Arzelà–Ascoli: Tiêu chuẩn Compact trong Không gian Hàm
 - **Bản chất:** Trong $$\mathbb{R}^n$$, đóng và bị chặn là đủ để compact (Heine–Borel). Trong không gian vô hạn chiều $$C[0,1]$$, đóng và bị chặn là **chưa đủ**! Định lý **Arzelà–Ascoli** bổ sung đúng mảnh ghép còn thiếu: **tính đồng liên tục (equicontinuity)** (các hàm trong họ không được dao động ngày càng dựng đứng!).
@@ -84,7 +84,7 @@ Nếu $$Y$$ là không gian metric đầy đủ (như $$\mathbb{R}$$), thì $$C_
 Muốn chứng minh một phương trình vi phân hay bài toán tối ưu hàm có nghiệm, ta dựng dãy nghiệm xấp xỉ $$f_n$$ bị chặn đều và đồng liên tục, rồi dùng Arzelà–Ascoli trích ngay ra một dãy con hội tụ đều!
 
 $$
-\text{Họ hàm }\{f_n\} \subset C(K, \mathbb{R})
+\text{Họ đóng }\mathcal{F} \subset C(K, \mathbb{R})\; (K \text{ compact})
 \;\xrightarrow{\;d_\infty(f,g) = \sup \lvert f-g\rvert\;}\;
 \text{Không gian Banach đầy đủ}
 \;\xrightarrow{\;\text{Bị chặn đều + Đồng liên tục}\;}\;
@@ -428,7 +428,7 @@ $$
 **Mối liên hệ với $$C([0,1])$$:**
 - $$C([0,1]) \subsetneq L^p([0,1])$$ (mọi hàm liên tục trên $$[0,1]$$ đều khả tích bậc $$p$$),
 - $$C([0,1])$$ trù mật trong $$L^p([0,1])$$ (với $$1 \le p < \infty$$),
-- Đầy đủ hóa của $$(C([0,1]), d_p)$$ chính là $$L^p([0,1])$$.
+- Với $$1 \le p < \infty$$, đầy đủ hóa của $$(C([0,1]), d_p)$$ chính là $$L^p([0,1])$$. *(Lưu ý: với $$p = \infty$$, không gian $$(C([0,1]), d_\infty)$$ đã đầy đủ sẵn nên đầy đủ hóa là chính nó, nhỏ hơn thực sự so với $$L^\infty([0,1])$$.)*
 
 ---
 
@@ -436,7 +436,7 @@ $$
 
 $$L^2([0,1])$$ là một không gian Hilbert với tích vô hướng:
 $$
-\langle f, g \rangle = \int_0^1 f(x)g(x) \, dx
+\langle f, g \rangle = \int_0^1 f(x)\overline{g(x)} \, dx \quad \left(\text{bằng } \int_0^1 f(x)g(x)\,dx \text{ trên trường thực } \mathbb{R}\right)
 $$
 
 Không gian này là môi trường tự nhiên cho chuỗi Fourier, nghiệm yếu của PDE và hàm sóng trong cơ học lượng tử.

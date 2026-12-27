@@ -208,7 +208,7 @@ Nếu $$X$$ và $$Y$$ đều liên thông, thì không gian tích $$X \times Y$$
 
 <div class="textbook-proof" markdown="1">
 **Phác thảo chứng minh:**  
-Cố định $$x_0 \in X$$. Các lát cắt $$\{x_0\} \times Y \cong Y$$ và $$X \times \{y\} \cong X$$ (với mọi $$y \in Y$$) đều liên thông. Với mỗi $$y \in Y$$, tập $$T_y = (\{x_0\} \times Y) \cup (X \times \{y\})$$ liên thông vì hai mảnh giao nhau tại $$(x_0, y)$$. Hơn nữa mọi $$T_y$$ đều chứa $$\{x_0\} \times Y$$, nên hợp $$\bigcup_{y \in Y} T_y = X \times Y$$ là tập liên thông.
+Nếu $$X = \emptyset$$ hoặc $$Y = \emptyset$$ thì $$X \times Y = \emptyset$$ liên thông tầm thường. Với $$X, Y \neq \emptyset$$, cố định $$x_0 \in X$$. Các lát cắt $$\{x_0\} \times Y \cong Y$$ và $$X \times \{y\} \cong X$$ (với mọi $$y \in Y$$) đều liên thông. Với mỗi $$y \in Y$$, tập $$T_y = (\{x_0\} \times Y) \cup (X \times \{y\})$$ liên thông vì hai mảnh giao nhau tại $$(x_0, y)$$. Hơn nữa mọi $$T_y$$ đều chứa $$\{x_0\} \times Y$$, nên hợp $$\bigcup_{y \in Y} T_y = X \times Y$$ là tập liên thông.
 </div>
 
 ---
@@ -293,10 +293,10 @@ Cố định $$x_0 \in X$$. Với mỗi $$x \in X$$, chọn một đường đi 
 **Phản ví dụ (Đường cong sin của nhà tô-pô — Topologist's Sine Curve):**
 
 $$
-A = \{(x, \sin(1/x)) : 0 < x \leq 1\} \cup \{(0,0)\} \subseteq \mathbb{R}^2
+\overline{S} = \{(x, \sin(1/x)) : 0 < x \leq 1\} \cup (\{0\} \times [-1, 1]) \subseteq \mathbb{R}^2
 $$
 
-Đặt $$S = \{(x, \sin(1/x)) : 0 < x \le 1\}$$. Khi đó $$S$$ liên thông (là ảnh liên tục của $$(0, 1]$$) và $$S \subseteq A \subseteq \text{cl}(S)$$, nên $$A$$ **liên thông**. Tuy nhiên, $$A$$ **không liên thông đường** vì không có đường đi liên tục nào nối $$(0, 0)$$ với một điểm thuộc $$S$$.
+Đặt $$S = \{(x, \sin(1/x)) : 0 < x \le 1\}$$. Khi đó $$S$$ liên thông (là ảnh liên tục của $$(0, 1]$$), nên bao đóng $$\overline{S} = S \cup (\{0\} \times [-1, 1])$$ **liên thông** (mọi tập trung gian $$S \subseteq A \subseteq \overline{S}$$, kể cả $$S \cup \{(0,0)\}$$, cũng đều liên thông nhưng không liên thông đường). Lý do: giả sử có đường đi liên tục $$\gamma(t) = (x(t), y(t))$$ nối $$(0,0)$$ tới một điểm thuộc $$S$$; đặt $$t_0 = \sup\{t \in [0,1] : x(t) = 0\} < 1$$, khi $$t \to t_0^+$$ ta có $$x(t) \to 0^+$$ nên $$y(t) = \sin(1/x(t))$$ dao động giữa $$-1$$ và $$1$$, mâu thuẫn với tính liên tục của $$y$$ tại $$t_0$$.
 
 ![Topologist's sine curve]({{ site.baseurl }}/public/images/diagrams/topologist_s_sine_curve.png)  
 *Đường cong sin của nhà tô-pô - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Topologist%27s_sine_curve.svg)*

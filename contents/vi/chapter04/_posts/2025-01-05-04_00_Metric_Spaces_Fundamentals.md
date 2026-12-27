@@ -65,7 +65,7 @@ Trên $$\mathbb{R}^2$$, xét ba metric kinh điển đo khoảng cách từ đi�
 Hãy kiểm tra trực tiếp bằng tay xem điểm **$$p = (0.6,\; 0.6)$$** có nằm trong quả cầu mở đơn vị $$B(O, 1)$$ không:
 1. Với $$d_1$$: $$d_1(p, O) = 0.6 + 0.6 = 1.2 > 1 \implies p \notin B_{d_1}(O, 1)$$ (quả cầu $$d_1$$ là **hình thoi** xoay $$45^\circ$$!).
 2. Với $$d_2$$: $$d_2(p, O) = \sqrt{0.36 + 0.36} = \sqrt{0.72} \approx 0.849 < 1 \implies p \in B_{d_2}(O, 1)$$ (quả cầu $$d_2$$ là **hình tròn**!).
-3. Với $$d_\infty$$: $$d_\infty(p, O) = \max(0.6, 0.6) = 0.6 < 1 \implies p \in B_{d_\infty}(O, 1)$$ (quả cầu $$d_\infty$$ là **hình vuông** $$[-1,1]^2$$!).
+3. Với $$d_\infty$$: $$d_\infty(p, O) = \max(0.6, 0.6) = 0.6 < 1 \implies p \in B_{d_\infty}(O, 1)$$ (quả cầu mở $$d_\infty$$ là **hình vuông mở** $$(-1,1)^2$$ không lấy biên!).
 
 Dù ba quả cầu có hình dáng khác hẳn nhau (thoi, tròn, vuông), bất kỳ hình tròn nào cũng lồng được vào trong hình vuông và chứa được một hình thoi nhỏ hơn — nên cả ba metric **sinh ra cùng một tô-pô duy nhất trên $$\mathbb{R}^2$$**!
 

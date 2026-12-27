@@ -62,9 +62,9 @@ Nhờ hai bong bóng rời nhau $$U \cap V = \emptyset$$, ta lập tức khôi p
 Hãy tự tay kiểm tra ba không gian cụ thể để thấy rõ mỗi nấc thang thực sự loại bỏ được những "quái vật" nào:
 
 1. **Ví dụ đạt $$T_0$$ nhưng KHÔNG đạt $$T_1$$ — Không gian Sierpiński:**
-   Xét $$X = \{0, 1\}$$ với tô-pô $$\tau = \bigl\{\emptyset,\; \{1\},\; \{0, 1\}\bigr\}$$.
-   - Kiểm tra $$T_0$$: Với cặp điểm duy nhất $$0 \neq 1$$, tập mở $$U = \{1\}$$ chứa $$1$$ mà không chứa $$0$$ → **Đạt $$T_0$$!**
-   - Kiểm tra $$T_1$$: Có tập mở nào chứa $$0$$ mà không chứa $$1$$ không? Tập mở duy nhất chứa $$0$$ là $$\{0, 1\}$$, lại chứa luôn $$1$$! (Hoặc kiểm tra nhanh: phần bù của $$\{1\}$$ là $$\{0\}$$ không mở nên $$\{1\}$$ không đóng!) → **KHÔNG đạt $$T_1$$!**
+   Xét $$X = \{0, 1\}$$ với tô-pô $$\tau = \bigl\{\emptyset,\; \{0\},\; \{0, 1\}\bigr\}$$ *(thống nhất quy ước $$\{0\}$$ mở trong toàn bài)*.
+   - Kiểm tra $$T_0$$: Với cặp điểm duy nhất $$0 \neq 1$$, tập mở $$U = \{0\}$$ chứa $$0$$ mà không chứa $$1$$ → **Đạt $$T_0$$!**
+   - Kiểm tra $$T_1$$: Tập mở duy nhất chứa $$1$$ là $$\{0, 1\}$$, lại chứa luôn $$0$$ (tương đương: phần bù của $$\{0\}$$ là $$\{1\}$$ không mở nên $$\{0\}$$ không đóng!) → **KHÔNG đạt $$T_1$$!**
 2. **Ví dụ đạt $$T_1$$ nhưng KHÔNG đạt $$T_2$$ — Tô-pô đồng hữu hạn trên $$\mathbb{R}$$:**
    Trên $$\mathbb{R}$$, gọi $$U$$ là mở nếu $$U = \emptyset$$ hoặc $$\mathbb{R} \setminus U$$ là tập hữu hạn.
    - Kiểm tra $$T_1$$: Với mọi $$x \in \mathbb{R}$$, phần bù $$\mathbb{R} \setminus \{x\}$$ có phần bù là $$\{x\}$$ (hữu hạn!) nên mở → $$\{x\}$$ đóng → **Đạt $$T_1$$!**
@@ -213,7 +213,7 @@ Trong không gian Hausdorff, mọi tập con compact đều là tập đóng.
 
 <div class="textbook-proof" markdown="1">
 **Chứng minh:**  
-Cho $$K \subseteq X$$ compact và $$x \in X \setminus K$$. Với mỗi $$y \in K$$, chọn hai tập mở rời nhau $$U_y \ni x$$ và $$V_y \ni y$$. Vì $$\{V_y\}_{y \in K}$$ phủ $$K$$ nên có phủ con hữu hạn $$V_{y_1}, \dots, V_{y_n}$$. Khi đó $$U = U_{y_1} \cap \dots \cap U_{y_n}$$ là tập mở chứa $$x$$ và rời với $$K$$, chứng tỏ $$X \setminus K$$ mở.
+Nếu $$K = \emptyset$$ thì $$K$$ đóng tầm thường. Với $$K \neq \emptyset$$, lấy $$x \in X \setminus K$$. Với mỗi $$y \in K$$, chọn hai tập mở rời nhau $$U_y \ni x$$ và $$V_y \ni y$$. Vì $$\{V_y\}_{y \in K}$$ phủ $$K$$ nên có phủ con hữu hạn $$V_{y_1}, \dots, V_{y_n}$$. Khi đó $$U = U_{y_1} \cap \dots \cap U_{y_n}$$ là tập mở chứa $$x$$ và rời với $$K$$, chứng tỏ $$X \setminus K$$ mở.
 </div>
 
 <div class="textbook-theorem" markdown="1">

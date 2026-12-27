@@ -135,10 +135,10 @@ Tuy nhiên, bốn điều kiện cần trên **chưa đủ**. Phản ví dụ ki
 </div>
 
 $$
-(X \text{ regular} \land X \text{ second countable}) \implies X \text{ metrizable}
+(X \text{ là } T_3 \;(= \text{chính quy} + T_1) \land X \text{ đếm được thứ hai}) \implies X \text{ mê-tric hóa được}
 $$
 
-*(Lưu ý: ở công thức trên quy ước "regular" đi kèm $$T_1$$, tức $$T_3$$.)*
+*(Giả thiết $$T_1$$ là bắt buộc: không gian tô-pô thô có $$|X| \ge 2$$ vừa chính quy vừa đếm được thứ hai nhưng không mê-tric hóa được vì không tách được điểm.)*
 
 Đây là một điều kiện đủ rất thuận tiện trong thực hành, chẳng hạn suy ra ngay mọi đa tạp Hausdorff đếm được thứ hai (và đặc biệt mọi đa tạp compact) đều mê-tric hóa được.
 
@@ -155,9 +155,9 @@ $$
 **Phác thảo chứng minh:**
 1. **Suy ra tính chuẩn tắc:** Vì $$X$$ đếm được thứ hai nên $$X$$ là không gian Lindelöf; kết hợp với giả thiết $$T_3$$ suy ra $$X$$ là không gian chuẩn tắc ($$T_4$$), cho phép áp dụng Bổ đề Urysohn.
 2. **Xây dựng họ đếm được $$\{f_n\}$$:** Cho $$\{B_k\}$$ là một cơ sở đếm được của $$X$$. Xét tất cả các cặp $$(B_i, B_j)$$ sao cho $$\text{cl}(B_i) \subseteq B_j$$ (có tối đa đếm được cặp như vậy). Với mỗi cặp $$(B_i, B_j)$$, hai tập đóng $$\text{cl}(B_i)$$ và $$X \setminus B_j$$ rời nhau, nên theo Bổ đề Urysohn tồn tại hàm liên tục $$f_{ij}: X \to [0, 1]$$ thỏa $$f_{ij}(\text{cl}(B_i)) = \{0\}$$ và $$f_{ij}(X \setminus B_j) = \{1\}$$. Đánh số lại toàn bộ các hàm này thành dãy $$\{f_n\}_{n=1}^{\infty}$$.
-3. **Định nghĩa mê-tric:** Từ dãy $$\{f_n\}$$, ta có thể định nghĩa mê-tric bằng chuỗi hội tụ đều ở trên hoặc bằng công thức tương đương:
+3. **Định nghĩa mê-tric:** Từ dãy $$\{f_n\}$$, định nghĩa mê-tric hội tụ đều trên $$X$$:
 $$
-d(x,y) = \sup_{n} \min\left\{|f_n(x) - f_n(y)|, \frac{1}{n}\right\}
+d(x,y) = \sum_{n=1}^{\infty} \frac{|f_n(x) - f_n(y)|}{2^n}
 $$
 Vì $$X$$ là $$T_3$$, với mọi $$x \neq y$$ tồn tại $$B_i, B_j$$ với $$x \in B_i, \text{cl}(B_i) \subseteq B_j \subseteq X \setminus \{y\}$$, do đó $$f_{ij}(x) = 0 \neq 1 = f_{ij}(y)$$, bảo đảm $$d(x, y) > 0$$ khi $$x \neq y$$.
 4. **Kiểm tra $$\tau_d = \tau$$:**
