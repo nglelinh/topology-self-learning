@@ -307,6 +307,15 @@ $$F \subseteq X/{\sim}$$ đóng trong $$X/{\sim}$$ khi và chỉ khi $$\pi^{-1}(
 
 ## 🌀 Các ví dụ về không gian thương
 
+#### Video giải thích chi tiết (3 phút): Sáu Mặt Tô-pô Từ Một Hình Vuông
+
+<div class="explainer-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:780px;height:auto;aspect-ratio:16/9;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0500-six-surfaces-from-one-square.mp4"></video>
+</div>
+
+Video thuyết minh tiếng Việt dài 3 phút minh họa trực quan bằng đồ họa 3D cách dán các cạnh của một hình vuông đơn vị $$[0,1]^2$$ để tạo nên đủ 6 bề mặt kinh điển: **Hình trụ**, **Hình xuyến**, **Hình cầu** (3 mặt định hướng được, 2 mặt xanh/kem riêng biệt) và **Dải Möbius**, **Chai Klein**, **Mặt phẳng xạ ảnh thực $$\mathbb{R}P^2$$** (3 mặt không định hướng, chỉ có 1 mặt duy nhất và hai mặt đóng buộc phải tự cắt trong $$\mathbb{R}^3$$).
+
+
 ### 1. Đường tròn $$S^1$$ từ đoạn $$[0,1]$$
 
 Xét $$X = [0,1]$$ với quan hệ $$0 \sim 1$$ và ánh xạ $$\pi: [0,1] \to S^1 \subseteq \mathbb{C}$$ cho bởi $$\pi(t) = e^{2\pi it}$$.
