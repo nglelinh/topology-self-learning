@@ -458,6 +458,14 @@ Tính đồng điều kỳ dị trực tiếp từ định nghĩa gần như b�
 
 ---
 
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Khi dùng **đồng điều tế bào** (cellular homology): số hàng/cột của ma trận biên $$d_k$$ chỉ bằng số tế bào chiều $$k-1$$ và $$k$$ — gọn hơn đồng điều đơn hình gấp hàng chục lần!
+- Với không gian không định hướng như $$\mathbb{R}P^2$$ hay chai Klein: chú ý hệ số bậc $$2$$ xuất hiện ở $$d_2$$ tạo ra phần xoắn $$\mathbb{Z}/2\mathbb{Z}$$ trong $$H_1$$.
+
+</details>
+
 ## 📚 Đọc thêm
 
 - **Hatcher, §2.1-2.2:** Các ví dụ chi tiết và đồng điều tế bào.

@@ -516,6 +516,14 @@ Trong khi nhóm cơ bản $$\pi_1(S^2) = 0$$ không phát hiện được khoả
 
 ---
 
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Khi tính đồng điều đơn hình $$H_k(K) = \ker \partial_k / \operatorname{im} \partial_{k+1}$$: luôn kiểm tra lại $$\partial_{k-1} \circ \partial_k = 0$$ trên từng đơn hình cơ sở trước khi viết ma trận biên.
+- Kiểm tra chéo kết quả bằng công thức Euler–Poincaré: $$\sum (-1)^k \operatorname{rank} H_k = \sum (-1)^k (\text{số } k\text{-đơn hình})$$.
+
+</details>
+
 ## 📚 Đọc thêm
 
 - **Hatcher, §2.1:** Cách tiếp cận hiện đại và đầy đủ.

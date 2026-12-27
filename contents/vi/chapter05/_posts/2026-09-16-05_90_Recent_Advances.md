@@ -163,3 +163,11 @@ Trong phân tích dữ liệu đơn bào (single-cell), Mapper đôi khi giữ �
 1. Với $$X=S^1$$ và $$f$$ là hàm chiều cao, phác họa đồ thị Mapper khi phủ miền giá trị bằng $3$ khoảng mở chồng lấn.
 2. Chỉ ra một phủ làm cho đồ thị Mapper của hình số $8$ suy biến thành một cạnh duy nhất (mất vòng khép kín).
 3. Viết một câu ngắn gọn phân biệt ánh xạ thương và phép nhúng UMAP.
+
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Khi áp dụng **Bổ đề Thần kinh (Nerve Lemma)**: bước tối quan trọng là kiểm tra phủ $$\mathcal{U}$$ có phải là **phủ tốt** (mọi giao hữu hạn khác rỗng đều co rút được) hay không.
+
+</details>
+

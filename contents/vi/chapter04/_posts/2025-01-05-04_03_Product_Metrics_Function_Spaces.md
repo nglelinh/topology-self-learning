@@ -706,6 +706,14 @@ Không gian Hilbert nhân tái tạo (RKHS) là nền tảng của các phương
 
 ---
 
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Trong không gian hàm $$C(K, \mathbb{R})$$ với mê-tric $$d_\infty$$: hội tụ theo $$d_\infty$$ chính là **hội tụ đều**, nên giới hạn của dãy hàm liên tục vẫn liên tục.
+- Khi áp dụng **Định lý Arzelà–Ascoli**: kiểm tra đúng 3 điều kiện trên tập hàm $$\mathcal{F} \subseteq C(K, \mathbb{R})$$ (với $$K$$ compact): *đóng* (nếu cần compact), *bị chặn điểm/đều*, và *đồng liên tục* (thường suy từ đạo hàm bị chặn đều).
+
+</details>
+
 ## 📚 Đọc thêm
 
 - **Rudin, Functional Analysis**

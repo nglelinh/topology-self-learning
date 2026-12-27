@@ -221,6 +221,13 @@ Sau ba năm kiểm định độc lập của nhiều nhóm chuyên gia (như Br
 
 ---
 
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Phân biệt rõ: Giả thuyết Poincaré nói về **đa tạp 3 chiều đóng, đơn liên** ($$\pi_1 = 0 \implies M^3 \cong S^3$$), còn Định lý Hình học hóa Thurston phân loại mọi đa tạp 3 chiều đóng định hướng được thành 8 hình học chuẩn.
+
+</details>
+
 ## 📚 Tóm tắt
 
 Trong bài học này, chúng ta đã tìm hiểu:

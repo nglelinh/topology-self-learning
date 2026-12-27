@@ -144,3 +144,11 @@ Khi một biểu đồ trực quan hóa UMAP tách hai nhóm bệnh nhân thành
 1. Xây dựng một không gian tô-pô $3$ điểm thỏa $$T_0$$ nhưng không thỏa $$T_1$$. Không gian này có thể xuất hiện làm tầng trung gian của một phép lọc hữu hạn không?
 2. Giải thích vì sao mê-tric nút cổ chai biến không gian biểu đồ bền vững thành không gian Hausdorff.
 3. Đọc phần tóm tắt (*abstract*) bài báo của Yang (2026) và tóm gọn trong một câu: UMAP bảo toàn tính chất nào và không bảo toàn tính chất nào?
+
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Gắn các câu hỏi về phân tách và dữ liệu trở lại với sự khác biệt giữa không gian Hausdorff (điểm phân biệt rõ) và không gian không Hausdorff (như tô-pô Zariski hay không gian thương dữ liệu).
+
+</details>
+

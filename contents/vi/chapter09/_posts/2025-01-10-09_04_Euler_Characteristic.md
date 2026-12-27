@@ -378,6 +378,13 @@ Dấu đan xen $$(-1)^n$$ cộng các số Betti bậc chẵn và trừ các s�
 
 ---
 
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Với mọi đa diện lồi (đồng phôi với $$S^2$$): công thức $$V - E + F = 2$$ kết hợp với ràng buộc mỗi mặt có $$\ge 3$$ cạnh và mỗi đỉnh có bậc $$\ge 3$$ lập tức giới hạn chỉ còn đúng **5 khối đa diện Platon**.
+
+</details>
+
 ## 📚 Tóm tắt
 
 Trong bài học này, chúng ta đã tìm hiểu:

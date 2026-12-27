@@ -375,6 +375,14 @@ Tích tự do có hợp nhất và mở rộng HNN là đối tác đại số t
 
 ---
 
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Khi áp dụng **Định lý Seifert–van Kampen**: chọn hai tập mở liên thông đường $$U, V$$ sao cho $$U \cap V$$ cũng **liên thông đường** (điều kiện dễ quên nhất!), sau đó viết tích tự do hợp nhất $$\pi_1(U) *_{\pi_1(U \cap V)} \pi_1(V)$$.
+- Mẹo nhanh cho mặt đóng: đục 1 điểm bên trong 2-tế bào để thấy phần còn lại co rút về bó đường tròn $$\bigvee S^1$$, rồi thêm quan hệ từ đường biên gắn 2-tế bào.
+
+</details>
+
 ## 📚 Đọc thêm
 
 - **Hatcher, §1.2**

@@ -436,6 +436,14 @@ Sơ đồ tàu điện ngầm chỉ bảo toàn cấu trúc kết nối tô-pô 
 
 ---
 
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Để chứng minh $$f: X \to Y$$ liên tục: chỉ cần kiểm tra ảnh ngược $$f^{-1}(B)$$ mở với mọi tập **cơ sở** (hoặc cơ sở phụ) $$B$$ của $$Y$$ — nhanh hơn nhiều so với kiểm tra mọi tập mở!
+- Để chứng minh $$f$$ là đồng phôi: đừng quên bước kiểm tra $$f^{-1}$$ liên tục (phản ví dụ kinh điển: $$t \mapsto e^{2\pi i t}$$ từ $$[0,1)$$ lên $$S^1$$ là song ánh liên tục nhưng không đồng phôi).
+
+</details>
+
 ## 📚 Đọc thêm
 
 - **Munkres, Topology:** §18–22 (Continuous Functions, Homeomorphisms, Quotient Topology)

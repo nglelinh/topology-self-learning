@@ -387,6 +387,14 @@ Trong trường hợp không gian mê-tric hóa được, ba tính chất toàn 
 
 ---
 
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Sơ đồ suy ra cần nhớ: *Đếm được thứ hai* $$\implies$$ *Khả ly* và *Lindelöf* và *Đếm được thứ nhất*. Trong không gian **mê-tric**, cả 3 tính chất (đếm được thứ hai, khả ly, Lindelöf) tương đương nhau!
+- Khi cần phản ví dụ phân biệt các tiên đề đếm được: hãy nghĩ ngay đến **đường thẳng Sorgenfrey** $$\mathbb{R}_\ell$$ và **mặt phẳng Sorgenfrey** $$\mathbb{R}_\ell^2$$.
+
+</details>
+
 ## 📚 Đọc thêm
 
 - **Munkres, Topology:** §30 (Countability Axioms)

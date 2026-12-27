@@ -390,6 +390,14 @@ $$X$$ là không gian Tychonoff $$\iff X$$ đồng phôi với một không gian
 
 ---
 
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Để dùng **Bổ đề Urysohn** hoặc **Định lý mở rộng Tietze**: trước hết phải khẳng định $$X$$ là chuẩn tắc ($$T_4$$) và hai tập cần tách là tập **đóng** rời nhau.
+- Nhớ hai trường hợp chuẩn tắc "miễn phí": mọi không gian **mê-tric** đều $$T_4$$, và mọi không gian **compact Hausdorff** đều $$T_4$$.
+
+</details>
+
 ## 📚 Đọc thêm
 
 - **Munkres, Topology:** §31–33 (Normal Spaces, Urysohn, Tietze)

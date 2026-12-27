@@ -465,6 +465,14 @@ Hình cầu đơn vị đóng trong không gian đối ngẫu của một không
 
 ---
 
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Để chứng minh không gian **không compact**: dựng một phủ mở tăng dần như $$\{(-n, n)\}$$ hoặc $$\{(1/n, 2)\}$$ không thể rút gọn thành hữu hạn.
+- Để chứng minh ánh xạ liên tục song ánh $$f: X \to Y$$ là đồng phôi: kiểm tra ngay xem $$X$$ có **compact** và $$Y$$ có **Hausdorff** không — nếu có, $$f$$ tự động là đồng phôi (không cần chứng minh $$f^{-1}$$ liên tục bằng tay!).
+
+</details>
+
 ## 📚 Đọc thêm
 
 - **Munkres, Topology:** §26–28 (Compact Spaces, Products)

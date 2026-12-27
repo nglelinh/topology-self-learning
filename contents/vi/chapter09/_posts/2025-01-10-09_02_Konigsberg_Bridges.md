@@ -310,6 +310,13 @@ Xét đồ thị bốn đỉnh dưới đây:
 
 ---
 
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Với mọi bài toán đường đi Euler: bước đầu tiên luôn là quy bài toán thành đồ thị (đất liền = đỉnh, cầu = cạnh) rồi **đếm bậc của từng đỉnh** — có đường đi Euler khi và chỉ khi đồ thị liên thông và có **0 hoặc 2 đỉnh bậc lẻ**.
+
+</details>
+
 ## 📚 Tóm tắt
 
 Trong bài học này, chúng ta đã tìm hiểu:

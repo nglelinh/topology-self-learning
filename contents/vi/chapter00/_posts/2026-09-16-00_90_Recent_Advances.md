@@ -139,3 +139,12 @@ Trong hóa tin học, một phân tử được biểu diễn như một tập h
 1. Lấy $8$ điểm phân bố đều trên một vòng tròn. Mô tả bằng lời (không dùng máy tính) khi nào phức xây từ quan hệ "gần nhau" xuất hiện một chu trình $1$-chiều ($1$-cycle).
 2. Vì sao một không gian Alexandroff hữu hạn xác định bởi một thứ tự bộ phận luôn thỏa mãn tiên đề $$T_0$$ nhưng hiếm khi Hausdorff (chỉ Hausdorff khi là không gian rời rạc)? Liên hệ Bài 00.00 với Chương 03.
 3. Giải thích bằng lời: tính ổn định Gromov–Hausdorff nói lên điều gì khi ta *thêm một điểm nhiễu* vào đám mây điểm?
+
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Với đám mây điểm trên vòng tròn: vẽ các hình tròn bán kính $$r/2$$ (hoặc nối các cặp điểm cách nhau $$\le r$$) để thấy ngưỡng $$r$$ mà chu trình 1 chiều ($$H_1$$) sinh ra và ngưỡng mà các tam giác lấp đầy lỗ.
+- Nhớ quy tắc chung của TDA: thành phần liên thông ứng với $$\beta_0$$, lỗ 1 chiều (vòng) ứng với $$\beta_1$$, hốc 2 chiều ứng với $$\beta_2$$.
+
+</details>
+

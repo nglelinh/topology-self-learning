@@ -164,3 +164,11 @@ Kỹ thuật trộn trọng số (model soup / weight averaging) chỉ đạt hi
 1. Với $$L(x)=(x^2-1)^2$$, xác định số phần tử của $$\pi_0(S_c)$$ theo tham số $$c \in \mathbb{R}$$.
 2. Giải thích vì sao tính liên thông mode tuyến tính (linear mode connectivity) là điều kiện mạnh hơn tính liên thông đường thông thường.
 3. Phác họa một ánh xạ phủ $2$ lá của $$S^1$$ và diễn giải ngắn gọn ý nghĩa của việc hai cực tiểu khác nhau trong không gian tham số có thể chiếu xuống cùng một hàm trên không gian thương (do đối xứng hoán vị nơ-ron).
+
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Tập trung liên kết khái niệm vòng lặp, phủ và đồng luân cơ bản với cách phân loại trạng thái/đường đi trong không gian cấu hình.
+
+</details>
+

@@ -349,6 +349,14 @@ Một cơ sở là **$$\sigma$$-rời rạc** nếu nó là hợp đếm đượ
 
 ---
 
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Để chứng minh $$X$$ mê-tric hóa được bằng Định lý Urysohn: kiểm tra đủ 2 vế — (1) $$X$$ là $$T_3$$ (chính quy + $$T_1$$) và (2) $$X$$ đếm được thứ hai.
+- Để chứng minh $$X$$ *không* mê-tric hóa được: tìm một điều kiện cần bị vi phạm (không $$T_2$$, không đếm được thứ nhất, hoặc khả ly nhưng không đếm được thứ hai).
+
+</details>
+
 ## 📚 Đọc thêm
 
 - **Munkres, Topology:** §34 (Urysohn Metrization)

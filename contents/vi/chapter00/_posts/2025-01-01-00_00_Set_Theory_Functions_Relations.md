@@ -373,6 +373,15 @@ Như vậy, tồn tại nhiều mức độ vô hạn khác nhau.
 
 ---
 
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Với bài tập về ảnh ngược $$f^{-1}$$: hãy kiểm tra trực tiếp theo định nghĩa $$x \in f^{-1}(A) \iff f(x) \in A$$; còn muốn phản bác đẳng thức của ảnh trực tiếp $$f(A \cap B) = f(A) \cap f(B)$$, chọn hàm không đơn ánh đơn giản như $$f(x)=x^2$$.
+- Với quan hệ tương đương: luôn kiểm tra đủ 3 tính chất *phản xạ – đối xứng – bắc cầu*, sau đó mô tả tường minh từng lớp tương đương $$[x]$$.
+- Với bài toán lực lượng: dùng Định lý Cantor–Schröder–Bernstein (xây hai đơn ánh ngược chiều nhau) thường dễ hơn nhiều so với xây trực tiếp một song ánh.
+
+</details>
+
 ## 📚 Đọc thêm
 
 - **Munkres, Topology:** §1–2 (Set Theory fundamentals)

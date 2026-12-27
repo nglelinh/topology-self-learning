@@ -505,6 +505,14 @@ Dạng này không xác định dương nên không phải là mê-tric theo đ�
 
 ---
 
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Với bài tập về $$\sup$$ và $$\inf$$: dùng tiêu chuẩn $$\varepsilon$$ — $$s = \sup A$$ khi và chỉ khi $$s$$ là chặn trên và với mọi $$\varepsilon > 0$$, tồn tại $$a \in A$$ sao cho $$s - \varepsilon < a$$.
+- Với tính trù mật của $$\mathbb{Q}$$ trong $$\mathbb{R}$$: dùng tính chất Archimedes để tìm $$n \in \mathbb{N}^*$$ thỏa $$1/n < b - a$$, rồi chọn số nguyên $$m$$ nhỏ nhất sao cho $$m/n > a$$.
+
+</details>
+
 ## 📚 Đọc thêm
 
 - **Rudin, Principles of Mathematical Analysis:** Chapter 1 (The Real Number System)

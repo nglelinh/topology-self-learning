@@ -434,6 +434,13 @@ Dữ liệu nhiều chiều trong thực tế thường tập trung gần một 
 
 ---
 
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Để kiểm tra một không gian là **đa tạp tô-pô** chiều $$n$$: kiểm tra đủ 3 điều kiện — (1) Euclid địa phương chiều $$n$$, (2) Hausdorff (loại đường thẳng hai gốc), và (3) đếm được thứ hai (loại đường thẳng dài).
+
+</details>
+
 ## 📚 Đọc thêm và Bước tiếp theo
 
 ### Giáo trình tham khảo tiếp theo

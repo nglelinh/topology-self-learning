@@ -473,6 +473,14 @@ Các nhóm đồng điều (bất biến đồng luân) được dùng trong đ�
 
 ---
 
+<details markdown="1">
+<summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
+
+- Để chứng minh hai ánh xạ $$f, g: X \to \mathbb{R}^n$$ (hoặc vào tập lồi) đồng luân: dùng ngay **đồng luân tuyến tính** $$H(x, t) = (1-t)f(x) + t g(x)$$.
+- Để chứng minh $$X$$ co rút được ($$X \simeq \{x_0\}$$): tìm một co rút biến dạng tường minh về một điểm.
+
+</details>
+
 ## 📚 Đọc thêm
 
 - **Hatcher, Algebraic Topology:** §0–1
