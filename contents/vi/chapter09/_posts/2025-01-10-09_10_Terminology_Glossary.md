@@ -14,7 +14,7 @@ order: 10
 ![Hệ thống khái niệm cốt lõi toàn khóa học Tô-pô]({{ site.baseurl }}/public/images/diagrams/svg/09_10_topology_concept_map.svg)
 *Sơ đồ tổng quan kết nối 4 khối kiến thức cốt lõi trong Từ điển Thuật ngữ Tô-pô.*
 
-Từ điển thuật ngữ toán học — Tổng hợp toàn khóa**
+**Từ điển thuật ngữ toán học — Tổng hợp toàn khóa**
 
 
 ## 📖 Tổng quan

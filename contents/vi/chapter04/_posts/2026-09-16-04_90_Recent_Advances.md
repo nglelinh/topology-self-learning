@@ -12,7 +12,7 @@ tags: [optional, recent-advances, metric, gromov-hausdorff, bottleneck, interlea
 description: "Bài tùy chọn: metric spaces gặp GH, bottleneck, interleaving, và hình học tiềm ẩn. Không viết lại lý thuyết."
 ---
 
-Bài tùy chọn.** Ba tiên đề metric, tính đầy đủ và sự tương đương metric của Chapter 04 vẫn giữ nguyên; ở đây ta xem cách chúng được mở rộng để đo *khoảng cách giữa các không gian* chứ không chỉ giữa các điểm.
+**Bài tùy chọn.** Ba tiên đề metric, tính đầy đủ và sự tương đương metric của Chapter 04 vẫn giữ nguyên; ở đây ta xem cách chúng được mở rộng để đo *khoảng cách giữa các không gian* chứ không chỉ giữa các điểm.
 
 ---
 

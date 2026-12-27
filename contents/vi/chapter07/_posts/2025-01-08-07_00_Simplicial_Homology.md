@@ -11,7 +11,7 @@ description: "Simplicial homology: simplices, chain complexes, boundary operator
 order: 0
 ---
 
-$$H_n(X)$$ — Phát hiện các lỗ ở mọi chiều**
+**$$H_n(X)$$ — Phát hiện các lỗ ở mọi chiều**
 
 ---
 
@@ -123,7 +123,7 @@ $$
 ### 1. Đơn hình hình học
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa ($$n$$-đơn hình):**  
+**Định nghĩa ($$n$$-đơn hình):**  
 Cho $$v_0, v_1, \ldots, v_n \in \mathbb{R}^N$$ là các điểm **độc lập affine** (affinely independent), nghĩa là không có điểm $$v_i$$ nào nằm trong bao affine của các điểm còn lại. Khi đó, **$$n$$-đơn hình** ($$n$$-simplex) $$\sigma = [v_0, v_1, \ldots, v_n]$$ là bao lồi của các điểm này:
 
 $$
@@ -133,7 +133,7 @@ $$
 
 Các điểm $$v_0, \ldots, v_n$$ được gọi là các **đỉnh** (vertices) của $$\sigma$$ (gồm $$n+1$$ đỉnh), và số chiều của đơn hình là $$\dim(\sigma) = n$$. Điều kiện độc lập affine đảm bảo các đỉnh không cùng nằm trên một siêu phẳng chiều thấp hơn.
 
-Các ví dụ:**
+**Các ví dụ:**
 
 - **$0$-đơn hình:** Một điểm duy nhất $$[v_0]$$ (một đỉnh).
 - **$1$-đơn hình:** $$[v_0, v_1]$$ là đoạn thẳng nối hai đỉnh (một cạnh).
@@ -149,11 +149,11 @@ Các ví dụ:**
 ### 2. Mặt của đơn hình
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Mặt):**  
+**Định nghĩa (Mặt):**  
 Mỗi tập con khác rỗng của tập các đỉnh của $$\sigma$$ xác định một **mặt** (face) của $$\sigma$$.
 </div>
 
-Mặt thứ $$i$$** của $$\sigma$$ thu được bằng cách bỏ đi đỉnh $$v_i$$:
+**Mặt thứ $$i$$** của $$\sigma$$ thu được bằng cách bỏ đi đỉnh $$v_i$$:
 
 $$
 \partial_i \sigma = [v_0, \ldots, \hat{v}_i, \ldots, v_n]
@@ -161,7 +161,7 @@ $$
 
 trong đó dấu mũ $$\hat{v}_i$$ biểu thị việc loại bỏ đỉnh $$v_i$$. Đây là mặt $$(n-1)$$-chiều đối diện với đỉnh $$v_i$$. Một $$n$$-đơn hình có tổng cộng $$2^{n+1} - 1$$ mặt khác rỗng (hoặc $$2^{n+1}$$ nếu tính cả tập rỗng).
 
-Ví dụ:** Tam giác $$[v_0, v_1, v_2]$$ có $7$ mặt khác rỗng:
+**Ví dụ:** Tam giác $$[v_0, v_1, v_2]$$ có $7$ mặt khác rỗng:
 - 3 đỉnh ($0$-mặt): $$[v_0]$$, $$[v_1]$$, $$[v_2]$$;
 - 3 cạnh ($1$-mặt): $$[v_0,v_1]$$, $$[v_1,v_2]$$, $$[v_0,v_2]$$;
 - 1 mặt hai chiều (chính nó): $$[v_0,v_1,v_2]$$.
@@ -171,7 +171,7 @@ Ví dụ:** Tam giác $$[v_0, v_1, v_2]$$ có $7$ mặt khác rỗng:
 ### 3. Phức đơn hình
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Phức đơn hình):**  
+**Định nghĩa (Phức đơn hình):**  
 Một **phức đơn hình** (simplicial complex) $$K$$ là một họ các đơn hình trong $$\mathbb{R}^N$$ thỏa mãn hai điều kiện:
 1. **Đóng với phép lấy mặt:** Nếu $$\sigma \in K$$ và $$\tau$$ là một mặt của $$\sigma$$ thì $$\tau \in K$$.
 2. **Giao đúng cách:** Nếu $$\sigma, \tau \in K$$ thì giao $$\sigma \cap \tau$$ là tập rỗng hoặc là một mặt chung của cả $$\sigma$$ và $$\tau$$.
@@ -179,13 +179,13 @@ Một **phức đơn hình** (simplicial complex) $$K$$ là một họ các đơ
 
 Hợp của tất cả các đơn hình trong $$K$$, ký hiệu $$\vert K\vert$$, được gọi là **thể hiện hình học** (geometric realization) của $$K$$. Đây là một không gian tô-pô tạo thành bằng cách ghép các đơn hình theo các mặt chung của chúng.
 
-Các ví dụ:**
+**Các ví dụ:**
 
-Ví dụ 1: Biên của tam giác.** Gồm 3 đỉnh $$v_0, v_1, v_2$$ và 3 cạnh $$[v_0,v_1], [v_1,v_2], [v_0,v_2]$$, không chứa $2$-mặt ở bên trong. Đây là phức $1$-chiều đồng phôi với đường tròn $$S^1$$.
+**Ví dụ 1: Biên của tam giác.** Gồm 3 đỉnh $$v_0, v_1, v_2$$ và 3 cạnh $$[v_0,v_1], [v_1,v_2], [v_0,v_2]$$, không chứa $2$-mặt ở bên trong. Đây là phức $1$-chiều đồng phôi với đường tròn $$S^1$$.
 
-Ví dụ 2: Tam giác đặc.** Gồm 3 đỉnh, 3 cạnh và 1 tam giác đặc $$[v_0,v_1,v_2]$$. Đây là phức $2$-chiều đồng phôi với đĩa đóng $$D^2$$.
+**Ví dụ 2: Tam giác đặc.** Gồm 3 đỉnh, 3 cạnh và 1 tam giác đặc $$[v_0,v_1,v_2]$$. Đây là phức $2$-chiều đồng phôi với đĩa đóng $$D^2$$.
 
-Ví dụ 3: Phép chia tam giác hình xuyến.** Ta chia một hình vuông thành các tam giác rồi đồng nhất các cạnh đối diện một cách thích hợp để thu được phức đơn hình $$K$$ với $$\vert K\vert \cong T^2$$.
+**Ví dụ 3: Phép chia tam giác hình xuyến.** Ta chia một hình vuông thành các tam giác rồi đồng nhất các cạnh đối diện một cách thích hợp để thu được phức đơn hình $$K$$ với $$\vert K\vert \cong T^2$$.
 
 ---
 
@@ -194,7 +194,7 @@ Ví dụ 3: Phép chia tam giác hình xuyến.** Ta chia một hình vuông th�
 ### 1. Định nghĩa
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Nhóm xích):**  
+**Định nghĩa (Nhóm xích):**  
 Cho $$K$$ là một phức đơn hình. **Nhóm $$n$$-xích** ($$n$$-chain group) của $$K$$ là nhóm Abel tự do sinh bởi các $$n$$-đơn hình có định hướng của $$K$$:
 
 $$
@@ -236,8 +236,8 @@ $$C_n(K)$$ là nhóm Abel tự do với tập sinh là toàn bộ các $$n$$-đ�
 ### 1. Định nghĩa
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Toán tử biên):**  
-Toán tử biên** $$\partial_n: C_n(K) \to C_{n-1}(K)$$ được xác định trên mỗi $$n$$-đơn hình bằng công thức:
+**Định nghĩa (Toán tử biên):**  
+**Toán tử biên** $$\partial_n: C_n(K) \to C_{n-1}(K)$$ được xác định trên mỗi $$n$$-đơn hình bằng công thức:
 
 $$
 \partial_n([v_0, \ldots, v_n]) = \sum_{i=0}^n (-1)^i [v_0, \ldots, \hat{v}_i, \ldots, v_n]
@@ -246,7 +246,7 @@ $$
 
 Sau đó, ta mở rộng tuyến tính $$\partial_n$$ lên toàn bộ nhóm xích: với $$c = \sum_i n_i \sigma_i$$, đặt $$\partial_n(c) = \sum_i n_i \partial_n(\sigma_i)$$. Về mặt hình học, $$\partial(\sigma)$$ là biên có định hướng của $$\sigma$$, là tổng đan dấu các mặt $$(n-1)$$-chiều của nó.
 
-Ví dụ 1 (Cạnh):** Với cạnh có hướng $$\sigma = [v_0, v_1]$$ đi từ $$v_0$$ đến $$v_1$$, ta có:
+**Ví dụ 1 (Cạnh):** Với cạnh có hướng $$\sigma = [v_0, v_1]$$ đi từ $$v_0$$ đến $$v_1$$, ta có:
 
 $$
 \partial([v_0, v_1]) = [v_1] - [v_0]
@@ -254,7 +254,7 @@ $$
 
 Biên của cạnh là hiệu giữa đỉnh cuối (dấu dương) và đỉnh đầu (dấu âm).
 
-Ví dụ 2 (Tam giác):** Với tam giác $$\sigma = [v_0, v_1, v_2]$$ định hướng ngược chiều kim đồng hồ:
+**Ví dụ 2 (Tam giác):** Với tam giác $$\sigma = [v_0, v_1, v_2]$$ định hướng ngược chiều kim đồng hồ:
 
 $$
 \partial([v_0, v_1, v_2]) = [v_1, v_2] - [v_0, v_2] + [v_0, v_1]
@@ -265,7 +265,7 @@ $$
 ![Triangle boundary]({{ site.baseurl }}/public/images/diagrams/triangle_boundary.png)  
 *Biên có định hướng của tam giác - Nguồn concept*
 
-Ví dụ 3 (Tứ diện):** Với tứ diện $$\sigma = [v_0, v_1, v_2, v_3]$$:
+**Ví dụ 3 (Tứ diện):** Với tứ diện $$\sigma = [v_0, v_1, v_2, v_3]$$:
 
 $$
 \partial(\sigma) = [v_1, v_2, v_3] - [v_0, v_2, v_3] + [v_0, v_1, v_3] - [v_0, v_1, v_2]
@@ -278,13 +278,13 @@ Biên của tứ diện gồm bốn mặt tam giác với dấu đan xen theo đ
 ### 2. Tính chất chính: $$\partial^2 = 0$$
 
 <div class="textbook-theorem" markdown="1">
-Định lý (Tính chất cơ bản):**  
+**Định lý (Tính chất cơ bản):**  
 Ánh xạ hợp $$\partial_{n-1} \circ \partial_n = 0$$ là đồng cấu không.
 </div>
 
 Ta thường viết gọn là $$\partial^2 = 0$$ hoặc $$\partial\partial = 0$$, nghĩa là **biên của một biên luôn bằng $0$**.
 
-Kiểm tra cho trường hợp tam giác:** Xét $$\sigma = [v_0, v_1, v_2]$$. Ta đã có $$\partial(\sigma) = [v_1, v_2] - [v_0, v_2] + [v_0, v_1]$$. Áp dụng $$\partial$$ lần thứ hai với $$\partial([v_1, v_2]) = [v_2] - [v_1]$$, $$\partial([v_0, v_2]) = [v_2] - [v_0]$$ và $$\partial([v_0, v_1]) = [v_1] - [v_0]$$, ta thu được:
+**Kiểm tra cho trường hợp tam giác:** Xét $$\sigma = [v_0, v_1, v_2]$$. Ta đã có $$\partial(\sigma) = [v_1, v_2] - [v_0, v_2] + [v_0, v_1]$$. Áp dụng $$\partial$$ lần thứ hai với $$\partial([v_1, v_2]) = [v_2] - [v_1]$$, $$\partial([v_0, v_2]) = [v_2] - [v_0]$$ và $$\partial([v_0, v_1]) = [v_1] - [v_0]$$, ta thu được:
 
 $$
 \partial^2(\sigma) = ([v_2] - [v_1]) - ([v_2] - [v_0]) + ([v_1] - [v_0]) = 0
@@ -301,7 +301,7 @@ Về mặt trực giác, biên của tam giác là ba cạnh tạo thành một 
 ### 1. Phức xích
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Phức xích):**  
+**Định nghĩa (Phức xích):**  
 Một **phức xích** (chain complex) là một dãy các nhóm Abel và các đồng cấu:
 
 $$
@@ -318,7 +318,7 @@ Dãy các nhóm xích $$C_n(K)$$ cùng với các toán tử biên $$\partial_n$
 ### 2. Chu trình và Biên
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa ($$n$$-chu trình):**  
+**Định nghĩa ($$n$$-chu trình):**  
 Nhóm các **$$n$$-chu trình** ($$n$$-cycles) là hạt nhân của $$\partial_n$$:
 
 $$
@@ -329,7 +329,7 @@ $$
 Một chu trình là một xích không có biên, tức là "khép kín". Ví dụ, một vòng khép kín trong đồ thị là một $1$-chu trình.
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa ($$n$$-biên):**  
+**Định nghĩa ($$n$$-biên):**  
 Nhóm các **$$n$$-biên** ($$n$$-boundaries) là ảnh của $$\partial_{n+1}$$:
 
 $$
@@ -340,11 +340,11 @@ $$
 Một biên là một xích đồng thời là biên của một xích ở chiều cao hơn một bậc. Ví dụ, chu vi của một tam giác đặc là một $1$-biên.
 
 <div class="textbook-lemma" markdown="1">
-Bổ đề:** $$B_n \subseteq Z_n$$ (mọi biên đều là chu trình).
+**Bổ đề:** $$B_n \subseteq Z_n$$ (mọi biên đều là chu trình).
 </div>
 
 <div class="textbook-proof" markdown="1">
-Chứng minh:** Nếu $$c \in B_n$$ thì tồn tại $$d \in C_{n+1}$$ sao cho $$c = \partial d$$. Khi đó $$\partial c = \partial(\partial d) = \partial^2 d = 0$$, suy ra $$c \in Z_n$$. ✓
+**Chứng minh:** Nếu $$c \in B_n$$ thì tồn tại $$d \in C_{n+1}$$ sao cho $$c = \partial d$$. Khi đó $$\partial c = \partial(\partial d) = \partial^2 d = 0$$, suy ra $$c \in Z_n$$. ✓
 </div>
 
 Mọi biên đều là chu trình, nhưng điều ngược lại không nhất thiết đúng. Chính những chu trình không phải là biên mới phản ánh các lỗ của không gian.
@@ -354,7 +354,7 @@ Mọi biên đều là chu trình, nhưng điều ngược lại không nhất t
 ### 3. Nhóm đồng điều
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Nhóm đồng điều):**
+**Định nghĩa (Nhóm đồng điều):**
 
 $$
 H_n(K) = Z_n(K) / B_n(K) = \ker(\partial_n) / \text{im}(\partial_{n+1})
@@ -449,19 +449,19 @@ Trong khi nhóm cơ bản $$\pi_1(S^2) = 0$$ không phát hiện được khoả
 ## 🔗 Ứng dụng và Liên kết
 
 ### Phân tích dữ liệu tô-pô (TDA)
-Đồng điều bền vững (Persistent Homology):** Tính $$H_n$$ trên nhiều thang đo khác nhau để phát hiện các đặc trưng (lỗ) trong dữ liệu đám mây điểm, ứng dụng trong nhận dạng hình dạng, sinh học và mạng cảm biến.
+**Đồng điều bền vững (Persistent Homology):** Tính $$H_n$$ trên nhiều thang đo khác nhau để phát hiện các đặc trưng (lỗ) trong dữ liệu đám mây điểm, ứng dụng trong nhận dạng hình dạng, sinh học và mạng cảm biến.
 
 ### Tô-pô tính toán
-Thuật toán:** Sử dụng phép khử ma trận để tính $$H_n$$. Các thư viện phần mềm như CHomP, Dionysus, GUDHI được dùng trong đồ họa máy tính và robot học.
+**Thuật toán:** Sử dụng phép khử ma trận để tính $$H_n$$. Các thư viện phần mềm như CHomP, Dionysus, GUDHI được dùng trong đồ họa máy tính và robot học.
 
 ### Vật lý chất rắn
-Pha tô-pô:** Đồng điều được dùng để phân loại các chất cách điện tô-pô, với các số Betti đóng vai trò bất biến tô-pô.
+**Pha tô-pô:** Đồng điều được dùng để phân loại các chất cách điện tô-pô, với các số Betti đóng vai trò bất biến tô-pô.
 
 ### Sinh học cấu trúc protein
-Phân tích khoang rỗng:** Các khoang bên trong cấu trúc protein được mô tả thông qua $$H_1, H_2$$, hỗ trợ phát hiện các vị trí gắn kết thuốc.
+**Phân tích khoang rỗng:** Các khoang bên trong cấu trúc protein được mô tả thông qua $$H_1, H_2$$, hỗ trợ phát hiện các vị trí gắn kết thuốc.
 
 ### Mạng cảm biến
-Lỗ hổng vùng phủ:** $$H_1$$ giúp phát hiện các khoảng trống trong vùng phủ sóng cảm biến phục vụ tối ưu hóa mạng.
+**Lỗ hổng vùng phủ:** $$H_1$$ giúp phát hiện các khoảng trống trong vùng phủ sóng cảm biến phục vụ tối ưu hóa mạng.
 
 ---
 
@@ -546,7 +546,7 @@ Trong bài học này, ta đã xây dựng **đồng điều đơn hình** — n
 
 Các điểm cần ghi nhớ: đồng điều phát hiện lỗ ở mọi chiều thông qua thương của chu trình theo biên, dựa trên tính chất chính $$\partial^2 = 0$$; các nhóm đồng điều luôn là nhóm Abel và có thể tính bằng phép khử ma trận.
 
-Tiếp theo:** Lecture 07.01 về **Đồng điều kỳ dị (Singular Homology)** — định nghĩa đồng điều cho mọi không gian tô-pô.
+**Tiếp theo:** Lecture 07.01 về **Đồng điều kỳ dị (Singular Homology)** — định nghĩa đồng điều cho mọi không gian tô-pô.
 
 ---
 
@@ -554,5 +554,5 @@ Tiếp theo:** Lecture 07.01 về **Đồng điều kỳ dị (Singular Homology
 
 ---
 
-Chương trước:** [Chapter 06: Fundamental Group](/contents/vi/topology-chapter06/)  
-Bài tiếp theo:** [Lecture 07.01: Singular Homology](/contents/vi/topology-chapter07/07_01_Singular_Homology/)
+**Chương trước:** [Chapter 06: Fundamental Group](/contents/vi/topology-chapter06/)  
+**Bài tiếp theo:** [Lecture 07.01: Singular Homology](/contents/vi/topology-chapter07/07_01_Singular_Homology/)

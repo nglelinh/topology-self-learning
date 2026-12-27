@@ -11,7 +11,7 @@ description: "Computing H_n: systematic examples (Sⁿ, surfaces, CW complexes),
 order: 2
 ---
 
-Các phương pháp hệ thống và ví dụ chuẩn**
+**Các phương pháp hệ thống và ví dụ chuẩn**
 
 ---
 
@@ -151,7 +151,7 @@ Suy ra $$H_0(X) = \mathbb{Z}$$ và $$H_n(X) = 0$$ với mọi $$n > 0$$. Điều
 ### Định lý về $$H_n(S^k)$$
 
 <div class="textbook-theorem" markdown="1">
-Định lý:** Với mọi $$k \geq 1$$,
+**Định lý:** Với mọi $$k \geq 1$$,
 
 $$
 H_n(S^k) = \begin{cases}
@@ -250,7 +250,7 @@ Tương tự như hình xuyến, mọi toán tử biên tế bào đều bằng 
 - $$H_1(\Sigma_g) = \mathbb{Z}^{2g}$$ ($$2g$$ vòng độc lập);
 - $$H_2(\Sigma_g) = \mathbb{Z}$$ (mặt đóng bao quanh vùng rỗng bên trong).
 
-Các trường hợp cụ thể:**
+**Các trường hợp cụ thể:**
 - $$g = 0$$ ($$S^2$$): $$H_1 = 0$$ (đơn liên).
 - $$g = 1$$ ($$T^2$$): $$H_1 = \mathbb{Z}^2$$ (2 vòng độc lập).
 - $$g = 2$$: $$H_1 = \mathbb{Z}^4$$ (4 vòng độc lập).
@@ -290,7 +290,7 @@ Nếu $$X$$ là phức CW hữu hạn, mỗi $$C_n^{CW}(X)$$ là nhóm Abel tự
 ### 3. Định lý đồng điều tế bào
 
 <div class="textbook-theorem" markdown="1">
-Định lý:**  
+**Định lý:**  
 Với mọi phức CW $$X$$, đồng điều tế bào đẳng cấu với đồng điều kỳ dị:
 
 $$
@@ -319,7 +319,7 @@ Khi dán $$e^2$$ theo phép đồng nhất đối cực, biên của đĩa quấ
 
 ### Định nghĩa
 
-Đặc trưng Euler** (Euler characteristic) của không gian $$X$$ được định nghĩa là tổng đan dấu các số Betti $$\beta_n = \text{rank}(H_n(X))$$:
+**Đặc trưng Euler** (Euler characteristic) của không gian $$X$$ được định nghĩa là tổng đan dấu các số Betti $$\beta_n = \text{rank}(H_n(X))$$:
 
 $$
 \chi(X) = \sum_{n=0}^\infty (-1)^n \beta_n
@@ -393,13 +393,13 @@ Tính đồng điều kỳ dị trực tiếp từ định nghĩa gần như b�
 ## 🔗 Ứng dụng
 
 ### Đồ họa máy tính — Xử lý lưới 3D
-Kiểm tra đặc trưng Euler:** Xác minh cấu trúc tô-pô của lưới 3D và phát hiện lỗi trong các mô hình quét.
+**Kiểm tra đặc trưng Euler:** Xác minh cấu trúc tô-pô của lưới 3D và phát hiện lỗi trong các mô hình quét.
 
 ### Robot học — Không gian cấu hình
-Tính toán đồng điều:** Phân tích tô-pô của không gian cấu hình phục vụ các thuật toán lập kế hoạch chuyển động.
+**Tính toán đồng điều:** Phân tích tô-pô của không gian cấu hình phục vụ các thuật toán lập kế hoạch chuyển động.
 
 ### Khoa học dữ liệu — Phân tích hình dạng
-Đồng điều bền vững:** Theo dõi sự biến đổi của các số Betti qua các thang đo để phát hiện đặc trưng trong dữ liệu.
+**Đồng điều bền vững:** Theo dõi sự biến đổi của các số Betti qua các thang đo để phát hiện đặc trưng trong dữ liệu.
 
 ---
 
@@ -486,9 +486,9 @@ Các kết quả và công cụ tính toán đồng điều có hệ thống:
 ✅ **Đặc trưng Euler $$\chi$$:** Bất biến đồng luân, tính được qua số Betti hoặc số tế bào.  
 ✅ **Số Betti $$\beta_n$$:** Đếm số lỗ $$n$$-chiều.
 
-Tiếp theo:** Dãy Mayer–Vietoris — công cụ tính đồng điều bằng phương pháp phân rã không gian.
+**Tiếp theo:** Dãy Mayer–Vietoris — công cụ tính đồng điều bằng phương pháp phân rã không gian.
 
 ---
 
-Bài trước:** [Lecture 07.01: Singular Homology](/contents/vi/topology-chapter07/07_01_Singular_Homology/)  
-Bài tiếp theo:** [Lecture 07.03: Mayer-Vietoris Sequence](/contents/vi/topology-chapter07/07_03_Mayer_Vietoris/)
+**Bài trước:** [Lecture 07.01: Singular Homology](/contents/vi/topology-chapter07/07_01_Singular_Homology/)  
+**Bài tiếp theo:** [Lecture 07.03: Mayer-Vietoris Sequence](/contents/vi/topology-chapter07/07_03_Mayer_Vietoris/)

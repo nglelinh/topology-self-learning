@@ -11,7 +11,7 @@ description: "Singular homology: definition cho arbitrary spaces, functoriality,
 order: 1
 ---
 
-Đồng điều cho mọi không gian — Tính hàm tử và Bất biến đồng luân**
+**Đồng điều cho mọi không gian — Tính hàm tử và Bất biến đồng luân**
 
 ---
 
@@ -25,7 +25,7 @@ order: 1
 
 Nhiều không gian tô-pô không có cấu trúc phức đơn hình, chẳng hạn các tập con tùy ý của $$\mathbb{R}^n$$, các không gian hàm, các không gian vô hạn chiều hay các không gian có cấu trúc bệnh lý ("wild").
 
-Đồng điều kỳ dị (singular homology)** khắc phục hạn chế này:
+**Đồng điều kỳ dị (singular homology)** khắc phục hạn chế này:
 
 > **$$H_n(X)$$ được định nghĩa cho mọi không gian tô-pô $$X$$.**
 
@@ -119,7 +119,7 @@ $$
 ### 1. Định nghĩa
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa ($$n$$-đơn hình chuẩn):**
+**Định nghĩa ($$n$$-đơn hình chuẩn):**
 
 $$
 \Delta^n = \left\{(t_0, \ldots, t_n) \in \mathbb{R}^{n+1} : t_i \geq 0, \sum_{i=0}^n t_i = 1\right\}
@@ -134,7 +134,7 @@ Các **đỉnh** của $$\Delta^n$$ là các vector cơ sở chuẩn:
 
 Bộ số $$(t_0, \ldots, t_n)$$ được gọi là **tọa độ trọng tâm** (barycentric coordinates), biểu diễn mỗi điểm của $$\Delta^n$$ như một tổ hợp lồi của các đỉnh.
 
-Các ví dụ:**
+**Các ví dụ:**
 - **$$\Delta^0$$:** Một điểm duy nhất $$\{(1)\} \subset \mathbb{R}^1$$.
 - **$$\Delta^1$$:** Đoạn thẳng $$\{(t, 1-t) : t \in [0,1]\} \subset \mathbb{R}^2$$ nối $$e_0 = (1,0)$$ và $$e_1 = (0,1)$$, đồng phôi với $$[0,1]$$.
 - **$$\Delta^2$$:** Tam giác $$\{(t_0,t_1,t_2) : t_i \geq 0, \sum t_i = 1\} \subset \mathbb{R}^3$$ với các đỉnh $$(1,0,0), (0,1,0), (0,0,1)$$.
@@ -145,7 +145,7 @@ Các ví dụ:**
 ### 2. Ánh xạ mặt
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Ánh xạ mặt thứ $$i$$):**
+**Định nghĩa (Ánh xạ mặt thứ $$i$$):**
 
 $$
 \delta_i : \Delta^{n-1} \to \Delta^n
@@ -160,7 +160,7 @@ $$
 
 Về mặt hình học, $$\delta_i$$ nhúng $$(n-1)$$-đơn hình chuẩn vào mặt thứ $$i$$ của $$\Delta^n$$, tức là mặt đối diện với đỉnh $$e_i$$.
 
-Ví dụ ($$n=2$$):** Ba ánh xạ mặt $$\Delta^1 \to \Delta^2$$ tương ứng với ba cạnh của tam giác:
+**Ví dụ ($$n=2$$):** Ba ánh xạ mặt $$\Delta^1 \to \Delta^2$$ tương ứng với ba cạnh của tam giác:
 - $$\delta_0$$: $$(t, 1-t) \mapsto (0, t, 1-t)$$ (cạnh đối diện $$e_0$$);
 - $$\delta_1$$: $$(t, 1-t) \mapsto (t, 0, 1-t)$$ (cạnh đối diện $$e_1$$);
 - $$\delta_2$$: $$(t, 1-t) \mapsto (t, 1-t, 0)$$ (cạnh đối diện $$e_2$$).
@@ -178,7 +178,7 @@ Các **ánh xạ suy biến** (degeneracy maps) $$s_i: \Delta^n \to \Delta^{n-1}
 ### 1. Định nghĩa
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa ($$n$$-đơn hình kỳ dị):**  
+**Định nghĩa ($$n$$-đơn hình kỳ dị):**  
 Một **$$n$$-đơn hình kỳ dị** (singular $$n$$-simplex) trong không gian $$X$$ là một ánh xạ liên tục bất kỳ:
 
 $$
@@ -188,7 +188,7 @@ $$
 
 Ánh xạ $$\sigma$$ không cần phải là phép nhúng hay đơn ánh; chỉ cần liên tục. Ta có thể hình dung $$\sigma$$ như cách "bọc" hoặc ánh xạ khuôn mẫu $$\Delta^n$$ vào không gian $$X$$.
 
-Các ví dụ:**
+**Các ví dụ:**
 
 Với $$X = S^1$$, ta có vô số đơn hình kỳ dị, chẳng hạn:
 - **Ánh xạ hằng:** Đưa toàn bộ $$\Delta^n$$ về một điểm duy nhất.
@@ -214,7 +214,7 @@ Dù có vô số đơn hình kỳ dị, mỗi xích chỉ là một tổng hữu
 ### 1. Nhóm xích kỳ dị
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Nhóm xích kỳ dị):**
+**Định nghĩa (Nhóm xích kỳ dị):**
 
 $$
 C_n(X) = \text{free abelian group on singular } n\text{-simplices in } X
@@ -237,7 +237,7 @@ Các tính chất cơ bản của $$C_n(X)$$:
 ### 2. Toán tử biên
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Toán tử biên):**  
+**Định nghĩa (Toán tử biên):**  
 Cho $$n$$-đơn hình kỳ dị $$\sigma: \Delta^n \to X$$. Mặt thứ $$i$$ của $$\sigma$$ là ánh xạ hợp $$\sigma \circ \delta_i: \Delta^{n-1} \to \Delta^n \to X$$. Khi đó, biên của $$\sigma$$ được định nghĩa là tổng đan dấu các mặt:
 
 $$
@@ -247,7 +247,7 @@ $$
 
 Ta mở rộng tuyến tính lên toàn bộ $$C_n(X)$$ bởi $$\partial(\sum m_i \sigma_i) = \sum m_i \partial\sigma_i$$, nhờ đó $$\partial_n: C_n(X) \to C_{n-1}(X)$$ là một đồng cấu nhóm.
 
-Ví dụ ($$n=1$$):** Với $$\sigma: \Delta^1 \to X$$, ta có:
+**Ví dụ ($$n=1$$):** Với $$\sigma: \Delta^1 \to X$$, ta có:
 
 $$
 \partial \sigma = \sigma \circ \delta_0 - \sigma \circ \delta_1
@@ -266,11 +266,11 @@ Biên của một $1$-đơn hình kỳ dị (một đường đi) chính là hi�
 ### 3. Tính chất chính: $$\partial^2 = 0$$
 
 <div class="textbook-theorem" markdown="1">
-Định lý:** $$\partial_{n-1} \circ \partial_n = 0$$.
+**Định lý:** $$\partial_{n-1} \circ \partial_n = 0$$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-Chứng minh:** Các ánh xạ mặt thỏa mãn đồng nhất thức:
+**Chứng minh:** Các ánh xạ mặt thỏa mãn đồng nhất thức:
 
 $$
 \delta_i \circ \delta_j = \delta_{j+1} \circ \delta_i \quad (i \leq j)
@@ -310,7 +310,7 @@ Các tính chất cơ bản:
 ### 2. Tính hàm tử
 
 <div class="textbook-theorem" markdown="1">
-Định lý (Tính hàm tử):**  
+**Định lý (Tính hàm tử):**  
 Mỗi ánh xạ liên tục $$f: X \to Y$$ cảm sinh một đồng cấu nhóm:
 
 $$
@@ -318,7 +318,7 @@ f_* : H_n(X) \to H_n(Y)
 $$
 </div>
 
-Cách xây dựng:** Với mỗi đơn hình kỳ dị $$\sigma: \Delta^n \to X$$, ta lập ánh xạ hợp $$f \circ \sigma: \Delta^n \to Y$$ và mở rộng tuyến tính thành ánh xạ xích $$C_n(f)(\sigma) = f \circ \sigma$$. Vì toán tử biên giao hoán với phép hợp ánh xạ, $$\partial(f \circ \sigma) = f \circ (\partial\sigma)$$, nên $$C_n(f)$$ đưa chu trình về chu trình và biên về biên. Nhờ đó, ánh xạ cảm sinh trên đồng điều $$f_*[c] = [f(c)]$$ được xác định tốt và thỏa mãn:
+**Cách xây dựng:** Với mỗi đơn hình kỳ dị $$\sigma: \Delta^n \to X$$, ta lập ánh xạ hợp $$f \circ \sigma: \Delta^n \to Y$$ và mở rộng tuyến tính thành ánh xạ xích $$C_n(f)(\sigma) = f \circ \sigma$$. Vì toán tử biên giao hoán với phép hợp ánh xạ, $$\partial(f \circ \sigma) = f \circ (\partial\sigma)$$, nên $$C_n(f)$$ đưa chu trình về chu trình và biên về biên. Nhờ đó, ánh xạ cảm sinh trên đồng điều $$f_*[c] = [f(c)]$$ được xác định tốt và thỏa mãn:
 - $$(f \circ g)_* = f_* \circ g_*$$;
 - $$\text{id}_* = \text{id}$$.
 
@@ -329,18 +329,18 @@ Theo ngôn ngữ lý thuyết phạm trù, $$H_n: \mathbf{Top} \to \mathbf{Ab}$$
 ### 3. Bất biến đồng luân
 
 <div class="textbook-theorem" markdown="1">
-Định lý (Bất biến đồng luân):**  
+**Định lý (Bất biến đồng luân):**  
 Nếu hai ánh xạ liên tục $$f, g: X \to Y$$ đồng luân với nhau thì $$f_* = g_*: H_n(X) \to H_n(Y)$$.
 </div>
 
 <div class="textbook-theorem" markdown="1">
-Hệ quả:** Nếu $$X \simeq Y$$ thì $$H_n(X) \cong H_n(Y)$$.
+**Hệ quả:** Nếu $$X \simeq Y$$ thì $$H_n(X) \cong H_n(Y)$$.
 </div>
 
 <details markdown="1">
 <summary><strong>🔍 Xem phác thảo chứng minh chi tiết</strong></summary>
 
-Phác thảo chứng minh:** Cho $$F: X \times [0,1] \to Y$$ là một phép đồng luân từ $$f$$ đến $$g$$. Ta xây dựng một **đồng luân xích** (chain homotopy) $$P: C_n(X) \to C_{n+1}(Y)$$ thỏa mãn:
+**Phác thảo chứng minh:** Cho $$F: X \times [0,1] \to Y$$ là một phép đồng luân từ $$f$$ đến $$g$$. Ta xây dựng một **đồng luân xích** (chain homotopy) $$P: C_n(X) \to C_{n+1}(Y)$$ thỏa mãn:
 
 $$
 \partial P + P \partial = g_\# - f_\#
@@ -426,13 +426,13 @@ $$H_0(S^1) = \mathbb{Z}$$ (liên thông), $$H_1(S^1) = \mathbb{Z}$$ (sinh bởi 
 ## 🔗 Ứng dụng
 
 ### Phân tích dữ liệu tô-pô
-Đồng điều tính toán:** Các thuật toán tính đồng điều từ dữ liệu giúp phát hiện đặc trưng hình học, cụm điểm và khoang rỗng.
+**Đồng điều tính toán:** Các thuật toán tính đồng điều từ dữ liệu giúp phát hiện đặc trưng hình học, cụm điểm và khoang rỗng.
 
 ### Hình học đại số
-Đối đồng điều bó (Sheaf Cohomology):** Mở rộng tư tưởng đồng điều/đối đồng điều thông qua bó, là công cụ nền tảng trong hình học hiện đại.
+**Đối đồng điều bó (Sheaf Cohomology):** Mở rộng tư tưởng đồng điều/đối đồng điều thông qua bó, là công cụ nền tảng trong hình học hiện đại.
 
 ### Vật lý lý thuyết trường
-Các lớp đặc trưng (Characteristic Classes):** Đồng điều và đối đồng điều được dùng để phân loại các trường chuẩn (gauge fields) và dị thường (anomalies).
+**Các lớp đặc trưng (Characteristic Classes):** Đồng điều và đối đồng điều được dùng để phân loại các trường chuẩn (gauge fields) và dị thường (anomalies).
 
 ---
 
@@ -516,9 +516,9 @@ Các lớp đặc trưng (Characteristic Classes):** Đồng điều và đối 
 ✅ **Bất biến đồng luân:** $$X \simeq Y \Rightarrow H_n(X) \cong H_n(Y)$$.  
 ✅ **Tính phổ quát:** Áp dụng được cho mọi không gian tô-pô.
 
-Tiếp theo:** Các phương pháp tính toán đồng điều một cách có hệ thống.
+**Tiếp theo:** Các phương pháp tính toán đồng điều một cách có hệ thống.
 
 ---
 
-Bài trước:** [Lecture 07.00: Simplicial Homology](/contents/vi/topology-chapter07/07_00_Simplicial_Homology/)  
-Bài tiếp theo:** [Lecture 07.02: Homology Computations](/contents/vi/topology-chapter07/07_02_Homology_Computations/)
+**Bài trước:** [Lecture 07.00: Simplicial Homology](/contents/vi/topology-chapter07/07_00_Simplicial_Homology/)  
+**Bài tiếp theo:** [Lecture 07.02: Homology Computations](/contents/vi/topology-chapter07/07_02_Homology_Computations/)

@@ -11,7 +11,7 @@ description: "Khám phá định lý bốn màu - một trong những định l�
 order: 5
 ---
 
-Định lý tô màu bản đồ và vai trò của đồ thị phẳng**
+**Định lý tô màu bản đồ và vai trò của đồ thị phẳng**
 
 ---
 
@@ -21,7 +21,7 @@ order: 5
 
 Khi tô màu một bản đồ hành chính, chỉ cần tối đa bốn màu là đủ để không có hai vùng nào có chung đường biên giới lại trùng màu nhau. Phát biểu nghe rất giản dị, nhưng đây lại là một trong những bài toán tồn tại lâu năm và khó chứng minh nhất trong lịch sử toán học.
 
-Định lý Bốn màu** (Four Color Theorem) khẳng định: *Mọi bản đồ trên mặt phẳng (hoặc trên mặt cầu) đều có thể được tô bằng tối đa bốn màu sao cho hai vùng có chung một đoạn biên giới luôn khác màu nhau.*
+**Định lý Bốn màu** (Four Color Theorem) khẳng định: *Mọi bản đồ trên mặt phẳng (hoặc trên mặt cầu) đều có thể được tô bằng tối đa bốn màu sao cho hai vùng có chung một đoạn biên giới luôn khác màu nhau.*
 
 Bài toán được Francis Guthrie nêu ra năm 1852 nhưng phải đến năm 1976 — hơn 120 năm sau — mới được chứng minh hoàn chỉnh. Đáng chú ý, đây là định lý lớn đầu tiên có phần chứng minh phụ thuộc vào kiểm tra bằng máy tính trên hàng nghìn cấu hình, làm dấy lên cuộc thảo luận kéo dài về tiêu chuẩn của một chứng minh toán học.
 
@@ -30,7 +30,7 @@ Trong bài học này, chúng ta sẽ tìm hiểu phát biểu chính xác của
 ![Four color map]({{ site.baseurl }}/public/images/diagrams/svg/09_05_four_color_k4_dual.svg)  
 *Bản đồ được tô bằng bốn màu*
 
-Vì sao kiến thức này quan trọng?** Định lý Bốn màu gắn kết chặt chẽ tô-pô của mặt phẳng với lý thuyết đồ thị, đồng thời mở ra hướng ứng dụng rộng rãi của bài toán tô màu đồ thị trong lập lịch, phân bổ tài nguyên và thiết kế trình biên dịch.
+**Vì sao kiến thức này quan trọng?** Định lý Bốn màu gắn kết chặt chẽ tô-pô của mặt phẳng với lý thuyết đồ thị, đồng thời mở ra hướng ứng dụng rộng rãi của bài toán tô màu đồ thị trong lập lịch, phân bổ tài nguyên và thiết kế trình biên dịch.
 
 ---
 
@@ -68,7 +68,7 @@ Xét một đồ thị phẳng đơn liên thông có $$V \ge 3$$ đỉnh, $$E$$
    $$
 4. Vì bậc trung bình **nhỏ hơn chặt 6**, bắt buộc phải tồn tại ít nhất một đỉnh $$v^*$$ có **$$\deg(v^*) \le 5$$**!
 
-Hệ quả tức thì — Chứng minh Định lý 6 màu trong 2 câu:** Dùng quy nạp theo số đỉnh $$V$$: chọn đỉnh $$v^*$$ có bậc $$\le 5$$, xóa $$v^*$$ đi, tô phần còn lại bằng $$6$$ màu theo giả thiết quy nạp; khi gắn $$v^*$$ trở lại, nó chỉ có tối đa $$5$$ hàng xóm nên luôn còn dư ít nhất **1 trong 6 màu** để tô cho $$v^*$$!
+**Hệ quả tức thì — Chứng minh Định lý 6 màu trong 2 câu:** Dùng quy nạp theo số đỉnh $$V$$: chọn đỉnh $$v^*$$ có bậc $$\le 5$$, xóa $$v^*$$ đi, tô phần còn lại bằng $$6$$ màu theo giả thiết quy nạp; khi gắn $$v^*$$ trở lại, nó chỉ có tối đa $$5$$ hàng xóm nên luôn còn dư ít nhất **1 trong 6 màu** để tô cho $$v^*$$!
 
 #### Ví dụ 2: Kiểm tra Định lý Heawood — Tại sao trên Mặt xuyến ($$g=1$$) cần tới 7 màu?
 Trên mặt đóng định hướng được có $$g \ge 1$$ lỗ, công thức Heawood (chứng minh trọn vẹn bởi Ringel–Youngs năm 1968) cho số màu tối đa cần thiết:
@@ -117,10 +117,10 @@ Năm 1852, khi đang tô màu bản đồ các hạt của nước Anh, Francis 
 ### Phát biểu chính xác
 
 <div class="textbook-theorem" markdown="1">
-Định lý Bốn màu:** Mọi bản đồ vẽ trên mặt phẳng (với mỗi vùng là một miền liên thông) đều có thể được tô bằng không quá bốn màu sao cho không có hai vùng nào có chung một đoạn biên giới lại mang cùng một màu.
+**Định lý Bốn màu:** Mọi bản đồ vẽ trên mặt phẳng (với mỗi vùng là một miền liên thông) đều có thể được tô bằng không quá bốn màu sao cho không có hai vùng nào có chung một đoạn biên giới lại mang cùng một màu.
 </div>
 
-Các điều kiện cần lưu ý:**
+**Các điều kiện cần lưu ý:**
 
 1. **Bản đồ trên mặt phẳng (hoặc mặt cầu):** Nhờ phép chiếu nổi, bản đồ trên mặt cầu tương đương tô-pô với bản đồ trên mặt phẳng nên định lý cũng đúng trên mặt cầu. Tuy nhiên, trên các bề mặt có lỗ như mặt xuyến (torus), bốn màu không đủ (cần tối đa 7 màu).
 2. **Chung đoạn biên giới:** Hai vùng chỉ bị ràng buộc khác màu nếu chúng chia sẻ một đoạn biên giới có độ dài dương; nếu chỉ chạm nhau tại một điểm đơn lẻ (như bốn ô ở ngã tư bàn cờ), chúng được phép cùng màu.
@@ -202,14 +202,14 @@ Với mọi đồ thị phẳng liên thông, công thức Euler $$V - E + F = 2
 ### Định lý Năm màu
 
 <div class="textbook-theorem" markdown="1">
-Định lý Năm màu:** Mọi đồ thị phẳng đơn đều có thể tô đỉnh bằng tối đa năm màu.
+**Định lý Năm màu:** Mọi đồ thị phẳng đơn đều có thể tô đỉnh bằng tối đa năm màu.
 </div>
 
 <div class="textbook-proof" markdown="1">
 <details markdown="1">
 <summary><strong>🔍 Xem chứng minh chi tiết</strong></summary>
 
-Chứng minh (phác thảo quy nạp theo số đỉnh):**
+**Chứng minh (phác thảo quy nạp theo số đỉnh):**
 
 1. Từ công thức Euler, mọi đồ thị phẳng đơn đều tồn tại ít nhất một đỉnh $$v$$ có bậc $$\le 5$$.
 2. Loại bỏ đỉnh $$v$$ cùng các cạnh kề nó; theo giả thiết quy nạp, đồ thị phẳng còn lại tô được bằng 5 màu.
@@ -221,7 +221,7 @@ Chứng minh (phác thảo quy nạp theo số đỉnh):**
 
 </div>
 
-Vì sao lập luận đơn giản này không kéo xuống 4 màu được?** Khi chỉ có 4 màu, một đỉnh bậc 5 có thể tiếp giáp với cả 4 màu theo nhiều cấu hình phức tạp khiến việc hoán đổi một dây chuyền Kempe làm hỏng dây chuyền khác (chính là lỗ hổng trong chứng minh năm 1879 của Kempe).
+**Vì sao lập luận đơn giản này không kéo xuống 4 màu được?** Khi chỉ có 4 màu, một đỉnh bậc 5 có thể tiếp giáp với cả 4 màu theo nhiều cấu hình phức tạp khiến việc hoán đổi một dây chuyền Kempe làm hỏng dây chuyền khác (chính là lỗ hổng trong chứng minh năm 1879 của Kempe).
 
 ---
 

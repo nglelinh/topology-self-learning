@@ -11,7 +11,7 @@ description: "Subspace topology, product topology, và Tychonoff's theorem (stat
 order: 4
 ---
 
-Tô-pô con và Tô-pô tích**
+**Tô-pô con và Tô-pô tích**
 
 ---
 
@@ -21,7 +21,7 @@ Trong toán học cũng như trong kỹ thuật, ít khi ta xây một cấu tr�
 
 Cả hai phép xây dựng đều có vẻ trực quan ngay lập tức — cho tới khi ta chạm vào hai bất ngờ thú vị: trong tô-pô con, một đoạn đóng như $$[0, 1]$$ bỗng có thể trở thành **tập mở**; còn trong tích vô hạn, định nghĩa tưởng như "tự nhiên nhất" (tô-pô hộp) lại làm **đứt gãy** ngay cả hàm đường chéo đơn giản nhất $$t \mapsto (t, t, t, \dots)$$!
 
-Mạch bài học:** Kiến thức cần nhớ (tô-pô con, tính chất phổ dụng của tô-pô tích & cuộc đối đầu giữa tô-pô tích và tô-pô hộp) → Giải thích: cầm tay kiểm tra tập "vừa đóng vừa mở" trong tô-pô con và chứng minh đường chéo gián đoạn trong tô-pô hộp → Trực giác & Định nghĩa hình thức → Định lý Tychonoff → Bài tập & Tóm tắt.
+**Mạch bài học:** Kiến thức cần nhớ (tô-pô con, tính chất phổ dụng của tô-pô tích & cuộc đối đầu giữa tô-pô tích và tô-pô hộp) → Giải thích: cầm tay kiểm tra tập "vừa đóng vừa mở" trong tô-pô con và chứng minh đường chéo gián đoạn trong tô-pô hộp → Trực giác & Định nghĩa hình thức → Định lý Tychonoff → Bài tập & Tóm tắt.
 
 ---
 
@@ -55,7 +55,7 @@ Tô-pô hộp quá mịn nên phá vỡ cả tính chất phổ dụng lẫn Đ�
 
 #### Giải thích: Cầm tay kiểm chứng 2 bất ngờ của Tô-pô con và Tô-pô hộp
 
-Bất ngờ 1 — Tập đóng trong $$\mathbb{R}$$ lại thành tập mở trong không gian con:**
+**Bất ngờ 1 — Tập đóng trong $$\mathbb{R}$$ lại thành tập mở trong không gian con:**
 Xét không gian con $$Y = [0, 1] \cup [2, 3] \subset \mathbb{R}$$ và tập con $$A = [0, 1] \subseteq Y$$.
 - Trong $$\mathbb{R}$$, $$A = [0, 1]$$ là tập đóng và **không mở** (vì quanh $$0$$ không có khoảng mở nào nằm trong $$[0, 1]$$).
 - Trong $$Y$$, hãy lấy tập mở $$U = (-1, 1.5)$$ của $$\mathbb{R}$$ rồi giao với $$Y$$:
@@ -64,7 +64,7 @@ Xét không gian con $$Y = [0, 1] \cup [2, 3] \subset \mathbb{R}$$ và tập con
   $$
   Vậy $$A$$ **là tập mở trong $$Y$$**! Tương tự $$[2, 3] = (1.5, 4) \cap Y$$ cũng mở trong $$Y$$, nên $$A = Y \setminus [2, 3]$$ **vừa mở vừa đóng** trong $$Y$$!
 
-Bất ngờ 2 — Đường chéo $$f(t) = (t, t, t, \dots)$$ liên tục trong tô-pô tích nhưng gián đoạn trong tô-pô hộp:**
+**Bất ngờ 2 — Đường chéo $$f(t) = (t, t, t, \dots)$$ liên tục trong tô-pô tích nhưng gián đoạn trong tô-pô hộp:**
 Xét $$f: \mathbb{R} \to \mathbb{R}^\omega$$ xác định bởi $$f(t) = (t, t, t, \dots)$$. Mọi tọa độ $$f_n(t) = t$$ đều là hàm đồng nhất cực kỳ liên tục!
 - **Trong tô-pô tích:** Xét tập cơ sở bất kỳ $$V = \prod_{n=1}^\infty U_n$$ (chỉ có hữu hạn chỉ số $$n_1, \dots, n_k$$ có $$U_{n_i} \neq \mathbb{R}$$). Khi đó:
   $$
@@ -88,7 +88,7 @@ Xét $$f: \mathbb{R} \to \mathbb{R}^\omega$$ xác định bởi $$f(t) = (t, t, 
 
 Khi $$A \subseteq X$$, ta muốn $$A$$ kế thừa cấu trúc tô-pô từ không gian bao $$X$$. Chẳng hạn với $$A = [0, 1] \subset \mathbb{R}$$, nửa khoảng $$[0, 0{,}5)$$ không phải là tập mở trong $$\mathbb{R}$$, nhưng lại có dạng giao của một tập mở trong $$\mathbb{R}$$ với $$A$$: $$[0, 0{,}5) = (-\infty, 0{,}5) \cap [0, 1]$$. Vì vậy, $$[0, 0{,}5)$$ được xem là "tập mở tương đối" trong $$[0, 1]$$.
 
-Nguyên tắc chung:**
+**Nguyên tắc chung:**
 > **$$U$$ mở trong $$A \iff U = V \cap A$$ với một tập mở $$V$$ nào đó trong $$X$$.**
 
 ![Subspace topology illustration]({{ site.baseurl }}/public/images/diagrams/subspace_topology.png)  
@@ -110,7 +110,7 @@ Trong $$\mathbb{R}^2$$, mỗi điểm có hai tọa độ $$(x, y)$$. Một hìn
 ### 1. Tô-pô con (Subspace Topology)
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Tô-pô con):**  
+**Định nghĩa (Tô-pô con):**  
 Cho $$(X, \tau)$$ là một không gian tô-pô và $$A \subseteq X$$. **Tô-pô con** (*subspace topology* hay *tô-pô cảm sinh*) trên $$A$$ là:
 
 $$
@@ -120,14 +120,14 @@ $$
 
 Cặp $$(A, \tau_A)$$ gọi là một **không gian con** (*subspace*) của $$X$$.
 
-Ví dụ 1: Đoạn đóng trong $$\mathbb{R}$$**  
+**Ví dụ 1: Đoạn đóng trong $$\mathbb{R}$$**  
 Với $$A = [0, 2] \subset \mathbb{R}$$ (tô-pô Euclid), các tập sau đều mở trong $$A$$: $$[0, 1) = (-1, 1) \cap [0, 2]$$, $$(1, 2] = (1, 3) \cap [0, 2]$$, $$(0{,}5, 1{,}5) = (0{,}5, 1{,}5) \cap [0, 2]$$, $$[0, 2] = \mathbb{R} \cap [0, 2]$$ và $$\emptyset$$. Lưu ý rằng $$[0, 1)$$ mở trong $$[0, 2]$$ nhưng không mở trong $$\mathbb{R}$$.
 
-Ví dụ 2: Đường tròn trong $$\mathbb{R}^2$$**  
+**Ví dụ 2: Đường tròn trong $$\mathbb{R}^2$$**  
 Với $$S^1 = \{(x, y) : x^2 + y^2 = 1\} \subset \mathbb{R}^2$$, mỗi "cung mở" trên $$S^1$$ là giao của một đĩa mở trong $$\mathbb{R}^2$$ với $$S^1$$.
 
 <div class="textbook-theorem" markdown="1">
-Định lý:**  
+**Định lý:**  
 $$\tau_A$$ thỏa mãn cả ba tiên đề tô-pô trên $$A$$.
 </div>
 
@@ -136,12 +136,12 @@ $$\tau_A$$ thỏa mãn cả ba tiên đề tô-pô trên $$A$$.
 - **(T3):** $$(U_1 \cap A) \cap (U_2 \cap A) = (U_1 \cap U_2) \cap A \in \tau_A$$.
 
 <div class="textbook-theorem" markdown="1">
-Định lý (Tính liên tục của ánh xạ bao hàm):**  
+**Định lý (Tính liên tục của ánh xạ bao hàm):**  
 Ánh xạ bao hàm $$i: A \to X$$, $$i(a) = a$$ luôn liên tục đối với tô-pô con $$\tau_A$$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-Chứng minh:**  
+**Chứng minh:**  
 Với mọi $$U \in \tau$$, ta có $$i^{-1}(U) = U \cap A \in \tau_A$$ theo đúng định nghĩa tô-pô con.
 </div>
 
@@ -150,7 +150,7 @@ Với mọi $$U \in \tau$$, ta có $$i^{-1}(U) = U \cap A \in \tau_A$$ theo đú
 ### 2. Cơ sở của tô-pô con
 
 <div class="textbook-theorem" markdown="1">
-Định lý:**  
+**Định lý:**  
 Nếu $$\mathcal{B}$$ là một cơ sở cho $$\tau$$ trên $$X$$, thì:
 
 $$
@@ -164,7 +164,7 @@ là một cơ sở cho tô-pô con $$\tau_A$$ trên $$A$$. Ví dụ, từ cơ s�
 ### 3. Tính chất của không gian con
 
 <div class="textbook-theorem" markdown="1">
-Định lý (Bao đóng tương đối):**  
+**Định lý (Bao đóng tương đối):**  
 Cho $$A \subseteq X$$ và $$B \subseteq A$$. Bao đóng của $$B$$ trong không gian con $$A$$ thỏa mãn:
 
 $$
@@ -173,11 +173,11 @@ $$
 </div>
 
 <div class="textbook-proof" markdown="1">
-Chứng minh:** Dành làm bài tập (sử dụng định nghĩa tập đóng tương đối và bao đóng).
+**Chứng minh:** Dành làm bài tập (sử dụng định nghĩa tập đóng tương đối và bao đóng).
 </div>
 
 <div class="textbook-theorem" markdown="1">
-Định lý (Tính bắc cầu của không gian con):**  
+**Định lý (Tính bắc cầu của không gian con):**  
 Nếu $$A \subseteq B \subseteq X$$, thì tô-pô con trên $$A$$ cảm sinh từ $$(B, \tau_B)$$ trùng với tô-pô con trên $$A$$ cảm sinh trực tiếp từ $$(X, \tau_X)$$.
 </div>
 
@@ -186,7 +186,7 @@ Nếu $$A \subseteq B \subseteq X$$, thì tô-pô con trên $$A$$ cảm sinh t�
 ### 4. Tô-pô tích hữu hạn (Finite Product Topology)
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Tô-pô tích của hai không gian):**  
+**Định nghĩa (Tô-pô tích của hai không gian):**  
 Cho $$(X, \tau_X)$$ và $$(Y, \tau_Y)$$. Trên $$X \times Y$$, **tô-pô tích** (*product topology*) là tô-pô sinh bởi cơ sở:
 
 $$
@@ -196,25 +196,25 @@ $$
 
 Mỗi phần tử cơ sở có dạng "hình chữ nhật mở" $$U \times V$$.
 
-Ví dụ 1 ($$\mathbb{R} \times \mathbb{R} = \mathbb{R}^2$$):** Cơ sở gồm các hình chữ nhật mở $$(a, b) \times (c, d)$$, sinh ra đúng tô-pô Euclid trên $$\mathbb{R}^2$$.
+**Ví dụ 1 ($$\mathbb{R} \times \mathbb{R} = \mathbb{R}^2$$):** Cơ sở gồm các hình chữ nhật mở $$(a, b) \times (c, d)$$, sinh ra đúng tô-pô Euclid trên $$\mathbb{R}^2$$.
 
-Ví dụ 2 ($$S^1 \times [0, 1]$$ — Mặt trụ):** Cơ sở gồm các tích của một cung mở trên $$S^1$$ với một khoảng mở tương đối trong $$[0, 1]$$.
+**Ví dụ 2 ($$S^1 \times [0, 1]$$ — Mặt trụ):** Cơ sở gồm các tích của một cung mở trên $$S^1$$ với một khoảng mở tương đối trong $$[0, 1]$$.
 
 ![Cylinder as product]({{ site.baseurl }}/public/images/diagrams/svg/01_04_cylinder_s1_interval.svg)  
 *Mặt trụ $$S^1 \times [0, 1]$$*
 
-Ví dụ 3 ($$S^1 \times S^1$$ — Hình xuyến):** Cơ sở gồm các tích của hai cung mở trên $$S^1$$.
+**Ví dụ 3 ($$S^1 \times S^1$$ — Hình xuyến):** Cơ sở gồm các tích của hai cung mở trên $$S^1$$.
 
 ![Torus as product]({{ site.baseurl }}/public/images/diagrams/svg/01_04_torus_s1_x_s1.svg)  
 *Hình xuyến $$T^2 = S^1 \times S^1$$*
 
 <div class="textbook-theorem" markdown="1">
-Định lý:**  
+**Định lý:**  
 Họ $$\mathcal{B} = \{U \times V : U \in \tau_X, V \in \tau_Y\}$$ là một cơ sở cho một tô-pô trên $$X \times Y$$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-Chứng minh:**  
+**Chứng minh:**  
 Kiểm tra tiêu chuẩn cơ sở:
 - (B1): $$X \times Y \in \mathcal{B}$$ phủ toàn bộ $$X \times Y$$.
 - (B2): $$(U_1 \times V_1) \cap (U_2 \times V_2) = (U_1 \cap U_2) \times (V_1 \cap V_2) \in \mathcal{B}$$.
@@ -225,7 +225,7 @@ Kiểm tra tiêu chuẩn cơ sở:
 ### 5. Các ánh xạ chiếu và tính chất phổ dụng
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Ánh xạ chiếu — Projection Maps):**
+**Định nghĩa (Ánh xạ chiếu — Projection Maps):**
 
 $$
 \pi_X: X \times Y \to X, \quad \pi_X(x,y) = x
@@ -236,26 +236,26 @@ $$
 </div>
 
 <div class="textbook-theorem" markdown="1">
-Định lý:**  
+**Định lý:**  
 Các ánh xạ chiếu $$\pi_X$$ và $$\pi_Y$$ luôn liên tục đối với tô-pô tích.
 </div>
 
 <div class="textbook-proof" markdown="1">
-Chứng minh:**  
+**Chứng minh:**  
 Với mọi $$U \in \tau_X$$, ta có $$\pi_X^{-1}(U) = U \times Y \in \mathcal{B} \subseteq \tau_{X \times Y}$$. Tương tự cho $$\pi_Y$$.
 </div>
 
 <div class="textbook-statement" markdown="1">
-Tính chất phổ dụng:** Tô-pô tích là **tô-pô thô nhất** trên $$X \times Y$$ làm cho cả $$\pi_X$$ và $$\pi_Y$$ liên tục.
+**Tính chất phổ dụng:** Tô-pô tích là **tô-pô thô nhất** trên $$X \times Y$$ làm cho cả $$\pi_X$$ và $$\pi_Y$$ liên tục.
 </div>
 
 <div class="textbook-theorem" markdown="1">
-Định lý (Tiêu chuẩn liên tục vào không gian tích):**  
+**Định lý (Tiêu chuẩn liên tục vào không gian tích):**  
 Ánh xạ $$f: Z \to X \times Y$$ liên tục khi và chỉ khi hai ánh xạ tọa độ $$\pi_X \circ f$$ và $$\pi_Y \circ f$$ đều liên tục.
 </div>
 
 <div class="textbook-proof" markdown="1">
-Chứng minh ($$\Leftarrow$$):**  
+**Chứng minh ($$\Leftarrow$$):**  
 Chỉ cần kiểm tra trên các phần tử cơ sở $$U \times V$$. Ta có:
 $$f^{-1}(U \times V) = f^{-1}(\pi_X^{-1}(U) \cap \pi_Y^{-1}(V)) = (\pi_X \circ f)^{-1}(U) \cap (\pi_Y \circ f)^{-1}(V) \in \tau_Z$$.
 </div>
@@ -267,12 +267,12 @@ Nhờ định lý này, để kiểm tra tính liên tục của một ánh xạ
 ### 6. Tích hữu hạn nhiều không gian
 
 <div class="textbook-theorem" markdown="1">
-Định lý (Tính kết hợp):**  
+**Định lý (Tính kết hợp):**  
 $$(X \times Y) \times Z \cong X \times (Y \times Z) \cong X \times Y \times Z$$.
 </div>
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Tích $$n$$ không gian):**  
+**Định nghĩa (Tích $$n$$ không gian):**  
 $$
 X_1 \times X_2 \times \cdots \times X_n
 $$
@@ -289,7 +289,7 @@ Khi tập chỉ số $$I$$ là **vô hạn**, có hai cách tự nhiên để đ
 - **Tô-pô tích (Product Topology):** Chỉ cho phép khác toàn không gian $$X_i$$ ở **hữu hạn** tọa độ.
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Tô-pô tích vô hạn):**
+**Định nghĩa (Tô-pô tích vô hạn):**
 
 $$
 \mathcal{B} = \left\{\prod_{i \in I} U_i : U_i \in \tau_i, U_i = X_i \text{ for all but finitely many } i\right\}
@@ -299,7 +299,7 @@ $$
 Ví dụ, trong $$\mathbb{R}^{\mathbb{N}} = \mathbb{R} \times \mathbb{R} \times \cdots$$, một phần tử cơ sở có dạng $$(a_1, b_1) \times \cdots \times (a_n, b_n) \times \mathbb{R} \times \mathbb{R} \times \cdots$$ (hoặc giới hạn trên hữu hạn chỉ số bất kỳ).
 
 <div class="textbook-theorem" markdown="1">
-Định lý:**  
+**Định lý:**  
 Tô-pô tích là tô-pô thô nhất trên $$\prod_{i \in I} X_i$$ sao cho mọi ánh xạ chiếu $$\pi_j: \prod_{i \in I} X_i \to X_j$$ đều liên tục; đồng thời một ánh xạ $$f: Z \to \prod_{i \in I} X_i$$ liên tục khi và chỉ khi mọi tọa độ $$\pi_j \circ f$$ đều liên tục.
 </div>
 
@@ -308,7 +308,7 @@ Tô-pô tích là tô-pô thô nhất trên $$\prod_{i \in I} X_i$$ sao cho mọ
 ### 8. Định lý Tychonoff
 
 <div class="textbook-theorem" markdown="1">
-Định lý Tychonoff:**
+**Định lý Tychonoff:**
 
 > **Tích tùy ý của các không gian compact là một không gian compact** (đối với tô-pô tích).
 </div>
@@ -322,7 +322,7 @@ $$
 Chẳng hạn, vì $$[0, 1]$$ compact nên khối lập phương Hilbert $$[0, 1]^{\mathbb{N}}$$ cũng compact trong tô-pô tích. Định lý Tychonoff là công cụ nền tảng cho nhiều kết quả lớn như định lý Banach–Alaoglu trong giải tích hàm. Ngược lại, trong **tô-pô hộp**, $$[0, 1]^{\mathbb{N}}$$ không còn compact.
 
 <div class="textbook-proof" markdown="1">
-Ghi chú về chứng minh:**  
+**Ghi chú về chứng minh:**  
 Chứng minh đầy đủ sử dụng bổ đề siêu lọc (*ultrafilter lemma*) hoặc định lý tiền cơ sở Alexander (sẽ gặp ở mức độ nâng cao).
 </div>
 
@@ -330,25 +330,25 @@ Chứng minh đầy đủ sử dụng bổ đề siêu lọc (*ultrafilter lemma
 
 ### 9. Một số ví dụ quan trọng
 
-Ví dụ 1: Khối lập phương Hilbert (Hilbert Cube)**
+**Ví dụ 1: Khối lập phương Hilbert (Hilbert Cube)**
 $$
 H = [0,1]^\mathbb{N} = \prod_{n=1}^\infty [0,1]
 $$
 $$H$$ là không gian compact (theo định lý Tychonoff), mê-tric hóa được, và có tính phổ dụng: mọi không gian mê-tric khả ly đều nhúng được vào $$H$$.
 
-Ví dụ 2: Không gian Cantor**
+**Ví dụ 2: Không gian Cantor**
 $$
 \mathcal{C} = \{0,1\}^\mathbb{N}
 $$
 (với $$\{0, 1\}$$ mang tô-pô rời rạc). $$\mathcal{C}$$ hoàn toàn không liên thông, không có điểm cô lập (tập hoàn hảo) và đồng phôi với tập Cantor chuẩn trong $$[0, 1]$$.
 
-Ví dụ 3: Không gian hàm số**
+**Ví dụ 3: Không gian hàm số**
 $$
 \mathbb{R}^X = \{f: X \to \mathbb{R}\}
 $$
 Tô-pô tích trên $$\mathbb{R}^X$$ chính là **tô-pô hội tụ từng điểm** (*pointwise convergence*): $$f_n \to f$$ trong $$\mathbb{R}^X \iff f_n(x) \to f(x)$$ với mọi $$x \in X$$.
 
-Phản ví dụ: $$[0, 1]^{\mathbb{N}}$$ với tô-pô hộp**  
+**Phản ví dụ: $$[0, 1]^{\mathbb{N}}$$ với tô-pô hộp**  
 Trong tô-pô hộp, mọi ánh xạ chiếu vẫn liên tục nhưng không gian không còn compact (định lý Tychonoff sai).
 
 ---
@@ -525,7 +525,7 @@ Trong bài giảng này, ta đã học hai phép xây dựng không gian tô-pô
 ✅ **Tô-pô tích vô hạn:** Phần tử cơ sở chỉ giới hạn trên hữu hạn tọa độ (khác với tô-pô hộp).  
 ✅ **Định lý Tychonoff:** Tích tùy ý các không gian compact là compact trong tô-pô tích.
 
-Kết thúc Chương 01:** Chương 02 sẽ nghiên cứu hai tính chất tô-pô quan trọng bậc nhất là **Tính liên thông và Tính compact**.
+**Kết thúc Chương 01:** Chương 02 sẽ nghiên cứu hai tính chất tô-pô quan trọng bậc nhất là **Tính liên thông và Tính compact**.
 
 ---
 
@@ -535,5 +535,5 @@ Kết thúc Chương 01:** Chương 02 sẽ nghiên cứu hai tính chất tô-p
 
 ---
 
-Bài trước:** [Lecture 01.03: Continuous Functions](/contents/vi/topology-chapter01/01_03_Continuous_Functions_Homeomorphisms/)  
-Chương tiếp theo:** [Chapter 02: Connectedness and Compactness](/contents/vi/topology-chapter02/)
+**Bài trước:** [Lecture 01.03: Continuous Functions](/contents/vi/topology-chapter01/01_03_Continuous_Functions_Homeomorphisms/)  
+**Chương tiếp theo:** [Chapter 02: Connectedness and Compactness](/contents/vi/topology-chapter02/)

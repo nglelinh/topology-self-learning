@@ -11,7 +11,7 @@ description: "Quotient topology: định nghĩa, construction, equivalence relat
 order: 0
 ---
 
-Tô-pô thương và Phép xây dựng không gian thương**
+**Tô-pô thương và Phép xây dựng không gian thương**
 
 ---
 
@@ -106,7 +106,7 @@ $$
 ### 1. Các khái niệm cơ bản
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Quan hệ tương đương):**  
+**Định nghĩa (Quan hệ tương đương):**  
 Quan hệ $$\sim$$ trên tập hợp $$X$$ được gọi là một **quan hệ tương đương** nếu thỏa mãn ba tính chất sau với mọi $$x, y, z \in X$$:
 </div>
 
@@ -117,8 +117,8 @@ Quan hệ $$\sim$$ trên tập hợp $$X$$ được gọi là một **quan hệ 
 ---
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Lớp tương đương):**  
-Lớp tương đương** của $$x \in X$$ là tập hợp:
+**Định nghĩa (Lớp tương đương):**  
+**Lớp tương đương** của $$x \in X$$ là tập hợp:
 
 $$
 [x] = \{y \in X : y \sim x\}
@@ -126,14 +126,14 @@ $$
 </div>
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Tập thương):**
+**Định nghĩa (Tập thương):**
 
 $$
 X/{\sim} = \{[x] : x \in X\} = \text{set of equivalence classes}
 $$
 </div>
 
-Ánh xạ chiếu chính tắc (Projection map):**
+**Ánh xạ chiếu chính tắc (Projection map):**
 
 $$
 \pi: X \to X/{\sim}, \quad \pi(x) = [x]
@@ -142,14 +142,14 @@ $$
 ---
 
 <div class="textbook-theorem" markdown="1">
-Định lý (Phân hoạch):**  
+**Định lý (Phân hoạch):**  
 Một quan hệ tương đương $$\sim$$ sinh ra một **phân hoạch** của $$X$$:
 - $$X = \bigcup_{x \in X} [x]$$ (phủ toàn bộ $$X$$),
 - Với mọi $$x, y \in X$$, hoặc $$[x] = [y]$$ hoặc $$[x] \cap [y] = \emptyset$$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-Chứng minh:** Kiểm tra trực tiếp từ ba tính chất phản xạ, đối xứng và bắc cầu.
+**Chứng minh:** Kiểm tra trực tiếp từ ba tính chất phản xạ, đối xứng và bắc cầu.
 </div>
 
 Ngược lại, mọi phân hoạch của $$X$$ đều xác định duy nhất một quan hệ tương đương trên $$X$$.
@@ -158,22 +158,22 @@ Ngược lại, mọi phân hoạch của $$X$$ đều xác định duy nhất m
 
 ### 2. Các ví dụ
 
-Ví dụ 1: Đồng dư modulo $$n$$**  
+**Ví dụ 1: Đồng dư modulo $$n$$**  
 Trên $$X = \mathbb{Z}$$, định nghĩa $$x \sim y \iff x \equiv y \pmod n$$. Các lớp tương đương là $$[0], [1], \ldots, [n-1]$$, và tập thương là $$\mathbb{Z}/n\mathbb{Z}$$.
 
 ---
 
-Ví dụ 2: Dán hai đầu mút đoạn thẳng**  
+**Ví dụ 2: Dán hai đầu mút đoạn thẳng**  
 Trên $$X = [0,1]$$, xét quan hệ tương đương sinh bởi $$0 \sim 1$$. Các lớp tương đương gồm $$[0] = [1] = \{0, 1\}$$ và $$[x] = \{x\}$$ với mọi $$x \in (0,1)$$. Không gian thương $$[0,1]/{\sim}$$ đồng phôi với đường tròn $$S^1$$.
 
 ---
 
-Ví dụ 3: Co một không gian con về một điểm**  
+**Ví dụ 3: Co một không gian con về một điểm**  
 Cho không gian $$X$$ và tập con khác rỗng $$A \subseteq X$$. Định nghĩa $$x \sim y$$ nếu $$x = y$$ hoặc $$x, y \in A$$. Các lớp tương đương gồm một lớp $$[A] = A$$ và các lớp đơn điểm $$[x] = \{x\}$$ với mọi $$x \notin A$$. Không gian thương được ký hiệu là $$X/A$$.
 
 ---
 
-Ví dụ 4: Đồng nhất các điểm đối cực trên mặt cầu**  
+**Ví dụ 4: Đồng nhất các điểm đối cực trên mặt cầu**  
 Trên $$X = S^n$$, định nghĩa $$x \sim -x$$ (đồng nhất mỗi điểm với điểm đối cực của nó). Không gian thương $$S^n/{\sim} = \mathbb{R}P^n$$ là **không gian xạ ảnh thực** chiều $$n$$, có thể hiểu hình học là tập hợp các đường thẳng đi qua gốc tọa độ trong $$\mathbb{R}^{n+1}$$.
 
 ---
@@ -187,8 +187,8 @@ Cho $$X$$ là không gian tô-pô, $$\sim$$ là một quan hệ tương đương
 ---
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Tô-pô thương):**  
-Tô-pô thương** trên $$X/{\sim}$$ là họ tập hợp:
+**Định nghĩa (Tô-pô thương):**  
+**Tô-pô thương** trên $$X/{\sim}$$ là họ tập hợp:
 
 $$
 \tau_{X/\sim} = \{U \subseteq X/{\sim} : \pi^{-1}(U) \text{ open in } X\}
@@ -200,11 +200,11 @@ Nói cách khác, $$U \subseteq X/{\sim}$$ mở trong $$X/{\sim}$$ khi và chỉ
 ---
 
 <div class="textbook-theorem" markdown="1">
-Định lý:**  
+**Định lý:**  
 Họ $$\tau_{X/\sim}$$ là một tô-pô trên $$X/{\sim}$$.
 </div>
 
-Chứng minh:**
+**Chứng minh:**
 - $$\pi^{-1}(\emptyset) = \emptyset$$ và $$\pi^{-1}(X/{\sim}) = X$$ đều mở trong $$X$$, nên $$\emptyset, X/{\sim} \in \tau_{X/\sim}$$.
 - Với mọi họ $$\{U_i\} \subseteq \tau_{X/\sim}$$, $$\pi^{-1}\left(\bigcup_i U_i\right) = \bigcup_i \pi^{-1}(U_i)$$ mở trong $$X$$.
 - Với mọi họ hữu hạn $$U_1, \ldots, U_k \in \tau_{X/\sim}$$, $$\pi^{-1}\left(\bigcap_{i=1}^k U_i\right) = \bigcap_{i=1}^k \pi^{-1}(U_i)$$ mở trong $$X$$.
@@ -214,11 +214,11 @@ Vậy $$\tau_{X/\sim}$$ là một tô-pô.
 ---
 
 <div class="textbook-theorem" markdown="1">
-Mệnh đề:** Ánh xạ chiếu $$\pi: X \to X/{\sim}$$ là ánh xạ liên tục.
+**Mệnh đề:** Ánh xạ chiếu $$\pi: X \to X/{\sim}$$ là ánh xạ liên tục.
 </div>
 
 <div class="textbook-proof" markdown="1">
-Chứng minh:** Suy trực tiếp từ định nghĩa: nếu $$U$$ mở trong $$X/{\sim}$$ thì $$\pi^{-1}(U)$$ mở trong $$X$$.
+**Chứng minh:** Suy trực tiếp từ định nghĩa: nếu $$U$$ mở trong $$X/{\sim}$$ thì $$\pi^{-1}(U)$$ mở trong $$X$$.
 </div>
 
 ---
@@ -226,11 +226,11 @@ Chứng minh:** Suy trực tiếp từ định nghĩa: nếu $$U$$ mở trong $$
 ### 2. Tính chất phổ dụng (Universal Property)
 
 <div class="textbook-theorem" markdown="1">
-Định lý (Tính chất phổ dụng của tô-pô thương):**  
+**Định lý (Tính chất phổ dụng của tô-pô thương):**  
 Ánh xạ $$f: X/{\sim} \to Y$$ liên tục khi và chỉ khi ánh xạ hợp $$f \circ \pi: X \to Y$$ liên tục.
 </div>
 
-Biểu đồ giao hoán:**
+**Biểu đồ giao hoán:**
 ```
 X ---π---> X/~
  \         /
@@ -242,17 +242,17 @@ X ---π---> X/~
 ```
 
 <div class="textbook-proof" markdown="1">
-Chứng minh ($$\Rightarrow$$):**  
+**Chứng minh ($$\Rightarrow$$):**  
 Nếu $$f$$ liên tục và $$\pi$$ liên tục thì hợp $$f \circ \pi$$ liên tục.
 </div>
 
 <div class="textbook-proof" markdown="1">
-Chứng minh ($$\Leftarrow$$):**  
+**Chứng minh ($$\Leftarrow$$):**  
 Giả sử $$f \circ \pi$$ liên tục. Với mọi tập mở $$V \subseteq Y$$, ta có $$(f \circ \pi)^{-1}(V) = \pi^{-1}(f^{-1}(V))$$ mở trong $$X$$. Theo định nghĩa tô-pô thương, $$f^{-1}(V)$$ mở trong $$X/{\sim}$$. Do đó $$f$$ liên tục.
 </div>
 
 <div class="textbook-theorem" markdown="1">
-Hệ quả:** Tô-pô thương là tô-pô **mịn nhất** (chứa nhiều tập mở nhất) trên $$X/{\sim}$$ làm cho $$\pi$$ liên tục.
+**Hệ quả:** Tô-pô thương là tô-pô **mịn nhất** (chứa nhiều tập mở nhất) trên $$X/{\sim}$$ làm cho $$\pi$$ liên tục.
 </div>
 
 ---
@@ -260,7 +260,7 @@ Hệ quả:** Tô-pô thương là tô-pô **mịn nhất** (chứa nhiều tậ
 ### 3. Ánh xạ thương (Quotient Maps)
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Ánh xạ thương):**  
+**Định nghĩa (Ánh xạ thương):**  
 Một toàn ánh liên tục $$f: X \to Y$$ được gọi là **ánh xạ thương** (quotient map) nếu với mọi $$U \subseteq Y$$:
 
 $$
@@ -273,18 +273,18 @@ $$
 ---
 
 <div class="textbook-theorem" markdown="1">
-Mệnh đề:**  
+**Mệnh đề:**  
 Ánh xạ chiếu $$\pi: X \to X/{\sim}$$ luôn là ánh xạ thương theo định nghĩa.
 </div>
 
 ---
 
 <div class="textbook-theorem" markdown="1">
-Định lý:** Nếu $$f: X \to Y$$ là toàn ánh liên tục và là **ánh xạ mở** (hoặc **ánh xạ đóng**), thì $$f$$ là ánh xạ thương.
+**Định lý:** Nếu $$f: X \to Y$$ là toàn ánh liên tục và là **ánh xạ mở** (hoặc **ánh xạ đóng**), thì $$f$$ là ánh xạ thương.
 </div>
 
 <div class="textbook-proof" markdown="1">
-Chứng minh (trường hợp ánh xạ mở):**  
+**Chứng minh (trường hợp ánh xạ mở):**  
 Chiều $$(\Rightarrow)$$ suy từ tính liên tục của $$f$$. Với chiều $$(\Leftarrow)$$, giả sử $$V \subseteq Y$$ thỏa mãn $$f^{-1}(V)$$ mở trong $$X$$. Vì $$f$$ là toàn ánh nên $$V = f(f^{-1}(V))$$; do $$f$$ là ánh xạ mở nên $$V$$ mở trong $$Y$$. Trường hợp ánh xạ đóng chứng minh tương tự bằng cách lấy phần bù.
 </div>
 
@@ -295,12 +295,12 @@ Chiều $$(\Rightarrow)$$ suy từ tính liên tục của $$f$$. Với chiều 
 Để kiểm tra một tập $$U \subseteq X/{\sim}$$ có mở hay không, ta kiểm tra xem $$\pi^{-1}(U)$$ có mở trong $$X$$ hay không. Trong nhiều tình huống, việc kiểm tra tập đóng thuận tiện hơn:
 
 <div class="textbook-theorem" markdown="1">
-Định lý (Tập đóng trong không gian thương):**  
+**Định lý (Tập đóng trong không gian thương):**  
 $$F \subseteq X/{\sim}$$ đóng trong $$X/{\sim}$$ khi và chỉ khi $$\pi^{-1}(F)$$ đóng trong $$X$$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-Chứng minh:** Lấy phần bù vì $$\pi^{-1}((X/{\sim}) \setminus F) = X \setminus \pi^{-1}(F)$$.
+**Chứng minh:** Lấy phần bù vì $$\pi^{-1}((X/{\sim}) \setminus F) = X \setminus \pi^{-1}(F)$$.
 </div>
 
 ---
@@ -365,10 +365,10 @@ Không gian xạ ảnh được dùng trong hình học xạ ảnh, thị giác 
 
 Cho tập con khác rỗng $$A \subseteq X$$, không gian $$X/A$$ thu được bằng cách co toàn bộ $$A$$ thành một điểm.
 
-Ví dụ:** Đĩa đóng $$D^2$$ co biên $$S^1$$ thành một điểm cho ta mặt cầu: $$D^2/S^1 \cong S^2$$.
+**Ví dụ:** Đĩa đóng $$D^2$$ co biên $$S^1$$ thành một điểm cho ta mặt cầu: $$D^2/S^1 \cong S^2$$.
 
 <div class="textbook-proof" markdown="1">
-Chứng minh:** Dùng phép chiếu lập thể (hoặc ánh xạ liên tục từ $$D^2$$ lên $$S^2$$ đưa biên $$S^1$$ về cực bắc; vì $$D^2$$ compact và $$S^2$$ Hausdorff nên đó là ánh xạ thương).
+**Chứng minh:** Dùng phép chiếu lập thể (hoặc ánh xạ liên tục từ $$D^2$$ lên $$S^2$$ đưa biên $$S^1$$ về cực bắc; vì $$D^2$$ compact và $$S^2$$ Hausdorff nên đó là ánh xạ thương).
 </div>
 
 ---
@@ -388,12 +388,12 @@ Chứng minh:** Dùng phép chiếu lập thể (hoặc ánh xạ liên tục t�
 Không phải mọi toàn ánh liên tục hay ánh xạ chiếu $$\pi: X \to X/{\sim}$$ đều là ánh xạ mở hoặc đóng. Chẳng hạn, với $$X = \mathbb{R}^2$$ và $$A$$ là trục hoành, ánh xạ chiếu $$\pi: \mathbb{R}^2 \to \mathbb{R}^2/A$$ không phải là ánh xạ mở (một tập mở trong $$\mathbb{R}^2$$ cắt trục hoành có ảnh không nhất thiết chứa toàn bộ lân cận của điểm $$[A]$$).
 
 <div class="textbook-theorem" markdown="1">
-Định lý (Điều kiện đủ):**  
+**Định lý (Điều kiện đủ):**  
 Nếu $$X$$ compact, $$Y$$ Hausdorff và $$f: X \to Y$$ là toàn ánh liên tục, thì $$f$$ là ánh xạ đóng và do đó là ánh xạ thương.
 </div>
 
 <div class="textbook-proof" markdown="1">
-Chứng minh:** Mọi ánh xạ liên tục từ không gian compact vào không gian Hausdorff đều là ánh xạ đóng.
+**Chứng minh:** Mọi ánh xạ liên tục từ không gian compact vào không gian Hausdorff đều là ánh xạ đóng.
 </div>
 
 ---
@@ -402,12 +402,12 @@ Chứng minh:** Mọi ánh xạ liên tục từ không gian compact vào không
 
 Ngay cả khi $$X$$ là không gian Hausdorff, không gian thương $$X/{\sim}$$ **không nhất thiết** Hausdorff.
 
-Ví dụ:** Xét $$X = \mathbb{R}$$ và co khoảng mở $$A = (0,1)$$ thành một điểm (tức không gian thương $$\mathbb{R}/(0,1)$$). Trong $$\mathbb{R}/(0,1)$$, không thể tách điểm $$[A]$$ khỏi điểm $$[0]$$ (hoặc $$[1]$$) bằng hai tập mở rời nhau, nên $$\mathbb{R}/(0,1)$$ không Hausdorff.
+**Ví dụ:** Xét $$X = \mathbb{R}$$ và co khoảng mở $$A = (0,1)$$ thành một điểm (tức không gian thương $$\mathbb{R}/(0,1)$$). Trong $$\mathbb{R}/(0,1)$$, không thể tách điểm $$[A]$$ khỏi điểm $$[0]$$ (hoặc $$[1]$$) bằng hai tập mở rời nhau, nên $$\mathbb{R}/(0,1)$$ không Hausdorff.
 
 ---
 
 <div class="textbook-theorem" markdown="1">
-Định lý (Điều kiện đủ để không gian thương là Hausdorff):**  
+**Định lý (Điều kiện đủ để không gian thương là Hausdorff):**  
 Đặt $$R = \{(x,y) \in X \times X : x \sim y\}$$. Nếu $$R$$ đóng trong $$X \times X$$ và ánh xạ thương $$\pi: X \to X/{\sim}$$ là ánh xạ mở (hoặc $$X$$ là không gian compact Hausdorff), thì $$X/{\sim}$$ là không gian Hausdorff.
 </div>
 
@@ -415,26 +415,26 @@ Ví dụ:** Xét $$X = \mathbb{R}$$ và co khoảng mở $$A = (0,1)$$ thành m�
 <details markdown="1">
 <summary><strong>🔍 Xem chứng minh chi tiết</strong></summary>
 
-Chứng minh:** Nếu $$[x] \neq [y]$$ thì $$(x,y) \notin R$$. Vì $$R$$ đóng trong $$X \times X$$, tồn tại các lân cận mở $$U$$ của $$x$$ và $$V$$ của $$y$$ sao cho $$(U \times V) \cap R = \emptyset$$. - **Trường hợp 1 ($$\pi$$ là ánh xạ mở):** $$\pi(U)$$ và $$\pi(V)$$ lập tức là hai lân cận mở rời nhau tách $$[x]$$ và $$[y]$$.
+**Chứng minh:** Nếu $$[x] \neq [y]$$ thì $$(x,y) \notin R$$. Vì $$R$$ đóng trong $$X \times X$$, tồn tại các lân cận mở $$U$$ của $$x$$ và $$V$$ của $$y$$ sao cho $$(U \times V) \cap R = \emptyset$$. - **Trường hợp 1 ($$\pi$$ là ánh xạ mở):** $$\pi(U)$$ và $$\pi(V)$$ lập tức là hai lân cận mở rời nhau tách $$[x]$$ và $$[y]$$.
 - **Trường hợp 2 ($$X$$ compact Hausdorff và $$R$$ đóng):** Mọi lớp tương đương $$[x], [y]$$ đều đóng trong $$X$$ (là lát cắt của $$R$$), và $$\pi$$ là ánh xạ đóng (do ảnh của tập đóng $$F$$ là compact, mà bão hòa $$\pi^{-1}(\pi(F)) = p_2((F \times X) \cap R)$$ đóng nhờ phép chiếu $$p_2$$ đóng khi $$X$$ compact). Vì $$X$$ compact Hausdorff nên $$X$$ chuẩn tắc ($$T_4$$), do đó tồn tại các tập mở rời nhau $$U' \supseteq [x]$$, $$V' \supseteq [y]$$; lấy phần lõi bão hòa mở $$U_0 = X \setminus \pi^{-1}(\pi(X \setminus U'))$$ và $$V_0 = X \setminus \pi^{-1}(\pi(X \setminus V'))$$ ta thu được hai lân cận mở rời nhau $$\pi(U_0), \pi(V_0)$$ tách $$[x]$$ và $$[y]$$. ∎
 
 </details>
 
 </div>
 
-Ví dụ:** Quan hệ đối cực trên mặt cầu compact $$S^n$$ là tập đóng trong $$S^n \times S^n$$ (và $$\pi$$ là ánh xạ mở), nên $$\mathbb{R}P^n$$ là không gian Hausdorff.
+**Ví dụ:** Quan hệ đối cực trên mặt cầu compact $$S^n$$ là tập đóng trong $$S^n \times S^n$$ (và $$\pi$$ là ánh xạ mở), nên $$\mathbb{R}P^n$$ là không gian Hausdorff.
 
 ---
 
 ### 3. Định lý đẳng cấu thứ nhất (tô-pô)
 
 <div class="textbook-theorem" markdown="1">
-Định lý:**  
+**Định lý:**  
 Cho $$f: X \to Y$$ là một **ánh xạ thương**. Định nghĩa quan hệ tương đương $$x \sim y \iff f(x) = f(y)$$. Khi đó $$X/{\sim} \cong Y$$ (đồng phôi).
 </div>
 
 <div class="textbook-proof" markdown="1">
-Chứng minh:**  
+**Chứng minh:**  
 Ánh xạ cảm sinh $$\overline{f}: X/{\sim} \to Y$$ xác định bởi $$\overline{f}([x]) = f(x)$$ là một song ánh liên tục theo tính chất phổ dụng. Vì $$f$$ là ánh xạ thương, với mọi $$U \subseteq X/{\sim}$$ mở thì $$\pi^{-1}(U) = f^{-1}(\overline{f}(U))$$ mở trong $$X$$, suy ra $$\overline{f}(U)$$ mở trong $$Y$$. Vậy $$\overline{f}^{-1}$$ cũng liên tục, nên $$\overline{f}$$ là một phép đồng phôi.
 </div>
 
@@ -592,7 +592,7 @@ Trong bài học này, chúng ta đã tìm hiểu tô-pô thương — kỹ thu�
 
 Nhiều đối tượng hình học quan trọng được xây dựng dưới dạng không gian thương: đường tròn $$S^1$$, hình xuyến $$T^2$$, dải Möbius, không gian xạ ảnh $$\mathbb{R}P^n$$, hình nón $$CX$$ và phép treo $$\Sigma X$$. Mọi toàn ánh liên tục từ không gian compact vào không gian Hausdorff đều là ánh xạ thương đóng, nhưng cần chú ý rằng không gian thương của một không gian Hausdorff không tự động là Hausdorff.
 
-Tiếp theo:** Lecture 05.01 về **Phân loại các mặt compact** — ứng dụng trực tiếp phép dán thương để phân loại các mặt đóng liên thông.
+**Tiếp theo:** Lecture 05.01 về **Phân loại các mặt compact** — ứng dụng trực tiếp phép dán thương để phân loại các mặt đóng liên thông.
 
 ---
 
@@ -600,5 +600,5 @@ Tiếp theo:** Lecture 05.01 về **Phân loại các mặt compact** — ứng 
 
 ---
 
-Chương trước:** [Chapter 04: Metric Spaces](/contents/vi/topology-chapter04/)  
-Bài tiếp theo:** [Lecture 05.01: Classification of Surfaces](/contents/vi/topology-chapter05/05_01_Classification_Surfaces/)
+**Chương trước:** [Chapter 04: Metric Spaces](/contents/vi/topology-chapter04/)  
+**Bài tiếp theo:** [Lecture 05.01: Classification of Surfaces](/contents/vi/topology-chapter05/05_01_Classification_Surfaces/)

@@ -11,7 +11,7 @@ description: "Nền tảng lý thuyết tập hợp: các tiên đề, hàm số
 order: 0
 ---
 
-Lý thuyết tập hợp, Ánh xạ và Quan hệ**
+**Lý thuyết tập hợp, Ánh xạ và Quan hệ**
 
 ---
 
@@ -21,7 +21,7 @@ Năm 1874, Georg Cantor gửi đi một bài báo ngắn làm rung chuyển cả
 
 Bài giảng mở đầu này không phải thủ tục hình thức khô khan trước khi vào môn chính, mà là bộ công cụ thao tác hằng ngày của người làm tô-pô: dùng ánh xạ và ảnh ngược để so sánh không gian, dùng quan hệ tương đương để "dán" đoạn thẳng thành đường tròn hay hình vuông thành hình xuyến, và dùng lực lượng để phân biệt các bậc vô hạn trong các tiên đề đếm được sau này.
 
-Mạch bài học:** Kiến thức cần nhớ (tập hợp tiên đề, ánh xạ–ảnh ngược & quan hệ tương đương–lực lượng) → Giải thích: tự tay kiểm tra sự khác biệt giữa ảnh trực tiếp $$f$$ và ảnh ngược $$f^{-1}$$ cùng phép dán đoạn thẳng thành đường tròn → Trực giác & Nghịch lý Russell → Hệ tiên đề ZF, ánh xạ, quan hệ và lực lượng → Bài tập & Tóm tắt.
+**Mạch bài học:** Kiến thức cần nhớ (tập hợp tiên đề, ánh xạ–ảnh ngược & quan hệ tương đương–lực lượng) → Giải thích: tự tay kiểm tra sự khác biệt giữa ảnh trực tiếp $$f$$ và ảnh ngược $$f^{-1}$$ cùng phép dán đoạn thẳng thành đường tròn → Trực giác & Nghịch lý Russell → Hệ tiên đề ZF, ánh xạ, quan hệ và lực lượng → Bài tập & Tóm tắt.
 
 ---
 
@@ -96,37 +96,37 @@ Nghịch lý này không phải trò chơi chữ, mà là một vấn đề nghi
 
 Toán học hiện đại sử dụng hệ tiên đề **ZF** (hoặc **ZFC** khi bổ sung Tiên đề Lựa chọn) để định nghĩa tập hợp. Dưới đây là một số tiên đề cơ bản:
 
-Tiên đề Ngoại diên (Extensionality):**  
+**Tiên đề Ngoại diên (Extensionality):**  
 Hai tập hợp bằng nhau khi và chỉ khi chúng có cùng các phần tử.
 
 $$
 \forall A, B: (A = B) \iff (\forall x: x \in A \iff x \in B)
 $$
 
-Trực giác:** Tiên đề này khẳng định một tập hợp được xác định hoàn toàn bởi các phần tử của nó, không phụ thuộc vào cách mô tả hay thứ tự liệt kê. Do đó, $$\{1, 2, 3\}$$ và $$\{3, 1, 2\}$$ là cùng một tập hợp. Tương tự, $$\{1, 2, 2, 3\}$$ và $$\{1, 2, 3\}$$ bằng nhau vì một phần tử hoặc thuộc tập hợp, hoặc không thuộc tập hợp, chứ không xét đến số lần lặp lại.
+**Trực giác:** Tiên đề này khẳng định một tập hợp được xác định hoàn toàn bởi các phần tử của nó, không phụ thuộc vào cách mô tả hay thứ tự liệt kê. Do đó, $$\{1, 2, 3\}$$ và $$\{3, 1, 2\}$$ là cùng một tập hợp. Tương tự, $$\{1, 2, 2, 3\}$$ và $$\{1, 2, 3\}$$ bằng nhau vì một phần tử hoặc thuộc tập hợp, hoặc không thuộc tập hợp, chứ không xét đến số lần lặp lại.
 
-Tiên đề Cặp (Pairing):**  
+**Tiên đề Cặp (Pairing):**  
 Với hai tập hợp $$A$$ và $$B$$ bất kỳ, tồn tại tập hợp $$\{A, B\}$$.
 
 $$
 \forall A, B: \exists C: \forall x: (x \in C \iff (x = A \lor x = B))
 $$
 
-Tiên đề Hợp (Union):**  
+**Tiên đề Hợp (Union):**  
 Với một tập hợp các tập hợp, tồn tại tập hợp chứa tất cả phần tử của các tập hợp đó.
 
 $$
 \forall \mathcal{F}: \exists U: \forall x: (x \in U \iff \exists A \in \mathcal{F}: x \in A)
 $$
 
-Tiên đề Tập lũy thừa (Power Set):**  
+**Tiên đề Tập lũy thừa (Power Set):**  
 Với mọi tập hợp $$A$$, tồn tại tập hợp $$\mathcal{P}(A)$$ chứa tất cả các tập con của $$A$$.
 
 $$
 \forall A: \exists P: \forall X: (X \in P \iff X \subseteq A)
 $$
 
-Ví dụ:** Nếu $$A = \{1, 2\}$$, thì:
+**Ví dụ:** Nếu $$A = \{1, 2\}$$, thì:
 $$
 \mathcal{P}(A) = \{\emptyset, \{1\}, \{2\}, \{1,2\}\}
 $$
@@ -141,41 +141,41 @@ $$
 Trong tô-pô, hàm số (hay ánh xạ) là công cụ để so sánh và liên kết các không gian với nhau.
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Hàm số / Ánh xạ):**  
+**Định nghĩa (Hàm số / Ánh xạ):**  
 Một **hàm số** (hay **ánh xạ**) từ tập $$A$$ đến tập $$B$$ là một quy tắc $$f$$ gán cho mỗi phần tử của $$A$$ đúng một phần tử của $$B$$. Ký hiệu: $$f: A \to B$$, trong đó $$A$$ được gọi là miền xác định (*domain*), $$B$$ là miền đích (*codomain*), và với mỗi $$a \in A$$, ta có $$f(a) \in B$$.
 </div>
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa hình thức:** Một hàm $$f: A \to B$$ là một bộ ba $$(A, B, G_f)$$ gồm miền xác định $$A$$, miền đích $$B$$ và đồ thị $$G_f \subseteq A \times B$$ thỏa mãn:
+**Định nghĩa hình thức:** Một hàm $$f: A \to B$$ là một bộ ba $$(A, B, G_f)$$ gồm miền xác định $$A$$, miền đích $$B$$ và đồ thị $$G_f \subseteq A \times B$$ thỏa mãn:
 $$
 \forall a \in A:\; \exists! b \in B:\; (a, b) \in G_f
 $$
 *(Việc ghi rõ miền đích $$B$$ là thiết yếu để tính toàn ánh được xác định duy nhất — chẳng hạn $$x \mapsto x^2$$ từ $$\mathbb{R} \to \mathbb{R}$$ không toàn ánh nhưng từ $$\mathbb{R} \to [0, \infty)$$ lại toàn ánh dù có cùng đồ thị.)*
 </div>
 
-Ý nghĩa của định nghĩa hình thức:** Cách định nghĩa này quy khái niệm hàm số về một tập hợp các cặp có thứ tự thỏa mãn điều kiện chặt chẽ: mỗi phần tử trong $$A$$ xuất hiện đúng một lần ở tọa độ thứ nhất. Điều này bảo đảm tính xác định — mỗi đầu vào tương ứng với đúng một đầu ra. Ngược lại, điều kiện này không đối xứng: nhiều đầu vào khác nhau có thể cùng ánh xạ đến một đầu ra (ví dụ $$f(2) = f(-2) = 4$$ với $$f(x) = x^2$$), nhưng một đầu vào không thể có nhiều đầu ra.
+**Ý nghĩa của định nghĩa hình thức:** Cách định nghĩa này quy khái niệm hàm số về một tập hợp các cặp có thứ tự thỏa mãn điều kiện chặt chẽ: mỗi phần tử trong $$A$$ xuất hiện đúng một lần ở tọa độ thứ nhất. Điều này bảo đảm tính xác định — mỗi đầu vào tương ứng với đúng một đầu ra. Ngược lại, điều kiện này không đối xứng: nhiều đầu vào khác nhau có thể cùng ánh xạ đến một đầu ra (ví dụ $$f(2) = f(-2) = 4$$ với $$f(x) = x^2$$), nhưng một đầu vào không thể có nhiều đầu ra.
 
 #### Các loại ánh xạ
 
-Đơn ánh (Injective / One-to-one):**  
+**Đơn ánh (Injective / One-to-one):**  
 Các phần tử khác nhau trong $$A$$ được ánh xạ đến các phần tử khác nhau trong $$B$$.
 
 $$
 \forall a_1, a_2 \in A: (f(a_1) = f(a_2)) \implies (a_1 = a_2)
 $$
 
-Ví dụ:** $$f: \mathbb{R} \to \mathbb{R}$$, $$f(x) = 2x + 1$$ là đơn ánh.
+**Ví dụ:** $$f: \mathbb{R} \to \mathbb{R}$$, $$f(x) = 2x + 1$$ là đơn ánh.
 
-Toàn ánh (Surjective / Onto):**  
+**Toàn ánh (Surjective / Onto):**  
 Mọi phần tử trong $$B$$ đều là ảnh của ít nhất một phần tử trong $$A$$.
 
 $$
 \forall b \in B: \exists a \in A: f(a) = b
 $$
 
-Ví dụ:** $$f: \mathbb{R} \to \mathbb{R}$$, $$f(x) = x^3$$ là toàn ánh.
+**Ví dụ:** $$f: \mathbb{R} \to \mathbb{R}$$, $$f(x) = x^3$$ là toàn ánh.
 
-Song ánh (Bijective):**  
+**Song ánh (Bijective):**  
 Vừa là đơn ánh vừa là toàn ánh, do đó có ánh xạ ngược xác định trên toàn bộ $$B$$.
 
 $$
@@ -185,14 +185,14 @@ $$
 ![Function types visualization]({{ site.baseurl }}/public/images/diagrams/svg/00_00_function_types.svg)  
 *Các loại ánh xạ*
 
-Vai trò trong tô-pô:** Sự phân biệt giữa đơn ánh, toàn ánh và song ánh phản ánh trực tiếp các tính chất hình học và cấu trúc của không gian. **Phép đồng phôi** (*homeomorphism*), khái niệm trung tâm của tô-pô, là một song ánh liên tục có ánh xạ ngược cũng liên tục, qua đó bảo toàn cấu trúc tô-pô theo cả hai chiều. Ánh xạ đơn ánh bảo toàn tính phân biệt giữa các điểm (không có hai điểm phân biệt nào bị gộp làm một), đóng vai trò thiết yếu khi nhúng (*embed*) một không gian vào không gian khác. Ngược lại, ánh xạ toàn ánh bảo đảm ảnh phủ toàn bộ không gian đích, rất quan trọng khi xét ánh xạ thương (*quotient map*) và không gian phủ (*covering space*).
+**Vai trò trong tô-pô:** Sự phân biệt giữa đơn ánh, toàn ánh và song ánh phản ánh trực tiếp các tính chất hình học và cấu trúc của không gian. **Phép đồng phôi** (*homeomorphism*), khái niệm trung tâm của tô-pô, là một song ánh liên tục có ánh xạ ngược cũng liên tục, qua đó bảo toàn cấu trúc tô-pô theo cả hai chiều. Ánh xạ đơn ánh bảo toàn tính phân biệt giữa các điểm (không có hai điểm phân biệt nào bị gộp làm một), đóng vai trò thiết yếu khi nhúng (*embed*) một không gian vào không gian khác. Ngược lại, ánh xạ toàn ánh bảo đảm ảnh phủ toàn bộ không gian đích, rất quan trọng khi xét ánh xạ thương (*quotient map*) và không gian phủ (*covering space*).
 
 ---
 
 ### 3. Quan hệ (Relations)
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Quan hệ):**  
+**Định nghĩa (Quan hệ):**  
 Một **quan hệ** $$R$$ trên tập $$A$$ là một tập con của $$A \times A$$. Ký hiệu $$a R b$$ có nghĩa là $$(a, b) \in R$$.
 </div>
 
@@ -201,7 +201,7 @@ Quan hệ là cách toán học hình thức hóa các mối liên hệ giữa c
 #### Quan hệ tương đương
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Quan hệ tương đương):**  
+**Định nghĩa (Quan hệ tương đương):**  
 Một quan hệ $$\sim$$ trên $$A$$ là **quan hệ tương đương** nếu nó thỏa mãn ba tính chất: (1) **Phản xạ (Reflexive):** $$\forall a \in A: a \sim a$$; (2) **Đối xứng (Symmetric):** $$\forall a,b \in A: (a \sim b) \Rightarrow (b \sim a)$$; (3) **Bắc cầu (Transitive):** $$\forall a,b,c \in A: (a \sim b) \land (b \sim c) \Rightarrow (a \sim c)$$.
 </div>
 
@@ -209,19 +209,19 @@ Ba tính chất này hình thức hóa trực giác về sự "tương đồng" 
 
 Ví dụ, quan hệ **đồng dư modulo $$n$$** trên $$\mathbb{Z}$$ (hai số $$a, b$$ tương đương nếu $$a - b$$ chia hết cho $$n$$) là một quan hệ tương đương vì: (1) $$a - a = 0$$ luôn chia hết cho $$n$$ (phản xạ); (2) nếu $$a - b$$ chia hết cho $$n$$ thì $$b - a = -(a - b)$$ cũng chia hết cho $$n$$ (đối xứng); (3) nếu $$a - b$$ và $$b - c$$ chia hết cho $$n$$ thì $$a - c = (a - b) + (b - c)$$ cũng chia hết cho $$n$$ (bắc cầu). Một ví dụ hình học là quan hệ **song song** giữa các đường thẳng (kể cả trùng nhau), trong đó hai đường thẳng tương đương nếu chúng cùng phương. Trong tô-pô, quan hệ **đồng phôi** là một quan hệ tương đương trên lớp các không gian tô-pô: hai không gian tương đương nhau về mặt tô-pô nếu tồn tại một song ánh liên tục có ánh xạ ngược liên tục giữa chúng.
 
-Lớp tương đương (Equivalence class):**  
+**Lớp tương đương (Equivalence class):**  
 Với $$a \in A$$, lớp tương đương của $$a$$ là:
 $$
 [a] = \{x \in A : x \sim a\}
 $$
 
-Phân hoạch (Partition):**  
+**Phân hoạch (Partition):**  
 Tập hợp các lớp tương đương chia $$A$$ thành các tập con đôi một rời nhau, khác rỗng, có hợp bằng $$A$$.
 
 ![Equivalence classes visualization]({{ site.baseurl }}/public/images/diagrams/svg/00_00_equivalence_partition.svg)  
 *Phân hoạch bởi quan hệ tương đương*
 
-Vai trò trong tô-pô:**  
+**Vai trò trong tô-pô:**  
 Quan hệ tương đương dẫn đến khái niệm **không gian thương** (*quotient space*) — phương pháp xây dựng không gian mới từ không gian cũ bằng cách đồng nhất (dán) các điểm thuộc cùng một lớp tương đương.
 
 ---
@@ -231,20 +231,20 @@ Quan hệ tương đương dẫn đến khái niệm **không gian thương** (*
 Một trong những phát hiện có ảnh hưởng lớn của Georg Cantor là: **không phải mọi tập vô hạn đều có cùng kích thước.**
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Lực lượng):**  
+**Định nghĩa (Lực lượng):**  
 Hai tập $$A$$ và $$B$$ có **cùng lực lượng** (*same cardinality*) nếu tồn tại một song ánh $$f: A \to B$$.
 </div>
 
 Ký hiệu: $$\vert A\vert = \vert B\vert$$ hoặc $$A \sim B$$.
 
-Trực giác:** Hai tập có cùng lực lượng khi ta có thể ghép đôi 1–1 mọi phần tử của tập này với tập kia.
+**Trực giác:** Hai tập có cùng lực lượng khi ta có thể ghép đôi 1–1 mọi phần tử của tập này với tập kia.
 
 #### Các loại tập vô hạn
 
-Đếm được (Countable):**  
+**Đếm được (Countable):**  
 Một tập $$A$$ là **vô hạn đếm được** (thường gọi gọn là **đếm được**, *countable*; theo nghĩa rộng còn bao gồm cả tập hữu hạn) nếu $$|A| = |\mathbb{N}|$$, tức tồn tại song ánh giữa $$A$$ và tập số tự nhiên.
 
-Ví dụ về tập đếm được:** Tập số nguyên $$\mathbb{Z} = \{\dots, -2, -1, 0, 1, 2, \dots\}$$ là tập đếm được dù về trực giác có vẻ "lớn hơn" $$\mathbb{N}$$. Với quy ước $$\mathbb{N} = \{0, 1, 2, \dots\}$$, ta có thể xây dựng một song ánh tường minh $$f: \mathbb{N} \to \mathbb{Z}$$ bởi $$f(n) = n/2$$ nếu $$n$$ chẵn, và $$f(n) = -(n+1)/2$$ nếu $$n$$ lẻ. Ánh xạ này cho $$0 \mapsto 0, 1 \mapsto -1, 2 \mapsto 1, 3 \mapsto -2, 4 \mapsto 2, \dots$$, phủ toàn bộ $$\mathbb{Z}$$. Đáng chú ý hơn, tập số hữu tỉ $$\mathbb{Q}$$ cũng đếm được: Cantor đã chứng minh bằng cách sắp xếp các phân số theo bảng hai chiều rồi đếm lần lượt theo đường chéo ziczac. Kết quả này đi ngược trực giác thông thường vì $$\mathbb{Q}$$ trù mật (*dense*) trong $$\mathbb{R}$$ (giữa hai số hữu tỉ bất kỳ luôn có vô số số hữu tỉ khác), nhưng lực lượng của nó vẫn chỉ bằng $$\vert\mathbb{N}\vert$$.
+**Ví dụ về tập đếm được:** Tập số nguyên $$\mathbb{Z} = \{\dots, -2, -1, 0, 1, 2, \dots\}$$ là tập đếm được dù về trực giác có vẻ "lớn hơn" $$\mathbb{N}$$. Với quy ước $$\mathbb{N} = \{0, 1, 2, \dots\}$$, ta có thể xây dựng một song ánh tường minh $$f: \mathbb{N} \to \mathbb{Z}$$ bởi $$f(n) = n/2$$ nếu $$n$$ chẵn, và $$f(n) = -(n+1)/2$$ nếu $$n$$ lẻ. Ánh xạ này cho $$0 \mapsto 0, 1 \mapsto -1, 2 \mapsto 1, 3 \mapsto -2, 4 \mapsto 2, \dots$$, phủ toàn bộ $$\mathbb{Z}$$. Đáng chú ý hơn, tập số hữu tỉ $$\mathbb{Q}$$ cũng đếm được: Cantor đã chứng minh bằng cách sắp xếp các phân số theo bảng hai chiều rồi đếm lần lượt theo đường chéo ziczac. Kết quả này đi ngược trực giác thông thường vì $$\mathbb{Q}$$ trù mật (*dense*) trong $$\mathbb{R}$$ (giữa hai số hữu tỉ bất kỳ luôn có vô số số hữu tỉ khác), nhưng lực lượng của nó vẫn chỉ bằng $$\vert\mathbb{N}\vert$$.
 
 ![Cantor's diagonal argument for rationals]({{ site.baseurl }}/public/images/diagrams/svg/00_00_rationals_zigzag.svg)  
 *Sơ đồ đếm zíc-zắc chứng minh $$\mathbb{Q}$$ đếm được.*
@@ -252,18 +252,18 @@ Ví dụ về tập đếm được:** Tập số nguyên $$\mathbb{Z} = \{\dots
 ![Lập luận đường chéo Cantor chứng minh [0,1] không đếm được]({{ site.baseurl }}/public/images/diagrams/svg/00_00_cantor_diagonal.svg)
 *Lập luận đường chéo Cantor chứng minh $$[0, 1]$$ và $$\mathbb{R}$$ không đếm được.*
 
-Không đếm được (Uncountable):**  
+**Không đếm được (Uncountable):**  
 Một tập hợp là **không đếm được** nếu nó vô hạn và không tồn tại song ánh với $$\mathbb{N}$$.
 
 <div class="textbook-theorem" markdown="1">
-Định lý (Cantor):**  
+**Định lý (Cantor):**  
 Tập số thực $$\mathbb{R}$$ là tập không đếm được.
 </div>
 
 <details markdown="1">
 <summary><strong>🔍 Xem phác thảo chứng minh chi tiết</strong></summary>
 
-Phác thảo chứng minh:** Giả sử $$\mathbb{R}$$ đếm được; khi đó khoảng $$(0, 1) \subset \mathbb{R}$$ cũng đếm được và có thể liệt kê toàn bộ các phần tử của nó dưới dạng thập phân:
+**Phác thảo chứng minh:** Giả sử $$\mathbb{R}$$ đếm được; khi đó khoảng $$(0, 1) \subset \mathbb{R}$$ cũng đếm được và có thể liệt kê toàn bộ các phần tử của nó dưới dạng thập phân:
 ```
 r₁ = 0.a₁₁ a₁₂ a₁₃ ...
 r₂ = 0.a₂₁ a₂₂ a₂₃ ...
@@ -276,14 +276,14 @@ Khi đó $$x \notin \{r_1, r_2, r_3, \dots\}$$, dẫn đến mâu thuẫn.
 
 </details>
 
-Kết luận quan trọng:**
+**Kết luận quan trọng:**
 $$
 |\mathbb{N}| < |\mathbb{R}|
 $$
 
 Như vậy, tồn tại nhiều mức độ vô hạn khác nhau.
 
-Lực lượng trong tô-pô:** Các khái niệm đếm được xuất hiện xuyên suốt trong tô-pô và gắn với những tính chất cấu trúc quan trọng. Một không gian tô-pô được gọi là **khả ly** (*separable*) nếu nó chứa một tập con trù mật đếm được, nghĩa là mọi tập mở khác rỗng đều chứa ít nhất một điểm của tập con này (chẳng hạn $$\mathbb{R}$$ khả ly vì $$\mathbb{Q}$$ đếm được và trù mật trong $$\mathbb{R}$$). Một không gian thỏa mãn **tiên đề đếm được thứ nhất** (*first countable*) nếu mỗi điểm đều có một cơ sở lân cận đếm được — tính chất cho phép dùng dãy điểm để mô tả tính liên tục. Một không gian thỏa mãn **tiên đề đếm được thứ hai** (*second countable*) nếu toàn bộ tô-pô có một cơ sở đếm được — điều kiện mạnh hơn tiên đề đếm được thứ nhất và đóng vai trò trung tâm trong các định lý mê-tric hóa. Ba khái niệm này tạo nên một hệ phân tầng cơ bản khi phân loại không gian tô-pô.
+**Lực lượng trong tô-pô:** Các khái niệm đếm được xuất hiện xuyên suốt trong tô-pô và gắn với những tính chất cấu trúc quan trọng. Một không gian tô-pô được gọi là **khả ly** (*separable*) nếu nó chứa một tập con trù mật đếm được, nghĩa là mọi tập mở khác rỗng đều chứa ít nhất một điểm của tập con này (chẳng hạn $$\mathbb{R}$$ khả ly vì $$\mathbb{Q}$$ đếm được và trù mật trong $$\mathbb{R}$$). Một không gian thỏa mãn **tiên đề đếm được thứ nhất** (*first countable*) nếu mỗi điểm đều có một cơ sở lân cận đếm được — tính chất cho phép dùng dãy điểm để mô tả tính liên tục. Một không gian thỏa mãn **tiên đề đếm được thứ hai** (*second countable*) nếu toàn bộ tô-pô có một cơ sở đếm được — điều kiện mạnh hơn tiên đề đếm được thứ nhất và đóng vai trò trung tâm trong các định lý mê-tric hóa. Ba khái niệm này tạo nên một hệ phân tầng cơ bản khi phân loại không gian tô-pô.
 
 ---
 
@@ -314,16 +314,16 @@ Lực lượng trong tô-pô:** Các khái niệm đếm được xuất hiện 
 ## 🔗 Ứng dụng và liên hệ
 
 ### Vật lý
-Cơ học lượng tử:** Các trạng thái lượng tử được mô tả trong không gian Hilbert — không gian vô hạn chiều có cấu trúc tô-pô và hình học. Khái niệm lực lượng giúp phân biệt phổ rời rạc (*discrete spectrum*) với phổ liên tục (*continuous spectrum*).
+**Cơ học lượng tử:** Các trạng thái lượng tử được mô tả trong không gian Hilbert — không gian vô hạn chiều có cấu trúc tô-pô và hình học. Khái niệm lực lượng giúp phân biệt phổ rời rạc (*discrete spectrum*) với phổ liên tục (*continuous spectrum*).
 
 ### Khoa học máy tính
-Lý thuyết tính toán được (Computability Theory):** Turing đã chỉ ra rằng tập các hàm tính toán được là đếm được, trong khi tập tất cả các hàm $$\mathbb{N} \to \mathbb{N}$$ là không đếm được. Vì vậy, phần lớn các hàm không thể tính được bằng thuật toán.
+**Lý thuyết tính toán được (Computability Theory):** Turing đã chỉ ra rằng tập các hàm tính toán được là đếm được, trong khi tập tất cả các hàm $$\mathbb{N} \to \mathbb{N}$$ là không đếm được. Vì vậy, phần lớn các hàm không thể tính được bằng thuật toán.
 
 ### Khoa học dữ liệu
-Phân tích mạng lưới:** Trong **đồ thị vô hướng**, quan hệ "có đường đi nối giữa hai đỉnh" là một quan hệ tương đương, phân hoạch đồ thị thành các thành phần liên thông (*connected components*). *(Lưu ý: trên đồ thị có hướng, tính đối xứng bị phá vỡ trừ khi yêu cầu có đường đi hai chiều — thành phần liên thông mạnh.)*
+**Phân tích mạng lưới:** Trong **đồ thị vô hướng**, quan hệ "có đường đi nối giữa hai đỉnh" là một quan hệ tương đương, phân hoạch đồ thị thành các thành phần liên thông (*connected components*). *(Lưu ý: trên đồ thị có hướng, tính đối xứng bị phá vỡ trừ khi yêu cầu có đường đi hai chiều — thành phần liên thông mạnh.)*
 
 ### Ví dụ thực tế
-Định vị GPS:** Trên một **mạng lưới đường hai chiều** (lý tưởng hóa không có đường một chiều), quan hệ "có thể đi tới nhau" là một quan hệ tương đương; mỗi lớp tương đương xác định một vùng mạng lưới có thể tiếp cận qua lại lẫn nhau.
+**Định vị GPS:** Trên một **mạng lưới đường hai chiều** (lý tưởng hóa không có đường một chiều), quan hệ "có thể đi tới nhau" là một quan hệ tương đương; mỗi lớp tương đương xác định một vùng mạng lưới có thể tiếp cận qua lại lẫn nhau.
 
 ---
 
@@ -395,10 +395,10 @@ Phân tích mạng lưới:** Trong **đồ thị vô hướng**, quan hệ "có
 Trong bài giảng này, ta đã xây dựng bốn khái niệm nền tảng cho tô-pô học. Thứ nhất là **lý thuyết tập hợp**, nơi nghịch lý Russell cho thấy trực giác ngây thơ là chưa đủ và cần đến hệ tiên đề ZF để bảo đảm tính nhất quán. Thứ hai là **ánh xạ** cùng ba phân loại cơ bản (đơn ánh, toàn ánh, song ánh), vốn gắn trực tiếp với các phép nhúng, ánh xạ thương và phép đồng phôi trong tô-pô. Thứ ba là **quan hệ tương đương**, dẫn đến lớp tương đương và phân hoạch — cơ sở cho phép xây dựng không gian thương. Cuối cùng là **lực lượng**, cho thấy tồn tại các mức độ vô hạn khác nhau, trong đó các tập đếm được (như $$\mathbb{N}, \mathbb{Z}, \mathbb{Q}$$) có lực lượng nhỏ hơn tập không đếm được như $$\mathbb{R}$$.
 
 <div class="textbook-statement" markdown="1">
-Ý chính cần ghi nhớ:** Tập hợp là đơn vị cấu thành cơ bản của toán học hiện đại và cần được tiên đề hóa chặt chẽ; song ánh là tiêu chuẩn so sánh lực lượng giữa các tập hợp kể cả khi vô hạn; quan hệ tương đương hình thức hóa khái niệm đồng nhất và tạo nền cho không gian thương; và bất đẳng thức $$|\mathbb{N}| < |\mathbb{R}|$$ phản ánh sự phân tầng lực lượng sẽ được dùng nhiều trong các chương sau.
+**Ý chính cần ghi nhớ:** Tập hợp là đơn vị cấu thành cơ bản của toán học hiện đại và cần được tiên đề hóa chặt chẽ; song ánh là tiêu chuẩn so sánh lực lượng giữa các tập hợp kể cả khi vô hạn; quan hệ tương đương hình thức hóa khái niệm đồng nhất và tạo nền cho không gian thương; và bất đẳng thức $$|\mathbb{N}| < |\mathbb{R}|$$ phản ánh sự phân tầng lực lượng sẽ được dùng nhiều trong các chương sau.
 </div>
 
-Tiếp theo:** Trong Bài 00.01, ta sẽ tìm hiểu về **Tích Đề-các** (*Cartesian Product*) và **Bổ đề Zorn** — công cụ quan trọng để chứng minh sự tồn tại của nhiều đối tượng trong tô-pô.
+**Tiếp theo:** Trong Bài 00.01, ta sẽ tìm hiểu về **Tích Đề-các** (*Cartesian Product*) và **Bổ đề Zorn** — công cụ quan trọng để chứng minh sự tồn tại của nhiều đối tượng trong tô-pô.
 
 ---
 
@@ -408,4 +408,4 @@ Tiếp theo:** Trong Bài 00.01, ta sẽ tìm hiểu về **Tích Đề-các** (
 
 ---
 
-Bài tiếp theo:** [Lecture 00.01: Cartesian Products and Zorn's Lemma](/contents/vi/topology-chapter00/00_01_Cartesian_Products_Zorns_Lemma/)
+**Bài tiếp theo:** [Lecture 00.01: Cartesian Products and Zorn's Lemma](/contents/vi/topology-chapter00/00_01_Cartesian_Products_Zorns_Lemma/)

@@ -11,7 +11,7 @@ description: "Seifert-Van Kampen Theorem: computing π₁ từ decomposition, fr
 order: 4
 ---
 
-Định lý Seifert–van Kampen**
+**Định lý Seifert–van Kampen**
 
 ---
 
@@ -103,13 +103,13 @@ $$
 
 ### 1. Tích tự do và Tích tự do có hợp nhất
 
-Nhắc lại (Tích tự do – Free Product):**  
+**Nhắc lại (Tích tự do – Free Product):**  
 Cho hai nhóm $$G$$ và $$H$$. **Tích tự do** $$G * H$$ là nhóm sinh bởi các phần tử của $$G$$ và $$H$$, chỉ giữ nguyên các quan hệ vốn có trong $$G$$ và trong $$H$$ mà không thêm quan hệ mới nào giữa hai nhóm. Ví dụ: $$\mathbb{Z} * \mathbb{Z}$$ là nhóm tự do trên hai phần tử sinh (nhóm không giao hoán).
 
 ---
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Tích tự do có hợp nhất – Amalgamated Free Product):**  
+**Định nghĩa (Tích tự do có hợp nhất – Amalgamated Free Product):**  
 Cho các nhóm $$G, H, K$$ cùng hai đồng cấu nhóm $$\phi: K \to G$$ và $$\psi: K \to H$$. **Tích tự do có hợp nhất** $$G *_K H$$ thu được từ tích tự do $$G * H$$ bằng cách lấy thương theo nhóm con chuẩn tắc sinh bởi các quan hệ $$\phi(k) = \psi(k)$$ với mọi $$k \in K$$.
 </div>
 
@@ -120,7 +120,7 @@ Nói cách khác, $$G *_K H$$ kết hợp $$G$$ và $$H$$ đồng thời đồng
 ### 2. Định lý Seifert–van Kampen
 
 <div class="textbook-theorem" markdown="1">
-Định lý (Seifert–van Kampen):**  
+**Định lý (Seifert–van Kampen):**  
 Cho không gian tô-pô $$X$$ và hai tập con mở $$A, B \subseteq X$$ thỏa mãn:
 - $$X = A \cup B$$,
 - $$A$$, $$B$$ và $$A \cap B$$ đều liên thông đường,
@@ -135,7 +135,7 @@ $$
 
 trong đó phép hợp nhất thực hiện theo hai đồng cấu cảm sinh bởi các phép nhúng $$i_A: A \cap B \hookrightarrow A$$ và $$i_B: A \cap B \hookrightarrow B$$.
 
-Cách nhìn lý thuyết phạm trù:**  
+**Cách nhìn lý thuyết phạm trù:**  
 Định lý Seifert–van Kampen khẳng định biểu đồ sau là một **pushout** trong phạm trù các nhóm:
 
 ```
@@ -150,7 +150,7 @@ Cách nhìn lý thuyết phạm trù:**
 
 ### 3. Các trường hợp đặc biệt
 
-Trường hợp 1: $$A \cap B$$ đơn liên ($$\pi_1(A \cap B) = \{e\}$$)**
+**Trường hợp 1: $$A \cap B$$ đơn liên ($$\pi_1(A \cap B) = \{e\}$$)**
 
 $$
 \pi_1(X) \cong \pi_1(A) * \pi_1(B)
@@ -158,7 +158,7 @@ $$
 
 Không phát sinh thêm quan hệ hợp nhất nào; kết quả là tích tự do thuần túy.
 
-Trường hợp 2: $$A$$ đơn liên ($$\pi_1(A) = \{e\}$$)**
+**Trường hợp 2: $$A$$ đơn liên ($$\pi_1(A) = \{e\}$$)**
 
 $$
 \pi_1(X) \cong \pi_1(B) / N
@@ -166,7 +166,7 @@ $$
 
 trong đó $$N$$ là nhóm con chuẩn tắc nhỏ nhất của $$\pi_1(B)$$ chứa ảnh $$(i_B)_*(\pi_1(A \cap B))$$.
 
-Trường hợp 3: Tổng chụm (Wedge Sum)**  
+**Trường hợp 3: Tổng chụm (Wedge Sum)**  
 Với $$X = A \vee B$$ (dán tại điểm cơ sở $$x_0$$, giả sử $$x_0$$ có lân cận co rút được trong cả $$A$$ và $$B$$):
 
 $$
@@ -397,9 +397,9 @@ Tích tự do có hợp nhất và mở rộng HNN là đối tác đại số t
 
 Trong bài học này, chúng ta đã tìm hiểu **Định lý Seifert–van Kampen**: nếu $$X = A \cup B$$ với $$A, B$$ mở và $$A, B, A \cap B$$ liên thông đường, thì $$\pi_1(X) \cong \pi_1(A) *_{\pi_1(A \cap B)} \pi_1(B)$$. Khi $$A \cap B$$ đơn liên, kết quả rút gọn thành tích tự do $$\pi_1(A) * \pi_1(B)$$ (đặc biệt cho tổng chụm $$A \vee B$$). Định lý này cho phép tính hệ thống nhóm cơ bản của hình số $8$, các mặt đóng $$\Sigma_g$$, $$\mathbb{R}P^2$$, chai Klein và các phức CW.
 
-Hoàn thành Chapter 06.** Chúng ta đã đi qua bốn phần chính mở đầu của tô-pô đại số: đồng luân, nhóm cơ bản $$\pi_1$$, không gian phủ và định lý Seifert–van Kampen.
+**Hoàn thành Chapter 06.** Chúng ta đã đi qua bốn phần chính mở đầu của tô-pô đại số: đồng luân, nhóm cơ bản $$\pi_1$$, không gian phủ và định lý Seifert–van Kampen.
 
-Tiếp theo:** Chapter 07 về **Lý thuyết đồng điều (Homology Theory)** — bất biến đại số có khả năng tính toán hệ thống hơn và phát hiện cấu trúc ở mọi chiều.
+**Tiếp theo:** Chapter 07 về **Lý thuyết đồng điều (Homology Theory)** — bất biến đại số có khả năng tính toán hệ thống hơn và phát hiện cấu trúc ở mọi chiều.
 
 ---
 
@@ -407,5 +407,5 @@ Tiếp theo:** Chapter 07 về **Lý thuyết đồng điều (Homology Theory)*
 
 ---
 
-Bài trước:** [Lecture 06.03: Covering Spaces](/contents/vi/topology-chapter06/06_03_Covering_Spaces/)  
-Chương tiếp theo:** [Chapter 07: Homology Theory](/contents/vi/topology-chapter07/)
+**Bài trước:** [Lecture 06.03: Covering Spaces](/contents/vi/topology-chapter06/06_03_Covering_Spaces/)  
+**Chương tiếp theo:** [Chapter 07: Homology Theory](/contents/vi/topology-chapter07/)

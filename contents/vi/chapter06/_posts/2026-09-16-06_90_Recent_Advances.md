@@ -12,7 +12,7 @@ tags: [optional, recent-advances, homotopy, mode-connectivity, neural-networks]
 description: "Bài tùy chọn: π₁ và homotopy gặp topology của mạng nơ-ron và mode connectivity. Không viết lại lý thuyết."
 ---
 
-Bài tùy chọn.** Các khái niệm đồng luân, $$\pi_1$$ và không gian phủ của Chapter 06 vẫn giữ nguyên; ở đây ta thay không gian nền $$X$$ bằng cảnh quan hàm mất mát (loss landscape), không gian kích hoạt hoặc dữ liệu sau từng tầng của mạng nơ-ron.
+**Bài tùy chọn.** Các khái niệm đồng luân, $$\pi_1$$ và không gian phủ của Chapter 06 vẫn giữ nguyên; ở đây ta thay không gian nền $$X$$ bằng cảnh quan hàm mất mát (loss landscape), không gian kích hoạt hoặc dữ liệu sau từng tầng của mạng nơ-ron.
 
 ---
 

@@ -11,7 +11,7 @@ description: "Không gian metric: định nghĩa, ví dụ, isometries, và tín
 order: 0
 ---
 
-Không gian metric – Các khái niệm cơ bản**
+**Không gian metric – Các khái niệm cơ bản**
 
 ---
 
@@ -109,7 +109,7 @@ $$
 ### 1. Không gian metric
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Metric):**  
+**Định nghĩa (Metric):**  
 Cho $$X$$ là một tập hợp. Một **metric** (hay **hàm khoảng cách**) trên $$X$$ là một ánh xạ
 
 $$
@@ -119,27 +119,27 @@ $$
 
 thỏa mãn ba tiên đề sau với mọi $$x, y, z \in X$$:
 
-(M1) Tính xác định dương (Positive Definiteness):**
+**(M1) Tính xác định dương (Positive Definiteness):**
 $$
 d(x,y) \geq 0, \quad d(x,y) = 0 \iff x = y
 $$
 
-(M2) Tính đối xứng (Symmetry):**
+**(M2) Tính đối xứng (Symmetry):**
 $$
 d(x,y) = d(y,x)
 $$
 
-(M3) Bất đẳng thức tam giác (Triangle Inequality):**
+**(M3) Bất đẳng thức tam giác (Triangle Inequality):**
 $$
 d(x,z) \leq d(x,y) + d(y,z)
 $$
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Không gian metric):**  
+**Định nghĩa (Không gian metric):**  
 Cặp $$(X, d)$$ được gọi là một **không gian metric** (metric space).
 </div>
 
-Ý nghĩa trực quan của ba tiên đề:**
+**Ý nghĩa trực quan của ba tiên đề:**
 - **(M1):** Khoảng cách luôn không âm và chỉ bằng $0$ khi hai điểm trùng nhau.
 - **(M2):** Khoảng cách từ $$x$$ đến $$y$$ bằng khoảng cách từ $$y$$ đến $$x$$.
 - **(M3):** Độ dài đường đi trực tiếp không vượt quá độ dài đường đi qua một điểm trung gian.
@@ -151,7 +151,7 @@ Cặp $$(X, d)$$ được gọi là một **không gian metric** (metric space).
 
 ### 2. Các ví dụ tiêu chuẩn
 
-Ví dụ 1: Metric Euclid trên $$\mathbb{R}^n$$**
+**Ví dụ 1: Metric Euclid trên $$\mathbb{R}^n$$**
 
 $$
 d_2(\mathbf{x}, \mathbf{y}) = \sqrt{\sum_{i=1}^n (x_i - y_i)^2}
@@ -166,7 +166,7 @@ Kiểm tra các tiên đề:
 
 ---
 
-Ví dụ 2: Metric Manhattan (Taxicab)**
+**Ví dụ 2: Metric Manhattan (Taxicab)**
 
 $$
 d_1(\mathbf{x}, \mathbf{y}) = \sum_{i=1}^n |x_i - y_i|
@@ -181,7 +181,7 @@ Chẳng hạn trong $$\mathbb{R}^2$$, ta có $$d_1((0,0), (3,4)) = \vert3\vert +
 
 ---
 
-Ví dụ 3: Metric cực đại (Chebyshev)**
+**Ví dụ 3: Metric cực đại (Chebyshev)**
 
 $$
 d_\infty(\mathbf{x}, \mathbf{y}) = \max_{i=1,\ldots,n} |x_i - y_i|
@@ -191,7 +191,7 @@ Chẳng hạn $$d_\infty((0,0), (3,4)) = \max\{3, 4\} = 4$$. Về mặt hình h�
 
 ---
 
-Ví dụ 4: Metric rời rạc (Discrete Metric)**
+**Ví dụ 4: Metric rời rạc (Discrete Metric)**
 
 Trên **bất kỳ** tập hợp $$X$$ nào, ta có thể định nghĩa:
 
@@ -210,9 +210,9 @@ Tô-pô sinh bởi metric rời rạc chính là tô-pô rời rạc trên $$X$$
 
 ---
 
-Ví dụ 5: Không gian hàm**
+**Ví dụ 5: Không gian hàm**
 
-Metric đều (uniform metric)** trên không gian các hàm liên tục $$C([0,1], \mathbb{R})$$ được định nghĩa bởi:
+**Metric đều (uniform metric)** trên không gian các hàm liên tục $$C([0,1], \mathbb{R})$$ được định nghĩa bởi:
 
 $$
 d_\infty(f,g) = \sup_{x \in [0,1]} |f(x) - g(x)|
@@ -220,7 +220,7 @@ $$
 
 Metric này gắn với chuẩn supremum, đo độ lệch lớn nhất giữa hai hàm trên toàn bộ đoạn $$[0,1]$$.
 
-Ví dụ 6: Họ metric $$L^p$$**
+**Ví dụ 6: Họ metric $$L^p$$**
 
 Trên $$\mathbb{R}^n$$ với $$1 \leq p < \infty$$:
 
@@ -238,7 +238,7 @@ Họ metric này gộp các ví dụ quen thuộc ở trên vào cùng một cô
 ### 3. Tô-pô sinh bởi metric
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Quả cầu mở – Open Ball):**  
+**Định nghĩa (Quả cầu mở – Open Ball):**  
 Quả cầu mở tâm $$x \in X$$, bán kính $$r > 0$$ là tập hợp:
 
 $$
@@ -247,7 +247,7 @@ $$
 </div>
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Quả cầu đóng – Closed Ball):**
+**Định nghĩa (Quả cầu đóng – Closed Ball):**
 
 $$
 \overline{B}(x, r) = \{y \in X : d(x,y) \leq r\}
@@ -255,7 +255,7 @@ $$
 </div>
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Mặt cầu – Sphere):**
+**Định nghĩa (Mặt cầu – Sphere):**
 
 $$
 S(x, r) = \{y \in X : d(x,y) = r\}
@@ -263,7 +263,7 @@ $$
 </div>
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Tô-pô sinh bởi metric):**  
+**Định nghĩa (Tô-pô sinh bởi metric):**  
 Tô-pô sinh bởi metric $$d$$ là họ tập hợp:
 
 $$
@@ -274,28 +274,28 @@ $$
 Nói cách khác, $$U$$ là tập mở trong $$\tau_d$$ khi và chỉ khi $$U$$ là hợp của một họ các quả cầu mở.
 
 <div class="textbook-theorem" markdown="1">
-Định lý:**  
+**Định lý:**  
 Họ $$\tau_d$$ thỏa mãn các tiên đề của một tô-pô trên $$X$$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-Chứng minh:** Kiểm tra trực tiếp ba tiên đề tô-pô (xem phần bài tập).
+**Chứng minh:** Kiểm tra trực tiếp ba tiên đề tô-pô (xem phần bài tập).
 </div>
 
 ---
 
-Cơ sở của tô-pô metric:**
+**Cơ sở của tô-pô metric:**
 
 <div class="textbook-theorem" markdown="1">
-Định lý:** Họ $$\mathcal{B} = \{B(x,r) : x \in X, r > 0\}$$ là một cơ sở (basis) của tô-pô $$\tau_d$$.
+**Định lý:** Họ $$\mathcal{B} = \{B(x,r) : x \in X, r > 0\}$$ là một cơ sở (basis) của tô-pô $$\tau_d$$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-Chứng minh:** Suy trực tiếp từ định nghĩa của $$\tau_d$$ và bất đẳng thức tam giác.
+**Chứng minh:** Suy trực tiếp từ định nghĩa của $$\tau_d$$ và bất đẳng thức tam giác.
 </div>
 
 <div class="textbook-theorem" markdown="1">
-Hệ quả:** Tô-pô metric thỏa mãn tiên đề đếm được thứ hai (second countable) khi và chỉ khi $$X$$ khả ly (separable).
+**Hệ quả:** Tô-pô metric thỏa mãn tiên đề đếm được thứ hai (second countable) khi và chỉ khi $$X$$ khả ly (separable).
 </div>
 
 ---
@@ -303,7 +303,7 @@ Hệ quả:** Tô-pô metric thỏa mãn tiên đề đếm được thứ hai (
 ### 4. Sự hội tụ trong không gian metric
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Sự hội tụ):**  
+**Định nghĩa (Sự hội tụ):**  
 Dãy $$(x_n)$$ **hội tụ** đến $$x \in X$$ nếu:
 
 $$
@@ -314,23 +314,23 @@ $$
 Ta ký hiệu $$x_n \to x$$ hoặc $$\lim x_n = x$$.
 
 <div class="textbook-theorem" markdown="1">
-Định lý (Tính duy nhất của giới hạn):**  
+**Định lý (Tính duy nhất của giới hạn):**  
 Trong một không gian metric, giới hạn của một dãy hội tụ là duy nhất.
 </div>
 
 <div class="textbook-proof" markdown="1">
-Chứng minh:** Mọi không gian metric đều là không gian Hausdorff (đã chứng minh ở chương trước), nên giới hạn của dãy là duy nhất.
+**Chứng minh:** Mọi không gian metric đều là không gian Hausdorff (đã chứng minh ở chương trước), nên giới hạn của dãy là duy nhất.
 </div>
 
 <div class="textbook-theorem" markdown="1">
-Định lý (Đặc trưng bằng dãy):**  
+**Định lý (Đặc trưng bằng dãy):**  
 Trong không gian metric $$(X, d)$$:
 - $$x \in \operatorname{cl}(A)$$ khi và chỉ khi tồn tại một dãy trong $$A$$ hội tụ đến $$x$$.
 - Ánh xạ $$f$$ liên tục tại $$x$$ khi và chỉ khi với mọi dãy $$x_n \to x$$, ta có $$f(x_n) \to f(x)$$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-Chứng minh:** Suy từ việc mọi không gian metric đều thỏa mãn tiên đề đếm được thứ nhất (first countable).
+**Chứng minh:** Suy từ việc mọi không gian metric đều thỏa mãn tiên đề đếm được thứ nhất (first countable).
 </div>
 
 ---
@@ -338,7 +338,7 @@ Chứng minh:** Suy từ việc mọi không gian metric đều thỏa mãn tiê
 ### 5. Dãy Cauchy và tính đầy đủ
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Dãy Cauchy):**  
+**Định nghĩa (Dãy Cauchy):**  
 Dãy $$(x_n)$$ được gọi là **dãy Cauchy** nếu:
 
 $$
@@ -349,12 +349,12 @@ $$
 Về mặt trực quan, các phần tử của dãy Cauchy tiến lại gần nhau tùy ý khi chỉ số đủ lớn.
 
 <div class="textbook-theorem" markdown="1">
-Định lý:**  
+**Định lý:**  
 Mọi dãy hội tụ đều là dãy Cauchy.
 </div>
 
 <div class="textbook-proof" markdown="1">
-Chứng minh:**  
+**Chứng minh:**  
 Giả sử $$x_n \to x$$. Với mọi $$\varepsilon > 0$$, tồn tại $$N$$ sao cho $$d(x_n, x) < \varepsilon/2$$ với mọi $$n \geq N$$. Khi đó, với mọi $$m, n \geq N$$:
 $$
 d(x_m, x_n) \leq d(x_m, x) + d(x, x_n) < \frac{\varepsilon}{2} + \frac{\varepsilon}{2} = \varepsilon
@@ -362,22 +362,22 @@ $$
 Do đó $$(x_n)$$ là dãy Cauchy.
 </div>
 
-Chiều ngược lại không đúng trong trường hợp tổng quát.** Chẳng hạn, trong khoảng mở $$(0,1)$$ với metric Euclid, dãy $$x_n = 1/n$$ là dãy Cauchy nhưng giới hạn $0$ không thuộc $$(0,1)$$.
+**Chiều ngược lại không đúng trong trường hợp tổng quát.** Chẳng hạn, trong khoảng mở $$(0,1)$$ với metric Euclid, dãy $$x_n = 1/n$$ là dãy Cauchy nhưng giới hạn $0$ không thuộc $$(0,1)$$.
 
 ---
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Không gian metric đầy đủ – Complete Metric Space):**  
+**Định nghĩa (Không gian metric đầy đủ – Complete Metric Space):**  
 Không gian metric $$(X, d)$$ được gọi là **đầy đủ** (complete) nếu mọi dãy Cauchy trong $$X$$ đều hội tụ đến một điểm thuộc $$X$$.
 </div>
 
-Các ví dụ về không gian đầy đủ:**
+**Các ví dụ về không gian đầy đủ:**
 - $$\mathbb{R}^n$$ với metric Euclid (từ tiên đề đầy đủ của $$\mathbb{R}$$),
 - Đoạn đóng $$[a, b] \subset \mathbb{R}$$,
 - $$C([0,1])$$ với metric đều $$d_\infty$$,
 - Các không gian dãy $$\ell^p$$ với $$p \geq 1$$.
 
-Các ví dụ về không gian không đầy đủ:**
+**Các ví dụ về không gian không đầy đủ:**
 - Khoảng mở $$(0, 1)$$,
 - Tập số hữu tỉ $$\mathbb{Q}$$ với metric Euclid,
 - $$C([0,1])$$ với metric tích phân $$L^1$$.
@@ -389,7 +389,7 @@ Về trực quan, tính đầy đủ có nghĩa là không gian không bị "khu
 ### 6. Phép đẳng cự (Isometries)
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Phép đẳng cự – Isometry):**  
+**Định nghĩa (Phép đẳng cự – Isometry):**  
 Ánh xạ $$f: (X, d_X) \to (Y, d_Y)$$ được gọi là một **phép đẳng cự** nếu:
 
 $$
@@ -400,26 +400,26 @@ $$
 Nói cách khác, $$f$$ bảo toàn chính xác khoảng cách giữa mọi cặp điểm.
 
 <div class="textbook-theorem" markdown="1">
-Định lý:**  
+**Định lý:**  
 Mọi phép đẳng cự đều là đơn ánh và liên tục.
 </div>
 
 <div class="textbook-proof" markdown="1">
-Chứng minh:**
+**Chứng minh:**
 - **Tính đơn ánh:** Nếu $$f(x) = f(y)$$ thì $$d_X(x,y) = d_Y(f(x), f(y)) = 0$$, suy ra $$x = y$$.
 - **Tính liên tục:** Với mọi $$\varepsilon > 0$$, chọn $$\delta = \varepsilon$$; khi đó $$d_X(x,y) < \delta$$ kéo theo $$d_Y(f(x), f(y)) = d_X(x,y) < \varepsilon$$.
 </div>
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Đẳng cự – Isometric):**  
+**Định nghĩa (Đẳng cự – Isometric):**  
 Hai không gian metric $$(X, d_X)$$ và $$(Y, d_Y)$$ được gọi là **đẳng cự** với nhau nếu tồn tại một phép đẳng cự **toàn ánh** (song ánh) $$f: X \to Y$$.
 </div>
 
 Ký hiệu: $$X \cong Y$$ (với tư cách là không gian metric). Hai không gian đẳng cự có cùng cấu trúc metric, chỉ khác nhau ở cách đặt tên điểm.
 
-Ví dụ:** $$[0, 1]$$ và $$[2, 3]$$ đẳng cự với nhau qua phép tịnh tiến $$f(x) = x + 2$$ (lưu ý rằng $$g(x) = 3x + 2$$ biến $$[0,1]$$ lên $$[2,5]$$ là một phép đồng phôi nhưng không phải phép đẳng cự vì làm giãn khoảng cách $3$ lần).
+**Ví dụ:** $$[0, 1]$$ và $$[2, 3]$$ đẳng cự với nhau qua phép tịnh tiến $$f(x) = x + 2$$ (lưu ý rằng $$g(x) = 3x + 2$$ biến $$[0,1]$$ lên $$[2,5]$$ là một phép đồng phôi nhưng không phải phép đẳng cự vì làm giãn khoảng cách $3$ lần).
 
-Lưu ý về mối quan hệ với đồng phôi:**
+**Lưu ý về mối quan hệ với đồng phôi:**
 - Một phép đẳng cự **song ánh** luôn là một phép đồng phôi (còn phép đẳng cự nói chung là phép nhúng đẳng cự, tức đồng phôi lên ảnh của nó).
 - Phép đồng phôi không nhất thiết là phép đẳng cự. Chẳng hạn, $$[0,1]$$ đồng phôi với $$[0,2]$$ qua $$f(x) = 2x$$, nhưng hai đoạn này không đẳng cự vì độ dài khác nhau.
 
@@ -428,33 +428,33 @@ Lưu ý về mối quan hệ với đồng phôi:**
 ### 7. Tập bị chặn và đường kính
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Tập bị chặn – Bounded Set):**  
+**Định nghĩa (Tập bị chặn – Bounded Set):**  
 Tập con $$A \subseteq X$$ được gọi là **bị chặn** nếu tồn tại $$M \ge 0$$ sao cho $$d(x,y) \leq M$$ với mọi $$x, y \in A$$.
 </div>
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Đường kính – Diameter):**
+**Định nghĩa (Đường kính – Diameter):**
 
 $$
 \text{diam}(A) = \sup\{d(x,y) : x, y \in A\}
 $$
 </div>
 
-Ví dụ:**
+**Ví dụ:**
 - Đoạn $$[0, 1]$$ trong $$\mathbb{R}$$ có $$\operatorname{diam}([0,1]) = 1$$.
 - Toàn bộ $$\mathbb{R}$$ có $$\operatorname{diam}(\mathbb{R}) = \infty$$ (không bị chặn).
 - Mọi tập hữu hạn đều bị chặn.
 
 <div class="textbook-theorem" markdown="1">
-Định lý:**  
+**Định lý:**  
 Nếu $$A$$ là tập compact trong một không gian metric thì $$A$$ bị chặn.
 </div>
 
 <div class="textbook-proof" markdown="1">
-Chứng minh:** Cố định $$x_0 \in X$$. Họ các quả cầu mở $$\{B(x_0, n)\}_{n=1}^\infty$$ tạo thành một phủ mở của $$A$$. Vì $$A$$ compact nên tồn tại phủ con hữu hạn, suy ra $$A \subseteq B(x_0, N)$$ với $$N$$ đủ lớn, do đó $$A$$ bị chặn.
+**Chứng minh:** Cố định $$x_0 \in X$$. Họ các quả cầu mở $$\{B(x_0, n)\}_{n=1}^\infty$$ tạo thành một phủ mở của $$A$$. Vì $$A$$ compact nên tồn tại phủ con hữu hạn, suy ra $$A \subseteq B(x_0, N)$$ với $$N$$ đủ lớn, do đó $$A$$ bị chặn.
 </div>
 
-Chiều ngược lại không đúng:** Khoảng $$(0,1)$$ bị chặn nhưng không compact.
+**Chiều ngược lại không đúng:** Khoảng $$(0,1)$$ bị chặn nhưng không compact.
 
 ---
 
@@ -487,19 +487,19 @@ Chiều ngược lại không đúng:** Khoảng $$(0,1)$$ bị chặn nhưng kh
 ## 🔗 Ứng dụng và liên kết
 
 ### Giải tích – Tính đầy đủ
-Các định lý điểm bất động:** Định lý điểm bất động Banach đòi hỏi tính đầy đủ của không gian metric và được ứng dụng trực tiếp để chứng minh sự tồn tại, duy nhất nghiệm của phương trình vi phân.
+**Các định lý điểm bất động:** Định lý điểm bất động Banach đòi hỏi tính đầy đủ của không gian metric và được ứng dụng trực tiếp để chứng minh sự tồn tại, duy nhất nghiệm của phương trình vi phân.
 
 ### Khoa học máy tính – Thuật toán
-Tìm láng giềng gần nhất (Nearest Neighbor):** Thuật toán $$k$$-NN sử dụng các metric khoảng cách (như Euclid, Manhattan) trong không gian đặc trưng.
+**Tìm láng giềng gần nhất (Nearest Neighbor):** Thuật toán $$k$$-NN sử dụng các metric khoảng cách (như Euclid, Manhattan) trong không gian đặc trưng.
 
 ### Khoa học dữ liệu – Phân cụm
-$$k$$-Means:** Sử dụng khoảng cách Euclid để phân cụm dữ liệu; việc lựa chọn metric ảnh hưởng trực tiếp đến kết quả phân cụm.
+**$$k$$-Means:** Sử dụng khoảng cách Euclid để phân cụm dữ liệu; việc lựa chọn metric ảnh hưởng trực tiếp đến kết quả phân cụm.
 
 ### Vật lý – Thuyết tương đối hẹp
-Metric Minkowski:** Không-thời gian sử dụng dạng song tuyến tính không xác định dương, thỏa mãn một phiên bản điều chỉnh của các tiên đề khoảng cách.
+**Metric Minkowski:** Không-thời gian sử dụng dạng song tuyến tính không xác định dương, thỏa mãn một phiên bản điều chỉnh của các tiên đề khoảng cách.
 
 ### Học máy – Biểu diễn nhúng (Embeddings)
-Word Embeddings:** Biểu diễn từ ngữ thành các vector trong $$\mathbb{R}^n$$, nơi khoảng cách hoặc góc giữa các vector phản ánh mức độ tương đồng ngữ nghĩa.
+**Word Embeddings:** Biểu diễn từ ngữ thành các vector trong $$\mathbb{R}^n$$, nơi khoảng cách hoặc góc giữa các vector phản ánh mức độ tương đồng ngữ nghĩa.
 
 ---
 
@@ -613,7 +613,7 @@ Trong bài học này, chúng ta đã hệ thống hóa các khái niệm nền 
 
 Về mặt cấu trúc, mọi không gian metric đều tự động là Hausdorff, chính quy (regular), chuẩn tắc (normal) và thỏa mãn tiên đề đếm được thứ nhất. Tính đầy đủ là tính chất của bản thân metric chứ không chỉ của tô-pô sinh bởi nó. Các metric khác nhau trên cùng một tập hợp có thể tạo ra các tính chất hình học rất khác nhau, nên việc lựa chọn metric phù hợp đóng vai trò quan trọng trong cả lý thuyết lẫn ứng dụng.
 
-Tiếp theo:** Lecture 04.01 về **Tính đầy đủ và Định lý phạm trù Baire** — nghiên cứu sâu hơn về các không gian đầy đủ và các hệ quả của chúng.
+**Tiếp theo:** Lecture 04.01 về **Tính đầy đủ và Định lý phạm trù Baire** — nghiên cứu sâu hơn về các không gian đầy đủ và các hệ quả của chúng.
 
 ---
 
@@ -621,5 +621,5 @@ Tiếp theo:** Lecture 04.01 về **Tính đầy đủ và Định lý phạm tr
 
 ---
 
-Chương trước:** [Chapter 03: Separation Axioms](/contents/vi/topology-chapter03/)  
-Bài tiếp theo:** [Lecture 04.01: Completeness and Baire Category](/contents/vi/topology-chapter04/04_01_Completeness_Baire_Category/)
+**Chương trước:** [Chapter 03: Separation Axioms](/contents/vi/topology-chapter03/)  
+**Bài tiếp theo:** [Lecture 04.01: Completeness and Baire Category](/contents/vi/topology-chapter04/04_01_Completeness_Baire_Category/)

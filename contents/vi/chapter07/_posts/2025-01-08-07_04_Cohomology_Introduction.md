@@ -11,7 +11,7 @@ description: "Cohomology Hⁿ(X): dual của homology, cup product ∪, ring str
 order: 4
 ---
 
-$$H^n(X)$$ — Lý thuyết đối ngẫu với cấu trúc vành**
+**$$H^n(X)$$ — Lý thuyết đối ngẫu với cấu trúc vành**
 
 ---
 
@@ -128,7 +128,7 @@ $$
 Xuất phát từ phức xích $$C_n(X)$$ với toán tử biên $$\partial: C_n \to C_{n-1}$$, ta lấy đối ngẫu bằng cách cố định một nhóm Abel hệ số $$G$$ (thường chọn $$G = \mathbb{Z}$$).
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Nhóm đối xích):**
+**Định nghĩa (Nhóm đối xích):**
 
 $$
 C^n(X; G) = \text{Hom}(C_n(X), G)
@@ -144,7 +144,7 @@ Về mặt trực giác, nếu các xích là các đối tượng hình học (
 ### 2. Toán tử đối biên
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Toán tử đối biên):**  
+**Định nghĩa (Toán tử đối biên):**  
 Toán tử biên $$\partial: C_{n+1} \to C_n$$ cảm sinh **toán tử đối biên** (coboundary operator) $$\delta: C^n \to C^{n+1}$$, xác định với mọi $$\phi \in C^n$$ và $$c \in C_{n+1}$$ bởi:
 
 $$
@@ -166,10 +166,10 @@ C_{n+1} --∂--> C_n
 ### 3. Tính chất chính: $$\delta^2 = 0$$
 
 <div class="textbook-theorem" markdown="1">
-Định lý:** $$\delta^{n+1} \circ \delta^n = 0$$.
+**Định lý:** $$\delta^{n+1} \circ \delta^n = 0$$.
 </div>
 
-Chứng minh:** Với mọi $$\phi \in C^n$$ và $$c \in C_{n+2}$$, ta có:
+**Chứng minh:** Với mọi $$\phi \in C^n$$ và $$c \in C_{n+2}$$, ta có:
 $$(\delta^2\phi)(c) = (\delta\phi)(\partial c) = \phi(\partial^2 c) = \phi(0) = 0$$
 kết quả suy trực tiếp từ tính chất $$\partial^2 = 0$$ của toán tử biên. ✓
 
@@ -187,7 +187,7 @@ $$
 - **Đối biên (coboundaries):** $$B^n = \text{im}(\delta^{n-1})$$ (các đối xích có dạng $$\delta\psi$$).
 
 <div class="textbook-lemma" markdown="1">
-Bổ đề:** $$B^n \subseteq Z^n$$ (suy trực tiếp từ $$\delta^2 = 0$$).
+**Bổ đề:** $$B^n \subseteq Z^n$$ (suy trực tiếp từ $$\delta^2 = 0$$).
 </div>
 
 ---
@@ -197,7 +197,7 @@ Bổ đề:** $$B^n \subseteq Z^n$$ (suy trực tiếp từ $$\delta^2 = 0$$).
 ### 1. Định nghĩa
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Nhóm đối đồng điều):**
+**Định nghĩa (Nhóm đối đồng điều):**
 
 $$
 H^n(X; G) = \frac{Z^n(X; G)}{B^n(X; G)} = \frac{\ker(\delta^n)}{\text{im}(\delta^{n-1})}
@@ -228,11 +228,11 @@ Cách xây dựng: với mỗi đối xích $$\phi: C_n(Y) \to G$$, đặt $$f^\
 ### 3. Bất biến đồng luân
 
 <div class="textbook-theorem" markdown="1">
-Định lý:** Nếu $$X \simeq Y$$ thì $$H^n(X) \cong H^n(Y)$$.
+**Định lý:** Nếu $$X \simeq Y$$ thì $$H^n(X) \cong H^n(Y)$$.
 </div>
 
 <div class="textbook-proof" markdown="1">
-Chứng minh:** Đối ngẫu hóa phép đồng luân xích từ chứng minh bất biến đồng luân của đồng điều. ✓
+**Chứng minh:** Đối ngẫu hóa phép đồng luân xích từ chứng minh bất biến đồng luân của đồng điều. ✓
 </div>
 
 ---
@@ -244,7 +244,7 @@ Chứng minh:** Đối ngẫu hóa phép đồng luân xích từ chứng minh b
 Điểm khác biệt lớn nhất của đối đồng điều là sự tồn tại của phép nhân gọi là **tích cup** (cup product), khi hệ số lấy trong một vành $$R$$ (như $$\mathbb{Z}$$ hoặc $$\mathbb{Z}/2\mathbb{Z}$$).
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Tích cup):**
+**Định nghĩa (Tích cup):**
 
 $$
 \cup : H^p(X) \times H^q(X) \to H^{p+q}(X)
@@ -253,7 +253,7 @@ $$
 là một phép toán song tuyến tính và kết hợp trên đối đồng điều.
 </div>
 
-Phác thảo xây dựng:** Với $$\phi \in C^p(X)$$ và $$\psi \in C^q(X)$$, định nghĩa đối xích $$\phi \cup \psi \in C^{p+q}(X)$$ trên mỗi $$(p+q)$$-đơn hình kỳ dị $$\sigma$$ bằng cách tính $$\phi$$ trên mặt trước $$[v_0, \ldots, v_p]$$, tính $$\psi$$ trên mặt sau $$[v_p, \ldots, v_{p+q}]$$ rồi nhân hai giá trị lại:
+**Phác thảo xây dựng:** Với $$\phi \in C^p(X)$$ và $$\psi \in C^q(X)$$, định nghĩa đối xích $$\phi \cup \psi \in C^{p+q}(X)$$ trên mỗi $$(p+q)$$-đơn hình kỳ dị $$\sigma$$ bằng cách tính $$\phi$$ trên mặt trước $$[v_0, \ldots, v_p]$$, tính $$\psi$$ trên mặt sau $$[v_p, \ldots, v_{p+q}]$$ rồi nhân hai giá trị lại:
 
 $$
 (\phi \cup \psi)(\sigma) = \phi(\sigma|_{[v_0, \ldots, v_p]}) \cdot \psi(\sigma|_{[v_p, \ldots, v_{p+q}]})
@@ -279,7 +279,7 @@ $$
 ### 3. Cấu trúc vành
 
 <div class="textbook-definition" markdown="1">
-Định nghĩa (Vành đối đồng điều):**
+**Định nghĩa (Vành đối đồng điều):**
 
 $$
 H^*(X) = \bigoplus_{n=0}^\infty H^n(X)
@@ -297,7 +297,7 @@ Chẳng hạn, với mặt cầu $$S^2$$, ta có $$H^*(S^2) \cong \mathbb{Z}[\al
 ### 1. Phát biểu
 
 <div class="textbook-theorem" markdown="1">
-Định lý (Hệ số Phổ quát cho đối đồng điều):**  
+**Định lý (Hệ số Phổ quát cho đối đồng điều):**  
 Với mọi không gian $$X$$ và nhóm Abel $$G$$, tồn tại đẳng cấu (không tự nhiên):
 
 $$
@@ -307,7 +307,7 @@ $$
 
 Trong công thức trên, $$\text{Hom}(A, G)$$ là nhóm các đồng cấu từ $$A$$ vào $$G$$, còn $$\text{Ext}(A, G)$$ là nhóm mở rộng đo lường ảnh hưởng từ phần xoắn của $$H_{n-1}(X)$$.
 
-Trường hợp riêng:** Nếu $$H_{n-1}(X)$$ là nhóm tự do (không có phần xoắn) thì $$\text{Ext}(H_{n-1}(X), G) = 0$$, nên $$H^n(X; G) \cong \text{Hom}(H_n(X), G)$$. Đặc biệt, khi $$H_n(X)$$ hữu hạn sinh tự do thì:
+**Trường hợp riêng:** Nếu $$H_{n-1}(X)$$ là nhóm tự do (không có phần xoắn) thì $$\text{Ext}(H_{n-1}(X), G) = 0$$, nên $$H^n(X; G) \cong \text{Hom}(H_n(X), G)$$. Đặc biệt, khi $$H_n(X)$$ hữu hạn sinh tự do thì:
 
 $$
 H^n(X; G) \cong \text{Hom}(H_n(X), G) \cong H_n(X) \otimes G
@@ -319,7 +319,7 @@ và với $$G = \mathbb{Z}$$, ta có $$H^n(X; \mathbb{Z}) \cong H_n(X)$$.
 
 ### 2. Ví dụ
 
-$$X = S^2$$:** Vì $$H_2(S^2) = \mathbb{Z}$$ và $$H_1(S^2) = 0$$ đều tự do, ta có:
+**$$X = S^2$$:** Vì $$H_2(S^2) = \mathbb{Z}$$ và $$H_1(S^2) = 0$$ đều tự do, ta có:
 
 $$
 H^2(S^2; \mathbb{Z}) \cong \text{Hom}(\mathbb{Z}, \mathbb{Z}) \oplus \text{Ext}(0, \mathbb{Z}) \cong \mathbb{Z}
@@ -327,7 +327,7 @@ $$
 
 tức là $$H^2(S^2) \cong H_2(S^2) \cong \mathbb{Z}$$. ✓
 
-$$X = \mathbb{R}P^2$$:** Ta đã biết $$H_0(\mathbb{R}P^2) = \mathbb{Z}$$, $$H_1(\mathbb{R}P^2) = \mathbb{Z}/2\mathbb{Z}$$ và $$H_2(\mathbb{R}P^2) = 0$$. Áp dụng định lý ở bậc $1$:
+**$$X = \mathbb{R}P^2$$:** Ta đã biết $$H_0(\mathbb{R}P^2) = \mathbb{Z}$$, $$H_1(\mathbb{R}P^2) = \mathbb{Z}/2\mathbb{Z}$$ và $$H_2(\mathbb{R}P^2) = 0$$. Áp dụng định lý ở bậc $1$:
 
 $$
 H^1(\mathbb{RP}^2; \mathbb{Z}) \cong \text{Hom}(\mathbb{Z}/2\mathbb{Z}, \mathbb{Z}) \oplus \text{Ext}(H_0, \mathbb{Z})
@@ -416,7 +416,7 @@ Tích cup $$x \cup x = x^2 \neq 0$$ sinh $$H^2(\mathbb{R}P^2; \mathbb{Z}/2\mathb
 ### 1. Phát biểu
 
 <div class="textbook-theorem" markdown="1">
-Định lý (Đối ngẫu Poincaré):**  
+**Định lý (Đối ngẫu Poincaré):**  
 Nếu $$M$$ là một $$n$$-đa tạp compact, định hướng được và không có biên, thì với mọi $$k$$:
 
 $$
@@ -603,7 +603,7 @@ Trên đa tạp trơn $$M$$, định lý de Rham cho đẳng cấu $$H^n_{\text{
 
 Với bài học này, ta đã hoàn thành Chương 07 gồm đồng điều đơn hình, đồng điều kỳ dị, các phương pháp tính toán (tế bào và Mayer–Vietoris) và đối đồng điều.
 
-Tiếp theo:** Chương 08 về **Các chủ đề nâng cao** — nhóm đồng luân bậc cao, phân thớ, lý thuyết Morse và đa tạp.
+**Tiếp theo:** Chương 08 về **Các chủ đề nâng cao** — nhóm đồng luân bậc cao, phân thớ, lý thuyết Morse và đa tạp.
 
 ---
 
@@ -611,5 +611,5 @@ Tiếp theo:** Chương 08 về **Các chủ đề nâng cao** — nhóm đồng
 
 ---
 
-Bài trước:** [Lecture 07.03: Mayer-Vietoris](/contents/vi/topology-chapter07/07_03_Mayer_Vietoris/)  
-Chương tiếp theo:** [Chapter 08: Advanced Topics](/contents/vi/topology-chapter08/)
+**Bài trước:** [Lecture 07.03: Mayer-Vietoris](/contents/vi/topology-chapter07/07_03_Mayer_Vietoris/)  
+**Chương tiếp theo:** [Chapter 08: Advanced Topics](/contents/vi/topology-chapter08/)

@@ -11,7 +11,7 @@ tags: [combinatorial-topology, sperner-lemma, chromatic-subdivision, distributed
 description: "Tôpô Tổ hợp ứng dụng trong Tính toán Phân tán: Phức giao thức, Bổ đề Sperner, Chia nhỏ sắc tố chuẩn và Định lý Khả tính Bất đồng bộ"
 ---
 
-Khi những "lỗ hổng" trong phức đơn hình quyết định thuật toán nào có thể chạy được**
+**Khi những "lỗ hổng" trong phức đơn hình quyết định thuật toán nào có thể chạy được**
 
 ---
 
@@ -71,7 +71,7 @@ Theo Chương 11 & 15 của *Distributed Computing Through Combinatorial Topolog
 ## 🔬 Chứng minh phác thảo Bổ đề Sperner 2D (Đếm cửa kép)
 
 <div class="textbook-proof" markdown="1">
-Ý tưởng đếm đôi (Double Counting):** Gọi mỗi cạnh có hai đầu mút mang màu **1 và 2** là một *"cánh cửa"* (door).
+**Ý tưởng đếm đôi (Double Counting):** Gọi mỗi cạnh có hai đầu mút mang màu **1 và 2** là một *"cánh cửa"* (door).
 - Xét trên biên của tam giác lớn $$\Delta^2$$: chỉ có duy nhất cạnh nối đỉnh màu 1 và đỉnh màu 2 mới chứa các cánh cửa; theo quy nạp 1D, số đoạn chuyển màu $$1 \leftrightarrow 2$$ dọc cạnh này là một **số lẻ**.
 - Xét từng tam giác con $$T$$ bên trong phép tam giác phân:
   - Nếu $$T$$ là tam giác **cầu vồng** (đủ 3 màu $$\{1,2,3\}$$), nó có đúng **1** cánh cửa.
