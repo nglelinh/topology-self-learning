@@ -383,6 +383,15 @@ Chứng minh đầy đủ có thể tham khảo trong các giáo trình của Ar
 - **Mặt phẳng xạ ảnh $$\mathbb{R}P^2$$:** Đĩa đóng đồng nhất các điểm đối cực trên biên (hoặc đa giác có từ biên $$a a$$).
 - **Chai Klein $$K$$:** Hình vuông với $$(0,t) \sim (1,t)$$ và $$(s,0) \sim (1-s,1)$$ (từ biên $$a b a^{-1} b$$, tương đương dạng chuẩn $$c_1 c_1 c_2 c_2$$).
 
+#### Video giải thích chi tiết (3 phút): Sáu Mặt Tô-pô Từ Một Hình Vuông
+
+<div class="explainer-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:780px;height:auto;aspect-ratio:16/9;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0500-six-surfaces-from-one-square.mp4"></video>
+</div>
+
+Video thuyết minh tiếng Việt dài 3 phút minh họa trực quan bằng đồ họa 3D cách dán các cạnh của một hình vuông đơn vị $$[0,1]^2$$ để tạo nên đủ 6 bề mặt kinh điển: **Hình trụ**, **Hình xuyến**, **Hình cầu** (3 mặt định hướng được, 2 mặt xanh/kem riêng biệt) và **Dải Möbius**, **Chai Klein**, **Mặt phẳng xạ ảnh thực $$\mathbb{R}P^2$$** (3 mặt không định hướng, chỉ có 1 mặt duy nhất và hai mặt đóng buộc phải tự cắt trong $$\mathbb{R}^3$$).
+
+
 ### 2. Quy tắc ghi nhớ
 
 - Gắn thêm một **tay cầm** (tổng liên thông với $$T^2$$) giữ nguyên tính định hướng được, tăng giống $$g$$ thêm $1$ và giảm $$\chi$$ đi $2$.
