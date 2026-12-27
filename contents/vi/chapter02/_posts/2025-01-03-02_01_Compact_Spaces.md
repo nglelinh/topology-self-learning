@@ -90,6 +90,14 @@ Chẳng hạn, xét $$\mathbb{N}$$ với tô-pô rời rạc và họ phủ mở
 
 ---
 
+### 🧪 3 ví dụ cầm tay giúp "cảm" ngay tính Compact
+
+Trước khi bước vào loạt định lý dưới đây, hãy thử kiểm tra trực tiếp định nghĩa phủ mở trên 3 mẫu nhỏ sau:
+
+1. **Mọi tập hữu hạn $$F = \{x_1, \dots, x_k\}$$ luôn compact** (với mọi tô-pô): Với phủ mở bất kỳ $$\mathcal{U}$$, cứ mỗi điểm $$x_i$$ ta nhặt đúng một tập $$U_i \in \mathcal{U}$$ chứa $$x_i$$. Họ $$\{U_1, \dots, U_k\}$$ là phủ con hữu hạn!
+2. **Dãy hội tụ kèm điểm giới hạn $$K = \{0\} \cup \{1/n : n \in \mathbb{N}^*\}$$ là compact** trong $$\mathbb{R}$$: Mọi tập mở $$U_0 \in \mathcal{U}$$ chứa $$0$$ đã nuốt trọn toàn bộ đuôi $$1/n$$ với $$n \ge N$$, chỉ còn sót lại hữu hạn điểm $$1, 1/2, \dots, 1/(N-1)$$ — thêm tối đa $$N-1$$ tập mở nữa là phủ kín $$K$$! Ngược lại, bỏ điểm $$0$$ đi thì $$\{1/n\}$$ mất tính compact ngay.
+3. **Bẫy vô hạn chiều:** Trong không gian Hilbert $$\ell^2$$, tập các vector cơ sở chuẩn $$\{e_1, e_2, \dots\}$$ nằm trong hình cầu đơn vị đóng (vừa đóng vừa bị chặn), nhưng mọi cặp $$e_i, e_j$$ cách nhau $$\sqrt{2}$$. Các quả cầu mở bán kính $$1/2$$ quanh từng $$e_n$$ rời nhau hoàn toàn nên không thể rút ra phủ con hữu hạn — chứng tỏ hình cầu đơn vị đóng trong $$\ell^2$$ **không compact**.
+
 ## 📐 Định nghĩa hình thức
 
 ### 1. Không gian compact (Compact Spaces)

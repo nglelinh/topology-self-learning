@@ -18,6 +18,8 @@ description: "Bài tùy chọn: point-set topology gặp clustering và TDA (202
 
 ## 📖 Tổng quan
 
+> 📌 **Bài đọc mở rộng (tùy chọn):** Đây là **bài đọc mở rộng định hướng nghiên cứu** (không bắt buộc cho lượt học cơ bản). Nên nắm vững tập mở, cơ sở và không gian tích ở Bài 01.00–01.04 trước khi đọc.
+
 Khi một nhà khoa học dữ liệu chạy thuật toán phân cụm trên tập khách hàng hay tế bào sinh học, câu hỏi đầu tiên luôn làm họ đau đầu là: *"dữ liệu này thực sự có 2 cụm, 3 cụm hay 5 cụm — và làm sao biết đó không phải do ta chọn sai ngưỡng khoảng cách?"* Hóa ra, câu hỏi thực tế ấy chính là phiên bản rời rạc của một câu hỏi kinh điển trong Chương 01: **làm thế nào định nghĩa cấu trúc "lân cận" và "tách cụm" trên một tập $$X$$ mà không bị lệ thuộc vào một thước đo cố định?**
 
 Một tô-pô trên $$X$$ mô tả cấu trúc lân cận mà không cần cố định mê-tric; tương tự, giai đoạn 2022–2026 chứng kiến sự trưởng thành mạnh mẽ của **phân cụm tô-pô đa tỷ lệ** (như ToMATo và phân cụm dựa trên homology bền vững $$H_0$$), nơi các thuật toán đi kèm định lý ổn định toán học chặt chẽ.

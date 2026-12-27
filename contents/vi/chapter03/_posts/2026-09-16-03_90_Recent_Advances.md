@@ -18,6 +18,8 @@ description: "Bài tùy chọn: tiên đề tách và metrization gặp ổn đ�
 
 ## 📖 Tổng quan
 
+> 📌 **Bài đọc mở rộng (tùy chọn):** Đây là **bài đọc mở rộng (tùy chọn)** về các tiên đề tách và mê-tric hóa trong nghiên cứu gần đây. Nên học xong Bài 03.00–03.03 trước.
+
 Khi mở một biểu đồ UMAP hay t-SNE 2 chiều của hàng chục nghìn bức ảnh hay tế bào đơn lẻ, người dùng thường có cảm giác yên tâm rằng: *"hai chấm tách xa nhau trên hình thì chắc chắn chúng khác nhau trong dữ liệu gốc, còn hai chấm dính sát nhau thì là hàng xóm."* Nhưng trong khoa học dữ liệu giai đoạn 2022–2026, nhiều công trình phê bình sâu sắc đã chỉ ra rằng các phép giảm chiều phổ biến **không thực sự là phép nhúng tô-pô** — chúng có thể bóp méo khoảng cách toàn cục, thậm chí làm mất tính tách biệt của dữ liệu gốc.
 
 Ngược lại, tính chất **Hausdorff** và **mê-tric hóa** của Chương 03 lại đóng vai trò cơ sở cho **không gian các biểu đồ bền vững** trong TDA, nơi ta đo khoảng cách giữa hai "hình dạng dữ liệu" một cách chặt chẽ và có định lý ổn định Lipschitz bảo chứng.

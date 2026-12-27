@@ -79,6 +79,15 @@ Hãy tự tay kiểm tra công thức này trên $$\mathbb{R}$$ với $$A = (-\i
 
 ---
 
+### 🧪 Ví dụ cầm tay: Tự viết hàm Urysohn & Phân biệt $$T_2$$ với $$T_3$$
+
+- **Tự tay xây dựng hàm Urysohn trên $$\mathbb{R}$$:** Với hai tập đóng rời nhau $$A = (-\infty, 0]$$ và $$B = [1, +\infty)$$, công thức tổng quát trong mọi không gian mê-tric
+  $$
+  f(x) = \frac{d(x, A)}{d(x, A) + d(x, B)}
+  $$
+  cho ngay hàm liên tục nhận giá trị $$0$$ trên $$A$$, nhận giá trị $$1$$ trên $$B$$ và tăng tuyến tính đúng bằng $$x$$ trên đoạn $$[0, 1]$$. Bổ đề Urysohn kỳ diệu ở chỗ nó làm được đúng việc này ngay cả khi **không hề có hàm khoảng cách $$d$$**, chỉ cần giả thiết chuẩn tắc ($$T_4$$)!
+- **Vì sao cần phân biệt $$T_2$$ và $$T_3$$?** Trên $$\mathbb{R}$$ với *tô-pô $$K$$* (bổ sung thêm các tập dạng $$(a,b) \setminus K$$ với $$K = \{1/n : n \in \mathbb{N}^*\}$$), mọi cặp điểm đều tách được bằng lân cận mở rời nhau (nên là $$T_2$$), nhưng điểm $$0$$ và tập đóng $$K$$ không thể tách được bằng hai tập mở rời nhau (nên **không $$T_3$$**).
+
 ## 📐 Định nghĩa hình thức
 
 ### 1. Không gian $$T_3$$ (Chính quy — Regular)
