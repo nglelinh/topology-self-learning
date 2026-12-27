@@ -29,29 +29,31 @@ Ngược lại, tính chất **Hausdorff** và **mê-tric hóa** của Chương 
 
 ---
 
-## Kiến thức cần nhớ: Phân ly, Phép nhúng và Ổn định Hình dạng trong Dữ liệu 2022–2026 nghiên cứu những gì?
-
-### 1. Không gian các biểu đồ bền vững là không gian mê-tric (Hausdorff)
-
-Mỗi đám mây điểm sinh ra một biểu đồ bền vững (tập các cặp $$(b_i, d_i)$$). Để so sánh hai tập dữ liệu, TDA trang bị cho không gian các biểu đồ bền vững **khoảng cách nút cổ chai (bottleneck distance)** và **khoảng cách Wasserstein** — biến nó thành một không gian mê-tric thực thụ (nên tự động là không gian Hausdorff $$T_2$$ và chuẩn tắc $$T_4$$!).
-
-### 2. Phép nhúng tô-pô vs. Giảm chiều trực quan (UMAP / t-SNE)
-
-Một **phép nhúng tô-pô** (như phép nhúng vào $$[0, 1]^\omega$$ trong Định lý Urysohn) phải là đồng phôi lên ảnh của nó — không bao giờ được dán hai điểm xa nhau thành một hay xé rách lân cận. Trong khi đó, các thuật toán giảm chiều xuống 2D tối ưu hàm mất mát cục bộ nên dễ tạo ra cụm giả hoặc nén các cụm cách xa nhau lại sát nhau.
-
-### 3. Từ liên tục thuần túy sang ổn định định lượng (Lipschitz)
-
-Tính liên tục chỉ nói *"nhiễu đủ nhỏ thì đầu ra đổi nhỏ"*, chưa nói rõ đổi bao nhiêu. Trong học máy tô-pô hiện đại, ta cần **tính ổn định Lipschitz** ($$d(\Phi(X), \Phi(Y)) \le C \cdot d(X, Y)$$) để bảo đảm vector đặc trưng tô-pô đưa vào mô hình AI không bị rung lắc hỗn loạn trước nhiễu đo.
-
----
-
-### Giải thích: Cầm tay tính khoảng cách Hausdorff $$d_H(A, B)$$ và thấy rõ độ nhạy với nhiễu
-
 #### Video ngắn: Khoảng Cách Hausdorff d_H Và Độ Nhạy Với Nhiễu Ngoại Lai
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0390-hausdorff-stability.mp4"></video>
 
 Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): cho thấy chỉ một điểm nhiễu ngoại lai cũng làm khoảng cách Hausdorff nhảy vọt, lý giải vai trò của khoảng cách Wasserstein trong TDA.
+
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+#### 1. Không gian các biểu đồ bền vững là không gian mê-tric (Hausdorff)
+
+Mỗi đám mây điểm sinh ra một biểu đồ bền vững (tập các cặp $$(b_i, d_i)$$). Để so sánh hai tập dữ liệu, TDA trang bị cho không gian các biểu đồ bền vững **khoảng cách nút cổ chai (bottleneck distance)** và **khoảng cách Wasserstein** — biến nó thành một không gian mê-tric thực thụ (nên tự động là không gian Hausdorff $$T_2$$ và chuẩn tắc $$T_4$$!).
+
+#### 2. Phép nhúng tô-pô vs. Giảm chiều trực quan (UMAP / t-SNE)
+
+Một **phép nhúng tô-pô** (như phép nhúng vào $$[0, 1]^\omega$$ trong Định lý Urysohn) phải là đồng phôi lên ảnh của nó — không bao giờ được dán hai điểm xa nhau thành một hay xé rách lân cận. Trong khi đó, các thuật toán giảm chiều xuống 2D tối ưu hàm mất mát cục bộ nên dễ tạo ra cụm giả hoặc nén các cụm cách xa nhau lại sát nhau.
+
+#### 3. Từ liên tục thuần túy sang ổn định định lượng (Lipschitz)
+
+Tính liên tục chỉ nói *"nhiễu đủ nhỏ thì đầu ra đổi nhỏ"*, chưa nói rõ đổi bao nhiêu. Trong học máy tô-pô hiện đại, ta cần **tính ổn định Lipschitz** ($$d(\Phi(X), \Phi(Y)) \le C \cdot d(X, Y)$$) để bảo đảm vector đặc trưng tô-pô đưa vào mô hình AI không bị rung lắc hỗn loạn trước nhiễu đo.
+
+---
+
+#### Giải thích: Cầm tay tính khoảng cách Hausdorff $$d_H(A, B)$$ và thấy rõ độ nhạy với nhiễu
+
 
 Cho hai tập con compact khác rỗng $$A, B$$ của không gian mê-tric $$(X, d)$$, **khoảng cách Hausdorff** được định nghĩa là giá trị lớn hơn giữa hai khoảng cách có hướng:
 $$
@@ -74,6 +76,9 @@ $$
 <div class="textbook-statement" markdown="1">
 **Bài học trực quan cho khoa học dữ liệu:** Hai tập $$A = \{0, 2\}$$ và $$\{0, 1\}$$ ban đầu chỉ cách nhau $$1$$, nhưng chỉ cần **một điểm nhiễu ngoại lai duy nhất** là $$5$$ lọt vào $$B$$ đã kéo vọt khoảng cách Hausdorff lên $$3$$! Chính vì thế, các bài toán dữ liệu thực tế năm 2022–2026 thường kết hợp khoảng cách Hausdorff với khoảng cách Wasserstein hoặc lọc theo mật độ để chống ngoại lai.
 </div>
+
+</details>
+
 
 ---
 

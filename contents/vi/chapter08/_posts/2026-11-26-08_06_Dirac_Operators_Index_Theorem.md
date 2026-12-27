@@ -21,7 +21,14 @@ description: "Liên kết Tôpô – Hình học Vi phân – Giải tích: Đ�
 
 ![Chuyển từ Cấu trúc Spin và Toán tử Dirac đến Định lý Chỉ số Atiyah-Singer]({{ site.imgurl }}/chapter_img/chapter08/08_06_dirac_atiyah_singer.png)
 
-## 🗺️ Kiến thức cần nhớ: Ba phần chính của Hình học Spin và Chỉ số
+### Video ngắn: Phủ Kép Spin(2) → SO(2) — Bí Ẩn Vòng Xoay 720°
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0806-spin-double-cover.mp4"></video>
+
+Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): kim SO(2) quay đủ 360° nhưng kim Spin(2) mới đi nửa vòng 180°, phải quay 720° mới về vị trí cũ.
+
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
 
 1. **Đại số Clifford $$\operatorname{Cliff}(V)$$ và Phủ kép $$\operatorname{Spin}(n) \to SO(n)$$:**
    Trong đại số Clifford sinh bởi không gian Euclid $$(V, \langle\cdot,\cdot\rangle)$$ với quan hệ $$v \cdot w + w \cdot v = -2\langle v, w\rangle$$, nhóm $$\operatorname{Spin}(n)$$ nằm tự nhiên như một **phủ kép liên thông đơn** ($$n \ge 3$$) của nhóm quay $$SO(n)$$:
@@ -31,13 +38,8 @@ description: "Liên kết Tôpô – Hình học Vi phân – Giải tích: Đ�
 3. **Phương pháp Hạt nhân Nhiệt & Chỉ số Atiyah–Singer:**
    Với toán tử nhiệt $$e^{-tD^2}$$, siêu vết $$\operatorname{Tr}_s(e^{-tD^2}) = \operatorname{Tr}(e^{-tD^- D^+}) - \operatorname{Tr}(e^{-tD^+ D^-})$$ **không phụ thuộc vào $$t > 0$$**: khi $$t \to \infty$$ nó cho $$\operatorname{ind}(D^+)$$, còn khi $$t \to 0^+$$ khai triển tiệm cận địa phương cho tích phân lớp đặc trưng!
 
-## 🧮 Ví dụ tính tay làm từng bước: Phủ kép $$\operatorname{Spin}(2) \to SO(2)$$ trong $$\operatorname{Cliff}(\mathbb{R}^2)$$
+#### 🧮 Ví dụ tính tay làm từng bước: Phủ kép $$\operatorname{Spin}(2) \to SO(2)$$ trong $$\operatorname{Cliff}(\mathbb{R}^2)$$
 
-### Video ngắn: Phủ Kép Spin(2) → SO(2) — Bí Ẩn Vòng Xoay 720°
-
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0806-spin-double-cover.mp4"></video>
-
-Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): kim SO(2) quay đủ 360° nhưng kim Spin(2) mới đi nửa vòng 180°, phải quay 720° mới về vị trí cũ.
 
 Theo Mục 2.1 của [`DiracNotes.pdf`](https://people.math.harvard.edu/~dafr/DiracNotes.pdf), hãy kiểm tra trực tiếp phủ kép của $$SO(2)$$:
 1. **Cơ sở của $$\operatorname{Cliff}(\mathbb{R}^2)$$:** Với cơ sở trực chuẩn $$\{e_1, e_2\}$$, ta có $$e_1^2 = e_2^2 = -1$$ và $$e_1 e_2 = -e_2 e_1$$. Đặt $$J = e_1 e_2$$; khi đó:
@@ -45,6 +47,11 @@ Theo Mục 2.1 của [`DiracNotes.pdf`](https://people.math.harvard.edu/~dafr/Di
 2. **Đường cong trong $$\operatorname{Spin}(2)$$:** Xét phần tử $$g(\theta) = \cos\theta + \sin\theta\, e_1 e_2 \in \operatorname{Cliff}^{\mathrm{even}}(\mathbb{R}^2)$$.
    - Khi $$\theta$$ đi từ $0$ đến $$\pi$$, $$g(0) = 1$$ và $$g(\pi) = -1$$ (hai điểm phân biệt trong $$\operatorname{Spin}(2)$$!).
    - Tác động liên hợp $$v \mapsto g(\theta)\, v\, g(\theta)^{-1}$$ lên $$e_1$$ cho phép quay góc **$$2\theta$$** trong mặt phẳng $$\mathbb{R}^2$$! Do đó $$g(\pi) = -1$$ ứng với phép quay $$2\pi$$ (đồng nhất trong $$SO(2)$$), chứng minh $$\operatorname{Spin}(2) \cong S^1 \xrightarrow{z \mapsto z^2} SO(2) \cong S^1$$ là phủ bậc $2$.
+
+</details>
+
+
+---
 
 ## 🏆 Định lý Chỉ số Atiyah–Singer (Cách nhìn Tô-pô & Giải tích)
 

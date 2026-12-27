@@ -29,29 +29,31 @@ Chương 00 cho thấy mọi không gian tô-pô đều bắt đầu từ một 
 
 ---
 
-## Kiến thức cần nhớ: Phân tích Dữ liệu Tô-pô (TDA) là gì và nghiên cứu những gì?
-
-### 1. Từ đám mây điểm rời rạc đến Phức đơn hình Vietoris–Rips
-
 #### Video ngắn: Phức Vietoris–Rips & Mã Vạch Bền Vững H₁
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0090-tda-vietoris-rips.mp4"></video>
 
 Video dài khoảng 17 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): tăng dần bán kính ε quanh đám mây điểm để thấy cạnh, tam giác hình thành và vòng H₁ xuất hiện rồi tắt trên mã vạch.
 
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+#### 1. Từ đám mây điểm rời rạc đến Phức đơn hình Vietoris–Rips
+
+
 Một tập hữu hạn các điểm rời rạc trong $$\mathbb{R}^d$$ chỉ có tô-pô rời rạc tầm thường (không có vòng, không có khoang rỗng). Để khôi phục hình dạng liên tục ẩn sau dữ liệu, TDA "thổi phồng" quanh mỗi điểm một hình cầu bán kính $$r/2$$ (tức nối cạnh giữa hai điểm bất kỳ có khoảng cách $$\le r$$, tô đầy tam giác khi 3 điểm đôi một cách nhau $$\le r$$) để tạo thành **phức đơn hình Vietoris–Rips** $$\operatorname{VR}(X, r)$$.
 
-### 2. Homology bền vững (Persistent Homology) và Mã vạch (Barcode)
+#### 2. Homology bền vững (Persistent Homology) và Mã vạch (Barcode)
 
 Chọn một bán kính $$r$$ duy nhất rất rủi ro: quá nhỏ thì dữ liệu vỡ vụn, quá lớn thì mọi lỗ hổng bị lấp kín. TDA giải quyết bằng cách cho $$r$$ chạy liên tục từ $$0 \to \infty$$ và ghi lại thời điểm **sinh (birth)** và **chết (death)** của từng đặc trưng tô-pô ($$\beta_0$$: số cụm liên thông; $$\beta_1$$: số vòng tròn/lỗ 1 chiều; $$\beta_2$$: số khoang rỗng 2 chiều). Những lỗ "sống dai" (thanh barcode dài) là hình dạng thật của dữ liệu; những lỗ chết ngay lập tức chỉ là nhiễu.
 
-### 3. Khoảng cách Gromov–Hausdorff và Học sâu Tô-pô
+#### 3. Khoảng cách Gromov–Hausdorff và Học sâu Tô-pô
 
 Để bảo đảm thuật toán TDA **ổn định trước nhiễu** (dữ liệu rung nhẹ thì barcode chỉ dịch nhẹ), các nhà toán học dùng **khoảng cách Gromov–Hausdorff** đo sự sai khác giữa hai không gian mê-tric. Gần đây (2022–2026), TDA còn kết hợp trực tiếp với mạng nơ-ron đồ thị (GNN) trong hóa học phân tử và vật liệu mới.
 
 ---
 
-### Giải thích: Cầm tay dựng lọc Vietoris–Rips và tính Barcode cho 4 điểm hình vuông
+#### Giải thích: Cầm tay dựng lọc Vietoris–Rips và tính Barcode cho 4 điểm hình vuông
 
 Xét đám mây điểm gồm đúng 4 đỉnh của hình vuông đơn vị trong $$\mathbb{R}^2$$:
 $$
@@ -65,6 +67,9 @@ Khoảng cách giữa hai đỉnh kề nhau là $$1$$, còn khoảng cách hai �
    - Đồng thời, 4 cạnh khép kín tạo ra **1 vòng tròn (lỗ 1 chiều)** ở giữa hình vuông → $$\beta_1$$ nhảy từ $$0$$ lên $$1$$ (**sinh tại $$r_{\text{birth}} = 1$$**)!
 3. **Tại đúng ngưỡng $$r = \sqrt{2} \approx 1.414$$:** Hai đường chéo $$AC$$ và $$BD$$ xuất hiện. Mọi bộ ba đỉnh đều đôi một có cạnh nối, nên phức Vietoris–Rips tự động lấp kín các tam giác $$ABC, ACD, \dots$$ → lỗ 1 chiều ở giữa **bị lấp hoàn toàn** ($$\beta_1$$ rơi từ $$1$$ về $$0$$, **chết tại $$r_{\text{death}} = \sqrt{2}$$**)!
 4. **Kết quả Barcode cho $$H_1$$:** Đúng một thanh duy nhất $$[1,\; \sqrt{2})$$ có độ bền $$\sqrt{2} - 1 \approx 0.414$$ — đó chính là "chữ ký tô-pô" báo cho máy tính biết 4 điểm này xếp thành một vòng tròn chứ không phải một đoạn thẳng!
+
+</details>
+
 
 ---
 

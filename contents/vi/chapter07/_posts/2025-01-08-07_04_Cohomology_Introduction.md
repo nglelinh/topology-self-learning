@@ -38,33 +38,36 @@ Trong bài học này, ta sẽ lần lượt tìm hiểu phức đối xích và
 
 ---
 
-## 🗺️ Kiến thức cần nhớ: Đối đồng điều là gì và nghiên cứu những gì?
-
-Nếu bạn tốt nghiệp đại học ngành toán, lý hoặc kỹ thuật, bạn đã từng quen với **không gian đối ngẫu** $$V^* = \operatorname{Hom}(V, \mathbb{R})$$ trong đại số tuyến tính và toán tử vi phân ngoài $$d$$ trong giải tích vector. Đối đồng điều chính là liên kết tự nhiên đưa hai ý tưởng đó vào tô-pô học.
-
-### 1. Từ Xích sang Đối xích: Nghệ thuật đo đạc bằng hàm tuyến tính
-- **Bản chất:** Đồng điều $$H_n(X)$$ nghiên cứu trực tiếp các mảnh hình học ($$n$$-xích: điểm, cạnh, tam giác). Đối đồng điều $$H^n(X; G)$$ chuyển sang nghiên cứu các **hàm tuyến tính** ($$n$$-đối xích) gắn một con số hoặc phần tử nhóm $$G$$ lên mỗi mảnh hình học đó — hệt như cách trường lực hay dạng vi phân đo đạc dọc theo đường cong và mặt cong.
-- **Tính phản biến:** Một ánh xạ liên tục $$f: X \to Y$$ đẩy các mảnh hình học xuôi chiều ($$f_*: H_n(X) \to H_n(Y)$$), nhưng kéo ngược các hàm đo đạc theo chiều ngược lại ($$f^*: H^n(Y) \to H^n(X)$$).
-
-### 2. Tích Cup & Cấu trúc Vành phân bậc $$H^*(X)$$
-
 #### Video ngắn: Tích Cup α ⌣ β Phân Biệt T^2 Với S¹ ∨ S¹ ∨ S^2
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0704-cohomology-cup-product.mp4"></video>
 
 Video dài khoảng 9 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): hai vòng đối chu trình α, β trên hình xuyến T^2 cắt nhau tại 1 điểm tạo nên tích cup khác 0.
+
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+Nếu bạn tốt nghiệp đại học ngành toán, lý hoặc kỹ thuật, bạn đã từng quen với **không gian đối ngẫu** $$V^* = \operatorname{Hom}(V, \mathbb{R})$$ trong đại số tuyến tính và toán tử vi phân ngoài $$d$$ trong giải tích vector. Đối đồng điều chính là liên kết tự nhiên đưa hai ý tưởng đó vào tô-pô học.
+
+#### 1. Từ Xích sang Đối xích: Nghệ thuật đo đạc bằng hàm tuyến tính
+- **Bản chất:** Đồng điều $$H_n(X)$$ nghiên cứu trực tiếp các mảnh hình học ($$n$$-xích: điểm, cạnh, tam giác). Đối đồng điều $$H^n(X; G)$$ chuyển sang nghiên cứu các **hàm tuyến tính** ($$n$$-đối xích) gắn một con số hoặc phần tử nhóm $$G$$ lên mỗi mảnh hình học đó — hệt như cách trường lực hay dạng vi phân đo đạc dọc theo đường cong và mặt cong.
+- **Tính phản biến:** Một ánh xạ liên tục $$f: X \to Y$$ đẩy các mảnh hình học xuôi chiều ($$f_*: H_n(X) \to H_n(Y)$$), nhưng kéo ngược các hàm đo đạc theo chiều ngược lại ($$f^*: H^n(Y) \to H^n(X)$$).
+
+#### 2. Tích Cup & Cấu trúc Vành phân bậc $$H^*(X)$$
+
+
 - **Bản chất:** Giống như hai hàm số $$\alpha(x), \beta(x)$$ có thể nhân với nhau thành hàm $$(\alpha\cdot\beta)(x)$$, hai đối xích bậc $$p$$ và $$q$$ có thể nhân với nhau bằng **tích cup** $$\alpha \cup \beta$$ để tạo thành đối xích bậc $$p+q$$.
 - **Lĩnh vực nghiên cứu:** Biến hệ bất biến tô-pô từ những nhóm Abel rời rạc thành một **vành đại số phân bậc** $$H^*(X)$$, đủ sức phân biệt các không gian có nhóm đồng điều y hệt nhau và mã hóa cách các mặt con giao nhau bên trong đa tạp.
 
-### 3. Đối ngẫu Poincaré & Lớp đặc trưng
+#### 3. Đối ngẫu Poincaré & Lớp đặc trưng
 - **Bản chất:** Trên một đa tạp đóng định hướng được $$n$$ chiều $$M$$, Đối ngẫu Poincaré khẳng định $$H^k(M) \cong H_{n-k}(M)$$ — một đối xứng gương sâu sắc giữa các lỗ chiều $$k$$ và chiều $$n-k$$.
 - **Ứng dụng:** Đối đồng điều là ngôn ngữ chuẩn của đối đồng điều de Rham (trường điện từ, định lý Stokes), lý thuyết chướng ngại, bó vector (lớp Chern, Stiefel–Whitney) và hình học đại số hiện đại.
 
 ---
 
-## 🧮 Ví dụ tính tay làm từng bước
+#### 🧮 Ví dụ tính tay làm từng bước
 
-### Ví dụ 1: Tính toán tử đối biên $$\delta$$ trên tam giác $$S^1$$ (3 đỉnh, 3 cạnh)
+#### Ví dụ 1: Tính toán tử đối biên $$\delta$$ trên tam giác $$S^1$$ (3 đỉnh, 3 cạnh)
 Hãy chia đường tròn $$S^1$$ thành một tam giác gồm 3 đỉnh $$v_0, v_1, v_2$$ và 3 cạnh có hướng $$e_0 = [v_0, v_1],\; e_1 = [v_1, v_2],\; e_2 = [v_2, v_0]$$. Nhớ rằng biên của cạnh là $$\partial [v_i, v_j] = v_j - v_i$$.
 
 1. **Xét một $$0$$-đối xích** (hàm gán số nguyên cho mỗi đỉnh): chọn $$\phi(v_0) = 1,\; \phi(v_1) = 3,\; \phi(v_2) = 0$$. Tính đối biên $$\delta\phi \in C^1(S^1; \mathbb{Z})$$ trên từng cạnh bằng công thức $$(\delta\phi)(e) = \phi(\partial e)$$:
@@ -79,7 +82,7 @@ Hãy chia đường tròn $$S^1$$ thành một tam giác gồm 3 đỉnh $$v_0, 
 
 2. **Xét một $$1$$-đối xích không phải đối biên:** Chọn $$\alpha(e_0) = 1,\; \alpha(e_1) = 0,\; \alpha(e_2) = 0$$. Vì không có $$2$$-đơn hình nào nên $$\delta\alpha = 0$$ ($$\alpha$$ là đối chu trình). Nhưng tổng của $$\alpha$$ quanh vòng tròn là $$1 + 0 + 0 = 1 \neq 0$$, nên $$\alpha$$ **không thể** viết dưới dạng $$\delta\phi$$! Vậy $$[\alpha]$$ sinh ra lớp khác không trong $$H^1(S^1; \mathbb{Z}) \cong \mathbb{Z}$$.
 
-### Ví dụ 2: Dùng tích cup phân biệt $$\mathbb{C}P^2$$ và $$S^2 \vee S^4$$ trong 2 dòng
+#### Ví dụ 2: Dùng tích cup phân biệt $$\mathbb{C}P^2$$ và $$S^2 \vee S^4$$ trong 2 dòng
 Cả $$X = \mathbb{C}P^2$$ và $$Y = S^2 \vee S^4$$ đều có nhóm đối đồng điều giống hệt nhau:
 $$
 H^0 \cong \mathbb{Z},\quad H^1 = 0,\quad H^2 \cong \mathbb{Z},\quad H^3 = 0,\quad H^4 \cong \mathbb{Z}.
@@ -89,7 +92,7 @@ Hãy kiểm tra bình phương tích cup của phần tử sinh $$a \in H^2$$:
 - Trong $$S^2 \vee S^4$$, lớp $$a \in H^2$$ hoàn toàn sống trên thành phần $$S^2$$ (không chạm gì vào $$S^4$$); vì $$H^4(S^2) = 0$$ nên phép kéo ngược ép $$a \cup a = 0$$!
 - Hai vành $$H^*(\mathbb{C}P^2)$$ và $$H^*(S^2 \vee S^4)$$ **không đẳng cấu** $$\implies \mathbb{C}P^2 \not\simeq S^2 \vee S^4$$!
 
-### Giải thích: Vì sao lấy đối ngẫu lại sinh ra cấu trúc vành?
+#### Giải thích: Vì sao lấy đối ngẫu lại sinh ra cấu trúc vành?
 
 #### Bước 1: Chuyển từ "vẽ hình" sang "đo hàm trên hình"
 Đồng điều $$H_n(X)$$ làm việc trực tiếp với các tổ hợp đơn hình. Khi lấy đối ngẫu $$C^n(X; G) = \operatorname{Hom}(C_n(X), G)$$, ta biến mỗi đơn hình thành "đầu vào" của một phép đo. Toán tử đối biên $$(\delta\phi)(c) = \phi(\partial c)$$ tự động kế thừa $$\delta^2 = 0$$ từ $$\partial^2 = 0$$.
@@ -112,6 +115,9 @@ $$
 \;\xrightarrow{\;\text{Poincaré}\;}\;
 \text{Số giao \& dạng vi phân}.
 $$
+
+</details>
+
 
 ---
 

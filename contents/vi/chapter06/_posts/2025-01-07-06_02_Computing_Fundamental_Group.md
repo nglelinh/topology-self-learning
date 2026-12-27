@@ -28,25 +28,28 @@ Việc tính toán nhóm cơ bản thường kết hợp trực giác hình họ
 Trong bài học này, chúng ta trình bày chi tiết chứng minh $$\pi_1(S^1) \cong \mathbb{Z}$$ bằng không gian phủ $$\mathbb{R} \to S^1$$, chứng minh $$\pi_1(S^n) = 0$$ với $$n \geq 2$$, thiết lập định lý tích để suy ra $$\pi_1(T^2) \cong \mathbb{Z}^2$$, giới thiệu biểu diễn nhóm cơ bản của các mặt đóng ($$\Sigma_g$$, $$\mathbb{R}P^2$$, chai Klein $$K$$), và tổng kết các kỹ thuật tính toán chính.
 
 ![Fundamental group computations]({{ site.baseurl }}/public/images/diagrams/svg/06_02_torus_fundamental_group.svg)  
-*Hai vòng sinh của nhóm cơ bản trên hình xuyến – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Torus_cycles.svg)*
+*Hai vòng sinh của nhóm cơ bản trên hình xuyến*
 
 ---
-
-## 🗺️ Kiến thức cần nhớ: Cách tính $$\pi_1(S^1)$$ và Sức mạnh của các Hệ quả kinh điển
-
-### 1. Kỹ thuật Nâng Đường đi (Path Lifting) qua Ánh xạ Phủ $$p: \mathbb{R} \to S^1$$
 
 #### Video ngắn: Nâng Đường Đi Lên Xoắn Ốc 3D Để Tính π₁(S¹) ≅ ℤ
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0602-computing-pi1.mp4"></video>
 
 Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): mở xoắn vòng lặp 2 vòng trên S¹ lên đường xoắn ốc ℝ dừng ở cao độ z = 2 ∈ ℤ.
+
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+#### 1. Kỹ thuật Nâng Đường đi (Path Lifting) qua Ánh xạ Phủ $$p: \mathbb{R} \to S^1$$
+
+
 - **Bản chất:** Ánh xạ $$p(t) = e^{2\pi i t} = (\cos 2\pi t, \sin 2\pi t)$$ cuộn đường thẳng $$\mathbb{R}$$ vô số vòng lên đường tròn $$S^1$$. Nhờ hai bổ đề vàng (**Nâng đường đi** và **Nâng đồng luân**), mọi vòng $$\gamma$$ trên $$S^1$$ xuất phát từ $$(1,0)$$ đều có duy nhất một đường nâng $$\tilde{\gamma}: [0,1] \to \mathbb{R}$$ bắt đầu tại $$0$$, và điểm kết thúc $$\tilde{\gamma}(1) \in \mathbb{Z}$$ chính là **số quấn** (bất biến dưới đồng luân)!
 
-### 2. Tại sao $$\pi_1(S^n) = 0$$ với mọi $$n \ge 2$$?
+#### 2. Tại sao $$\pi_1(S^n) = 0$$ với mọi $$n \ge 2$$?
 - **Bản chất:** Trên mặt cầu 2 chiều $$S^2$$ (hay $$S^n$$ với $$n \ge 2$$), bất kỳ vòng 1 chiều nào cũng có thể né một điểm (ví dụ cực Bắc $$N$$); mà $$S^n \setminus \{N\} \cong \mathbb{R}^n$$ co rút được về 1 điểm! (Chú ý: cần lập luận kỹ thuật chia nhỏ vòng để tránh trường hợp đường cong Peano phủ kín mặt cầu!)
 
-### 3. Bốn Hệ quả Kinh điển từ duy nhất $$\pi_1(S^1) \cong \mathbb{Z}$$
+#### 3. Bốn Hệ quả Kinh điển từ duy nhất $$\pi_1(S^1) \cong \mathbb{Z}$$
 - **Định lý Điểm bất động Brouwer 2D:** Mọi ánh xạ liên tục $$f: D^2 \to D^2$$ đều có ít nhất 1 điểm $$f(x^*) = x^*$$!
 - **Định lý Cơ bản của Đại số:** Mọi đa thức phức bậc $$n \ge 1$$ đều có ít nhất 1 nghiệm phức!
 - **Định lý Borsuk–Ulam 2D:** Tại mọi thời điểm trên Trái Đất, luôn có 2 điểm đối tâm có *cùng nhiệt độ và cùng áp suất*!
@@ -54,9 +57,9 @@ Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc n�
 
 ---
 
-## 🧮 Ví dụ tính tay làm từng bước
+#### 🧮 Ví dụ tính tay làm từng bước
 
-### Ví dụ 1: Tính trực tiếp Số quấn bằng Đường nâng $$\tilde{\gamma}$$
+#### Ví dụ 1: Tính trực tiếp Số quấn bằng Đường nâng $$\tilde{\gamma}$$
 Xét ánh xạ phủ $$p(t) = e^{2\pi i t}: \mathbb{R} \to S^1$$ và hai vòng khép kín tại $$z_0 = 1 \in S^1$$:
 1. **Vòng $$\gamma_3(s) = e^{6\pi i s}$$** ($$s \in [0, 1]$$):
    - Đường nâng duy nhất bắt đầu tại $$\tilde{\gamma}_3(0) = 0$$ là **$$\tilde{\gamma}_3(s) = 3s$$** (kiểm tra: $$p(3s) = e^{2\pi i (3s)} = e^{6\pi i s} = \gamma_3(s)$$!).
@@ -65,7 +68,7 @@ Xét ánh xạ phủ $$p(t) = e^{2\pi i t}: \mathbb{R} \to S^1$$ và hai vòng k
    - Đường nâng bắt đầu tại $$0$$ là $$\tilde{\gamma}_{-2}(s) = -2s \implies \tilde{\gamma}_{-2}(1) = -2 \in \mathbb{Z}$$!
 3. **Kiểm tra đồng cấu tích $$\gamma_3 * \gamma_{-2}$$:** Nửa đầu nâng từ $$0$$ lên $$+3$$, nửa sau nâng tiếp từ $$+3$$ lùi $$2$$ đơn vị về $$3 + (-2) = +1$$! Tức $$\deg([\gamma_3] \cdot [\gamma_{-2}]) = 3 + (-2) = 1$$ — biến phép nối vòng thành **phép cộng số nguyên**!
 
-### Ví dụ 2: Chứng minh trọn vẹn Định lý Điểm bất động Brouwer 2D trong 4 dòng
+#### Ví dụ 2: Chứng minh trọn vẹn Định lý Điểm bất động Brouwer 2D trong 4 dòng
 Giả sử phản chứng tồn tại ánh xạ liên tục $$f: D^2 \to D^2$$ **không có điểm bất động** (tức $$f(x) \neq x$$ với mọi $$x \in D^2$$):
 1. Với mỗi $$x \in D^2$$, kẻ tia thẳng xuất phát từ $$f(x)$$ đi qua $$x$$ và cắt đường biên tròn $$S^1 = \partial D^2$$ tại một điểm duy nhất gọi là $$r(x)$$.
 2. Ta kiểm tra ngay: $$r: D^2 \to S^1$$ liên tục, và nếu $$x \in S^1$$ thì tia từ $$f(x)$$ qua $$x$$ cắt biên tại chính $$x$$ nên $$r(x) = x$$ (tức $$r \circ i = \operatorname{id}_{S^1}$$ — $$r$$ là một **phép co rút** từ đĩa $$D^2$$ lên biên $$S^1$$!).
@@ -75,7 +78,7 @@ Giả sử phản chứng tồn tại ánh xạ liên tục $$f: D^2 \to D^2$$ *
    $$
 4. Hợp thành $$r_* \circ i_*$$ phải là đồng nhất trên $$\mathbb{Z}$$ (gửi $$1 \mapsto 1$$), nhưng nó đi ngang qua nhóm tầm thường $$\{0\}$$ nên bắt buộc gửi $$1 \mapsto 0 \mapsto 0$$ — **mâu thuẫn $$1 = 0$$**! Vậy $$f$$ chắc chắn phải có ít nhất một điểm bất động!
 
-### Giải thích: Nhịp cầu 4 bước từ $$\pi_1(S^1) \cong \mathbb{Z}$$ sang các định lý lớn
+#### Giải thích: Nhịp cầu 4 bước từ $$\pi_1(S^1) \cong \mathbb{Z}$$ sang các định lý lớn
 
 #### Bước 1: Dùng lò xo phủ $$\mathbb{R} \to S^1$$ để gán mỗi vòng một số nguyên duy nhất
 Chính tính chất "nhìn cục bộ giống hệt nhau" của ánh xạ phủ giúp ta mở cuộn mọi vòng trên $$S^1$$ thành đường đi trên $$\mathbb{R}$$, và đồng luân trên $$S^1$$ mở cuộn thành đồng luân cố định hai đầu mút trên $$\mathbb{R}$$.
@@ -96,6 +99,9 @@ p: \mathbb{R} \to S^1
 \;\xrightarrow{\;\nexists\text{ co rút }D^2\to S^1\;}\;
 \text{Brouwer, Đại số cơ bản \& Borsuk–Ulam}.
 $$
+
+</details>
+
 
 ---
 
@@ -179,10 +185,16 @@ $$
 </div>
 
 <div class="textbook-proof" markdown="1">
+<details markdown="1">
+<summary><strong>🔍 Xem chứng minh chi tiết</strong></summary>
+
 **Chứng minh (Ý tưởng chính):**  
 Cho vòng $$\gamma: [0,1] \to S^n$$. Nếu $$\gamma$$ không toàn ánh (bỏ sót ít nhất một điểm $$p \in S^n$$), thì ảnh của $$\gamma$$ nằm trong $$S^n \setminus \{p\} \cong \mathbb{R}^n$$ (qua phép chiếu lập thể), vốn co rút được, nên $$\gamma$$ đồng luân với vòng hằng.
 
 Trong trường hợp tổng quát (khi $$\gamma$$ có thể là đường cong phủ đầy $$S^n$$), ta chọn hai điểm đối cực $$p, q \in S^n$$ sao cho điểm cơ sở khác $$p$$ và $$q$$, rồi áp dụng bổ đề số Lebesgue để chia $$[0,1]$$ thành hữu hạn đoạn nhỏ sao cho mỗi đoạn chỉ rơi vào $$S^n \setminus \{p\}$$ hoặc $$S^n \setminus \{q\}$$, từ đó biến dạng đồng luân $$\gamma$$ (hoặc dùng trực tiếp định lý Seifert–van Kampen cho phủ mở $$S^n = (S^n \setminus \{p\}) \cup (S^n \setminus \{q\})$$ vì giao của chúng liên thông đường khi $$n \ge 2$$). Kết quả là mọi vòng trên $$S^n$$ ($$n \ge 2$$) đều co rút được về điểm cơ sở.
+
+</details>
+
 </div>
 
 Sự tương phản $$\pi_1(S^1) \cong \mathbb{Z}$$ và $$\pi_1(S^2) = 0$$ cho thấy nhóm cơ bản phân biệt được $$S^1$$ và $$S^2$$. Lưu ý rằng các nhóm đồng luân bậc cao của $$S^n$$ ($$n \ge 2$$) vẫn rất phong phú (chẳng hạn $$\pi_3(S^2) \cong \mathbb{Z}$$ gắn với phân thớ Hopf).

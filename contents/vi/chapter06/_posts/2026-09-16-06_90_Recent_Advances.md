@@ -36,26 +36,29 @@ Naitzat, Zhitnikov và Lim (2020) — công trình tiếp tục được trích 
 
 ---
 
-## 🗺️ Kiến thức cần nhớ: Tô-pô của Cảnh quan Hàm Mất mát (Loss Landscape)
-
-### 1. Tập mức dưới $$S_c = \{w : L(w) \le c\}$$ và Liên thông Mode ($$\pi_0(S_c)$$)
-
 #### Video ngắn: Tập Mức Dưới S_c Và Liên Thông Mode π₀(S_c)
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0690-loss-sublevel-pi0.mp4"></video>
 
 Video dài khoảng 14 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): nâng dần mực nước c trên hàm hai đáy L(w) = (w^2-1)^2 để thấy π₀ chuyển từ 2 về 1.
+
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+#### 1. Tập mức dưới $$S_c = \{w : L(w) \le c\}$$ và Liên thông Mode ($$\pi_0(S_c)$$)
+
+
 - **Bản chất:** Mọi mạng nơ-ron có bộ tham số $$w \in \mathbb{R}^P$$ và hàm mất mát $$L(w)$$. Hai nghiệm $$w_0, w_1$$ có **liên thông mode** ở ngưỡng $$c$$ khi và chỉ khi chúng nằm trong **cùng một thành phần liên thông đường** của $$S_c$$ — tức $$[w_0] = [w_1]$$ trong $$\pi_0(S_c)$$!
 
-### 2. Liên thông Mode Tuyến tính (LMC) & Trộn Mô hình (Model Merging)
+#### 2. Liên thông Mode Tuyến tính (LMC) & Trộn Mô hình (Model Merging)
 - **Bản chất:** Nếu không chỉ tồn tại đường cong bất kỳ mà **đúng đoạn thẳng** $$\gamma(t) = (1-t)w_0 + t\,w_1$$ nằm trọn trong $$S_c$$, ta có **Linear Mode Connectivity (LMC)** — cơ sở toán học của kỹ thuật trộn trọng số (*model soup*, *Git Re-Basin*) trên các mô hình LLM/Transformer hàng tỷ tham số!
 
-### 3. Đối xứng Hoán vị Nơ-ron & Không gian Thương (Liên kết với Phủ Chương 06)
+#### 3. Đối xứng Hoán vị Nơ-ron & Không gian Thương (Liên kết với Phủ Chương 06)
 - **Bản chất:** Trong một tầng ẩn gồm $$m$$ nơ-ron, đổi chỗ thứ tự 2 nơ-ron không làm thay đổi hàm đầu ra của mạng! Do đó nhóm đối xứng $$S_m$$ tác động lên không gian trọng số $$\mathbb{R}^P$$ tạo ra tới $$m!$$ bản sao y hệt của cùng một cực tiểu — hệt như các lá của một không gian phủ chiếu xuống không gian hàm!
 
 ---
 
-## 🧮 Ví dụ tính tay làm từng bước: Đếm $$\pi_0(S_c)$$ trên hàm hai đáy $$L(w) = (w^2 - 1)^2$$
+#### 🧮 Ví dụ tính tay làm từng bước: Đếm $$\pi_0(S_c)$$ trên hàm hai đáy $$L(w) = (w^2 - 1)^2$$
 
 Xét hàm mất mát 1 chiều kinh điển có hai đáy cực tiểu tại $$w = -1$$ và $$w = +1$$:
 $$
@@ -76,7 +79,7 @@ Hãy giải bất phương trình $$(w^2 - 1)^2 \le c$$ bằng tay theo từng g
 
 *(Cách nhìn chiều cao: Trong 1 chiều, muốn đi từ $$-1$$ sang $$+1$$ bạn bắt buộc phải trèo qua đỉnh đồi $$w=0$$. Trong không gian triệu chiều của mạng sâu, thay vì trèo qua đồi, các đường đi dễ dàng **đi vòng qua thung lũng** ở các chiều phụ — đó là lý do mạng càng rộng, $$\pi_0(S_c)$$ càng dễ sụp về 1!)*
 
-### Giải thích: 4 bước đọc nghiên cứu Tô-pô Mạng Nơ-ron (2022–2026)
+#### Giải thích: 4 bước đọc nghiên cứu Tô-pô Mạng Nơ-ron (2022–2026)
 
 #### Bước 1: Định vị rõ không gian đang khảo sát
 Trong các bài báo TDA/Homotopy cho AI, luôn kiểm tra họ đang nghiên cứu tô-pô của: (1) **dữ liệu qua từng tầng** (số Betti giảm dần khi mạng phân loại), hay (2) **không gian trọng số $$S_c = \{L \le c\}$$** (mode connectivity).
@@ -97,6 +100,9 @@ $$
 \;\xrightarrow{\;\pi_0(S_c) = 1\;}\;
 \text{Trộn mô hình (Model Merging)}.
 $$
+
+</details>
+
 
 ---
 

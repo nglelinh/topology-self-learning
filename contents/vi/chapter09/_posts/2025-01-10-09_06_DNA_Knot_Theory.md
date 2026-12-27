@@ -24,29 +24,30 @@ DNA — phân tử mang thông tin di truyền của sinh vật — không chỉ
 Lý thuyết nút nghiên cứu các đường cong khép kín nhúng trong không gian ba chiều. Trong bài học này, chúng ta sẽ tìm hiểu cấu trúc xoắn kép và siêu xoắn của DNA, cách DNA tạo nút thắt, cơ chế tháo gỡ nút của enzyme topoisomerase, công thức số liên kết ($$Lk = Tw + Wr$$) và ứng dụng trong y học cũng như công nghệ sinh học.
 
 ![DNA double helix]({{ site.baseurl }}/public/images/diagrams/svg/09_06_dna_linking_twist_writhe.svg)  
-*Cấu trúc xoắn kép của DNA - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DNA_Structure%2BKey%2BLabelled.pn_NoBB.png)*
+*Cấu trúc xoắn kép của DNA*
 
 **Vì sao kiến thức này quan trọng?** Việc kiểm soát trạng thái xoắn và nút thắt của DNA là điều kiện quan trọng cho quá trình sao chép và phiên mã. Hiểu rõ tô-pô của DNA giúp phát triển nhiều nhóm thuốc điều trị ung thư, giải thích một số rối loạn di truyền và thúc đẩy các kỹ thuật công nghệ sinh học mới.
 
 ---
 
-## 🗺️ Kiến thức cần nhớ: Tô-pô học mô tả DNA bằng công cụ nào?
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
 
-### 1. Lý thuyết Nút & Liên kết (Knots and Links) trong $$\mathbb{R}^3$$
+#### 1. Lý thuyết Nút & Liên kết (Knots and Links) trong $$\mathbb{R}^3$$
 - **Bản chất:** Một sợi DNA khép vòng (như plasmid ở vi khuẩn) là một **nút** $$S^1 \hookrightarrow \mathbb{R}^3$$; hai mạch đơn xoắn kép khép vòng tạo thành một **liên kết 2 thành phần** (link). Khi DNA sao chép xong, hai vòng DNA con thường bị móc vào nhau như hai mắt xích (**catenane**) và chỉ tách được nhờ cắt mạch!
 
-### 2. Định lý Călugăreanu–White–Fuller: $$Lk = Tw + Wr$$
+#### 2. Định lý Călugăreanu–White–Fuller: $$Lk = Tw + Wr$$
 - **Bản chất:** Một định lý hình học vi phân – tô-pô kinh điển nối một **bất biến tô-pô nguyên** với hai đại lượng **hình học liên tục**:
   - **Số liên kết $$Lk$$ (Linking number):** Số nguyên bất biến tuyệt đối miễn là không cắt mạch DNA.
   - **Độ xoắn $$Tw$$ (Twist):** Số vòng hai mạch đơn xoắn quanh trục trung tâm của chuỗi xoắn kép.
   - **Độ cuộn $$Wr$$ (Writhe):** Số lần trục trung tâm của cả chuỗi xoắn kép tự cuộn chồng lên nhau trong không gian 3D (siêu xoắn!).
 
-### 3. Enzyme Topoisomerase & Ứng dụng Y học
+#### 3. Enzyme Topoisomerase & Ứng dụng Y học
 - **Bản chất:** Topoisomerase I cắt 1 mạch để đổi $$Lk$$ từng bước $$\pm 1$$; Topoisomerase II cắt cả 2 mạch để đổi $$Lk$$ từng bước $$\pm 2$$ và tháo nút/tách vòng catenane. Nhiều thuốc hóa trị ung thư (như doxorubicin, etoposide) hoạt động bằng cách "khóa chặt" topoisomerase ngay lúc nó vừa cắt DNA tế bào ung thư!
 
 ---
 
-## 🧮 Ví dụ tính tay làm từng bước: Tính độ siêu xoắn của Plasmid DNA bằng $$Lk = Tw + Wr$$
+#### 🧮 Ví dụ tính tay làm từng bước: Tính độ siêu xoắn của Plasmid DNA bằng $$Lk = Tw + Wr$$
 
 Xét một phân tử DNA khép vòng (plasmid) của vi khuẩn *E. coli* dài **$$2100$$ cặp base (bp)**. Ở trạng thái tự nhiên thư giãn (B-DNA), mỗi vòng xoắn kép dài đúng **$$10.5$$ cặp base**:
 
@@ -66,7 +67,7 @@ Xét một phân tử DNA khép vòng (plasmid) của vi khuẩn *E. coli* dài 
    $$
    Tính **mật độ siêu xoắn đặc trưng** $$\sigma = \frac{\Delta Lk}{Lk_0} = \frac{-10}{200} = -0.05$$ ($$-5\%$$) — trùng khớp đáng kinh ngạc với giá trị đo thực nghiệm $$-0.05$$ đến $$-0.07$$ trong tế bào vi khuẩn sống!
 
-### Giải thích: Vì sao sinh học phân tử cần đến Lý thuyết Nút?
+#### Giải thích: Vì sao sinh học phân tử cần đến Lý thuyết Nút?
 
 #### Bước 1: Đóng vòng biến năng lượng đàn hồi thành ràng buộc tô-pô
 Một đoạn dây thẳng thả lỏng hai đầu có thể tự xoay để xả xoắn. Nhưng ngay khi hai đầu DNA khép kín thành vòng (hoặc bị neo chặt vào khung protein), số liên kết $$Lk$$ bị "khóa cứng" là một số nguyên — mọi thay đổi về $$Tw$$ lập tức chuyển hóa thành siêu xoắn $$Wr$$ qua $$Lk = Tw + Wr$$!
@@ -87,6 +88,9 @@ $$
 \;\xrightarrow{\;\text{Topoisomerase II}\;}\;
 \text{Đổi giao điểm (tháo nút \& tách vòng)}.
 $$
+
+</details>
+
 
 ---
 
@@ -129,7 +133,7 @@ Trong tô-pô, một **nút** (knot) là một phép nhúng **hiền (tame: trơ
 - **Nút số tám (figure-eight knot):** Nút có số giao điểm tối thiểu bằng 4.
 
 ![Mathematical knots]({{ site.baseurl }}/public/images/diagrams/svg/08_04_knot_table_gallery.svg)  
-*Các loại nút toán học cơ bản - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Knot_table.svg)*
+*Các loại nút toán học cơ bản*
 
 ### Sự hình thành nút thắt trên DNA
 

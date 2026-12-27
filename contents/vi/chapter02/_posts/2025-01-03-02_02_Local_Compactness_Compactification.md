@@ -28,29 +28,31 @@ Bài giảng này mở ra nghệ thuật "thuần hóa vô cực" trong tô-pô 
 
 ---
 
-## Kiến thức cần nhớ: Tính Compact địa phương và Phép Compact hóa nghiên cứu những gì?
-
-### 1. Không gian Compact địa phương (Locally Compact)
-
-Một không gian Hausdorff $$X$$ là **compact địa phương** nếu mọi điểm $$x \in X$$ đều có một lân cận mở $$U$$ nằm gọn trong một tập con compact $$K$$ ($$x \in U \subseteq K$$). Mọi đa tạp hữu hạn chiều $$\mathbb{R}^n$$ đều compact địa phương; ngược lại, tập số hữu tỉ $$\mathbb{Q}$$ (bị thủng vô số lỗ vô tỉ trong mọi khoảng) và không gian Hilbert vô hạn chiều $$\ell^2$$ **không** compact địa phương!
-
-### 2. Compact hóa một điểm (Alexandroff): phép đóng gói "nhỏ nhất"
-
 #### Video ngắn: Compact Hóa Một Điểm ℝ ∪ {∞} ≅ S¹
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0202-one-point-compactification.mp4"></video>
 
 Video dài khoảng 17 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): phép chiếu nổi từ cực Bắc ∞ xuống đường thẳng thực ℝ cho thấy hai đầu ±∞ khép kín thành đường tròn compact S¹.
 
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+#### 1. Không gian Compact địa phương (Locally Compact)
+
+Một không gian Hausdorff $$X$$ là **compact địa phương** nếu mọi điểm $$x \in X$$ đều có một lân cận mở $$U$$ nằm gọn trong một tập con compact $$K$$ ($$x \in U \subseteq K$$). Mọi đa tạp hữu hạn chiều $$\mathbb{R}^n$$ đều compact địa phương; ngược lại, tập số hữu tỉ $$\mathbb{Q}$$ (bị thủng vô số lỗ vô tỉ trong mọi khoảng) và không gian Hilbert vô hạn chiều $$\ell^2$$ **không** compact địa phương!
+
+#### 2. Compact hóa một điểm (Alexandroff): phép đóng gói "nhỏ nhất"
+
+
 Với mọi không gian Hausdorff compact địa phương nhưng không compact $$X$$, ta thêm đúng một điểm $$\infty \notin X$$ và quy ước các lân cận mở của $$\infty$$ chính là phần bù $$X^* \setminus K$$ của các tập compact $$K \subseteq X$$. Kết quả $$X^* = X \cup \{\infty\}$$ là không gian **compact và Hausdorff**, chứa $$X$$ như một tập con mở trù mật: $$\mathbb{R}^* \cong S^1$$, $$\mathbb{R}^2 \cup \{\infty\} \cong S^2$$, và tổng quát $$(\mathbb{R}^n)^* \cong S^n$$!
 
-### 3. Compact hóa Stone–Čech $$\beta X$$: phép đóng gói "lớn nhất"
+#### 3. Compact hóa Stone–Čech $$\beta X$$: phép đóng gói "lớn nhất"
 
 Trong khi Alexandroff thêm *ít điểm nhất* (chỉ 1 điểm), **compact hóa Stone–Čech** $$\beta X$$ thêm đủ nhiều điểm ở biên để **mọi hàm liên tục bị chặn $$f: X \to [0, 1]$$ đều mở rộng duy nhất được thành hàm liên tục $$\tilde{f}: \beta X \to [0, 1]$$**. (Chẳng hạn hàm $$\sin(x)$$ trên $$\mathbb{R}$$ không có giới hạn khi $$x \to \infty$$ nên không mở rộng được lên $$\mathbb{R} \cup \{\infty\}$$, nhưng lại mở rộng trơn tru lên $$\beta\mathbb{R}$$!)
 
 ---
 
-### Giải thích: Cầm tay kiểm chứng phép chiếu nổi $$\mathbb{R} \cup \{\infty\} \cong S^1$$
+#### Giải thích: Cầm tay kiểm chứng phép chiếu nổi $$\mathbb{R} \cup \{\infty\} \cong S^1$$
 
 Đặt đường tròn đơn vị $$S^1 = \{(u, v) \in \mathbb{R}^2 : u^2 + v^2 = 1\}$$ với cực Bắc $$N = (0, 1)$$. Nối đường thẳng từ $$N(0, 1)$$ qua điểm $$(x, 0)$$ trên trục hoành $$\mathbb{R}$$, ta cắt đường tròn tại đúng một điểm thứ hai $$\varphi(x) = (u, v)$$:
 $$
@@ -68,6 +70,9 @@ Hãy tự tay kiểm tra công thức này ở từng bước:
    - $$x = 10 \implies \varphi(10) = \left(\frac{20}{101},\; \frac{99}{101}\right) \approx (0.198,\; 0.980)$$ — tiến sát cực Bắc $$N(0, 1)$$ từ phía phải!
    - $$x = -10 \implies \varphi(-10) = \left(-\frac{20}{101},\; \frac{99}{101}\right) \approx (-0.198,\; 0.980)$$ — tiến sát cực Bắc $$N(0, 1)$$ từ phía trái!
 3. **Kiểm tra lân cận của $$\infty$$:** Một chỏm mở nhỏ quanh cực Bắc $$N$$ (ví dụ $$v > \frac{99}{101}$$) có ảnh ngược dưới $$\varphi$$ chính là $$\{x \in \mathbb{R} : \lvert x \rvert > 10\} \cup \{\infty\} = (\mathbb{R} \cup \{\infty\}) \setminus [-10, 10]$$ — khớp **chính xác 100%** với định nghĩa lân cận của $$\infty$$ là phần bù của tập compact $$[-10, 10]$$ trong compact hóa Alexandroff!
+
+</details>
+
 
 ---
 
@@ -95,7 +100,13 @@ $$
 - **$$\mathbb{Q}$$ (với tô-pô con từ $$\mathbb{R}$$):** Không compact địa phương.
 
 <div class="textbook-proof" markdown="1">
+<details markdown="1">
+<summary><strong>🔍 Xem chứng minh chi tiết</strong></summary>
+
 **Chứng minh:** Mọi tập con compact $$K$$ của $$\mathbb{Q}$$ đều có phần trong rỗng trong $$\mathbb{Q}$$ (vì nếu $$K$$ chứa một khoảng $$(a, b) \cap \mathbb{Q}$$, ta chọn số vô tỉ $$r \in (a, b)$$ và một dãy trong $$(a, b) \cap \mathbb{Q}$$ hội tụ về $$r \notin \mathbb{Q}$$, trái với tính compact của $$K$$). Do đó không có điểm nào của $$\mathbb{Q}$$ có lân cận compact.
+
+</details>
+
 </div>
 
 - **Không gian Hilbert vô hạn chiều $$\ell^2$$:** Không compact địa phương (theo định lý Riesz).

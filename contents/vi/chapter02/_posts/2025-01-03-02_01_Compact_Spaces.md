@@ -30,17 +30,26 @@ Trong $$\mathbb{R}^n$$, Định lý Heine–Borel cho ta cách nhận diện nha
 
 ---
 
-## Kiến thức cần nhớ: Không gian Compact là gì và vì sao nó quyền năng đến vậy?
+### Video ngắn: Không Gian Compact: Đoạn đóng [0, 1] vs Khoảng mở (0, 1)
 
-### 1. Phủ mở và phủ con hữu hạn: "lọc vô hạn thành hữu hạn"
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0201-compactness-open-cover.mp4"></video>
+</div>
+
+Video dài khoảng 29 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): đối chiếu phủ mở vô hạn Uₙ = (1/n, 1) không thể phủ kín (0, 1) với phủ con hữu hạn 4 tập mở phủ trọn [0, 1] và định lý Heine–Borel.
+
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+#### 1. Phủ mở và phủ con hữu hạn: "lọc vô hạn thành hữu hạn"
 
 Hãy hình dung bạn cần thắp sáng một con đường bằng vô hạn ngọn đèn (mỗi ngọn đèn chiếu sáng một tập mở $$U_\alpha$$). Không gian là **compact** nếu *dù ai đó bố trí hệ thống đèn oái oăm đến đâu* (miễn là cả con đường đều được chiếu sáng), bạn luôn có thể tắt bớt và chỉ giữ lại **hữu hạn ngọn đèn** mà con đường vẫn sáng trưng! Chú ý chữ **"mọi phủ mở"** — chỉ cần tồn tại *một* phủ mở không rút gọn được là không gian mất tính compact ngay lập tức.
 
-### 2. Heine–Borel trong $$\mathbb{R}^n$$ và cú sốc ở không gian vô hạn chiều
+#### 2. Heine–Borel trong $$\mathbb{R}^n$$ và cú sốc ở không gian vô hạn chiều
 
 Trong $$\mathbb{R}^n$$, $$K$$ compact $$\iff K$$ đóng và bị chặn. Nhưng đừng bao giờ đồng nhất hai khái niệm này ngoài $$\mathbb{R}^n$$! Trong không gian mê-tric rời rạc vô hạn $$\mathbb{N}$$ (với $$d(m,n)=1$$ khi $$m \neq n$$), hay hình cầu đơn vị đóng trong không gian Hilbert vô hạn chiều $$\ell^2$$, tập hợp **vừa đóng vừa bị chặn nhưng KHÔNG compact**!
 
-### 3. Bộ ba định lý vàng khiến tính compact trở nên không thể thiếu
+#### 3. Bộ ba định lý vàng khiến tính compact trở nên không thể thiếu
 
 - **Ảnh liên tục của tập compact là compact** → kéo theo ngay **Định lý Giá trị Cực trị Weierstrass** (mọi hàm thực liên tục trên không gian compact đều đạt $$\max$$ và $$\min$$!).
 - **Song ánh liên tục từ không gian compact sang không gian Hausdorff tự động là phép đồng phôi** (không cần chứng minh $$f^{-1}$$ liên tục nữa!).
@@ -48,7 +57,7 @@ Trong $$\mathbb{R}^n$$, $$K$$ compact $$\iff K$$ đóng và bị chặn. Nhưng 
 
 ---
 
-### Giải thích: Cầm tay kiểm chứng tại sao $$(0, 1]$$ và $$\mathbb{R}$$ KHÔNG compact
+#### Giải thích: Cầm tay kiểm chứng tại sao $$(0, 1]$$ và $$\mathbb{R}$$ KHÔNG compact
 
 Để nắm chắc cách phủ định định nghĩa compact (*"tồn tại một phủ mở không có phủ con hữu hạn"*), hãy tự tay kiểm tra hai ví dụ kinh điển:
 
@@ -66,16 +75,10 @@ Trong $$\mathbb{R}^n$$, $$K$$ compact $$\iff K$$ đóng và bị chặn. Nhưng 
 2. **Chứng minh $$\mathbb{R}$$ không compact (không bị chặn):**
    - Chọn phủ mở $$\mathcal{V} = \{(-n, n) : n \in \mathbb{N}^*\}$$. Với mọi tập con hữu hạn có chỉ số lớn nhất $$M$$, hợp của chúng là $$(-M, M)$$, luôn bỏ sót điểm $$x = M + 1 \in \mathbb{R}$$ → $$\mathbb{R}$$ **không compact**!
 
+</details>
+
+
 ---
-
-
-### Video ngắn: Không Gian Compact: Đoạn đóng [0, 1] vs Khoảng mở (0, 1)
-
-<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0201-compactness-open-cover.mp4"></video>
-</div>
-
-Video dài khoảng 29 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): đối chiếu phủ mở vô hạn Uₙ = (1/n, 1) không thể phủ kín (0, 1) với phủ con hữu hạn 4 tập mở phủ trọn [0, 1] và định lý Heine–Borel.
 
 ## 🎯 Từ trực giác đến hình thức
 
@@ -134,8 +137,14 @@ Nếu $$K \subseteq X$$ compact và $$X$$ là không gian Hausdorff, thì $$K$$ 
 </div>
 
 <div class="textbook-proof textbook-proof-marked" markdown="1">
+<details markdown="1">
+<summary><strong>🔍 Xem phác thảo chứng minh chi tiết</strong></summary>
+
 **Phác thảo chứng minh:**  
 Nếu $$K = \emptyset$$ thì $$K$$ đóng tầm thường. Với $$K \neq \emptyset$$, lấy điểm bất kỳ $$x \notin K$$. Với mỗi $$y \in K$$, do $$X$$ Hausdorff nên tồn tại hai tập mở rời nhau $$U_y \ni x$$ và $$V_y \ni y$$. Họ $$\{V_y\}_{y \in K}$$ là phủ mở của $$K$$ nên trích ra được phủ con hữu hạn $$V_{y_1}, \dots, V_{y_n}$$. Khi đó $$U = U_{y_1} \cap \dots \cap U_{y_n}$$ là một tập mở chứa $$x$$ và rời với $$K$$. Do đó $$X \setminus K$$ mở, tức $$K$$ đóng. ∎
+
+</details>
+
 </div>
 
 *(Lưu ý: giả thiết Hausdorff là thiết yếu; trong tô-pô tầm thường, mọi tập con đều compact nhưng không nhất thiết đóng.)*
@@ -184,8 +193,14 @@ $$
 </div>
 
 <div class="textbook-proof" markdown="1">
+<details markdown="1">
+<summary><strong>🔍 Xem chứng minh chi tiết</strong></summary>
+
 **Chứng minh:**  
 Vì $$X$$ compact và $$f$$ liên tục nên $$f(X) \subseteq \mathbb{R}$$ compact. Do $$\mathbb{R}$$ Hausdorff nên $$f(X)$$ **đóng** (Định lý ở trên); đồng thời phủ mở $$\{(-n, n)\}_{n=1}^\infty$$ của $$f(X)$$ có phủ con hữu hạn nên $$f(X)$$ **bị chặn** *(không cần trích trước Định lý Heine–Borel ở Mục 3)*. Do bị chặn và khác rỗng nên $$\sup f(X)$$ và $$\inf f(X)$$ tồn tại hữu hạn; do $$f(X)$$ đóng nên hai giá trị này thuộc $$f(X)$$.
+
+</details>
+
 </div>
 
 ![Extreme Value Theorem]({{ site.baseurl }}/public/images/diagrams/extreme_value_theorem.png)  

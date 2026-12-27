@@ -36,29 +36,32 @@ Trong bài học này, ta sẽ tìm hiểu định nghĩa và cấu trúc nhóm 
 
 ---
 
-## 🗺️ Kiến thức cần nhớ: Lý thuyết đồng luân bậc cao là gì và nghiên cứu những gì?
-
-### 1. Tổng quát hóa vòng tròn thành mặt cầu $$n$$ chiều
-- **Bản chất:** Nếu nhóm cơ bản $$\pi_1(X)$$ thả những sợi dây thun 1 chiều ($$S^1$$) vào trong không gian $$X$$ để dò lỗ 1 chiều, thì $$\pi_n(X)$$ thả những **quả bóng $$n$$ chiều** ($$S^n$$) vào $$X$$ và phân loại chúng theo biến dạng liên tục (đồng luân).
-- **Lĩnh vực nghiên cứu:** Đo lường cấu trúc lỗ và cách quấn bậc cao của không gian tô-pô; kiểm soát khả năng mở rộng ánh xạ qua từng tầng khung của phức CW (lý thuyết chướng ngại).
-
-### 2. Lý luận Eckmann–Hilton & Cấu trúc Đại số
-- **Bản chất:** Trong 1 chiều, hai hạt cườm trên một sợi dây không thể vượt qua nhau nên $$\pi_1$$ có thể không giao hoán. Từ 2 chiều trở lên, hai hình vuông con trong $$I^n$$ có thừa chỗ để trượt vòng qua nhau — buộc $$\pi_n(X)$$ luôn là **nhóm Abel** với mọi $$n \ge 2$$.
-
-### 3. Dãy khớp dài phân thớ & Liên kết Hurewicz–Whitehead
-- **Bản chất:** Khác với đồng điều $$H_n$$ tính dễ dàng nhờ cắt dán (Mayer–Vietoris), nhóm đồng luân $$\pi_n$$ không có tính cắt bỏ đơn giản. Công cụ tính toán mạnh nhất là **dãy khớp dài của phân thớ** $$F \to E \to B$$, cùng hai định lý liên kết: **Hurewicz** (liên hệ nhóm $$\pi_n$$ đầu tiên khác không với $$H_n$$) và **Whitehead** (chứng minh hệ $$\{\pi_n\}$$ nắm giữ toàn bộ kiểu đồng luân của phức CW).
-
----
-
-## 🧮 Ví dụ tính tay làm từng bước
-
-### Ví dụ 1: Kiểm tra bằng tay Phân thớ Hopf $$h: S^3 \to S^2$$ và suy ra $$\pi_3(S^2) \cong \mathbb{Z}$$
-
 #### Video ngắn: Phân Thớ Hopf S³ → S^2 & Nguồn Gốc π₃(S^2) ≅ ℤ
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0800-hopf-fibration.mp4"></video>
 
 Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): hai sợi tròn S¹ móc xích bậc 1 trong không gian 3D giải thích đồng luân bậc cao π₃(S^2) ≅ ℤ.
+
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+#### 1. Tổng quát hóa vòng tròn thành mặt cầu $$n$$ chiều
+- **Bản chất:** Nếu nhóm cơ bản $$\pi_1(X)$$ thả những sợi dây thun 1 chiều ($$S^1$$) vào trong không gian $$X$$ để dò lỗ 1 chiều, thì $$\pi_n(X)$$ thả những **quả bóng $$n$$ chiều** ($$S^n$$) vào $$X$$ và phân loại chúng theo biến dạng liên tục (đồng luân).
+- **Lĩnh vực nghiên cứu:** Đo lường cấu trúc lỗ và cách quấn bậc cao của không gian tô-pô; kiểm soát khả năng mở rộng ánh xạ qua từng tầng khung của phức CW (lý thuyết chướng ngại).
+
+#### 2. Lý luận Eckmann–Hilton & Cấu trúc Đại số
+- **Bản chất:** Trong 1 chiều, hai hạt cườm trên một sợi dây không thể vượt qua nhau nên $$\pi_1$$ có thể không giao hoán. Từ 2 chiều trở lên, hai hình vuông con trong $$I^n$$ có thừa chỗ để trượt vòng qua nhau — buộc $$\pi_n(X)$$ luôn là **nhóm Abel** với mọi $$n \ge 2$$.
+
+#### 3. Dãy khớp dài phân thớ & Liên kết Hurewicz–Whitehead
+- **Bản chất:** Khác với đồng điều $$H_n$$ tính dễ dàng nhờ cắt dán (Mayer–Vietoris), nhóm đồng luân $$\pi_n$$ không có tính cắt bỏ đơn giản. Công cụ tính toán mạnh nhất là **dãy khớp dài của phân thớ** $$F \to E \to B$$, cùng hai định lý liên kết: **Hurewicz** (liên hệ nhóm $$\pi_n$$ đầu tiên khác không với $$H_n$$) và **Whitehead** (chứng minh hệ $$\{\pi_n\}$$ nắm giữ toàn bộ kiểu đồng luân của phức CW).
+
+---
+
+#### 🧮 Ví dụ tính tay làm từng bước
+
+#### Ví dụ 1: Kiểm tra bằng tay Phân thớ Hopf $$h: S^3 \to S^2$$ và suy ra $$\pi_3(S^2) \cong \mathbb{Z}$$
+
+
 Xem mặt cầu 3 chiều là $$S^3 = \{(z_1, z_2) \in \mathbb{C}^2 : \lvert z_1\rvert^2 + \lvert z_2\rvert^2 = 1\}$$ và xét ánh xạ Hopf tường minh:
 $$
 h(z_1, z_2) = \Bigl(2\operatorname{Re}(z_1\bar{z}_2),\; 2\operatorname{Im}(z_1\bar{z}_2),\; \lvert z_1\rvert^2 - \lvert z_2\rvert^2\Bigr) \in \mathbb{R}^3.
@@ -77,13 +80,13 @@ $$
    \pi_3(S^2) \cong \mathbb{Z}!
    $$
 
-### Ví dụ 2: Kiểm chứng đại số Lý luận Eckmann–Hilton trong 3 dòng
+#### Ví dụ 2: Kiểm chứng đại số Lý luận Eckmann–Hilton trong 3 dòng
 Giả sử tập $$M$$ có hai phép toán hai ngôi $$\cdot$$ và $$\circ$$ cùng chung phần tử đơn vị $$e$$ và thỏa mãn luật hoán đổi $$(a \cdot b) \circ (c \cdot d) = (a \circ c) \cdot (b \circ d)$$ (trên $$I^2$$, đó là việc chia hình vuông thành 4 ô con theo hàng trước hay cột trước đều như nhau!).
 1. Đặt $$b = c = e$$: $$(a\cdot e)\circ(e\cdot d) = (a\circ e)\cdot(e\circ d) \implies a \circ d = a \cdot d$$ (hai phép toán **trùng nhau**!).
 2. Đặt $$a = d = e$$: $$(e\cdot b)\circ(c\cdot e) = (e\circ c)\cdot(b\circ e) \implies b \circ c = c \cdot b$$!
 3. Kết hợp (1) và (2): $$b \cdot c = c \cdot b$$ — phép toán bắt buộc **giao hoán**!
 
-### Giải thích: Vì sao $$\pi_n(X)$$ mạnh hơn $$H_n(X)$$ nhưng lại khó tính hơn rất nhiều?
+#### Giải thích: Vì sao $$\pi_n(X)$$ mạnh hơn $$H_n(X)$$ nhưng lại khó tính hơn rất nhiều?
 
 #### Bước 1: Định nghĩa trực giác bằng khối lập phương $$I^n$$
 Đồng nhất biên $$\partial I^n$$ về một điểm biến $$I^n/\partial I^n \cong S^n$$. Phép cộng $$f + g$$ đơn giản là đặt $$f$$ ở nửa trái $$t_1 \in [0, 1/2]$$ và $$g$$ ở nửa phải $$t_1 \in [1/2, 1]$$. Khi $$n \ge 2$$, tọa độ thứ hai $$t_2$$ cho phép trượt $$f$$ và $$g$$ vòng qua nhau, sinh ra tính giao hoán.
@@ -104,6 +107,9 @@ $$
 \;\xrightarrow{\;\text{Hurewicz \& Whitehead}\;}\;
 \text{Phân loại kiểu đồng luân}.
 $$
+
+</details>
+
 
 ---
 
@@ -135,7 +141,7 @@ $$(f + g)(t_1, t_2, \ldots, t_n) = \begin{cases} f(2t_1, t_2, \ldots, t_n) & \te
 Tại siêu phẳng chung $$t_1 = 1/2$$, cả hai vế đều nhận giá trị $$x_0$$ nên $$f + g$$ liên tục. Phép toán $$[f] + [g] = [f + g]$$ xác định tốt trên các lớp đồng luân và thỏa mãn các tiên đề nhóm:
 
 ![Group operation]({{ site.baseurl }}/public/images/diagrams/svg/08_00_eckmann_hilton_abelian.svg)  
-*Phép cộng trong $$\pi_n$$ xây dựng bằng cách chia miền thành hai phần cho $$f$$ và $$g$$ - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sum_in_homotopy_groups.svg)*
+*Phép cộng trong $$\pi_n$$ xây dựng bằng cách chia miền thành hai phần cho $$f$$ và $$g$$*
 
 - **Phần tử đơn vị:** Lớp $$[c]$$ của ánh xạ hằng $$c(I^n) = \{x_0\}$$. Trong $$f + c$$, ta có thể co giãn liên tục miền của $$f$$ ra toàn bộ $$[0,1]$$ nên $$[f] + [c] = [f]$$.
 - **Phần tử nghịch đảo:** Lớp $$[-f]$$, với $$(-f)(t_1, t_2, \ldots, t_n) = f(1 - t_1, t_2, \ldots, t_n)$$ (phản xạ theo tọa độ thứ nhất). Ta có thể biến dạng liên tục $$f + (-f)$$ về ánh xạ hằng, nên $$[f] + [-f] = 0$$.

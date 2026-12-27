@@ -28,23 +28,32 @@ Bạn có thể kéo giãn một đoạn dây thun $$[0, 1]$$ thành dài gấp 
 
 ---
 
-## Kiến thức cần nhớ: Tính liên thông và Liên thông đường nghiên cứu những gì?
+### Video ngắn: Không Gian Liên Thông & Phản ví dụ Đường cong Sin Tô-pô y = sin(1/x)
 
-### 1. Liên thông (Connectedness): không có tập con "vừa đóng vừa mở" không tầm thường
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0200-connected-sine-curve.mp4"></video>
+</div>
+
+Video dài khoảng 33 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): tách/gộp hai miền mở và trực quan hóa đường cong sin(1/x) dao động vô hạn khi x → 0 — liên thông nhưng không liên thông đường.
+
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+#### 1. Liên thông (Connectedness): không có tập con "vừa đóng vừa mở" không tầm thường
 
 Một không gian $$X$$ bị **không liên thông** khi ta viết được $$X = U \cup V$$ với $$U, V$$ mở, rời nhau và đều khác rỗng. Điều này tương đương hoàn toàn với sự tồn tại một tập con $$U \neq \emptyset, X$$ **vừa mở vừa đóng (clopen)**, hoặc một ánh xạ liên tục toàn ánh $$f: X \to \{0, 1\}$$ (với tô-pô rời rạc).
 
-### 2. Liên thông đường (Path-Connectedness): mạnh hơn liên thông thông thường!
+#### 2. Liên thông đường (Path-Connectedness): mạnh hơn liên thông thông thường!
 
 $$X$$ gọi là **liên thông đường** nếu mọi cặp điểm $$x, y \in X$$ đều nối được bằng một đường cong liên tục $$\gamma: [0, 1] \to X$$ ($$\gamma(0) = x, \gamma(1) = y$$). Mọi không gian liên thông đường đều liên thông, nhưng chiều ngược lại **không đúng** — phản ví dụ kinh điển là **đường cong sin của nhà tô-pô (topologist's sine curve)** $$S = \{(x, \sin(1/x)) : x \in (0, 1]\} \cup (\{0\} \times [-1, 1])$$, liền thành một mảnh (vì là bao đóng của tập liên thông) nhưng không có đường cong liên tục nào chạy từ nhánh dao động sang đoạn trục tung!
 
-### 3. Bất biến tô-pô cực mạnh: đếm số thành phần liên thông khi bỏ đi một điểm
+#### 3. Bất biến tô-pô cực mạnh: đếm số thành phần liên thông khi bỏ đi một điểm
 
 Ảnh liên tục của không gian liên thông luôn liên thông. Nhờ đó, nếu $$f: X \to Y$$ là phép đồng phôi, thì khi bỏ đi một điểm $$p \in X$$ và ảnh $$f(p) \in Y$$, hai phần còn lại $$X \setminus \{p\}$$ và $$Y \setminus \{f(p)\}$$ **phải có cùng số thành phần liên thông**! Đây là công cụ nhanh nhất để phân biệt các không gian 1 chiều.
 
 ---
 
-### Giải thích: Cầm tay chứng minh $$[0, 1] \not\cong S^1$$ bằng kỹ thuật "bỏ 1 điểm"
+#### Giải thích: Cầm tay chứng minh $$[0, 1] \not\cong S^1$$ bằng kỹ thuật "bỏ 1 điểm"
 
 Giả sử phản chứng rằng tồn tại một phép đồng phôi $$f: [0, 1] \to S^1$$. Hãy tự tay kiểm tra điều gì xảy ra khi ta rút một điểm duy nhất ra khỏi hai không gian:
 
@@ -62,16 +71,10 @@ Giả sử phản chứng rằng tồn tại một phép đồng phôi $$f: [0, 
 4. **Đếm số thành phần liên thông ở vế phải:** Bỏ bất kỳ 1 điểm $$q = (\cos \theta_0, \sin \theta_0)$$ nào khỏi đường tròn $$S^1$$, phần còn lại đồng phôi với khoảng mở $$(\theta_0, \theta_0 + 2\pi) \subset \mathbb{R}$$ qua ánh xạ $$\theta \mapsto (\cos \theta, \sin \theta)$$ → vế phải **LIÊN THÔNG** (chỉ có **1 thành phần liên thông**)!
 5. **Mâu thuẫn!** Một không gian không liên thông không thể đồng phôi với một không gian liên thông → kết luận chặt chẽ: **$$[0, 1] \not\cong S^1$$**! (Với đúng chiêu này, thử bỏ 1 điểm cũng chứng minh ngay $$[0, 1] \not\cong (0, 1)$$ vì bỏ đầu mút $$0$$ của $$[0,1]$$ vẫn liên thông, còn bỏ *bất kỳ* điểm nào của $$(0,1)$$ đều tách đôi!)
 
+</details>
+
+
 ---
-
-
-### Video ngắn: Không Gian Liên Thông & Phản ví dụ Đường cong Sin Tô-pô y = sin(1/x)
-
-<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0200-connected-sine-curve.mp4"></video>
-</div>
-
-Video dài khoảng 33 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): tách/gộp hai miền mở và trực quan hóa đường cong sin(1/x) dao động vô hạn khi x → 0 — liên thông nhưng không liên thông đường.
 
 ## 🎯 Từ trực giác đến hình thức
 
@@ -108,10 +111,16 @@ Không gian $$X$$ là **liên thông** nếu nó không tồn tại bất kỳ p
 **Ví dụ 1: Đoạn $$[0, 1]$$ liên thông trong $$\mathbb{R}$$**
 
 <div class="textbook-proof textbook-proof-marked" markdown="1">
+<details markdown="1">
+<summary><strong>🔍 Xem phác thảo chứng minh chi tiết</strong></summary>
+
 **Phác thảo chứng minh:** Giả sử phản chứng tồn tại phép phân ly $$\{U, V\}$$ của $$[0, 1]$$. Không mất tính tổng quát, giả sử $$0 \in U$$. Vì $$V \neq \emptyset$$, chọn một điểm $$b \in V$$ ($$0 < b \le 1$$) và đặt $$s = \sup(U \cap [0, b]) \in [0, b]$$.
 - Nếu $$s \in U$$, thì $$s < b$$ (vì $$b \in V$$ rời với $$U$$). Do $$U$$ mở trong $$[0, 1]$$, tồn tại $$\varepsilon > 0$$ sao cho $$[s, s + \varepsilon) \subseteq U \cap [0, b]$$, mâu thuẫn với định nghĩa $$s = \sup(U \cap [0, b])$$.
 - Nếu $$s \in V$$, thì $$s > 0$$ (vì $$0 \in U$$). Do $$V$$ mở trong $$[0, 1]$$, tồn tại $$\varepsilon > 0$$ sao cho $$(s - \varepsilon, s] \subseteq V$$, suy ra $$U \cap [0, b]$$ không chứa điểm nào trong $$(s - \varepsilon, s]$$, mâu thuẫn với $$s = \sup(U \cap [0, b])$$.
 - Nếu $$s \notin U \cup V$$, mâu thuẫn với $$U \cup V = [0, 1]$$. ∎
+
+</details>
+
 </div>
 
 **Ví dụ 2: Tập số hữu tỉ $$\mathbb{Q}$$ không liên thông trong $$\mathbb{R}$$**
@@ -186,8 +195,14 @@ Cho $$\{A_\alpha\}_{\alpha \in I}$$ là một họ các không gian con liên th
 *Hợp của các tập liên thông có điểm chung - Nguồn minh họa khái niệm*
 
 <div class="textbook-proof textbook-proof-marked" markdown="1">
+<details markdown="1">
+<summary><strong>🔍 Xem chứng minh chi tiết</strong></summary>
+
 **Chứng minh:**  
 Đặt $$A = \bigcup_\alpha A_\alpha$$ và chọn $$x_0 \in \bigcap_\alpha A_\alpha$$. Xét ánh xạ liên tục bất kỳ $$f: A \to \{0, 1\}$$, giả sử $$f(x_0) = 0$$. Với mỗi $$\alpha$$, ánh xạ thu hẹp $$f|_{A_\alpha}$$ liên tục trên không gian liên thông $$A_\alpha$$ nên là ánh xạ hằng, do đó $$f|_{A_\alpha} \equiv f(x_0) = 0$$. Suy ra $$f \equiv 0$$ trên toàn bộ $$A$$, nên $$A$$ liên thông. ∎
+
+</details>
+
 </div>
 
 <div class="textbook-theorem" markdown="1">
@@ -196,7 +211,13 @@ Nếu $$A$$ liên thông và $$A \subseteq B \subseteq \text{cl}(A)$$, thì $$B$
 </div>
 
 <div class="textbook-proof textbook-proof-marked" markdown="1">
+<details markdown="1">
+<summary><strong>🔍 Xem chứng minh chi tiết</strong></summary>
+
 **Chứng minh:** Giả sử $$B = U \cup V$$ là một phép phân ly của $$B$$ (với $$U, V$$ mở trong $$B$$). Vì $$A \subseteq B$$ liên thông nên $$A$$ nằm trọn trong $$U$$ hoặc $$V$$; giả sử $$A \subseteq U$$. Khi đó $$V$$ là tập mở trong $$B$$ rời với $$A$$, nên không điểm nào của $$V$$ thuộc $$\text{cl}_B(A) = \text{cl}(A) \cap B = B$$, suy ra $$V = \emptyset$$ — mâu thuẫn. ∎
+
+</details>
+
 </div>
 
 ---
@@ -207,8 +228,14 @@ Nếu $$X$$ và $$Y$$ đều liên thông, thì không gian tích $$X \times Y$$
 </div>
 
 <div class="textbook-proof" markdown="1">
+<details markdown="1">
+<summary><strong>🔍 Xem phác thảo chứng minh chi tiết</strong></summary>
+
 **Phác thảo chứng minh:**  
 Nếu $$X = \emptyset$$ hoặc $$Y = \emptyset$$ thì $$X \times Y = \emptyset$$ liên thông tầm thường. Với $$X, Y \neq \emptyset$$, cố định $$x_0 \in X$$. Các lát cắt $$\{x_0\} \times Y \cong Y$$ và $$X \times \{y\} \cong X$$ (với mọi $$y \in Y$$) đều liên thông. Với mỗi $$y \in Y$$, tập $$T_y = (\{x_0\} \times Y) \cup (X \times \{y\})$$ liên thông vì hai mảnh giao nhau tại $$(x_0, y)$$. Hơn nữa mọi $$T_y$$ đều chứa $$\{x_0\} \times Y$$, nên hợp $$\bigcup_{y \in Y} T_y = X \times Y$$ là tập liên thông.
+
+</details>
+
 </div>
 
 ---
@@ -299,7 +326,7 @@ $$
 Đặt $$S = \{(x, \sin(1/x)) : 0 < x \le 1\}$$. Khi đó $$S$$ liên thông (là ảnh liên tục của $$(0, 1]$$), nên bao đóng $$\overline{S} = S \cup (\{0\} \times [-1, 1])$$ **liên thông** (mọi tập trung gian $$S \subseteq A \subseteq \overline{S}$$, kể cả $$S \cup \{(0,0)\}$$, cũng đều liên thông nhưng không liên thông đường). Lý do: giả sử có đường đi liên tục $$\gamma(t) = (x(t), y(t))$$ nối $$(0,0)$$ tới một điểm thuộc $$S$$; đặt $$t_0 = \sup\{t \in [0,1] : x(t) = 0\} < 1$$, khi $$t \to t_0^+$$ ta có $$x(t) \to 0^+$$ nên $$y(t) = \sin(1/x(t))$$ dao động giữa $$-1$$ và $$1$$, mâu thuẫn với tính liên tục của $$y$$ tại $$t_0$$.
 
 ![Topologist's sine curve]({{ site.baseurl }}/public/images/diagrams/svg/02_00_topologist_sine_curve.svg)  
-*Đường cong sin của nhà tô-pô - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Topologist%27s_sine_curve.svg)*
+*Đường cong sin của nhà tô-pô*
 
 ---
 

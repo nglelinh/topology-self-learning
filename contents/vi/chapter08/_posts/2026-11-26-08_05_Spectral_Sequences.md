@@ -21,7 +21,14 @@ description: "Dãy phổ trong Tôpô Đại số: Định lý Leray–Serre cho
 
 ![Bảng dãy phổ Leray-Serre với các vi phân d_r]({{ site.imgurl }}/chapter_img/chapter08/08_05_spectral_sequence.png)
 
-## 🗺️ Kiến thức cần nhớ: Cấu trúc một Dãy phổ Đối đồng điều
+### Video ngắn: Dãy Phổ E₂ → E₃ → E∞ & Các Vi Phân Nhảy Bậc d_r
+
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0805-spectral-sequences.mp4"></video>
+
+Video dài khoảng 10 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): các mũi tên vi phân d_r nhảy bậc (r, 1-r) khử dần các cặp hạng tử cho tới trang giới hạn E∞.
+
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
 
 Theo Chương 10 của [*Algebraic Topology: A Comprehensive Introduction* (L. Maxim)](https://people.math.wisc.edu/~lmaxim/topbookf.pdf):
 
@@ -35,13 +42,8 @@ Theo Chương 10 của [*Algebraic Topology: A Comprehensive Introduction* (L. M
 3. **Hội tụ và Đọc kết quả theo đường chéo $$p + q = n$$:**
    Vì $$d_r$$ nhảy ra ngoài góc phần tư I khi $$r$$ đủ lớn, tại mỗi ô $$(p,q)$$ dãy dừng ở $$E_\infty^{p,q}$$, và $$H^n(E)$$ được lắp ghép từ các mảnh trên đường chéo $$p + q = n$$.
 
-## 🧮 Ví dụ tính tay làm từng bước: Tính $$H^*(\Omega S^n; \mathbb{Z})$$ bằng Dãy phổ Leray–Serre
+#### 🧮 Ví dụ tính tay làm từng bước: Tính $$H^*(\Omega S^n; \mathbb{Z})$$ bằng Dãy phổ Leray–Serre
 
-### Video ngắn: Dãy Phổ E₂ → E₃ → E∞ & Các Vi Phân Nhảy Bậc d_r
-
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0805-spectral-sequences.mp4"></video>
-
-Video dài khoảng 10 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): các mũi tên vi phân d_r nhảy bậc (r, 1-r) khử dần các cặp hạng tử cho tới trang giới hạn E∞.
 
 Xét phân thớ đường đi (path-loop fibration) trên mặt cầu $$S^n$$ ($$n \ge 2$$):
 $$\Omega S^n \hookrightarrow PS^n \longrightarrow S^n,$$
@@ -55,6 +57,11 @@ trong đó không gian đường $$PS^n$$ **khả rút** ($$H^k(PS^n) = 0$$ vớ
    Để mọi ô $$(p,q) \neq (0,0)$$ bị triệt tiêu ở $$E_\infty$$, mỗi $$d_n: H^q(\Omega S^n) \to H^{q-n+1}(\Omega S^n)$$ phải là **đẳng cấu** với mọi $$q \ge n-1$$, và $$H^q(\Omega S^n) = 0$$ với $$0 < q < n-1$$!
    Suy ra ngay bằng quy nạp:
    $$H^q(\Omega S^n; \mathbb{Z}) \cong \begin{cases} \mathbb{Z} & \text{nếu } q \text{ chia hết cho } n-1, \\ 0 & \text{trường hợp khác.} \end{cases}$$
+
+</details>
+
+
+---
 
 ## 🌊 Hai hệ quả đặc biệt: Dãy Gysin, Dãy Wang và $$\pi_{n+1}(S^n)$$
 

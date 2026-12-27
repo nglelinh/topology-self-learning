@@ -25,31 +25,33 @@ Bài giảng này trang bị hai công cụ sinh tô-pô hiệu quả nhất: **
 
 ---
 
-## Kiến thức cần nhớ: Cơ sở và Tiền cơ sở hoạt động như thế nào?
-
-### 1. Cơ sở (Basis): hai điều kiện để một họ tập con "sinh" được tô-pô
-
 #### Video ngắn: Cơ Sở & Tiền Cơ Sở — So Sánh Đĩa Tròn Và Hình Vuông
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0101-basis-subbasis.mp4"></video>
 
 Video dài khoảng 16 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): giao 2 dải tiền cơ sở thành hình chữ nhật mở và lồng đĩa tròn – hình vuông để chứng minh hai cơ sở tương đương.
 
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+#### 1. Cơ sở (Basis): hai điều kiện để một họ tập con "sinh" được tô-pô
+
+
 Không phải họ tập con $$\mathcal{B}$$ nào cũng làm cơ sở được. Để họ mọi phép hợp của các phần tử trong $$\mathcal{B}$$ tự động thỏa mãn 3 tiên đề tô-pô, $$\mathcal{B}$$ cần đúng hai tính chất: (1) **phủ kín $$X$$** (mọi điểm $$x \in X$$ đều nằm trong ít nhất một $$B \in \mathcal{B}$$), và (2) **khép kín cục bộ dưới phép giao** (nếu $$x \in B_1 \cap B_2$$ thì luôn nhét được một viên gạch nhỏ hơn $$B_3 \in \mathcal{B}$$ sao cho $$x \in B_3 \subseteq B_1 \cap B_2$$).
 
-### 2. Tiền cơ sở (Subbasis): sinh tô-pô theo quy trình 2 bước
+#### 2. Tiền cơ sở (Subbasis): sinh tô-pô theo quy trình 2 bước
 
 Đôi khi ngay cả việc kiểm tra điều kiện giao (2) cũng hơi phiền phức — lúc đó ta chỉ cần chọn một họ tập con $$\mathcal{S}$$ bất kỳ phủ $$X$$ làm **tiền cơ sở**. Quy trình 2 bước cố định là:
 - **Bước 1:** Lấy tất cả các **giao hữu hạn** của các tập trong $$\mathcal{S}$$ → thu được cơ sở $$\mathcal{B}$$.
 - **Bước 2:** Lấy tất cả các **hợp tùy ý** của các tập trong $$\mathcal{B}$$ → thu được tô-pô nhỏ nhất chứa $$\mathcal{S}$$.
 
-### 3. So sánh hai tô-pô qua cơ sở (nhanh gấp bội!)
+#### 3. So sánh hai tô-pô qua cơ sở (nhanh gấp bội!)
 
 Muốn chứng minh $$\tau'$$ mịn hơn $$\tau$$ ($$\tau \subseteq \tau'$$), ta không cần kiểm tra mọi tập mở trong $$\tau$$: chỉ cần kiểm tra với từng viên gạch cơ sở $$B \in \mathcal{B}$$ và mọi $$x \in B$$, luôn tồn tại viên gạch $$B' \in \mathcal{B}'$$ sao cho $$x \in B' \subseteq B$$.
 
 ---
 
-### Giải thích: Cầm tay sinh tô-pô từ tiền cơ sở và so sánh Euclid vs. Sorgenfrey
+#### Giải thích: Cầm tay sinh tô-pô từ tiền cơ sở và so sánh Euclid vs. Sorgenfrey
 
 **Ví dụ 1 — Sinh tô-pô 2 bước trên $$X = \{1, 2, 3\}$$:**
 Cho tiền cơ sở $$\mathcal{S} = \bigl\{\{1, 2\},\; \{2, 3\}\bigr\}$$ (hiển nhiên phủ kín $$X$$).
@@ -66,6 +68,9 @@ Cho tiền cơ sở $$\mathcal{S} = \bigl\{\{1, 2\},\; \{2, 3\}\bigr\}$$ (hiển
 - Chiều $$\tau_E \subseteq \tau_l$$: Lấy bất kỳ khoảng mở $$(a, b)$$ và điểm $$x \in (a, b)$$. Ta luôn nhét được khoảng nửa mở $$[x, b) \in \mathcal{B}_l$$ thỏa $$x \in [x, b) \subseteq (a, b)$$ → **$$\tau_l$$ mịn hơn $$\tau_E$$**.
 - Chiều ngược lại $$\tau_l \subseteq \tau_E$$? Thử tại điểm $$x = 0 \in [0, 1) \in \mathcal{B}_l$$: mọi khoảng mở Euclid $$(a, b)$$ chứa $$0$$ đều phải có $$a < 0$$, nên nó chứa cả các số âm $$a/2 \notin [0, 1)$$! Do đó không có viên gạch Euclid nào lọt vào trong $$[0, 1)$$ chứa $$0$$ → **$$\tau_l$$ mịn hơn thực sự $$\tau_E$$** ($$\tau_E \subsetneq \tau_l$$)!
 
+</details>
+
+
 ---
 
 ## 🎯 Từ trực giác đến hình thức
@@ -75,7 +80,7 @@ Cho tiền cơ sở $$\mathcal{S} = \bigl\{\{1, 2\},\; \{2, 3\}\bigr\}$$ (hiển
 Có thể hình dung cơ sở của một tô-pô giống như các mảnh ghép LEGO cơ bản: ta không cần chuẩn bị sẵn mọi mô hình phức tạp, mà chỉ cần một tập hợp mảnh ghép chuẩn rồi ghép chúng lại với nhau. Trong tô-pô, các phần tử cơ sở (như các khoảng mở $$(a, b)$$ trong $$\mathbb{R}$$) là những mảnh ghép cơ bản, còn mọi tập mở bất kỳ đều thu được bằng phép lấy hợp. Chẳng hạn, tập mở $$U = (0, 1) \cup (2, 5) \cup (7, 10)$$ đơn giản là hợp của ba phần tử cơ sở $$(0, 1)$$, $$(2, 5)$$ và $$(7, 10)$$.
 
 ![LEGO analogy for basis]({{ site.baseurl }}/public/images/diagrams/svg/01_01_subbasis_to_basis.svg)  
-*Các mảnh ghép LEGO minh họa cho phần tử cơ sở - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lego_Color_Bricks.jpg)*
+*Các mảnh ghép LEGO minh họa cho phần tử cơ sở*
 
 ---
 

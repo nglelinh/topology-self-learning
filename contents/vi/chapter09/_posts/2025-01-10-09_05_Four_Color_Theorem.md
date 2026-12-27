@@ -28,28 +28,29 @@ Bài toán được Francis Guthrie nêu ra năm 1852 nhưng phải đến năm 
 Trong bài học này, chúng ta sẽ tìm hiểu phát biểu chính xác của định lý Bốn màu, lịch sử chứng minh, mối liên hệ với tô-pô đồ thị phẳng và các ứng dụng thực tế của bài toán tô màu đồ thị.
 
 ![Four color map]({{ site.baseurl }}/public/images/diagrams/svg/09_05_four_color_k4_dual.svg)  
-*Bản đồ được tô bằng bốn màu - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:4-colour_problem.png)*
+*Bản đồ được tô bằng bốn màu*
 
 **Vì sao kiến thức này quan trọng?** Định lý Bốn màu gắn kết chặt chẽ tô-pô của mặt phẳng với lý thuyết đồ thị, đồng thời mở ra hướng ứng dụng rộng rãi của bài toán tô màu đồ thị trong lập lịch, phân bổ tài nguyên và thiết kế trình biên dịch.
 
 ---
 
-## 🗺️ Kiến thức cần nhớ: Tô-pô mặt phẳng khống chế việc tô màu như thế nào?
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
 
-### 1. Chuyển Bản đồ sang Đồ thị Đối ngẫu Phẳng
+#### 1. Chuyển Bản đồ sang Đồ thị Đối ngẫu Phẳng
 - **Bản chất:** Đặt một **đỉnh** vào tâm mỗi quốc gia và nối hai đỉnh bằng một **cạnh** nếu hai nước có chung đoạn biên giới. Bài toán tô màu bản đồ lập tức trở thành bài toán tô màu đỉnh của một **đồ thị phẳng** (đồ thị vẽ được trên mặt phẳng sao cho không có hai cạnh nào cắt nhau).
 
-### 2. Công thức Euler & Ràng buộc độ thưa của Đồ thị Phẳng
+#### 2. Công thức Euler & Ràng buộc độ thưa của Đồ thị Phẳng
 - **Bản chất:** Chính **tô-pô của mặt phẳng / mặt cầu** ($$\chi = 2$$) đặt một trần cứng lên số cạnh tối đa của đồ thị phẳng: $$E \le 3V - 6$$! Nhờ trần cứng này, đồ thị phẳng không thể chứa đồ thị đầy đủ $$K_5$$ (cần 5 màu) và luôn tồn tại đỉnh có bậc thấp ($$\le 5$$).
 
-### 3. Dây chuyền Kempe, Phương pháp Phóng điện & Kiểm chứng Hình thức
+#### 3. Dây chuyền Kempe, Phương pháp Phóng điện & Kiểm chứng Hình thức
 - **Bản chất:** Để hạ từ 6 màu (rất dễ) xuống 5 màu (Kempe–Heawood), ta đảo màu dọc theo một đường đi xen kẽ 2 màu (**dây chuyền Kempe**). Để hạ tiếp xuống 4 màu, Appel–Haken (1976), Robertson–Sanders–Seymour–Thomas (1996) và Gonthier (2005, kiểm chứng hoàn toàn trên hệ thống **Coq**) kết hợp **phương pháp phóng điện** (tìm tập cấu hình không thể tránh khỏi) với phép rút gọn tổ hợp.
 
 ---
 
-## 🧮 Ví dụ tính tay làm từng bước
+#### 🧮 Ví dụ tính tay làm từng bước
 
-### Ví dụ 1: Chứng minh trong 4 dòng rằng mọi đồ thị phẳng luôn có đỉnh bậc $$\le 5$$ (và suy ra Định lý 6 màu!)
+#### Ví dụ 1: Chứng minh trong 4 dòng rằng mọi đồ thị phẳng luôn có đỉnh bậc $$\le 5$$ (và suy ra Định lý 6 màu!)
 Xét một đồ thị phẳng đơn liên thông có $$V \ge 3$$ đỉnh, $$E$$ cạnh và $$F$$ mặt:
 1. Vì đồ thị đơn nên mỗi mặt (kể cả mặt vô hạn bên ngoài) được bao bởi ít nhất **3 cạnh**, còn mỗi cạnh nằm trên tối đa **2 mặt**:
    $$
@@ -69,7 +70,7 @@ Xét một đồ thị phẳng đơn liên thông có $$V \ge 3$$ đỉnh, $$E$$
 
 **Hệ quả tức thì — Chứng minh Định lý 6 màu trong 2 câu:** Dùng quy nạp theo số đỉnh $$V$$: chọn đỉnh $$v^*$$ có bậc $$\le 5$$, xóa $$v^*$$ đi, tô phần còn lại bằng $$6$$ màu theo giả thiết quy nạp; khi gắn $$v^*$$ trở lại, nó chỉ có tối đa $$5$$ hàng xóm nên luôn còn dư ít nhất **1 trong 6 màu** để tô cho $$v^*$$!
 
-### Ví dụ 2: Kiểm tra Định lý Heawood — Tại sao trên Mặt xuyến ($$g=1$$) cần tới 7 màu?
+#### Ví dụ 2: Kiểm tra Định lý Heawood — Tại sao trên Mặt xuyến ($$g=1$$) cần tới 7 màu?
 Trên mặt đóng định hướng được có $$g \ge 1$$ lỗ, công thức Heawood (chứng minh trọn vẹn bởi Ringel–Youngs năm 1968) cho số màu tối đa cần thiết:
 $$
 H(g) = \left\lfloor \frac{7 + \sqrt{1 + 48g}}{2} \right\rfloor.
@@ -78,7 +79,7 @@ Kiểm tra bằng tay hai giá trị đầu tiên:
 - **Mặt cầu / mặt phẳng ($$g = 0$$):** $$H(0) = \left\lfloor \frac{7 + 1}{2} \right\rfloor = 4$$ (chính là Định lý Bốn màu!).
 - **Mặt xuyến / bánh donut ($$g = 1$$):** $$H(1) = \left\lfloor \frac{7 + \sqrt{49}}{2} \right\rfloor = \frac{14}{2} = 7$$! (Thật vậy, trên mặt xuyến bạn có thể vẽ 7 quốc gia đôi một tiếp giáp nhau — đồ thị $$K_7$$ — nên 6 màu hoàn toàn bất lực!)
 
-### Giải thích: Con đường 4 bước từ công thức Euler đến Định lý Bốn màu
+#### Giải thích: Con đường 4 bước từ công thức Euler đến Định lý Bốn màu
 
 #### Bước 1: Dùng tô-pô mặt cầu ($$\chi = 2$$) để chặn mật độ cạnh
 Bất đẳng thức $$E \le 3V - 6$$ (suy ra từ $$V - E + F = 2$$) chứng minh đồ thị phẳng luôn "thưa" và luôn có đỉnh bậc $$\le 5$$ — lập tức cho ta Định lý 6 màu.
@@ -101,6 +102,9 @@ V - E + F = 2
 \;\xrightarrow{\;\text{Phóng điện + Coq}\;}\;
 \text{Định lý Bốn màu}.
 $$
+
+</details>
+
 
 ---
 
@@ -202,6 +206,9 @@ Với mọi đồ thị phẳng liên thông, công thức Euler $$V - E + F = 2
 </div>
 
 <div class="textbook-proof" markdown="1">
+<details markdown="1">
+<summary><strong>🔍 Xem chứng minh chi tiết</strong></summary>
+
 **Chứng minh (phác thảo quy nạp theo số đỉnh):**
 
 1. Từ công thức Euler, mọi đồ thị phẳng đơn đều tồn tại ít nhất một đỉnh $$v$$ có bậc $$\le 5$$.
@@ -209,6 +216,9 @@ Với mọi đồ thị phẳng liên thông, công thức Euler $$V - E + F = 2
 3. Khôi phục đỉnh $$v$$:
    - Nếu các đỉnh kề của $$v$$ dùng tối đa 4 màu (luôn đúng khi $$\deg(v) \le 4$$), luôn còn ít nhất 1 màu trong 5 màu để tô cho $$v$$.
    - Nếu $$\deg(v) = 5$$ và cả 5 đỉnh kề $$v_1, v_2, v_3, v_4, v_5$$ (theo thứ tự quanh $$v$$) mang 5 màu khác nhau, ta dùng lập luận **dây chuyền Kempe**: xét đồ thị con sinh bởi hai màu của $$v_1$$ và $$v_3$$. Nếu $$v_1$$ và $$v_3$$ nằm ở hai thành phần liên thông khác nhau, đổi hai màu trong thành phần chứa $$v_1$$ để giải phóng một màu cho $$v$$. Nếu chúng nối nhau tạo thành một đường ngăn cách $$v_2$$ với $$v_4$$, thì $$v_2$$ và $$v_4$$ không thể nối với nhau bằng dây chuyền hai màu của chúng (do tính phẳng của đồ thị), nên ta đổi màu ở thành phần chứa $$v_2$$ để giải phóng một màu cho $$v$$.
+
+</details>
+
 </div>
 
 **Vì sao lập luận đơn giản này không kéo xuống 4 màu được?** Khi chỉ có 4 màu, một đỉnh bậc 5 có thể tiếp giáp với cả 4 màu theo nhiều cấu hình phức tạp khiến việc hoán đổi một dây chuyền Kempe làm hỏng dây chuyền khác (chính là lỗ hổng trong chứng minh năm 1879 của Kempe).

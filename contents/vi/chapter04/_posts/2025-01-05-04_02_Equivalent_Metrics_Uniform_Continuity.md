@@ -24,7 +24,7 @@ Trên cùng một tập hợp có thể tồn tại nhiều metric khác nhau nh
 **Tính liên tục đều** (uniform continuity) là điều kiện mạnh hơn tính liên tục thông thường: hằng số $$\delta$$ chỉ phụ thuộc vào $$\varepsilon$$, không phụ thuộc vào điểm $$x$$ đang xét. Nhờ đó, ta kiểm soát được độ biến thiên của hàm một cách đồng nhất trên toàn miền xác định, cho phép thác triển hàm từ một tập con trù mật hoặc tận dụng tính compact qua định lý Heine–Cantor.
 
 ![Uniform continuity visualization]({{ site.baseurl }}/public/images/diagrams/svg/04_02_uniform_vs_lipschitz.svg)  
-*Minh họa hàm liên tục nhưng không liên tục đều – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nonuniform_continuity.svg)*
+*Minh họa hàm liên tục nhưng không liên tục đều*
 
 Một lớp đặc biệt của hàm liên tục đều là hàm **Lipschitz** và **ánh xạ co** (contraction mapping). Định lý điểm bất động Banach khẳng định mọi ánh xạ co trên một không gian metric đầy đủ đều có duy nhất một điểm bất động, và dãy lặp xuất phát từ bất kỳ điểm nào cũng hội tụ về điểm bất động đó.
 
@@ -32,30 +32,33 @@ Trong bài học này, chúng ta sẽ khảo sát các tiêu chuẩn nhận bi�
 
 ---
 
-## 🗺️ Kiến thức cần nhớ: Phân tầng Tương đương Metric & Tính Liên tục Đều
-
-### 1. Ba tầng Tương đương giữa hai Metric $$d_1, d_2$$ trên cùng tập $$X$$
-- **Tương đương mạnh (Lipschitz):** Tồn tại hằng số $$c, C > 0$$ sao cho $$c\,d_1(x,y) \le d_2(x,y) \le C\,d_1(x,y)$$ với mọi $$x, y$$. Bảo toàn **tất cả**: tập mở, dãy Cauchy, tính đầy đủ và liên tục đều!
-- **Tương đương đều (Uniformly equivalent):** Ánh xạ đồng nhất liên tục đều hai chiều — bảo toàn tính đầy đủ và liên tục đều, nhưng không nhất thiết có hằng số Lipschitz toàn cục.
-- **Tương đương tô-pô (Topologically equivalent):** Sinh cùng họ tập mở $$\tau_{d_1} = \tau_{d_2}$$ — bảo toàn hội tụ và liên tục, nhưng có thể **phá vỡ tính đầy đủ**!
-
-### 2. Liên tục tại điểm vs. Liên tục Đều (Uniform Continuity)
-
 #### Video ngắn: Liên Tục Tại Điểm vs Liên Tục Đều Trên f(x) = x^2
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0402-uniform-continuity.mp4"></video>
 
 Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): trượt hộp (δ, ε) dọc đồ thị f(x) = x^2 để thấy δ bị bóp nghẹt về 0 khi x lớn dần.
+
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+#### 1. Ba tầng Tương đương giữa hai Metric $$d_1, d_2$$ trên cùng tập $$X$$
+- **Tương đương mạnh (Lipschitz):** Tồn tại hằng số $$c, C > 0$$ sao cho $$c\,d_1(x,y) \le d_2(x,y) \le C\,d_1(x,y)$$ với mọi $$x, y$$. Bảo toàn **tất cả**: tập mở, dãy Cauchy, tính đầy đủ và liên tục đều!
+- **Tương đương đều (Uniformly equivalent):** Ánh xạ đồng nhất liên tục đều hai chiều — bảo toàn tính đầy đủ và liên tục đều, nhưng không nhất thiết có hằng số Lipschitz toàn cục.
+- **Tương đương tô-pô (Topologically equivalent):** Sinh cùng họ tập mở $$\tau_{d_1} = \tau_{d_2}$$ — bảo toàn hội tụ và liên tục, nhưng có thể **phá vỡ tính đầy đủ**!
+
+#### 2. Liên tục tại điểm vs. Liên tục Đều (Uniform Continuity)
+
+
 - **Bản chất:** Ở tính liên tục thường, bán kính $$\delta$$ phụ thuộc vào cả $$\varepsilon$$ **lẫn vị trí điểm $$x$$** (nơi hàm dốc đứng, $$\delta$$ phải co nhỏ xíu!). Ở **liên tục đều**, chỉ cần **một $$\delta(\varepsilon)$$ duy nhất** dùng chung cho *toàn bộ* không gian $$X$$!
 
-### 3. Định lý Heine–Cantor & Mở rộng Hàm Liên tục Đều
+#### 3. Định lý Heine–Cantor & Mở rộng Hàm Liên tục Đều
 - **Bản chất:** Trên miền **compact**, liên tục tự động kéo theo liên tục đều (Heine–Cantor). Quan trọng hơn: hàm liên tục đều **biến dãy Cauchy thành dãy Cauchy**, cho phép thác triển duy nhất một hàm từ tập trù mật (như $$\mathbb{Q}$$) lên toàn bộ không gian đầy đủ (như $$\mathbb{R}$$)!
 
 ---
 
-## 🧮 Ví dụ tính tay làm từng bước
+#### 🧮 Ví dụ tính tay làm từng bước
 
-### Ví dụ 1: Kiểm tra tương đương mạnh trên $$\mathbb{R}^2$$ giữa $$d_1, d_2, d_\infty$$
+#### Ví dụ 1: Kiểm tra tương đương mạnh trên $$\mathbb{R}^2$$ giữa $$d_1, d_2, d_\infty$$
 Với mọi $$x = (x_1, x_2),\; y = (y_1, y_2) \in \mathbb{R}^2$$, đặt $$a = \lvert x_1 - y_1\rvert \ge 0,\; b = \lvert x_2 - y_2\rvert \ge 0$$. Ta kiểm tra chuỗi bất đẳng thức bằng tay:
 1. $$\max(a, b) = \sqrt{\max(a^2, b^2)} \le \sqrt{a^2 + b^2} \implies d_\infty \le d_2$$.
 2. $$a^2 + b^2 \le a^2 + 2ab + b^2 = (a+b)^2 \implies d_2 \le d_1$$.
@@ -66,7 +69,7 @@ d_\infty(x,y) \le d_2(x,y) \le d_1(x,y) \le 2\,d_\infty(x,y)!
 $$
 Vậy $$d_1, d_2, d_\infty$$ **tương đương mạnh** với nhau — mọi tính chất tô-pô, dãy Cauchy và tính đầy đủ đều giống hệt nhau!
 
-### Ví dụ 2: Kiểm chứng $$f(x) = x^2$$ KHÔNG liên tục đều trên $$\mathbb{R}$$, còn $$g(x) = \sqrt{x}$$ THÌ CÓ trên $$[0, \infty)$$
+#### Ví dụ 2: Kiểm chứng $$f(x) = x^2$$ KHÔNG liên tục đều trên $$\mathbb{R}$$, còn $$g(x) = \sqrt{x}$$ THÌ CÓ trên $$[0, \infty)$$
 - **Với $$f(x) = x^2$$ trên $$\mathbb{R}$$:** Chọn hai dãy tiến sát nhau $$x_n = n$$ và $$y_n = n + \frac{1}{n}$$.
   - Khoảng cách đầu vào: $$\lvert x_n - y_n\rvert = \frac{1}{n} \longrightarrow 0$$.
   - Khoảng cách đầu ra: $$\lvert f(y_n) - f(x_n)\rvert = \left(n + \frac{1}{n}\right)^2 - n^2 = 2 + \frac{1}{n^2} > 2$$ với mọi $$n$$!
@@ -77,7 +80,7 @@ Vậy $$d_1, d_2, d_\infty$$ **tương đương mạnh** với nhau — mọi t�
   $$
   Vậy $$\lvert \sqrt{x} - \sqrt{y}\rvert \le \sqrt{\lvert x - y\rvert}$$ mọi nơi! Chỉ cần chọn $$\delta = \varepsilon^2$$ (không hề phụ thuộc $$x$$!), suy ra $$\sqrt{x}$$ **liên tục đều trên toàn bộ $$[0, \infty)$$** dù đạo hàm tiến ra $$+\infty$$ tại $$0$$!
 
-### Giải thích: Bản chất của 3 mức tương đương và vai trò của Liên tục Đều
+#### Giải thích: Bản chất của 3 mức tương đương và vai trò của Liên tục Đều
 
 #### Bước 1: Phân biệt "cùng tập mở" với "cùng dãy Cauchy"
 Metric bị chặn $$d'(x,y) = \frac{\lvert x-y\rvert}{1 + \lvert x-y\rvert}$$ hay $$\lvert \arctan x - \arctan y\rvert$$ giữ nguyên tập mở của $$\mathbb{R}$$, nhưng ở vùng $$x \to +\infty$$ nó nén khoảng cách lại quá mạnh khiến dãy $$x_n = n$$ đột nhiên trở thành dãy Cauchy không hội tụ!
@@ -98,6 +101,9 @@ $$
 \;\Longrightarrow\;
 \text{Tương đương tô-pô }(\tau_{d_1} = \tau_{d_2}).
 $$
+
+</details>
+
 
 ---
 
@@ -327,12 +333,18 @@ Mọi ánh xạ liên tục đều đều liên tục.
 Hàm $$f(x) = x^2$$ liên tục nhưng không liên tục đều trên $$\mathbb{R}$$.
 
 <div class="textbook-proof" markdown="1">
+<details markdown="1">
+<summary><strong>🔍 Xem chứng minh chi tiết</strong></summary>
+
 **Chứng minh:**  
 Chọn $$\varepsilon = 1$$. Giả sử tồn tại $$\delta > 0$$ thỏa mãn định nghĩa liên tục đều. Xét $$x = 1/\delta$$ và $$x' = x + \delta/2$$. Khi đó $$|x - x'| = \delta/2 < \delta$$, nhưng:
 $$
 |f(x') - f(x)| = |(x + \delta/2)^2 - x^2| = x\delta + \frac{\delta^2}{4} = 1 + \frac{\delta^2}{4} > 1 = \varepsilon
 $$
 Mâu thuẫn với giả thiết liên tục đều.
+
+</details>
+
 </div>
 
 ---
@@ -358,9 +370,15 @@ Nếu $$f: K \to Y$$ là ánh xạ liên tục và $$K$$ là không gian metric 
 </div>
 
 <div class="textbook-proof" markdown="1">
+<details markdown="1">
+<summary><strong>🔍 Xem chứng minh chi tiết</strong></summary>
+
 **Chứng minh:**  
 Cho $$\varepsilon > 0$$. Với mỗi $$x \in K$$, do $$f$$ liên tục tại $$x$$, tồn tại $$\delta_x > 0$$ sao cho $$B(x, \delta_x) \subseteq f^{-1}(B(f(x), \varepsilon/2))$$. Họ $$\{B(x, \delta_x/2)\}_{x \in K}$$ là một phủ mở của $$K$$. Vì $$K$$ compact, tồn tại phủ con hữu hạn ứng với các điểm $$x_1, \ldots, x_n$$. Đặt $$\delta = \min_{1 \le i \le n} (\delta_{x_i}/2) > 0$$.  
 Với mọi $$x, x' \in K$$ thỏa $$d_K(x, x') < \delta$$, tồn tại $$i$$ sao cho $$x \in B(x_i, \delta_{x_i}/2)$$. Theo bất đẳng thức tam giác, $$d_K(x', x_i) \le d_K(x', x) + d_K(x, x_i) < \delta + \delta_{x_i}/2 \le \delta_{x_i}$$, nên $$x' \in B(x_i, \delta_{x_i})$$. Do đó cả $$f(x)$$ và $$f(x')$$ đều thuộc $$B(f(x_i), \varepsilon/2)$$, suy ra $$d_Y(f(x), f(x')) < \varepsilon$$.
+
+</details>
+
 </div>
 
 <div class="textbook-theorem" markdown="1">

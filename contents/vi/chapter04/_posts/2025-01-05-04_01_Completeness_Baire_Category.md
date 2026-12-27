@@ -32,29 +32,32 @@ Trong bài học này, chúng ta sẽ tìm hiểu định nghĩa và các ví d�
 
 ---
 
-## 🗺️ Kiến thức cần nhớ: Tính đầy đủ và Phạm trù Baire là gì?
-
-### 1. Dãy Cauchy & Không gian Metric Đầy đủ (Complete Metric Space)
-- **Bản chất:** Một dãy $$(x_n)$$ là **dãy Cauchy** nếu các phần tử tiến sát lại gần *nhau* ($$d(x_m, x_n) \to 0$$) mà không cần biết trước giới hạn là ai. Không gian gọi là **đầy đủ** nếu **mọi dãy Cauchy đều hội tụ** về một điểm *nằm trong* không gian đó.
-- **Lưu ý tô-pô quan trọng:** Tính đầy đủ là tính chất **metric**, KHÔNG phải bất biến tô-pô! (Khoảng mở $$(0, 1)$$ đồng phôi với $$\mathbb{R}$$, nhưng $$\mathbb{R}$$ đầy đủ còn $$(0, 1)$$ bị thủng hai đầu mút nên không đầy đủ!)
-
-### 2. Nguyên lý Ánh xạ co Banach (Banach Fixed-Point Theorem)
-
 #### Video ngắn: Ánh Xạ Co Banach & Quỹ Đạo Hội Tụ Về Điểm Bất Động
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0401-banach-fixed-point.mp4"></video>
 
 Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): biểu đồ mạng nhện cho thấy quỹ đạo lặp xₙ₊₁ = T(xₙ) xoắn ốc hội tụ chắc chắn về điểm bất động duy nhất x*.
+
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+#### 1. Dãy Cauchy & Không gian Metric Đầy đủ (Complete Metric Space)
+- **Bản chất:** Một dãy $$(x_n)$$ là **dãy Cauchy** nếu các phần tử tiến sát lại gần *nhau* ($$d(x_m, x_n) \to 0$$) mà không cần biết trước giới hạn là ai. Không gian gọi là **đầy đủ** nếu **mọi dãy Cauchy đều hội tụ** về một điểm *nằm trong* không gian đó.
+- **Lưu ý tô-pô quan trọng:** Tính đầy đủ là tính chất **metric**, KHÔNG phải bất biến tô-pô! (Khoảng mở $$(0, 1)$$ đồng phôi với $$\mathbb{R}$$, nhưng $$\mathbb{R}$$ đầy đủ còn $$(0, 1)$$ bị thủng hai đầu mút nên không đầy đủ!)
+
+#### 2. Nguyên lý Ánh xạ co Banach (Banach Fixed-Point Theorem)
+
+
 - **Bản chất:** Nếu $$T: X \to X$$ co mọi khoảng cách lại theo tỷ lệ $$k < 1$$ ($$d(Tx, Ty) \le k\,d(x, y)$$) trên một không gian **đầy đủ**, thì lặp lại $$x_{n+1} = T(x_n)$$ tạo ra một dãy Cauchy — và tính đầy đủ bảo đảm tồn tại **duy nhất một điểm bất động $$x^* = T(x^*)$$**! Đây là động cơ đứng sau định lý tồn tại nghiệm phương trình vi phân Picard–Lindelöf và thuật toán giải hệ phương trình số.
 
-### 3. Định lý Phạm trù Baire (Baire Category Theorem)
+#### 3. Định lý Phạm trù Baire (Baire Category Theorem)
 - **Bản chất:** Một không gian metric đầy đủ **không bao giờ** là hợp đếm được của các tập "mỏng manh" (tập đóng có phần trong rỗng — *nowhere dense*). Nói cách khác, giao đếm được của các tập mở trù mật vẫn **trù mật**! Định lý này sinh ra vô số chứng minh tồn tại kỳ diệu (như chứng minh hầu hết các hàm liên tục trên $$[0,1]$$ đều **không khả vi tại bất kỳ điểm nào**!).
 
 ---
 
-## 🧮 Ví dụ tính tay làm từng bước
+#### 🧮 Ví dụ tính tay làm từng bước
 
-### Ví dụ 1: Dãy Cauchy trong $$\mathbb{Q}$$ hội tụ vào "lỗ thủng" $$\sqrt{2}$$
+#### Ví dụ 1: Dãy Cauchy trong $$\mathbb{Q}$$ hội tụ vào "lỗ thủng" $$\sqrt{2}$$
 Xét dãy lặp Newton–Babylon bắt đầu từ $$x_0 = 1 \in \mathbb{Q}$$:
 $$
 x_{n+1} = \frac{1}{2}\left(x_n + \frac{2}{x_n}\right).
@@ -67,7 +70,7 @@ Tính tay 4 số hạng đầu tiên:
 
 Mọi $$x_n$$ đều là **phân số hữu tỉ**. Bằng bất đẳng thức AM–GM, $$x_n \ge \sqrt{2}$$ với mọi $$n \ge 1$$ và $$x_{n+1} - x_n = \frac{2 - x_n^2}{2x_n} \le 0$$, tức $$(x_n)_{n\ge 1}$$ giảm và bị chặn dưới bởi $$\sqrt{2}$$, nên hội tụ trong $$\mathbb{R}$$ và do đó là một **dãy Cauchy trong $$\mathbb{Q}$$** (chẳng hạn $$\lvert x_3 - x_2\rvert < 0{,}0025$$). Nếu giới hạn $$L \in \mathbb{Q}$$ tồn tại (với $$L \ge \sqrt{2} > 0$$) thì $$L = \frac{1}{2}(L + 2/L) \implies L^2 = 2 \implies L = \sqrt{2} \notin \mathbb{Q}$$! Do đó $$\mathbb{Q}$$ **không đầy đủ** — và $$\mathbb{R}$$ chính là **sự làm đầy đủ** (completion) của $$\mathbb{Q}$$!
 
-### Ví dụ 2: Chứng minh $$\mathbb{R}$$ không đếm được trong 3 dòng bằng Định lý Baire
+#### Ví dụ 2: Chứng minh $$\mathbb{R}$$ không đếm được trong 3 dòng bằng Định lý Baire
 Giả sử phản chứng $$\mathbb{R}$$ đếm được, tức viết được dưới dạng hợp đếm được của từng điểm đơn lẻ:
 $$
 \mathbb{R} = \bigcup_{n=1}^\infty \{x_n\}.
@@ -75,7 +78,7 @@ $$
 - Mỗi tập đơn điểm $$F_n = \{x_n\}$$ là tập **đóng** và có **phần trong rỗng** (không chứa bất kỳ khoảng mở $$(a, b)$$ nào), nên $$F_n$$ **không đâu trù mật**.
 - Nhưng $$\mathbb{R}$$ là một không gian metric đầy đủ khác rỗng! Theo **Định lý Phạm trù Baire**, $$\mathbb{R}$$ **không thể** là hợp đếm được của các tập không đâu trù mật $$\implies$$ mâu thuẫn! Vậy $$\mathbb{R}$$ bắt buộc **không đếm được**!
 
-### Giải thích: Ba bước khóa chặt sức mạnh của Tính đầy đủ
+#### Giải thích: Ba bước khóa chặt sức mạnh của Tính đầy đủ
 
 #### Bước 1: Dãy Cauchy giúp kiểm tra hội tụ mà KHÔNG cần biết trước giới hạn
 Khi giải một phương trình vi phân hay tích phân phức tạp, bạn chưa biết nghiệm trông như thế nào. Bạn chỉ dựng được một dãy xấp xỉ $$(x_n)$$ mà $$d(x_{n+1}, x_n) \le k^n d(x_1, x_0)$$. Tổng cấp số nhân hữu hạn chứng tỏ $$(x_n)$$ là dãy Cauchy.
@@ -97,6 +100,9 @@ $$
 \text{Định lý Cantor} \implies \text{Phạm trù Baire} \implies \text{Giải tích Hàm}
 \end{cases}
 $$
+
+</details>
+
 
 ---
 
@@ -191,8 +197,14 @@ Cho $$X$$ là không gian metric đầy đủ và $$F_1 \supseteq F_2 \supseteq 
 </div>
 
 <div class="textbook-proof" markdown="1">
+<details markdown="1">
+<summary><strong>🔍 Xem chứng minh chi tiết</strong></summary>
+
 **Chứng minh:**  
 Chọn $$x_n \in F_n$$ với mỗi $$n$$. Với $$m \ge n$$, cả $$x_m$$ và $$x_n$$ đều thuộc $$F_n$$, nên $$d(x_m, x_n) \le \operatorname{diam}(F_n) \to 0$$. Do đó $$(x_n)$$ là dãy Cauchy, và vì $$X$$ đầy đủ nên $$x_n \to x \in X$$. Với mọi $$n$$, phần đuôi $$\{x_n, x_{n+1}, \ldots\}$$ nằm trong tập đóng $$F_n$$, suy ra $$x \in F_n$$, tức $$x \in \bigcap_{n=1}^\infty F_n$$. Nếu có điểm $$y \in \bigcap_{n=1}^\infty F_n$$, thì $$d(x, y) \le \operatorname{diam}(F_n) \to 0$$, nên $$x = y$$.
+
+</details>
+
 </div>
 
 Định lý này được dùng phổ biến trong các chứng minh sự tồn tại và các định lý điểm bất động.

@@ -36,28 +36,31 @@ Công thức Euler $$V-E+F$$ giúp đo cấu trúc "lỗ" của một khối đa
 
 ---
 
-## 🗺️ Kiến thức cần nhớ: Tô-pô đại chúng bước vào Khoa học Dữ liệu (TDA) như thế nào?
-
-### 1. Đường cong Đặc trưng Euler (ECC) & Vật liệu Xốp
-
 #### Video ngắn: Đường Cong Đặc Trưng Euler (ECC) Trên Lưới Vật Liệu Xốp
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0990-euler-curve-ecc.mp4"></video>
 
 Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): lọc dần các ô vật liệu theo mật độ t để thấy χ(t) chuyển từ 4 mảnh rời sang vòng lỗ xốp β₁ = 1 (χ = 0).
+
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+#### 1. Đường cong Đặc trưng Euler (ECC) & Vật liệu Xốp
+
+
 - **Bản chất:** Với một ảnh chụp CT 3D của đá xốp, xương hoặc vật liệu tổng hợp, mỗi điểm ảnh (voxel) có một cường độ $$f(x)$$. Quét ngưỡng $$t$$ từ thấp lên cao và ghi lại $$\chi(\{x : f(x) \le t\})$$ tạo thành **Đường cong Đặc trưng Euler** — một chữ ký tô-pô cực nhanh giúp dự đoán độ bền cơ học và độ thấm chất lỏng!
 
-### 2. Đồng điều bền vững trên Mạng Thần kinh & Ngôn ngữ (NLP)
+#### 2. Đồng điều bền vững trên Mạng Thần kinh & Ngôn ngữ (NLP)
 - **Bản chất:** Biến mạng kết nối nơ-ron (connectome) hoặc đồ thị đồng xuất hiện từ ngữ thành phức đơn hình có trọng số (phức cờ — flag complex). Các lớp $$H_0$$ đo các cụm rời rạc, còn $$H_1$$ đo các **vòng phản hồi (feedback loops)** và cấu trúc ngữ nghĩa lặp — điều mà đếm bậc đỉnh kiểu Königsberg đơn thuần không thể thấy!
 
-### 3. Thuật toán Mapper & Trực quan hóa Dữ liệu Cao chiều
+#### 3. Thuật toán Mapper & Trực quan hóa Dữ liệu Cao chiều
 - **Bản chất:** Thuật toán **Mapper** chiếu đám mây dữ liệu cao chiều qua một hàm lọc (lens), chia thành các dải chồng lấn, gom cụm từng dải rồi nối cạnh giữa các cụm giao nhau — biến hàng trăm chiều dữ liệu (bệnh án, hồ sơ gen, kho game Steam) thành một **đồ thị tô-pô trực quan** giữ nguyên nhánh và vòng lặp chính!
 
 ---
 
-## 🧮 Ví dụ tính tay làm từng bước
+#### 🧮 Ví dụ tính tay làm từng bước
 
-### Ví dụ 1: Tính tay Đường cong Đặc trưng Euler (ECC) trên lưới vật liệu $$3\times 3$$
+#### Ví dụ 1: Tính tay Đường cong Đặc trưng Euler (ECC) trên lưới vật liệu $$3\times 3$$
 Xét một lát cắt ảnh vật liệu xốp $$3\times 3$$ ô vuông (pixel) có giá trị độ rỗng như sau (ô có giá trị $$\le t$$ được tô đen là vật chất):
 - 8 ô viền xung quanh đều có giá trị $$1$$ (tạo thành một vòng khung vuông rỗng).
 - Đúng 1 ô ở chính giữa có giá trị $$2$$ (lỗ rỗng trung tâm!).
@@ -69,12 +72,12 @@ Tính $$\chi(t) = V - E + F$$ (hoặc $$\beta_0 - \beta_1$$) theo từng ngưỡ
 
 Đường cong bậc thang $$\chi(t): 0 \to 0 \to 1$$ ghi nhận ngay dấu vết của lỗ rỗng ở ngưỡng $$t \in [1, 2)$$ — nhanh hơn hàng chục lần so với chạy mô phỏng phần tử hữu hạn!
 
-### Ví dụ 2: Đồ thị đồng xuất hiện câu 6 từ trong NLP
+#### Ví dụ 2: Đồ thị đồng xuất hiện câu 6 từ trong NLP
 Lấy một câu 6 từ khác nhau đôi một $$w_1 - w_2 - w_3 - w_4 - w_5 - w_6$$ (nối mỗi từ với từ liền kề):
 - Ta có $$V = 6$$ đỉnh và $$E = 5$$ cạnh (một đường thẳng cây) $$\implies \beta_0 = 1,\; \beta_1 = E - V + \beta_0 = 5 - 6 + 1 = 0$$ (không có vòng lặp ngữ nghĩa).
 - Nếu từ cuối lặp lại chủ đề đầu (nối thêm cạnh $$w_6 - w_1$$), ta có $$E = 6 \implies \beta_1 = 6 - 6 + 1 = 1$$ — lập tức sinh ra một lớp $$H_1$$ phản ánh cấu trúc vòng hồi quy của đoạn văn!
 
-### Giải thích: Quy trình 4 bước đưa Tô-pô vào phòng thí nghiệm hiện đại
+#### Giải thích: Quy trình 4 bước đưa Tô-pô vào phòng thí nghiệm hiện đại
 
 #### Bước 1: Mã hóa dữ liệu thực thành không gian tô-pô có lọc
 Ảnh CT vật liệu thành phức hình hộp (cubical complex); mạng não thành phức cờ có trọng số; văn bản NLP thành đám mây vector nhúng (embedding cloud).
@@ -95,6 +98,9 @@ $$
 \;\xrightarrow{\;\text{Học máy / TDL}\;}\;
 \text{Dự đoán cơ học, sinh học \& ngữ nghĩa}.
 $$
+
+</details>
+
 
 ---
 

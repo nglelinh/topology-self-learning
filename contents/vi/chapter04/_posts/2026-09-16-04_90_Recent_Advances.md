@@ -33,31 +33,34 @@ Khoảng cách Hausdorff $$d_H(A,B)$$ đo xem mỗi điểm của $$A$$ gần t�
 
 ---
 
-## 🗺️ Kiến thức cần nhớ: Đo khoảng cách giữa các Hình dạng và Không gian
-
-### 1. Khoảng cách Hausdorff $$d_H(A, B)$$ (trong cùng không gian mẹ $$Z$$)
-- **Bản chất:** Đo độ lệch xấu nhất khi bạn cố gắng phủ tập $$A$$ bằng lân cận bán kính $$r$$ của $$B$$ và ngược lại:
-  $$
-  d_H(A, B) = \max\Bigl(\sup_{a \in A} d(a, B),\; \sup_{b \in B} d(b, A)\Bigr).
-  $$
-
-### 2. Khoảng cách Gromov–Hausdorff $$d_{GH}(X, Y)$$ (so sánh hai không gian ĐỘC LẬP)
-
 #### Video ngắn: Khoảng Cách Gromov–Hausdorff d_GH Giữa Hai Không Gian Độc Lập
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0490-gromov-hausdorff.mp4"></video>
 
 Video dài khoảng 12 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): nhúng đẳng cự và xoay khớp hai hình dạng X, Y trong cùng không gian Z để tìm khoảng cách Hausdorff nhỏ nhất.
+
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+#### 1. Khoảng cách Hausdorff $$d_H(A, B)$$ (trong cùng không gian mẹ $$Z$$)
+- **Bản chất:** Đo độ lệch xấu nhất khi bạn cố gắng phủ tập $$A$$ bằng lân cận bán kính $$r$$ của $$B$$ và ngược lại:
+  $$
+  d_H(A, B) = \max\Bigl(\sup_{a \in A} d(a, B),\; \sup_{b \in B} d(b, A)\Bigr).
+  $$
+
+#### 2. Khoảng cách Gromov–Hausdorff $$d_{GH}(X, Y)$$ (so sánh hai không gian ĐỘC LẬP)
+
+
 - **Bản chất:** Khi $$X$$ và $$Y$$ không nằm chung không gian (hai đám mây điểm, hai đa tạp trừu tượng), ta thử **mọi** phép nhúng đẳng cự $$\varphi: X \hookrightarrow Z,\; \psi: Y \hookrightarrow Z$$ vào một không gian metric chung $$Z$$ rồi lấy cận dưới của $$d_H(\varphi(X), \psi(Y))$$! Trên lớp các không gian metric **compact**, $$d_{GH}(X, Y) = 0$$ khi và chỉ khi $$X$$ và $$Y$$ **đẳng cự** với nhau! *(Giả thiết compact là thiết yếu: chẳng hạn $$d_{GH}(\mathbb{Q}, \mathbb{R}) = 0$$ nhưng $$\mathbb{Q}$$ không đẳng cự với $$\mathbb{R}$$.)*
 
-### 3. Khoảng cách Xen kẽ (Interleaving Distance $$d_I$$) trên Module Bền vững
+#### 3. Khoảng cách Xen kẽ (Interleaving Distance $$d_I$$) trên Module Bền vững
 - **Bản chất:** Phiên bản đại số của khoảng cách metric cho hai bộ barcode / module bền vững $$M, N$$: đo độ dịch chuyển tỷ lệ $$\varepsilon$$ nhỏ nhất sao cho $$M$$ và $$N$$ có thể "xen kẽ" (nhúng qua lại) dọc theo trục tham số $$t$$.
 
 ---
 
-## 🧮 Ví dụ tính tay làm từng bước: Tính $$d_H$$ và $$d_{GH}$$ trên tập 2–3 điểm
+#### 🧮 Ví dụ tính tay làm từng bước: Tính $$d_H$$ và $$d_{GH}$$ trên tập 2–3 điểm
 
-### Ví dụ 1: Tính tay khoảng cách Hausdorff $$d_H(A, B)$$ trong $$\mathbb{R}$$
+#### Ví dụ 1: Tính tay khoảng cách Hausdorff $$d_H(A, B)$$ trong $$\mathbb{R}$$
 Cho $$A = \{0, 1\}$$ và $$B = \{0, 1, 2\}$$ nằm trong $$\mathbb{R}$$ với metric chuẩn:
 - Từ mỗi điểm của $$A$$ đến $$B$$: $$d(0, B) = 0,\; d(1, B) = 0 \implies \sup_{a\in A} d(a, B) = 0$$.
 - Từ mỗi điểm của $$B$$ đến $$A$$: $$d(0, A) = 0,\; d(1, A) = 0,\; d(2, A) = \min(\lvert 2-0\rvert, \lvert 2-1\rvert) = 1 \implies \sup_{b\in B} d(b, A) = 1$$.
@@ -66,13 +69,13 @@ Cho $$A = \{0, 1\}$$ và $$B = \{0, 1, 2\}$$ nằm trong $$\mathbb{R}$$ với me
   d_H(A, B) = \max(0, 1) = 1!
   $$
 
-### Ví dụ 2: Tính tay khoảng cách Gromov–Hausdorff $$d_{GH}(X, P)$$ giữa đoạn 2 điểm và 1 điểm!
+#### Ví dụ 2: Tính tay khoảng cách Gromov–Hausdorff $$d_{GH}(X, P)$$ giữa đoạn 2 điểm và 1 điểm!
 Cho $$X = \{a, b\}$$ với $$d_X(a, b) = 1$$ và $$P = \{p\}$$ (không gian 1 điểm duy nhất).
 - **Chặn trên:** Nhúng đẳng cự $$X$$ vào $$\mathbb{R}$$ tại $$\{-\tfrac{1}{2}, +\tfrac{1}{2}\}$$ và nhúng $$P$$ vào đúng tâm $$\{0\}$$. Khi đó khoảng cách Hausdorff giữa $$\{-\tfrac{1}{2}, +\tfrac{1}{2}\}$$ và $$\{0\}$$ là đúng **$$\frac{1}{2}$$** $$\implies d_{GH}(X, P) \le \frac{1}{2}$$!
 - **Chặn dưới:** Trong mọi phép nhúng đẳng cự vào bất kỳ không gian $$Z$$ nào, hai ảnh $$a', b'$$ cách nhau $$1$$; theo bất đẳng thức tam giác, $$1 = d_Z(a', b') \le d_Z(a', p') + d_Z(p', b') \implies \max(d_Z(a', p'), d_Z(b', p')) \ge \frac{1}{2}$$!
 - Kết luận chính xác: **$$d_{GH}(X, P) = \frac{1}{2} = \frac{1}{2}\operatorname{diam}(X)$$**! (Và tổng quát, khoảng cách Gromov–Hausdorff từ bất kỳ không gian bị chặn khác rỗng $$X$$ nào đến 1 điểm luôn bằng đúng nửa đường kính của $$X$$!)
 
-### Giải thích: Vì sao "Metric giữa các không gian" lại bùng nổ trong 2022–2026?
+#### Giải thích: Vì sao "Metric giữa các không gian" lại bùng nổ trong 2022–2026?
 
 #### Bước 1: Thoát khỏi sự phụ thuộc vào hệ tọa độ
 Hai đám mây điểm protein xoay khác góc có khoảng cách Euclid rất lớn dù thực chất là cùng một phân tử. $$d_{GH}$$ chỉ nhìn vào ma trận khoảng cách nội tại nên **bất biến hoàn toàn dưới phép xoay và tịnh tiến**.
@@ -95,6 +98,9 @@ d_{GH}(X,Y)
 \;\xrightarrow{\;\text{Ổn định TDA}\;}\;
 d_I(M,N) \le 2\,d_{GH}(X,Y).
 $$
+
+</details>
+
 
 ---
 

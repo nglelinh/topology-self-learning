@@ -32,21 +32,6 @@ Trong bài học này, chúng ta sẽ xây dựng tường minh $$\pi_1(X, x_0)$
 
 ---
 
-## 🗺️ Kiến thức cần nhớ: Nhóm cơ bản $$\pi_1(X, x_0)$$ là gì và hoạt động như thế nào?
-
-### 1. Hàm tử từ Tô-pô sang Lý thuyết Nhóm ($$\mathbf{Top}_* \to \mathbf{Grp}$$)
-- **Bản chất:** Nhóm cơ bản gán cho mỗi không gian có điểm gốc $$(X, x_0)$$ một nhóm $$\pi_1(X, x_0)$$ (tập các lớp đồng luân của vòng khép kín tại $$x_0$$ với phép nối vòng $$[\alpha]\cdot[\beta] = [\alpha * \beta]$$), và gán cho mỗi ánh xạ liên tục $$f: (X, x_0) \to (Y, y_0)$$ một **đồng cấu nhóm** $$f_*: \pi_1(X, x_0) \to \pi_1(Y, y_0)$$.
-- **Hệ quả vàng:** Nếu $$X \simeq Y$$ (đặc biệt nếu $$X \cong Y$$), thì **$$\pi_1(X) \cong \pi_1(Y)$$**! Muốn chứng minh hai không gian không đồng phôi, chỉ cần chứng minh nhóm cơ bản của chúng không đẳng cấu!
-
-### 2. Tính Đơn liên (Simply Connected)
-- **Bản chất:** Không gian liên thông đường có $$\pi_1(X) = \{1\}$$ (mọi vòng đều co về một điểm) gọi là **đơn liên** — ví dụ $$\mathbb{R}^n$$, đĩa $$D^n$$, và mặt cầu $$S^n$$ (với $$n \ge 2$$!).
-
-### 3. Tính Giao hoán vs. Không Giao hoán của $$\pi_1$$
-- **Điểm cực kỳ thú vị:** Khác với đồng điều $$H_1$$ luôn giao hoán, **$$\pi_1$$ có thể KHÔNG giao hoán**! Trên hình số 8 ($$S^1 \vee S^1$$), đi vòng trái $$a$$ rồi vòng phải $$b$$ khác hẳn đi vòng phải $$b$$ rồi vòng trái $$a$$ ($$ab \neq ba$$)! Chính vì vậy $$\pi_1$$ nhạy hơn $$H_1$$ trong việc phân biệt các không gian có nhiều lỗ nối chung.
-
----
-
-
 ### Video ngắn: Nhóm Cơ Bản π₁(S¹) ≅ ℤ: Đếm Số Vòng Quấn quanh Lỗ Hổng
 
 <div class="reel-video" style="text-align:center;margin:1.5rem 0;">
@@ -55,7 +40,23 @@ Trong bài học này, chúng ta sẽ xây dựng tường minh $$\pi_1(X, x_0)$
 
 Video dài khoảng 28 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): co rút vòng không ôm lỗ (w = 0) về điểm gốc x₀, đối chiếu với vòng quấn n = +1 và n = +2 bị mắc kẹt quanh điểm đục lỗ 0.
 
-## 🧮 Ví dụ tính tay làm từng bước: So sánh $$\pi_1(T^2)$$ (giao hoán) vs. $$\pi_1(S^1 \vee S^1)$$ (không giao hoán)
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+#### 1. Hàm tử từ Tô-pô sang Lý thuyết Nhóm ($$\mathbf{Top}_* \to \mathbf{Grp}$$)
+- **Bản chất:** Nhóm cơ bản gán cho mỗi không gian có điểm gốc $$(X, x_0)$$ một nhóm $$\pi_1(X, x_0)$$ (tập các lớp đồng luân của vòng khép kín tại $$x_0$$ với phép nối vòng $$[\alpha]\cdot[\beta] = [\alpha * \beta]$$), và gán cho mỗi ánh xạ liên tục $$f: (X, x_0) \to (Y, y_0)$$ một **đồng cấu nhóm** $$f_*: \pi_1(X, x_0) \to \pi_1(Y, y_0)$$.
+- **Hệ quả vàng:** Nếu $$X \simeq Y$$ (đặc biệt nếu $$X \cong Y$$), thì **$$\pi_1(X) \cong \pi_1(Y)$$**! Muốn chứng minh hai không gian không đồng phôi, chỉ cần chứng minh nhóm cơ bản của chúng không đẳng cấu!
+
+#### 2. Tính Đơn liên (Simply Connected)
+- **Bản chất:** Không gian liên thông đường có $$\pi_1(X) = \{1\}$$ (mọi vòng đều co về một điểm) gọi là **đơn liên** — ví dụ $$\mathbb{R}^n$$, đĩa $$D^n$$, và mặt cầu $$S^n$$ (với $$n \ge 2$$!).
+
+#### 3. Tính Giao hoán vs. Không Giao hoán của $$\pi_1$$
+- **Điểm cực kỳ thú vị:** Khác với đồng điều $$H_1$$ luôn giao hoán, **$$\pi_1$$ có thể KHÔNG giao hoán**! Trên hình số 8 ($$S^1 \vee S^1$$), đi vòng trái $$a$$ rồi vòng phải $$b$$ khác hẳn đi vòng phải $$b$$ rồi vòng trái $$a$$ ($$ab \neq ba$$)! Chính vì vậy $$\pi_1$$ nhạy hơn $$H_1$$ trong việc phân biệt các không gian có nhiều lỗ nối chung.
+
+---
+
+
+#### 🧮 Ví dụ tính tay làm từng bước: So sánh $$\pi_1(T^2)$$ (giao hoán) vs. $$\pi_1(S^1 \vee S^1)$$ (không giao hoán)
 
 1. **Kiểm tra công thức phép nối vòng và phần tử nghịch đảo:**
    Cho hai vòng $$\alpha, \beta: [0,1] \to X$$ tại $$x_0$$. Phép nối $$(\alpha * \beta)(s)$$ chạy gấp đôi tốc độ trên $$\alpha$$ ở nửa đầu $$[0, \tfrac{1}{2}]$$ và chạy trên $$\beta$$ ở nửa sau $$[\tfrac{1}{2}, 1]$$. Vòng ngược là $$\bar{\alpha}(s) = \alpha(1 - s)$$.
@@ -73,7 +74,7 @@ Video dài khoảng 28 giây (phong cách không gian 3D phát sáng + nhạc n�
      Trực quan hình học: khi cắt hình xuyến ra thành hình vuông $$[0,1]^2$$, đường biên là đúng vòng $$a * b * a^{-1} * b^{-1}$$. Vì **có mặt vuông đặc lấp kín bên trong**, ta kéo trượt đường biên co rút gọn về 1 điểm $$\implies a b a^{-1} b^{-1} = 1 \implies ab = ba$$!
    - **Trên hình số 8 ($$S^1 \vee S^1$$):** Hãy tưởng tượng bạn **đục thủng** toàn bộ mặt vuông của hình xuyến, chỉ giữ lại đúng 2 vòng biên $$a$$ và $$b$$ chạm nhau tại 1 điểm! Không còn mặt vuông nào để kéo trượt $$ab$$ sang $$ba$$ nữa $$\implies \pi_1(S^1 \vee S^1) \cong F_2 = \langle a, b \rangle$$ (nhóm tự do 2 phần tử sinh, **không giao hoán**!).
 
-### Giải thích: 4 bước làm chủ tư duy Hàm tử của Nhóm cơ bản
+#### Giải thích: 4 bước làm chủ tư duy Hàm tử của Nhóm cơ bản
 
 #### Bước 1: Kiểm tra tính độc lập với điểm gốc $$x_0$$
 Nếu $$X$$ liên thông đường, mọi đường đi $$\gamma$$ nối $$x_0$$ tới $$x_1$$ cho phép dịch chuyển vòng tại $$x_1$$ về $$x_0$$ bằng cách "đi theo $$\gamma$$, chạy vòng, rồi quay về theo $$\bar{\gamma}$$" — sinh ra đẳng cấu $$\pi_1(X, x_0) \cong \pi_1(X, x_1)$$.
@@ -94,6 +95,9 @@ $$
 \;\Longrightarrow\;
 \text{Không đồng phôi \& Điểm bất động Brouwer}.
 $$
+
+</details>
+
 
 ---
 

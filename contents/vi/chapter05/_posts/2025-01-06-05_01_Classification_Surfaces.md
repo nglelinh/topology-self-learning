@@ -38,27 +38,30 @@ Các bất biến $$\chi$$ và tính định hướng được xác định duy 
 
 ---
 
-## 🗺️ Kiến thức cần nhớ: Phân loại Mặt đóng là gì và dùng công cụ nào?
-
-### 1. Mặt (2-Đa tạp) & Tổng liên thông (Connected Sum $$\#$$)
-- **Bản chất:** Một **mặt đóng** là đa tạp 2 chiều, compact, liên thông và không có biên. Phép **tổng liên thông $$M_1 \# M_2$$** khoét một đĩa nhỏ trên mỗi mặt rồi dán hai đường biên tròn lại với nhau — giống như "phép cộng" các bề mặt (trong đó mặt cầu $$S^2$$ đóng vai trò số $$0$$: $$M \# S^2 \cong M$$!).
-
-### 2. Đa giác Dán cạnh (Polygonal Presentation) & Từ Biên
-
 #### Video ngắn: Đa Giác Dán Cạnh & Đặc Trưng Euler χ = 2 - 2g
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0501-classification-surfaces.mp4"></video>
 
 Video dài khoảng 14 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): dán đa giác 8 cạnh aba⁻¹b⁻¹cdc⁻¹d⁻¹ thành mặt xuyến 2 lỗ với χ = -2.
+
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+#### 1. Mặt (2-Đa tạp) & Tổng liên thông (Connected Sum $$\#$$)
+- **Bản chất:** Một **mặt đóng** là đa tạp 2 chiều, compact, liên thông và không có biên. Phép **tổng liên thông $$M_1 \# M_2$$** khoét một đĩa nhỏ trên mỗi mặt rồi dán hai đường biên tròn lại với nhau — giống như "phép cộng" các bề mặt (trong đó mặt cầu $$S^2$$ đóng vai trò số $$0$$: $$M \# S^2 \cong M$$!).
+
+#### 2. Đa giác Dán cạnh (Polygonal Presentation) & Từ Biên
+
+
 - **Bản chất:** Mọi mặt đóng đều có thể cắt mở thành một đa giác phẳng với các cạnh được gán nhãn chữ cái có hướng (như $$aba^{-1}b^{-1}$$ cho hình xuyến $$T^2$$, hay $$aa$$ cho $$\mathbb{R}P^2$$). Các phép cắt–dán tổ hợp trên đa giác rút gọn mọi mặt phức tạp về đúng dạng chuẩn!
 
-### 3. Hai Bất biến Đầy đủ: Tính Định hướng & Đặc trưng Euler $$\chi$$
+#### 3. Hai Bất biến Đầy đủ: Tính Định hướng & Đặc trưng Euler $$\chi$$
 - **Gia đình định hướng được:** $$S^2$$ ($$\chi=2$$) và $$\Sigma_g = T^2 \# \cdots \# T^2$$ ($$g$$ lần), với $$\chi(\Sigma_g) = 2 - 2g$$.
 - **Gia đình không định hướng được:** $$N_k = \mathbb{R}P^2 \# \cdots \# \mathbb{R}P^2$$ ($$k$$ lần), với $$\chi(N_k) = 2 - k$$ (chú ý quy tắc vàng của Dyck: $$T^2 \# \mathbb{R}P^2 \cong \mathbb{R}P^2 \# \mathbb{R}P^2 \# \mathbb{R}P^2 = N_3$$!).
 
 ---
 
-## 🧮 Ví dụ tính tay làm từng bước: Đếm $$V - E + F$$ từ Từ biên của 3 mặt kinh điển
+#### 🧮 Ví dụ tính tay làm từng bước: Đếm $$V - E + F$$ từ Từ biên của 3 mặt kinh điển
 
 Hãy tự tay tính đặc trưng Euler $$\chi = V - E + F$$ trực tiếp từ đa giác dán cạnh của 3 bề mặt quan trọng nhất:
 
@@ -79,7 +82,7 @@ Hãy tự tay tính đặc trưng Euler $$\chi = V - E + F$$ trực tiếp từ 
    - Nhưng khác hình xuyến ở chỗ hai cạnh $$b$$ dán **cùng chiều** (chứa dải Möbius bên trong $$\implies$$ **không định hướng được**!).
    - Tra ngay bảng phân loại: mặt không định hướng có $$\chi = 2 - k = 0 \implies k = 2$$, tức **$$K \cong \mathbb{R}P^2 \# \mathbb{R}P^2$$** (hai mặt phẳng xạ ảnh ghép lại, hay hai dải Möbius dán biên vào nhau!).
 
-### Giải thích: Con đường 4 bước dẫn tới Định lý Phân loại Mặt đóng
+#### Giải thích: Con đường 4 bước dẫn tới Định lý Phân loại Mặt đóng
 
 #### Bước 1: Tam giác hóa và trải phẳng thành một đa giác duy nhất
 Mọi mặt đóng đều có thể chia thành hữu hạn tam giác (Định lý Radó). Dán lần lượt các tam giác dọc theo một cây khung sẽ trải toàn bộ mặt ra thành **một đa giác phẳng duy nhất** có các cạnh ghép cặp.
@@ -101,6 +104,9 @@ $$
 \text{Không định hướng: } N_k = \#^k \mathbb{R}P^2 \;(\chi = 2 - k)
 \end{cases}
 $$
+
+</details>
+
 
 ---
 
@@ -158,7 +164,7 @@ $$S^2$$ là mặt compact (đóng và bị chặn trong $$\mathbb{R}^3$$), liên
 Các mặt $$\Sigma_g$$ đều compact, liên thông, định hướng được và có đặc trưng Euler $$\chi = 2 - 2g$$.
 
 ![Genus 2 surface]({{ site.baseurl }}/public/images/diagrams/svg/05_01_orientable_surfaces_genus.svg)  
-*Mặt giống $2$ – Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Double_torus_illustration.png)*
+*Mặt giống $2$*
 
 ---
 

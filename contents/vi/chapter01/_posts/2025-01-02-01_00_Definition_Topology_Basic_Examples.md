@@ -25,23 +25,32 @@ Bài giảng này là bước ngoặt chính thức mở đầu Chương 01: ta 
 
 ---
 
-## Kiến thức cần nhớ: Không gian Tô-pô là gì và vì sao ba tiên đề lại có hình dạng như vậy?
+### Video ngắn: Tập Mở & Ba Tiên Đề Tô-pô (Vì sao chỉ Giao Hữu hạn?)
 
-### 1. Vì sao hợp *tùy ý* nhưng chỉ giao *hữu hạn*?
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0100-open-sets-topology.mp4"></video>
+</div>
+
+Video dài khoảng 37 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): minh họa vùng đệm ε bên trong tập mở, hợp tùy ý các đĩa mở và phản ví dụ giao vô hạn ⋂(−1/n, 1/n) = {0} sụp thành tập đóng.
+
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+#### 1. Vì sao hợp *tùy ý* nhưng chỉ giao *hữu hạn*?
 
 Đây là câu hỏi đầu tiên mọi sinh viên tốt nghiệp đại học đều thắc mắc khi nhìn 3 tiên đề tô-pô: (i) $$\emptyset, X \in \tau$$; (ii) hợp tùy ý của các tập mở là mở; (iii) giao **hữu hạn** của các tập mở là mở. Lý do xuất phát trực tiếp từ không gian Euclid $$\mathbb{R}$$: nếu ta cho phép giao *vô hạn* các khoảng mở, ta sẽ thu được $$\bigcap_{n=1}^\infty \left(-\frac{1}{n}, \frac{1}{n}\right) = \{0\}$$, tức điểm đơn lẻ $$\{0\}$$ cũng trở thành tập mở — kéo theo mọi tập con của $$\mathbb{R}$$ đều mở và cấu trúc liên tục của trục số sụp đổ hoàn toàn thành tô-pô rời rạc!
 
-### 2. Phổ các tô-pô trên cùng một tập hợp $$X$$: Thô (Coarse) vs. Mịn (Fine)
+#### 2. Phổ các tô-pô trên cùng một tập hợp $$X$$: Thô (Coarse) vs. Mịn (Fine)
 
 Trên cùng một tập điểm $$X$$ có thể tồn tại nhiều tô-pô khác nhau. Nếu $$\tau_1 \subseteq \tau_2$$, ta nói $$\tau_2$$ **mịn hơn** (có nhiều tập mở hơn, dễ phân tách điểm hơn) và $$\tau_1$$ **thô hơn**. Hai cực trị luôn tồn tại là **tô-pô tầm thường** $$\{\emptyset, X\}$$ (thô nhất, mọi điểm dính vào nhau) và **tô-pô rời rạc** $$\mathcal{P}(X)$$ (mịn nhất, mỗi điểm là một hòn đảo mở riêng biệt).
 
-### 3. Tập mở định đoạt mọi khái niệm còn lại
+#### 3. Tập mở định đoạt mọi khái niệm còn lại
 
 Không cần thêm bất kỳ dữ kiện nào khác: một tập là **đóng** khi phần bù của nó mở; **phần trong** là tập mở lớn nhất nằm trong nó; **bao đóng** là tập đóng nhỏ nhất chứa nó. Chỉ cần thay họ $$\tau$$, cùng một tập con $$A$$ có thể từ mở biến thành đóng hoặc ngược lại!
 
 ---
 
-### Giải thích: Cầm tay kiểm tra 3 tiên đề tô-pô trên $$X = \{a, b, c\}$$
+#### Giải thích: Cầm tay kiểm tra 3 tiên đề tô-pô trên $$X = \{a, b, c\}$$
 
 Hãy tự tay kiểm tra ba họ tập con trên tập 3 phần tử $$X = \{a, b, c\}$$ để cảm nhận rõ ràng từng tiên đề:
 
@@ -58,16 +67,10 @@ Hãy tự tay kiểm tra ba họ tập con trên tập 3 phần tử $$X = \{a, 
    - **Kết luận:** **KHÔNG phải tô-pô** (vi phạm tiên đề giao hữu hạn).
 4. **Kiểm tra nhanh giao vô hạn trên $$\mathbb{R}$$:** Với $$U_n = \left(-\frac{1}{n}, \frac{1}{n}\right)$$ mở trong $$\mathbb{R}$$, mọi giao hữu hạn $$\bigcap_{n=1}^N U_n = \left(-\frac{1}{N}, \frac{1}{N}\right)$$ vẫn mở, nhưng giao vô hạn $$\bigcap_{n=1}^\infty U_n = \{0\}$$ không chứa khoảng mở $$(-\varepsilon, \varepsilon)$$ nào nên **không mở**!
 
+</details>
+
+
 ---
-
-
-### Video ngắn: Tập Mở & Ba Tiên Đề Tô-pô (Vì sao chỉ Giao Hữu hạn?)
-
-<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0100-open-sets-topology.mp4"></video>
-</div>
-
-Video dài khoảng 37 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): minh họa vùng đệm ε bên trong tập mở, hợp tùy ý các đĩa mở và phản ví dụ giao vô hạn ⋂(−1/n, 1/n) = {0} sụp thành tập đóng.
 
 ## 🎯 Từ trực giác đến hình thức
 

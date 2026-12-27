@@ -25,31 +25,33 @@ Bài giảng mở đầu này không phải thủ tục hình thức khô khan t
 
 ---
 
-## Kiến thức cần nhớ: Lý thuyết tập hợp, Ánh xạ và Quan hệ nghiên cứu những gì?
-
-Với một sinh viên vừa tốt nghiệp đại học, các ký hiệu $$\cup, \cap, f^{-1}, \sim$$ đã quá quen thuộc, nhưng khi bước sang Tô-pô học, chúng mang ba vai trò cấu trúc hoàn toàn mới:
-
-### 1. Lý thuyết tập hợp tiên đề (ZF) và bài học từ Nghịch lý Russell
-
-Nếu cho phép gom mọi đối tượng tùy ý thành một tập hợp, ta lập tức vướng **Nghịch lý Russell** với "tập của mọi tập không chứa chính nó" $$R = \{x : x \notin x\}$$. Hệ tiên đề Zermelo–Fraenkel (ZF) đặt luật chơi an toàn để ta yên tâm xây dựng các đối tượng khổng lồ trong tô-pô — như tập lũy thừa $$\mathcal{P}(X)$$ (nơi chứa mọi tô-pô khả dĩ trên $$X$$) hay họ vô hạn các tập mở.
-
-### 2. Ánh xạ và sức mạnh đặc biệt của ảnh ngược $$f^{-1}$$
-
 #### Video ngắn: Vì Sao Tô-pô Dùng Ảnh Ngược f⁻¹ Thay Vì Ảnh Xuôi f?
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0000-set-theory-preimage.mp4"></video>
 
 Video dài khoảng 17 giây (phong cách không gian 3D phát sáng + nhạc nền nhẹ nhàng): đối chiếu ảnh xuôi f(A ∩ B) ≠ f(A) ∩ f(B) bị mất thông tin với ảnh ngược f⁻¹ bảo toàn hoàn toàn phép giao và phép hợp.
 
+<details markdown="1">
+<summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>
+
+Với một sinh viên vừa tốt nghiệp đại học, các ký hiệu $$\cup, \cap, f^{-1}, \sim$$ đã quá quen thuộc, nhưng khi bước sang Tô-pô học, chúng mang ba vai trò cấu trúc hoàn toàn mới:
+
+#### 1. Lý thuyết tập hợp tiên đề (ZF) và bài học từ Nghịch lý Russell
+
+Nếu cho phép gom mọi đối tượng tùy ý thành một tập hợp, ta lập tức vướng **Nghịch lý Russell** với "tập của mọi tập không chứa chính nó" $$R = \{x : x \notin x\}$$. Hệ tiên đề Zermelo–Fraenkel (ZF) đặt luật chơi an toàn để ta yên tâm xây dựng các đối tượng khổng lồ trong tô-pô — như tập lũy thừa $$\mathcal{P}(X)$$ (nơi chứa mọi tô-pô khả dĩ trên $$X$$) hay họ vô hạn các tập mở.
+
+#### 2. Ánh xạ và sức mạnh đặc biệt của ảnh ngược $$f^{-1}$$
+
+
 Trong giải tích, ta hay nhìn hàm số theo chiều thuận $$x \mapsto f(x)$$. Trong tô-pô, nhân vật chính lại là **ảnh ngược** $$f^{-1}(B) = \{x \in X : f(x) \in B\}$$ vì lý do cực kỳ sâu sắc: ảnh ngược **bảo toàn tuyệt đối** mọi phép toán tập hợp (hợp, giao, hiệu, phần bù), trong khi ảnh trực tiếp $$f(A)$$ lại thất bại ở phép giao và phần bù! Chính nhờ tính chất này mà định nghĩa ánh xạ liên tục trong tô-pô được phát biểu gọn gàng qua $$f^{-1}$$.
 
-### 3. Quan hệ tương đương (phép dán không gian) và Lực lượng vô hạn
+#### 3. Quan hệ tương đương (phép dán không gian) và Lực lượng vô hạn
 
 Một **quan hệ tương đương** $$\sim$$ phân hoạch tập $$X$$ thành các lớp tương đương rời nhau tạo nên tập thương $$X/\!\sim$$. Trong tô-pô, đó chính là kéo và keo dán: dán hai đầu $$0 \sim 1$$ của đoạn $$[0,1]$$ ta được đường tròn $$S^1$$; dán hai cặp cạnh đối diện của hình vuông $$[0,1]^2$$ ta được hình xuyến $$T^2$$. Còn **lực lượng** ($$\aleph_0$$ so với $$\mathfrak{c} = 2^{\aleph_0}$$) quyết định không gian có đếm được hay khả ly hay không.
 
 ---
 
-### Giải thích: Cầm tay kiểm chứng ảnh ngược $$f^{-1}$$ và phép "dán" đường tròn
+#### Giải thích: Cầm tay kiểm chứng ảnh ngược $$f^{-1}$$ và phép "dán" đường tròn
 
 Để thấy vì sao tô-pô ưu ái ảnh ngược $$f^{-1}$$ thay vì ảnh trực tiếp $$f$$, hãy tự tay kiểm tra trên hàm quen thuộc $$f: \mathbb{R} \to \mathbb{R}$$, $$f(x) = x^2$$:
 
@@ -61,6 +63,9 @@ Một **quan hệ tương đương** $$\sim$$ phân hoạch tập $$X$$ thành c
    - Tính giao trước rồi lấy ảnh ngược: $$U \cap V = [1, 4] \implies f^{-1}(U \cap V) = [-2, -1] \cup [1, 2]$$.
    - Lấy ảnh ngược trước rồi tính giao: $$f^{-1}(U) = [-2, 2]$$ và $$f^{-1}(V) = [-3, -1] \cup [1, 3]$$, giao lại được đúng $$[-2, -1] \cup [1, 2]$$!
 3. **Quan hệ tương đương biến đoạn thẳng thành đường tròn:** Trên $$X = [0, 1]$$, định nghĩa $$x \sim y$$ khi $$x = y$$ hoặc $$\{x, y\} = \{0, 1\}$$. Khi đó lớp tương đương của mọi điểm trong $$(0, 1)$$ là tập một phần tử $$\{x\}$$, còn hai đầu mút gộp thành một điểm duy nhất $$\{0, 1\}$$. Về mặt tập hợp, tập thương $$[0, 1]/\!\sim$$ tương ứng 1–1 với đường tròn $$S^1$$ qua ánh xạ $$[t] \mapsto (\cos 2\pi t,\, \sin 2\pi t)$$!
+
+</details>
+
 
 ---
 
@@ -179,7 +184,7 @@ f \text{ is bijective} \iff f \text{ is injective and surjective}
 $$
 
 ![Function types visualization]({{ site.baseurl }}/public/images/diagrams/svg/00_00_function_types.svg)  
-*Các loại ánh xạ - Nguồn: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Injective_composition.svg)*
+*Các loại ánh xạ*
 
 **Vai trò trong tô-pô:** Sự phân biệt giữa đơn ánh, toàn ánh và song ánh phản ánh trực tiếp các tính chất hình học và cấu trúc của không gian. **Phép đồng phôi** (*homeomorphism*), khái niệm trung tâm của tô-pô, là một song ánh liên tục có ánh xạ ngược cũng liên tục, qua đó bảo toàn cấu trúc tô-pô theo cả hai chiều. Ánh xạ đơn ánh bảo toàn tính phân biệt giữa các điểm (không có hai điểm phân biệt nào bị gộp làm một), đóng vai trò thiết yếu khi nhúng (*embed*) một không gian vào không gian khác. Ngược lại, ánh xạ toàn ánh bảo đảm ảnh phủ toàn bộ không gian đích, rất quan trọng khi xét ánh xạ thương (*quotient map*) và không gian phủ (*covering space*).
 
@@ -256,6 +261,9 @@ Một tập hợp là **không đếm được** nếu nó vô hạn và không 
 Tập số thực $$\mathbb{R}$$ là tập không đếm được.
 </div>
 
+<details markdown="1">
+<summary><strong>🔍 Xem phác thảo chứng minh chi tiết</strong></summary>
+
 **Phác thảo chứng minh:** Giả sử $$\mathbb{R}$$ đếm được; khi đó khoảng $$(0, 1) \subset \mathbb{R}$$ cũng đếm được và có thể liệt kê toàn bộ các phần tử của nó dưới dạng thập phân:
 ```
 r₁ = 0.a₁₁ a₁₂ a₁₃ ...
@@ -266,6 +274,8 @@ r₃ = 0.a₃₁ a₃₂ a₃₃ ...
 
 Xây dựng số mới $$x = 0.b_1 b_2 b_3 \dots \in (0, 1)$$ bằng cách chọn $$b_i \in \{1, 2\}$$ sao cho $$b_i \neq a_{ii}$$ (chọn chữ số $1$ hoặc $2$ để tránh trường hợp hai biểu diễn thập phân khác nhau cùng chỉ một số, như đuôi lặp vô hạn chữ số $0$ hay $9$).  
 Khi đó $$x \notin \{r_1, r_2, r_3, \dots\}$$, dẫn đến mâu thuẫn.
+
+</details>
 
 **Kết luận quan trọng:**
 $$
