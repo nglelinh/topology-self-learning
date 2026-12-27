@@ -18,6 +18,8 @@ description: "Bài tùy chọn: topology đại chúng gặp ứng dụng TDA 20
 
 ## 📖 Tổng quan
 
+> 📌 **Bài đọc mở rộng (tùy chọn):** Đây là **bài đọc mở rộng (tùy chọn)** tổng kết cách tô-pô kết nối với khoa học thần kinh và mạng phức hợp hiện đại — phù hợp để đọc thư giãn sau khi xem qua Chương 09.
+
 > **Câu chuyện mở đầu:** Nếu bạn từng tự hỏi *"Học đặc trưng Euler $$V - E + F$$, đồ thị Königsberg hay lỗ bánh donut thì dùng làm gì ngoài phòng thi?"*, thì giai đoạn 2022–2026 chính là câu trả lời sống động nhất! Từ việc dự đoán **độ cứng cơ học của vật liệu xốp** bằng đường cong đặc trưng Euler, phát hiện **vòng lặp tín hiệu trong mạng kết nối não bộ**, cho đến việc lập **bản đồ thể loại game Steam** bằng thuật toán Mapper — những ý tưởng trực quan nhất của Chương 09 nay đã trở thành công cụ phân tích dữ liệu chuẩn mực trong phòng thí nghiệm hiện đại!
 
 Trong khi các bài trước của Chương 09 dùng hình ảnh trực quan (lỗ, nút, đồ thị, bề mặt) để giải thích tô-pô, nhiều nhóm nghiên cứu giai đoạn 2022–2026 đi theo chiều ngược lại: dùng chính những đặc trưng tô-pô đó để đo đạc và phân tích vật liệu xốp, mạng nơ-ron sinh học, đồ thị xã hội và dữ liệu ngôn ngữ. Bài viết này đóng vai trò bản đồ dẫn đọc các công trình tiêu biểu, không nhằm thay thế giáo trình vật lý hay sinh học chuyên sâu.

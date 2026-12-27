@@ -18,6 +18,8 @@ description: "Bài tùy chọn: π_n, bundle, Morse, manifold gặp TDL và Mors
 
 ## 📖 Tổng quan
 
+> 📌 **Bài đọc mở rộng (tùy chọn):** Đây là **bài đọc mở rộng (tùy chọn)** về toán tử Hodge–Laplacian và tô-pô bậc cao trên mạng lưới/dữ liệu. Nên nắm vững Chương 07–08 trước.
+
 > **Câu chuyện mở đầu:** Suốt nhiều năm, Mạng Nơ-ron Đồ thị (GNN) thống trị bài toán học trên dữ liệu quan hệ — từ phân tử thuốc đến mạng xã hội. Nhưng đồ thị có một điểm mù cố hữu: nó chỉ nhìn thấy **quan hệ từng cặp** (cạnh nối 2 đỉnh). Nếu ba tác giả cùng đồng tác giả **một** bài báo chung, hay ba nguyên tử tạo thành một mặt vòng thơm bền vững, đồ thị chỉ vẽ thành 3 cạnh rời rạc — hoàn toàn không phân biệt nổi với trường hợp ba cặp viết ba bài báo riêng lẻ! **Học sâu Tô-pô (Topological Deep Learning — TDL)** giai đoạn 2022–2026 phá vỡ điểm mù đó bằng cách đưa thẳng **phức đơn hình, phức tế bào, bó thớ và lý thuyết Morse rời rạc** của Chương 08 vào kiến trúc mạng nơ-ron!
 
 **Học sâu tô-pô** (Topological Deep Learning — TDL) xử lý dữ liệu xác định trên phức đơn hình, phức tế bào và siêu đồ thị — chính những miền tô-pô đã giới thiệu ở Chương 08. Hajij và cộng sự (2022/23) đặt khung khái niệm ban đầu; Papillon và cộng sự (2023/24) phân loại các kiến trúc truyền thông điệp (message-passing); Papamarkou và cộng sự (bài quan điểm tại ICML 2024) định vị TDL như một hướng mở rộng của học biểu diễn quan hệ. Song song đó, lý thuyết Morse rời rạc trở thành công cụ thực tế để tính đồng điều bền vững trên các tập dữ liệu kích thước lớn.

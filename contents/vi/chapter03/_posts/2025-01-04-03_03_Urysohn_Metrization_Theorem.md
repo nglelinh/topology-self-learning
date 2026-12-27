@@ -84,6 +84,11 @@ Hãy tự tay kiểm tra bằng số cụ thể vì sao công thức này luôn 
 
 ---
 
+> 🧭 **Bảng kiểm nhanh 3 câu hỏi — Không gian $$X$$ có mê-tric hóa được không?**
+> 1. $$X$$ có **không Hausdorff ($$T_2$$)** không? → Chắc chắn **không** mê-tric hóa được (dừng ngay!).
+> 2. $$X$$ có vừa **$$T_3$$ (chính quy + $$T_1$$)** vừa **đếm được thứ hai** không? → Chắc chắn **mê-tric hóa được** (theo Định lý Urysohn!).
+> 3. Nếu $$X$$ không đếm được thứ hai (ví dụ tập rời rạc không đếm được), hãy kiểm tra điều kiện cần và đủ: có **cơ sở hữu hạn địa phương $$\sigma$$** không (Định lý Nagata–Smirnov)?
+
 ## 📐 Định nghĩa và các điều kiện cần
 
 ### 1. Không gian mê-tric hóa được (Metrizable Spaces)

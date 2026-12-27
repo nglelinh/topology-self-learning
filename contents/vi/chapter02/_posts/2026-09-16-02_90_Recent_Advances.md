@@ -18,6 +18,8 @@ description: "Bài tùy chọn: connectedness/compactness gặp clustering, pers
 
 ## 📖 Tổng quan
 
+> 📌 **Bài đọc mở rộng (tùy chọn):** Đây là **bài đọc mở rộng (tùy chọn)** kết nối tính liên thông & compact với các chủ đề tối ưu hóa và học sâu hiện đại. Bạn có thể đọc sau khi nắm vững Bài 02.00–02.02.
+
 Khi huấn luyện cùng một mạng nơ-ron sâu từ hai bộ trọng số khởi tạo ngẫu nhiên khác nhau, thuật toán tối ưu hội tụ về hai nghiệm $$w_A$$ và $$w_B$$ cách nhau rất xa trong không gian hàng triệu tham số. Nếu lấy trung bình cộng trực tiếp $$\frac{1}{2}(w_A + w_B)$$, độ chính xác thường tụt thảm hại — khiến người ta từng tin rằng các cực tiểu nằm trong những "thung lũng cô lập" ngăn cách bởi những bức tường mất mát khổng lồ. Thế nhưng một khám phá gây chấn động của học sâu giai đoạn gần đây cho thấy: **hai cực tiểu đó thực ra vẫn nối được với nhau bằng một đường cong liên tục nằm hoàn toàn dưới đáy thung lũng mất mát thấp** (*Mode Connectivity*)!
 
 Hai tính chất trọng tâm của Chương 02 — **tính liên thông** (không thể phân tách) và **tính compact** (mọi phủ mở đều có phủ con hữu hạn) — đang trở thành ngôn ngữ nền tảng để giải mã cả cấu trúc cụm của dữ liệu lẫn địa hình tối ưu của trí tuệ nhân tạo hiện đại.

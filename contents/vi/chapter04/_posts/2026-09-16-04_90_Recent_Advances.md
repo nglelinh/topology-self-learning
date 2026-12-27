@@ -18,6 +18,8 @@ description: "Bài tùy chọn: metric spaces gặp GH, bottleneck, interleaving
 
 ## 📖 Tổng quan
 
+> 📌 **Bài đọc mở rộng (tùy chọn):** Đây là **bài đọc mở rộng (tùy chọn)** về hình học mê-tric, Gromov–Hausdorff và dữ liệu hiện đại. Nên nắm vững tính đầy đủ và không gian hàm ở Bài 04.00–04.03 trước.
+
 > **Câu chuyện mở đầu:** Bạn có hai mô hình 3D của hai phân tử protein đo ở hai phòng thí nghiệm khác nhau — một cái xoay nghiêng $$37^\circ$$, cái kia đặt ở gốc tọa độ khác, thậm chí số lượng nguyên tử còn hơi lệch nhau. Làm sao đo xem **hai hình dạng đó giống nhau đến mức nào** khi chúng thậm chí không nằm chung trong cùng một không gian tọa độ? Chương 04 dạy bạn đo khoảng cách giữa hai *điểm*; bài đọc thêm 2022–2026 này nâng lên một tầng trừu tượng mới: **đo khoảng cách giữa hai không gian metric** bằng **khoảng cách Gromov–Hausdorff** và **khoảng cách xen kẽ (Interleaving)**!
 
 Một metric trên $$X$$ đo khoảng cách giữa từng cặp điểm. Trong khoa học dữ liệu hiện đại, ta thường cần thêm một tầng trừu tượng: đo khoảng cách giữa hai **không gian**. Khoảng cách Gromov–Hausdorff, khoảng cách bottleneck, khoảng cách Wasserstein trên biểu đồ bền vững (persistence diagram) và khoảng cách xen kẽ (interleaving distance) trên module bền vững là những metric ở cấp độ không gian, được nghiên cứu rộng rãi trong các công trình giai đoạn 2023–2026.

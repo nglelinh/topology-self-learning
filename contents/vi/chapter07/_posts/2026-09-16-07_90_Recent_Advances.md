@@ -18,6 +18,8 @@ description: "Bài tùy chọn: homology gặp persistent homology, Ripser, giot
 
 ## 📖 Tổng quan
 
+> 📌 **Bài đọc mở rộng (tùy chọn):** Đây là **bài đọc mở rộng (tùy chọn)** về Đồng điều bền vững (Persistent Homology) và TDA hiện đại. Nên nắm vững đồng điều đơn hình ở Bài 07.00–07.03 trước.
+
 > **Câu chuyện mở đầu:** Trong toán học thuần túy, một đường tròn hay một hình xuyến được cho sẵn dưới dạng phương trình trơn tru. Nhưng trong thế giới thực — một đám mây tọa độ nguyên tử protein, một lát cắt não 3D, hay dữ liệu cảm biến rung động — bạn **chỉ có một tập hữu hạn các điểm rời rạc đầy nhiễu**! Nếu nối các điểm quá gần nhau, mọi thứ vỡ vụn thành bụi; nếu nối quá xa, tất cả dính bết thành một khối đặc không còn lỗ nào. **Đồng điều bền vững (Persistent Homology)** giải quyết bài toán chọn ngưỡng đó bằng một ý tưởng thiên tài: *đừng chọn một ngưỡng duy nhất — hãy quét qua MỌI ngưỡng $$\varepsilon$$ và ghi lại lỗ nào sống dai nhất!*
 
 Đồng điều đếm các lỗ của một không gian cố định, còn **đồng điều bền vững** (persistent homology — PH) theo dõi sự xuất hiện và biến mất của các lỗ dọc theo **một họ không gian lồng nhau**. Về bản chất, đó vẫn là công thức $$H_n=\ker\partial_n/\operatorname{im}\partial_{n+1}$$ được tính lặp lại trên từng mức $$X_{\varepsilon}$$. Ba phần chính thực hành giai đoạn 2021–2026 gồm: thuật toán Ripser (cùng các biến thể cho phức hình hộp và tính toán phân tán), thư viện giotto-tda, và các phương pháp vector hóa (vectorization) ổn định để đưa biểu đồ vạch (barcode) vào mô hình học máy. Các bài khảo sát năm 2025 cũng đặt PH vào bối cảnh rộng hơn: phân tích dữ liệu tô-pô (TDA) hiện nay không còn chỉ đồng nhất với việc tính $$H_n$$.
