@@ -117,7 +117,7 @@ $$
 <video controls playsinline preload="metadata" style="width:100%;max-width:780px;height:auto;aspect-ratio:16/9;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0400-architecture-of-space.mp4"></video>
 </div>
 
-Video trực quan hóa bậc thang cấu trúc toán học từ **Không gian Tô-pô** tổng quát (tập mở, tính liên tục) $$	o$$ **Không gian Metric** (khoảng cách $$d(x, y)$$) $$	o$$ **Không gian Định chuẩn & Banach** (chuẩn $$\|x\|$$ và tính đầy đủ) $$	o$$ **Không gian Tích vô hướng & Hilbert** (góc, trực giao và giải tích hàm).
+Video trực quan hóa bậc thang cấu trúc toán học từ **Không gian Tô-pô** tổng quát (tập mở, tính liên tục) $$\to$$ **Không gian Metric** (khoảng cách $$d(x, y)$$) $$\to$$ **Không gian Định chuẩn & Banach** (chuẩn $$\|x\|$$ và tính đầy đủ) $$\to$$ **Không gian Tích vô hướng & Hilbert** (góc, trực giao và giải tích hàm).
 
 ## 🔍 Không gian metric đầy đủ
 
@@ -537,7 +537,7 @@ Một họ các toán tử tuyến tính liên tục $$\{T_\alpha\}$$ từ khôn
 <summary><strong>💡 Gợi ý hướng giải nhanh cho phần Bài tập (nhấn để mở khi bị kẹt)</strong></summary>
 
 - Để chứng minh không gian mê-tric đầy đủ: lấy dãy Cauchy bất kỳ $$(x_n)$$, tìm ứng viên giới hạn $$x$$ (thường từng tọa độ hoặc từng điểm), rồi chứng minh $$x$$ thuộc không gian và $$d(x_n, x) \to 0$$.
-- Để áp dụng **Định lý điểm bất động Banach**: chỉ cần kiểm tra không gian đầy đủ và tìm hằng số co $$k < 1$$ (thường dùng Định lý giá trị trung bình $$|f'(x)| \le k < 1$$).
+- Để áp dụng **Định lý điểm bất động Banach**: chỉ cần kiểm tra không gian đầy đủ và tìm hằng số co $$k < 1$$ (thường dùng Định lý giá trị trung bình $$\lvert f'(x)\rvert \le k < 1$$).
 - Để áp dụng **Định lý Phạm trù Baire**: viết không gian (hoặc tập con) thành hợp đếm được các tập đóng không đâu trù mật để suy ra mâu thuẫn.
 
 </details>

@@ -40,7 +40,7 @@ Video dài khoảng 13 giây (phong cách không gian 3D phát sáng + nhạc n�
 
 <video controls playsinline preload="metadata" style="width:100%;max-width:640px;height:auto;aspect-ratio:640/368;border-radius:10px;background:#0f1419;" src="{{ site.baseurl }}/public/videos/reels/covering-spaces-unrolling.mp4"></video>
 
-Video dài khoảng 8 phút 16 giây (tiếng Anh, phong cách bảng phấn trực quan): khám phá cách ánh xạ hình học địa phương sang cấu trúc toàn cục bằng cách "trải phẳng" các hình dạng như mặt xuyến $T^2$ thành mặt phẳng, làm cầu nối giữa hình học liên tục và đại số rời rạc. Nguồn: [Mathematics (Facebook Reel)](https://www.facebook.com/reel/1510833871249447).
+Video dài khoảng 8 phút 16 giây (tiếng Anh, phong cách bảng phấn trực quan): khám phá cách ánh xạ hình học địa phương sang cấu trúc toàn cục bằng cách "trải phẳng" các hình dạng như mặt xuyến $$T^2$$ thành mặt phẳng, làm cầu nối giữa hình học liên tục và đại số rời rạc. Nguồn: [Mathematics (Facebook Reel)](https://www.facebook.com/reel/1510833871249447).
 
 <details markdown="1">
 <summary><strong>🗺️ Tóm tắt nhanh &amp; Bức tranh lớn (nhấn để mở trước hoặc ôn tập)</strong></summary>

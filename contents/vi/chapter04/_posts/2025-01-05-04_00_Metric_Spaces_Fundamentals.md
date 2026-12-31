@@ -111,7 +111,7 @@ $$
 <video controls playsinline preload="metadata" style="width:100%;max-width:780px;height:auto;aspect-ratio:16/9;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/topo-0400-architecture-of-space.mp4"></video>
 </div>
 
-Video trực quan hóa bậc thang cấu trúc toán học từ **Không gian Tô-pô** tổng quát (tập mở, tính liên tục) $$	o$$ **Không gian Metric** (khoảng cách $$d(x, y)$$) $$	o$$ **Không gian Định chuẩn & Banach** (chuẩn $$\|x\|$$ và tính đầy đủ) $$	o$$ **Không gian Tích vô hướng & Hilbert** (góc, trực giao và giải tích hàm).
+Video trực quan hóa bậc thang cấu trúc toán học từ **Không gian Tô-pô** tổng quát (tập mở, tính liên tục) $$\to$$ **Không gian Metric** (khoảng cách $$d(x, y)$$) $$\to$$ **Không gian Định chuẩn & Banach** (chuẩn $$\|x\|$$ và tính đầy đủ) $$\to$$ **Không gian Tích vô hướng & Hilbert** (góc, trực giao và giải tích hàm).
 
 ## 📐 Định nghĩa và các tiên đề
 
