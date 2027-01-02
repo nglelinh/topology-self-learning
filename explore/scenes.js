@@ -17,7 +17,7 @@ window.EXPLORE_SCENES = {};
     K.block(svg, "venn-sets", 66, 212, 104, 92, { label: "Open Sets", targetId: "open-continuity", go: go });
     K.block(svg, "limit-eps-delta", 188, 212, 104, 92, { label: "Metric \u2192 Topo", targetId: "open-continuity", go: go });
     K.block(svg, "manifold-torus", 94, 344, 170, 108, { label: "Homeo \u2245", targetId: "open-continuity", go: go });
-    K.mathPill(svg, 179, 498, 224, "Homeomorphism: f, f\u207b\u00b9 continuous", { accent: "#10b981" });
+    K.mathPill(svg, 67, 498, 224, "Homeomorphism: f, f\u207b\u00b9 continuous", { accent: "#10b981" });
     const c2 = K.card(svg, 343, 102, 274, 466, {
       accent: "#2563eb",
       badge: L === "en" ? "PILLAR 2 \u00b7 PROPERTIES" : "TR\u1ee4 C\u1ed8T 2 \u00b7 T\u00cdNH CH\u1ea4T",
@@ -29,7 +29,7 @@ window.EXPLORE_SCENES = {};
     K.block(svg, "convex-hull", 367, 212, 104, 92, { label: "Compact", targetId: "compact-connected", go: go });
     K.block(svg, "stokes-boundary", 489, 212, 104, 92, { label: "Glue Edges", targetId: "compact-connected", go: go });
     K.block(svg, "manifold-torus", 395, 344, 170, 108, { label: "Quotient T\u00b2", targetId: "compact-connected", go: go });
-    K.mathPill(svg, 480, 498, 224, "Finite subcover property", { accent: "#2563eb" });
+    K.mathPill(svg, 368, 498, 224, "Finite subcover property", { accent: "#2563eb" });
     const c3 = K.card(svg, 644, 102, 274, 466, {
       accent: "#7c3aed",
       badge: L === "en" ? "PILLAR 3 \u00b7 ALGEBRAIC" : "TR\u1ee4 C\u1ed8T 3 \u00b7 \u0110\u1ea0I S\u1ed0",
@@ -41,7 +41,7 @@ window.EXPLORE_SCENES = {};
     K.block(svg, "complex-plane", 668, 212, 104, 92, { label: "Loops in S\u00b9", targetId: "homotopy-pi1", go: go });
     K.block(svg, "manifold-torus", 790, 212, 104, 92, { label: "\u03c0\u2081(T\u00b2)=\u2124\u00b2", targetId: "homotopy-pi1", go: go });
     K.block(svg, "graph-network", 696, 344, 170, 108, { label: "Cover Lift", targetId: "homotopy-pi1", go: go });
-    K.mathPill(svg, 781, 498, 224, "Universal cover p: \u211d \u2192 S\u00b9", { accent: "#7c3aed" });
+    K.mathPill(svg, 669, 498, 224, "Universal cover p: \u211d \u2192 S\u00b9", { accent: "#7c3aed" });
     K.connector(svg, [[316, 330], [343, 330]], { arrow: true, flow: true, color: "#10b981" });
     K.connector(svg, [[617, 330], [644, 330]], { arrow: true, flow: true, color: "#2563eb" });
     const steps = [
@@ -95,7 +95,7 @@ window.EXPLORE_SCENES = {};
       formula: "B_\u03b5(x) \u2208 \u03c4"
     });
     K.block(svg, "limit-eps-delta", 102, 256, 140, 118, { label: "Neighborhood" });
-    K.mathPill(svg, 172, 428, 208, "Open balls", { accent: "#10b981" });
+    K.mathPill(svg, 68, 420, 208, "Open balls", { accent: "#10b981" });
     const s2 = K.card(svg, 356, 134, 248, 360, {
       accent: "#2563eb",
       badge: "STEP 02",
@@ -104,7 +104,7 @@ window.EXPLORE_SCENES = {};
       formula: "\u22c3 U_\u03b1 \u2208 \u03c4"
     });
     K.block(svg, "venn-sets", 410, 256, 140, 118, { label: "Open Sets" });
-    K.mathPill(svg, 480, 428, 208, "Continuous preimage", { accent: "#2563eb" });
+    K.mathPill(svg, 376, 420, 208, "Continuous preimage", { accent: "#2563eb" });
     const s3 = K.card(svg, 664, 134, 248, 360, {
       accent: "#7c3aed",
       badge: "STEP 03",
@@ -113,10 +113,10 @@ window.EXPLORE_SCENES = {};
       formula: "X \u2245 Y"
     });
     K.block(svg, "manifold-torus", 718, 256, 140, 118, { label: "Mug \u2245 Torus" });
-    K.mathPill(svg, 788, 428, 208, "No tear / glue", { accent: "#7c3aed" });
+    K.mathPill(svg, 684, 420, 208, "No tear / glue", { accent: "#7c3aed" });
     K.connector(svg, [[296, 314], [356, 314]], { arrow: true, flow: true, color: "#10b981" });
     K.connector(svg, [[604, 314], [664, 314]], { arrow: true, flow: true, color: "#2563eb" });
-    K.mathPill(svg, 480, 540, 560, "Topology = collection \u03c4 closed under \u22c3 and finite \u22c2", { accent: "#10b981" });
+    K.mathPill(svg, 200, 540, 560, "Topology = collection \u03c4 closed under \u22c3 and finite \u22c2", { accent: "#10b981" });
     const steps = [
       {
             "ch": "01",
@@ -168,7 +168,7 @@ window.EXPLORE_SCENES = {};
       formula: "K \u2282 \u22c3\u1d62\u208c\u2081\u207f U\u1d62"
     });
     K.block(svg, "convex-hull", 102, 256, 140, 118, { label: "Compact" });
-    K.mathPill(svg, 172, 428, 208, "Extreme value thm", { accent: "#10b981" });
+    K.mathPill(svg, 68, 420, 208, "Extreme value thm", { accent: "#10b981" });
     const s2 = K.card(svg, 356, 134, 248, 360, {
       accent: "#2563eb",
       badge: "STEP 02",
@@ -177,7 +177,7 @@ window.EXPLORE_SCENES = {};
       formula: "X / ~"
     });
     K.block(svg, "stokes-boundary", 410, 256, 140, 118, { label: "Quotient ~" });
-    K.mathPill(svg, 480, 428, 208, "Identify edges", { accent: "#2563eb" });
+    K.mathPill(svg, 376, 420, 208, "Identify edges", { accent: "#2563eb" });
     const s3 = K.card(svg, 664, 134, 248, 360, {
       accent: "#7c3aed",
       badge: "STEP 03",
@@ -186,10 +186,10 @@ window.EXPLORE_SCENES = {};
       formula: "S\u00b9 \u00d7 S\u00b9"
     });
     K.block(svg, "manifold-torus", 718, 256, 140, 118, { label: "Torus T\u00b2" });
-    K.mathPill(svg, 788, 428, 208, "Product space", { accent: "#7c3aed" });
+    K.mathPill(svg, 684, 420, 208, "Product space", { accent: "#7c3aed" });
     K.connector(svg, [[296, 314], [356, 314]], { arrow: true, flow: true, color: "#10b981" });
     K.connector(svg, [[604, 314], [664, 314]], { arrow: true, flow: true, color: "#2563eb" });
-    K.mathPill(svg, 480, 540, 560, "Continuous image of compact is compact", { accent: "#2563eb" });
+    K.mathPill(svg, 200, 540, 560, "Continuous image of compact is compact", { accent: "#2563eb" });
     const steps = [
       {
             "ch": "02",
@@ -241,7 +241,7 @@ window.EXPLORE_SCENES = {};
       formula: "[\u03b1] \u00b7 [\u03b2] = [\u03b1*\u03b2]"
     });
     K.block(svg, "complex-plane", 102, 256, 140, 118, { label: "Loops S\u00b9" });
-    K.mathPill(svg, 172, 428, 208, "Group structure", { accent: "#10b981" });
+    K.mathPill(svg, 68, 420, 208, "Group structure", { accent: "#10b981" });
     const s2 = K.card(svg, 356, 134, 248, 360, {
       accent: "#2563eb",
       badge: "STEP 02",
@@ -250,7 +250,7 @@ window.EXPLORE_SCENES = {};
       formula: "p(t) = e^{2\u03c0it}"
     });
     K.block(svg, "graph-network", 410, 256, 140, 118, { label: "Cover p" });
-    K.mathPill(svg, 480, 428, 208, "Unique lift", { accent: "#2563eb" });
+    K.mathPill(svg, 376, 420, 208, "Unique lift", { accent: "#2563eb" });
     const s3 = K.card(svg, 664, 134, 248, 360, {
       accent: "#7c3aed",
       badge: "STEP 03",
@@ -259,10 +259,10 @@ window.EXPLORE_SCENES = {};
       formula: "\u03c0\u2081(S\u00b9) \u2245 \u2124"
     });
     K.block(svg, "manifold-torus", 718, 256, 140, 118, { label: "\u03c0\u2081(T\u00b2)=\u2124\u00b2" });
-    K.mathPill(svg, 788, 428, 208, "Distinguish spaces", { accent: "#7c3aed" });
+    K.mathPill(svg, 684, 420, 208, "Distinguish spaces", { accent: "#7c3aed" });
     K.connector(svg, [[296, 314], [356, 314]], { arrow: true, flow: true, color: "#10b981" });
     K.connector(svg, [[604, 314], [664, 314]], { arrow: true, flow: true, color: "#2563eb" });
-    K.mathPill(svg, 480, 540, 560, "Unroll circle S\u00b9 \u2192 helix \u2192 real line \u211d", { accent: "#7c3aed" });
+    K.mathPill(svg, 200, 540, 560, "Unroll circle S\u00b9 \u2192 helix \u2192 real line \u211d", { accent: "#7c3aed" });
     const steps = [
       {
             "ch": "03",
